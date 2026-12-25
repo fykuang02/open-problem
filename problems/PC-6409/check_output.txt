@@ -1,0 +1,13 @@
+k=2 m=4 r=1 w=1 wired mean=1.81464079e-02
+k=2 m=4 r=1 w=4 wired mean=1.87966746e-02
+k=2 m=4 r=1 w=20 wired mean=1.95048184e-03
+k=2 m=4 r=3 w=1 wired mean=1.45494954e-03
+k=2 m=4 r=3 w=4 wired mean=3.56040735e-05
+k=2 m=4 r=3 w=20 wired mean=1.05006572e-08
+k=3 m=5 r=2 w=1 wired mean=8.62163192e-03
+k=3 m=5 r=2 w=4 wired mean=9.65012378e-04
+k=3 m=5 r=2 w=20 wired mean=4.65222441e-06
+k=3 m=5 r=4 w=1 wired mean=6.04080641e-04
+k=3 m=5 r=4 w=4 wired mean=1.59335800e-06
+k=3 m=5 r=4 w=20 wired mean=2.39728671e-11
+Passed all integer polynomial, rational partition and insertion checks.

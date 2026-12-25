@@ -1,0 +1,9 @@
+Product-spinor kernel checks: 96
+Spin 1/2 invariant-sector dimension: 30
+Eight-spin field variance, normalization and interaction bounds verified.
+s=100  scaled dispersion=6.324555  field characteristic at 1=0.607068
+s=10000  scaled dispersion=20.000000  field characteristic at 1=0.606593
+s=1000000  scaled dispersion=63.245553  field characteristic at 1=0.606537
+s=100000000  scaled dispersion=200.000000  field characteristic at 1=0.606531
+Gaussian target=0.606531
+lower bound on liminf(mean scarness / log s)=2.41970725

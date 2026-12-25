@@ -1,0 +1,6 @@
+L 6 positive nonsaturated source spins checked 2
+L 7 positive nonsaturated source spins checked 3
+L 8 positive nonsaturated source spins checked 3
+L 9 positive nonsaturated source spins checked 4
+L 10 positive nonsaturated source spins checked 4
+All local-spin diagonal, off-diagonal and block moment tests passed.

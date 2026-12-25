@@ -1,0 +1,45 @@
+N=9 dim=76 window sample t=3.5466640 A=0.8234458 F=0.6780629
+ k index 0 dim 10 zero weight 0.0000000
+ k index 1 dim 9 zero weight 0.4444444
+ k    E          mass       contribution
+ 1   1.7320508  0.2222222   0.2200423
+ 0   1.7672262  0.2192877   0.2192616
+ 1   3.5545911  0.0987685   0.0986872
+ 0   0.4178057  0.0959050   0.0085223
+ omitted nonzero mass 0.0675203
+N=12 dim=322 window sample t=3.5511799 A=0.7769335 F=0.6036256
+ k index 0 dim 31 zero weight 0.3778977
+ k index 1 dim 28 zero weight 0.2643035
+ k    E          mass       contribution
+ 1   1.7633231  0.3096685   0.3095982
+ 0   1.7426942  0.0917175   0.0913077
+ 1   3.5223133  0.0703562   0.0702379
+ 0   3.5579752  0.0664411   0.0662847
+ omitted nonzero mass 0.1596485
+N=15 dim=1364 window sample t=3.5487553 A=0.7257894 F=0.5267703
+ k index 0 dim 94 zero weight 0.0000000
+ k index 1 dim 91 zero weight 0.2356107
+ k    E          mass       contribution
+ 1   1.7558585  0.1651902   0.1649663
+ 0   1.7694677  0.1370987   0.1370978
+ 1   3.5447294  0.1108080   0.1107986
+ 0   0.1414758  0.0775604   0.0679888
+ omitted nonzero mass 0.3522689
+N=18 dim=5778 window sample t=3.5489937 A=0.6809681 F=0.4637175
+ k index 0 dim 329 zero weight 0.2437410
+ k index 1 dim 327 zero weight 0.1869975
+ k    E          mass       contribution
+ 1   1.7673598  0.1933113   0.1933000
+ 0   1.7567881  0.0909863   0.0908800
+ 1   3.5318934  0.0799945   0.0799543
+ 0   3.5479280  0.0541880   0.0541708
+ omitted nonzero mass 0.3756079
+N=21 dim=24476 window sample t=3.5488841 A=0.6385920 F=0.4077997
+ k index 0 dim 1170 zero weight 0.0000000
+ k index 1 dim 1165 zero weight 0.1299534
+ k    E          mass       contribution
+ 1   1.7615405  0.0847867   0.0847442
+ 0   1.7699058  0.0779459   0.0779458
+ 1   3.5436793  0.0581462   0.0581434
+ 0   0.0687434  0.0496387   0.0481688
+ omitted nonzero mass 0.6428468

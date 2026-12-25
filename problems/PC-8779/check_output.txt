@@ -1,0 +1,5 @@
+T=1 frequency=0 density times pair mean=0.11487811
+T=2 frequency=0.7 density times pair mean=0.13356529
+T=5 frequency=0.25 density times pair mean=0.13412942
+Translation identities, positive kernels, diagonal subtraction and shell weights verified.
+Disjoint-translate exponential trace test passed.

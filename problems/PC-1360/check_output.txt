@@ -1,0 +1,10 @@
+4x4 q=1 energy per bond mean=0.00000000 curvature=-2.00000000
+4x4 q=1 initial derivative mean=-0.75000000 curvature=1.00000000
+4x4 q=3/4 energy per bond mean=-0.15299999 curvature=-5.66118689
+4x4 q=3/4 initial derivative mean=-0.51251422 curvature=1.34612664
+Independent initial spins, W=sqrt(N). Columns: N, N*energy shift, N*slope shift.
+16 0.61878453 -0.29409265
+64 0.65604725 -0.32342678
+256 0.68012425 -0.33880797
+1024 0.69385729 -0.34659982
+limits 0.70887491 -0.35443745

@@ -1,0 +1,17 @@
+alpha 2 K 3 Z 2 variance/cell 1 captured/cell 1/2 lost fraction 1/2
+alpha 3 K 4 Z 2 variance/cell 1 captured/cell 1/2 lost fraction 1/2
+alpha 3 K 5 Z 47 variance/cell 115/47 captured/cell 47/21 lost fraction 206/2415
+alpha 4 K 5 Z 3 variance/cell 1 captured/cell 3/10 lost fraction 7/10
+alpha 4 K 7 Z 194 variance/cell 351/97 captured/cell 97/28 lost fraction 419/9828
+alpha 5 K 6 Z 3 variance/cell 1 captured/cell 3/10 lost fraction 7/10
+alpha 5 K 9 Z 527 variance/cell 2521/527 captured/cell 527/115 lost fraction 12186/289915
+alpha 6 K 7 Z 4 variance/cell 1 captured/cell 1/5 lost fraction 4/5
+alpha 6 K 11 Z 1154 variance/cell 6867/1154 captured/cell 577/102 lost fraction 17288/350217
+alpha 7 K 8 Z 4 variance/cell 1 captured/cell 1/5 lost fraction 4/5
+alpha 7 K 13 Z 2207 variance/cell 15711/2207 captured/cell 2207/329 lost fraction 298070/5168919
+Direct spin flips agree with the transfer counts for 21 four-cell chains.
+alpha 8 K 15 variance/(4 alpha) 1.03591879 lost fraction 0.06532638
+alpha 32 K 63 variance/(4 alpha) 1.13485189 lost fraction 0.12055047
+alpha 128 K 255 variance/(4 alpha) 1.15881489 lost fraction 0.13715475
+alpha 512 K 1023 variance/(4 alpha) 1.16471102 lost fraction 0.14142448
+alpha 2048 K 4095 variance/(4 alpha) 1.16617823 lost fraction 0.14249855

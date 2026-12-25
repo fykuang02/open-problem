@@ -1,0 +1,32 @@
+Bulk, field and all four far-end identities hold symbolically.
+L=2 Delta=0.3 g=0.6 beta=1 mean=-0.05781096 Gibbs=-0.13963984 gap=0.08182888
+L=2 Delta=0.3 g=7 beta=1 mean=-0.01834534 Gibbs=-0.49638275 gap=0.47803740
+  distance=0.1417780, upper=0.1712040, guaranteed gap=0.2120481
+L=4 Delta=0.3 g=0.6 beta=1 mean=-0.09120862 Gibbs=-0.13981315 gap=0.04860453
+L=4 Delta=0.3 g=7 beta=1 mean=-0.01822826 Gibbs=-0.49645185 gap=0.47822359
+  distance=0.1459851, upper=0.1712040, guaranteed gap=0.2120481
+L=6 Delta=0.3 g=0.6 beta=1 mean=-0.10367539 Gibbs=-0.13981333 gap=0.03613795
+L=6 Delta=0.3 g=7 beta=1 mean=-0.01823488 Gibbs=-0.49645193 gap=0.47821704
+  distance=0.1459854, upper=0.1712040, guaranteed gap=0.2120481
+L=8 Delta=0.3 g=0.6 beta=1 mean=-0.11000408 Gibbs=-0.13981333 gap=0.02980925
+L=8 Delta=0.3 g=7 beta=1 mean=-0.01823815 Gibbs=-0.49645193 gap=0.47821377
+  distance=0.1459854, upper=0.1712040, guaranteed gap=0.2120481
+L=5 Delta=-2 g=10 beta=0.01 mean=-0.00012789 Gibbs=-0.02497908 gap=0.02485119
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.0033281
+L=5 Delta=-2 g=10 beta=0.23 mean=-0.00260071 Gibbs=-0.40839687 gap=0.40579616
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.0564647
+L=5 Delta=-2 g=10 beta=2 mean=-0.00558178 Gibbs=-0.49970896 gap=0.49412718
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.2595092
+L=5 Delta=1 g=10 beta=0.01 mean=-0.00012603 Gibbs=-0.02497908 gap=0.02485305
+  distance=0.1052632, upper=0.1352247, guaranteed gap=0.0056086
+L=5 Delta=1 g=10 beta=0.23 mean=-0.00304727 Gibbs=-0.40830199 gap=0.40525472
+  distance=0.1052632, upper=0.1352247, guaranteed gap=0.1020735
+L=5 Delta=1 g=10 beta=2 mean=-0.02661531 Gibbs=-0.49837164 gap=0.47175634
+  distance=0.1052632, upper=0.1352247, guaranteed gap=0.3051180
+L=5 Delta=2 g=10 beta=0.01 mean=-0.00012919 Gibbs=-0.02497908 gap=0.02484989
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.0033281
+L=5 Delta=2 g=10 beta=0.23 mean=-0.00327294 Gibbs=-0.40827349 gap=0.40500055
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.0564647
+L=5 Delta=2 g=10 beta=2 mean=-0.02765281 Gibbs=-0.49819750 gap=0.47054469
+  distance=0.1111111, upper=0.1808334, guaranteed gap=0.2595092
+All checks passed. The benchmark rows are finite-size diagnostics only.

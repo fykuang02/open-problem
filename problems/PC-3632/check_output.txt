@@ -1,0 +1,5 @@
+periodic length 16 projected span 8
+translation 1 parity 0 columns 936 strict commutator bound 2/250 certificate passed
+translation 1 parity 1 columns 934 strict commutator bound 2/250 certificate passed
+translation -1 parity 0 columns 935 strict commutator bound 7/25 certificate passed
+translation -1 parity 1 columns 934 strict commutator bound 7/25 certificate passed

@@ -1,0 +1,15 @@
+range 2
+inputs 14 rank 10 bound 146/249 rounded 0.586345382
+coefficients [((0, 0, 5), '15/83'), ((0, 2, 3), '-15/83'), ((0, 3, 5), '15/83'), ((1, 1, 5), '15/83'), ((1, 2, 4), '-15/83'), ((1, 4, 5), '15/83'), ((2, 3, 3), '-15/83'), ((2, 4, 4), '-15/83')]
+range 3
+inputs 31 rank 25 bound 11954/22311 rounded 0.535789521
+range 4
+inputs 55 rank 47 bound 135712562/268877127 rounded 0.504738218
+range 5
+inputs 86 rank 76 bound 132737546858/271306837923 rounded 0.489252493
+range 6
+inputs 124 rank 112 bound 1838106274413492206/3829585454256835881 rounded 0.47997526
+range 7
+inputs 169 rank 155 bound 4216754105569694091226102/8900832598540152642332493 rounded 0.473748277
+All residuals orthogonal to the corresponding images.
+All 81 entries of the doubled recoupling matrix verified.
