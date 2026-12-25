@@ -1,0 +1,7 @@
+L=8, all 256 spin states, sum C=1.00000000
+packet fourth moments: 1.55528489 1.50678873
+perturbation fourth norm=0.65422934, bound=2.19235544
+two-packet combination=0.79234005
+derivative from quadrature=0.2169899
+derivative from finite differences=0.2169899
+PASS

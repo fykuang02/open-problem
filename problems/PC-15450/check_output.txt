@@ -1,0 +1,11 @@
+R 2 words 4 last reset interval (-6, 2)
+R 3 words 64 last reset interval (-70, 3)
+R 4 words 4096 last reset interval (-4166, 4)
+a (-1, -1) mean ratio 1.515833 two-copy bound 2.192777
+a (-1, 1) mean ratio 1.000000 two-copy bound 1.487753
+a (1, -1) mean ratio 1.524761 two-copy bound 2.276286
+a (1, 1) mean ratio 1.033881 two-copy bound 1.496191
+alpha 1.25 R 4096 critical aligned mean 0.636482
+alpha 1.5 R 4096 critical aligned mean 0.610631
+alpha 1.75 R 4096 critical aligned mean 0.586403
+alpha 2.0 R 4096 critical aligned mean 0.553003

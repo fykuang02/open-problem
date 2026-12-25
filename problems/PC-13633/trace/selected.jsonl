@@ -1,0 +1,3 @@
+{"time": "2026-12-25T18:35:43+08:00", "tool": "GET https://openrsi.foundation/openrsi-physics/commons/p/PC-013633/", "output": {"bytes": 16382, "problem": "PC-013633", "verification": "expert"}}
+{"time": "2026-12-25T18:35:45+08:00", "tool": "GitHub issues search, all states", "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-13633\"", "output": {"matching_issue_numbers": [], "incomplete": false}}
+{"time": "2026-12-25T18:48:24+08:00", "finished": "2026-12-25T18:48:24+08:00", "tool": "python -B -I -X utf8 check.py", "exit": 0, "output": "all mass, one-site and pair exchanges vanish for m=3..12\nforced fraction >= 3/8, thinned fraction = 27/64\nj=2 M=64 layer=2 triangles=128 fraction=1/55296\nj=3 M=4096 layer=15 triangles=61440 fraction=5/150994944"}

@@ -1,0 +1,4 @@
+all mass, one-site and pair exchanges vanish for m=3..12
+forced fraction >= 3/8, thinned fraction = 27/64
+j=2 M=64 layer=2 triangles=128 fraction=1/55296
+j=3 M=4096 layer=15 triangles=61440 fraction=5/150994944

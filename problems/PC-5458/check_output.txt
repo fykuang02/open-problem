@@ -1,0 +1,4 @@
+bond sums and joint step law: 8192 states, 729 words
+j=5, measured gap=20, resolvent checks: 62 both barriers used
+j=16, measured gap=64, resolvent checks: 62 both barriers used
+PASS
