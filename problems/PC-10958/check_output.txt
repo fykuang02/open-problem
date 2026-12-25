@@ -1,0 +1,7 @@
+delta 1.6 half-gap in energy density 0.22111456
+ L    D   vacuum mass   trace mass   sum abs of terms   rank bound
+ 8   47     0.389310     0.170213           0.106580     0.913457
+10  123     0.420491     0.227642           0.195907     1.222068
+12  322     0.621220     0.204969           0.144070     1.100404
+14  843     0.625278     0.164887           0.135647     0.885226
+Spectral, freezing, revival and local flip gate checks passed.

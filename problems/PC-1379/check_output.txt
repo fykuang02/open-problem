@@ -1,0 +1,19 @@
+L=12 dimension=47 trC=3 trTC=5 modular rank=42
+  primitive gcd y - 1
+  parity +1 minor degrees [9, 8], endpoint nullity 1
+  primitive gcd y - 1
+  parity -1 minor degrees [9, 6], endpoint nullity 0
+  multiplicity at the automaton 7
+L=14 dimension=89 trC=1 trTC=9 modular rank=80
+  primitive gcd (y - 1)**2*(y + 1)
+  parity +1 minor degrees [21, 20], endpoint nullity 0
+  primitive gcd (y - 1)**4*(y + 1)
+  parity -1 minor degrees [20, 19], endpoint nullity 1
+  multiplicity at the automaton 11
+L=16 dimension=187 trC=7 trTC=11 modular rank=176
+  primitive gcd (y - 1)**9*(y + 1)*(y**2 - 4*y - 1)
+  parity +1 minor degrees [46, 47], endpoint nullity 7
+  primitive gcd (y - 1)**8
+  parity -1 minor degrees [42, 40], endpoint nullity 2
+  multiplicity at the automaton 29
+All rank certificates passed.
