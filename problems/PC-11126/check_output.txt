@@ -1,0 +1,8 @@
+block half-length 2 retained 2 of 4, doubled-height cap 1
+block half-length 4 retained 4 of 16, doubled-height cap 1
+block half-length 6 retained 36 of 64, doubled-height cap 2
+block half-length 8 retained 108 of 256, doubled-height cap 2
+open copies t=0.2 s=0.7 paired product=0.013635869 predicted=0.013635869
+open copies t=1 s=1 paired product=0.033264805 predicted=0.033264805
+open copies t=1.3 s=2.4 paired product=-0.021585997 predicted=-0.021585997
+All checks passed. The paired identity uses two identical open copies.

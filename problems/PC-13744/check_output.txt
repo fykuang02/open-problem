@@ -1,0 +1,5 @@
+N 3 30 lifted configurations and 5 contact windings passed
+N 5 30 lifted configurations and 5 contact windings passed
+N 9 30 lifted configurations and 5 contact windings passed
+N 18 30 lifted configurations and 5 contact windings passed
+All calculations used exact rational arithmetic.

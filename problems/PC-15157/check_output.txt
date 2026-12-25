@@ -1,0 +1,5 @@
+Through degree two, Q-vertex = [0, y]
+P = [-r + y**2/(2*r), -18*sqrt(3)*c**2*y**2/r**3]
+offset sign -1 physical word 121
+offset sign 1 physical word 212
+All checks passed.

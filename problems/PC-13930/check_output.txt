@@ -1,0 +1,18 @@
+T=1.00 rho=0.313035285 bond_current_second_moment=0.626070571
+T=0.33 rho=0.674676884 bond_current_second_moment=0.445286744
+T=0.10 rho=0.900000004 bond_current_second_moment=0.180000001
+T=0.03 rho=0.970000000 bond_current_second_moment=0.058200000
+t=0.3 small-T coefficient at fixed time in the linear integral=0.16699929
+t=1 small-T coefficient at fixed time in the linear integral=0.88717103
+t=5 small-T coefficient at fixed time in the linear integral=1.70270991
+t=40 small-T coefficient at fixed time in the linear integral=5.05023492
+Frozen spin-wave integral divided by T R along T=R^-2
+R=  4 t=   16 ratio=0.78367779
+R=  8 t=   64 ratio=0.79748818
+R= 16 t=  256 ratio=0.79695889
+R= 32 t= 1024 ratio=0.79770021
+R= 64 t= 4096 ratio=0.79787560
+R=128 t=16384 ratio=0.79787382
+R=256 t=65536 ratio=0.79788344
+Continuum coefficient 0.7978845608 and inverse square 1.5707963268
+These are quadratures for the linear comparison, not nonlinear time evolution.

@@ -1,0 +1,7 @@
+N 256 lower estimate of integral 0.3593030569 velocity lower estimate 0.4117532944
+kicks 1 history and direct entropy 0.1069701 left history entropy 0.1069802
+kicks 2 history and direct entropy 0.7622917 left history entropy 0.7659552
+kicks 3 history and direct entropy 1.3972203 left history entropy 1.4587432
+kicks 4 history and direct entropy 1.9515837 left history entropy 2.0830164
+kicks 5 history and direct entropy 2.3597916 left history entropy 2.4834897
+one-design lower, mean, upper 1.1558499 1.2760555 1.6176457

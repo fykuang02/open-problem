@@ -1,0 +1,11 @@
+Orbit-near bracket: 0.080 < entropy < 0.081 and -0.544 < initial slope < -0.539
+theta 3.8712791687 X,Y,Z,ZZ,energy,S0 [ 0.3812591  0.8560158  0.0702834 -0.2193724  0.19       0.0791698] entropy derivative -0.3995131
+theta 4.2856795130 X,Y,Z,ZZ,energy,S0 [ 0.2693865  0.7424129 -0.4815116  0.1132181  0.19       0.0955529] entropy derivative 0.6037266
+theta 0.4325774326 X,Y,Z,ZZ,energy,S0 [-0.1009043 -0.8052039  0.4727666  0.1017976  0.19       0.0803597] entropy derivative -0.5413477
+range 3 min nonenergy 0.7191807 slow count 1 contrast norm below 0.85 0.2652603 first contrasts [0.26526  0.64796  0.193159 0.28626 ]
+range 4 min nonenergy 0.5184154 slow count 3 contrast norm below 0.85 0.4567359 first contrasts [0.029076 0.455133 0.024833 0.538607]
+range 5 min nonenergy 0.3685326 slow count 6 contrast norm below 0.85 0.6590054 first contrasts [0.122957 0.200602 0.251544 0.26133 ]
+range six total even contrast 4.481689
+range 6 min nonenergy 0.2942231 slow count 14 contrast norm below 0.85 0.8733548 first contrasts [0.099958 0.214632 0.170244 0.246947]
+Odd-sector integer certificate passed at 0.85
+odd minimum 0.8617676
