@@ -1,0 +1,6 @@
+sites 4 steps 1 shift 2 1 1 1 phase histogram 145 120 120 120 120
+sites 4 steps 6 shift 1 0 0 0 phase histogram 125 125 125 125 125
+sites 4 steps 13 shift 2 1 1 1 phase histogram 145 120 120 120 120
+sites 6 steps 30 shift 1 0 0 0 0 0 phase histogram 15625 0 0 0 0
+sites 8 steps 101 shift 2 4 0 0 0 0 1 4 phase histogram 78000 78000 78000 78000 78625
+sites 10 steps 600 shift 1 0 0 0 0 0 0 0 0 0 phase histogram 9765625 0 0 0 0

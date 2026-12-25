@@ -1,0 +1,5 @@
+N 2 directions 16 anisotropic drift, bracket and mixed contractions passed
+N 3 directions 36 anisotropic drift, bracket and mixed contractions passed
+N 6 directions 144 anisotropic drift, bracket and mixed contractions passed
+Limiting variance integral is 1/15.
+Product drift norm 0.01766250, x 0.00539870, refresh bias 0.42428306, q/x 0.42404095

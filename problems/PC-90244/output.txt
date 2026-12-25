@@ -1,0 +1,7 @@
+n 1 maximum cut derivative error 5.55e-17
+n 2 maximum cut derivative error 1.67e-16
+n 3 maximum cut derivative error 1.67e-16
+n 4 maximum cut derivative error 1.67e-16
+n 5 maximum cut derivative error 1.67e-16
+n 6 maximum cut derivative error 1.67e-16
+toy profile kinematics passed

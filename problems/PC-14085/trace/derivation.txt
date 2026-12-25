@@ -1,0 +1,734 @@
+PC-14085 | Selected calls and results from events.jsonl
+
+Read README.md for scope, redactions and the event index. This reading copy uses the same event numbers. Inputs, including drafts, are shown as recorded in the redacted file. Some calls contain earlier versions of the argument.
+
+===========================================================================
+
+Event 24 | 2026-12-21T18:52:04.453Z | aux2 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(`*** Begin Patch
+*** Add File: pc14085/materials/check_vertex.py
++"""Finite-size checks for the XXZ domain-wall Hankel formulas.
++
++Run with Python and mpmath. The geometric moments are summed exactly as
++rational functions of the fugacity, without truncating the infinite grid.
++The brickwork calculation uses no determinants and no backward-cone pruning.
++These numerical comparisons test normalizations, not the asymptotic bounds.
++"""
++
++from math import comb, factorial, gcd, prod
++
++import mpmath as mp
++
++
++def brickwork(n, gamma, eta):
++    """Vacuum matrix element of 2*n layers with epsilon = i*eta."""
++    b = mp.sin(mp.j * eta) / mp.sin(gamma + mp.j * eta)
++    c = mp.sin(gamma) / mp.sin(gamma + mp.j * eta)
++    # Sites -2*n,...,2*n+1, with the initial wall on the bond (0,1).
++    wall = (1 << (2 * n + 1)) - 1
++    amplitudes = {wall: mp.mpc(1)}
++    for layer in range(2 * n):
++        for left in range(layer % 2, 4 * n + 1, 2):
++            out = {}
++            for state, value in amplitudes.items():
++                if (state >> left) & 3 in (1, 2):
++                    swapped = state ^ (3 << left)
++                    out[state] = out.get(state, 0) + c * value
++                    out[swapped] = out.get(swapped, 0) + b * value
++                else:
++                    out[state] = out.get(state, 0) + value
++            amplitudes = out
++    return amplitudes[wall]
++
++
++def geometric(z, order):
++    """Return sum_{m>=0} m^r z^m for r = 0,...,order, taking 0^0 = 1."""
++    values = [1 / (1 - z)]
++    for r in range(1, order + 1):
++        values.append(z / (1 - z) * mp.fsum(
++            comb(r, j) * values[j] for j in range(r)
++        ))
++    return values
++
++
++def positive_grid(z, order, step=1):
++    """Grid k=step,2*step,... with weights z^(k/step), excluding zero."""
++    moments = geometric(z, order)
++    moments[0] -= 1
++    return [step**r * value for r, value in enumerate(moments)]
++
++
++def residues(eta, order, q, weights):
++    """Sum the progressions q*m+j, j=1,...,q-1, separately."""
++    base = geometric(mp.exp(-2 * eta * q), order)
++    moments = [mp.mpf(0)] * (order + 1)
++    for j, weight in enumerate(weights, start=1):
++        scale = mp.exp(-2 * eta * j) * weight
++        for r in range(order + 1):
++            moments[r] += scale * mp.fsum(
++                comb(r, k) * j**(r-k) * q**k * base[k]
++                for k in range(r + 1)
++            )
++    return moments
++
++
++def normalized(n, eta, moments):
++    matrix = mp.matrix([[moments[i + j] for j in range(n)] for i in range(n)])
++    return ((2 * mp.sinh(eta))**(n * n) * mp.det(matrix)
++            / prod(factorial(j)**2 for j in range(n)))
++
++
++def uniform_value(n, eta, h):
++    return (mp.exp(-h * eta * n)
++            * (h * mp.sinh(eta) / mp.sinh(h * eta))**(n * n))
++
++
++def run_case(n, p, q, eta):
++    assert 0 < p < q and gcd(p, q) == 1
++    gamma = mp.pi * p / q
++    omega = mp.exp(2 * mp.j * gamma)
++    z = mp.exp(-2 * eta)
++    order = 2 * n - 2
++    h = mp.mpf(q) / (q - 1)
++    whole = positive_grid(z, order)
++    rotated = positive_grid(z * omega, order)
++    multiples = positive_grid(z**q, order, q)
++    full_complex = normalized(n, eta, [a - b for a, b in zip(whole, rotated)])
++    sparse_complex = normalized(n, eta, residues(
++        eta, order, q, [1 - omega**j for j in range(1, q)]
++    ))
++    sparse_flat = normalized(n, eta, residues(eta, order, q, [h] * (q - 1)))
++    by_deletion = normalized(n, eta, [h * (a - b) for a, b in zip(whole, multiples)])
++    reference = normalized(n, eta, [h * a for a in positive_grid(z**h, order, h)])
++    pairs = {
++        "gates vs complex full grid": (brickwork(n, gamma, eta), full_complex),
++        "complex full grid vs residues": (full_complex, sparse_complex),
++        "full unit grid vs formula": (normalized(n, eta, whole), mp.exp(-n * eta)),
++        "flat sparse residues vs deletion": (sparse_flat, by_deletion),
++        "uniform h grid vs formula": (reference, uniform_value(n, eta, h)),
++    }
++    if q == 2:
++        pairs["odd grid vs free point"] = (sparse_complex, mp.cosh(eta)**(-n * n))
++    errors = {key: abs(x - y) / abs(y) for key, (x, y) in pairs.items()}
++    return full_complex, errors
++
++
++def main():
++    mp.mp.dps = 90
++    print("mpmath", mp.__version__, "decimal precision", mp.mp.dps)
++    worst = {}
++    cases = [(1, 1, 3, "0.20"), (2, 1, 2, "0.13"),
++             (3, 1, 3, "0.25"), (3, 2, 3, "0.25"),
++             (3, 1, 4, "0.17"), (4, 2, 5, "0.08"),
++             (4, 3, 5, "0.08"), (4, 1, 2, "0.125")]
++    for n, p, q, eta in cases:
++        value, errors = run_case(n, p, q, mp.mpf(eta))
++        print(f"n={n} gamma/pi={p}/{q} eta={eta} Z={mp.nstr(value, 15)}")
++        for key, error in errors.items():
++            worst[key] = max(worst.get(key, 0), error)
++    print("Maximum relative errors")
++    for key, error in worst.items():
++        print(f"  {key}: {mp.nstr(error, 6)}")
++    if max(worst.values()) >= mp.mpf("1e-70"):
++        raise ArithmeticError("A relative error reached 1e-70")
++    print("PASS. All finite-size relative errors are below 1e-70.")
++
++
++if __name__ == "__main__":
++    main()
+*** End Patch`))
+
+
+--- Output at 2026-12-21T18:52:04.950Z ---
+
+{}
+
+===========================================================================
+
+Event 25 | 2026-12-21T18:52:08.023Z | aux2 | functions.exec
+
+--- Input ---
+
+text(await tools.exec_command({cmd:`Get-Date -Format 'yyyy-MM-dd HH:mm:ss K'; python -B -I .\\pc14085\\materials\\check_vertex.py`,yield_time_ms:10000}))
+
+
+--- Output at 2026-12-21T18:52:09.263Z ---
+
+{"wall_time_seconds":0.7489965,"exit_code":0,"original_token_count":243,"output":"2026-12-22 02:52:08 +08:00\r\nmpmath 1.3.0 decimal precision 90\r\nn=1 gamma/pi=1/3 eta=0.20 Z=(0.967760970770382 - 0.110280905544032j)\r\nn=2 gamma/pi=1/2 eta=0.13 Z=(0.96685646917474 - 2.86669207451837e-94j)\r\nn=3 gamma/pi=1/3 eta=0.25 Z=(0.671872196101832 - 0.227699874584867j)\r\nn=3 gamma/pi=2/3 eta=0.25 Z=(0.671872196101832 + 0.227699874584867j)\r\nn=3 gamma/pi=1/4 eta=0.17 Z=(0.721168222423388 - 0.326631253723379j)\r\nn=4 gamma/pi=2/5 eta=0.08 Z=(0.940503484951077 - 0.0943925044504593j)\r\nn=4 gamma/pi=3/5 eta=0.08 Z=(0.940503484951077 + 0.0943925044504593j)\r\nn=4 gamma/pi=1/2 eta=0.125 Z=(0.882783028772046 - 4.71263963760139e-94j)\r\nMaximum relative errors\r\n  gates vs complex full grid: 1.0539e-89\r\n  complex full grid vs residues: 3.05409e-89\r\n  full unit grid vs formula: 1.80842e-89\r\n  flat sparse residues vs deletion: 2.81033e-89\r\n  uniform h grid vs formula: 1.90398e-89\r\n  odd grid vs free point: 1.69608e-89\r\nPASS. All finite-size relative errors are below 1e-70.\r\n"}
+
+===========================================================================
+
+Event 26 | 2026-12-21T18:52:13.766Z | aux2 | functions.exec
+
+--- Input ---
+
+text(await tools.exec_command({cmd:`python -B -I .\\pc14085\\materials\\check_vertex.py | Set-Content -LiteralPath .\\pc14085\\materials\\vertex_output.txt -Encoding ascii; Get-Date -Format 'yyyy-MM-dd HH:mm:ss K'; Get-Content -LiteralPath .\\pc14085\\materials\\vertex_output.txt`}))
+
+
+--- Output at 2026-12-21T18:52:15.024Z ---
+
+{"wall_time_seconds":0.7665688,"exit_code":0,"original_token_count":243,"output":"2026-12-22 02:52:14 +08:00\r\nmpmath 1.3.0 decimal precision 90\r\nn=1 gamma/pi=1/3 eta=0.20 Z=(0.967760970770382 - 0.110280905544032j)\r\nn=2 gamma/pi=1/2 eta=0.13 Z=(0.96685646917474 - 2.86669207451837e-94j)\r\nn=3 gamma/pi=1/3 eta=0.25 Z=(0.671872196101832 - 0.227699874584867j)\r\nn=3 gamma/pi=2/3 eta=0.25 Z=(0.671872196101832 + 0.227699874584867j)\r\nn=3 gamma/pi=1/4 eta=0.17 Z=(0.721168222423388 - 0.326631253723379j)\r\nn=4 gamma/pi=2/5 eta=0.08 Z=(0.940503484951077 - 0.0943925044504593j)\r\nn=4 gamma/pi=3/5 eta=0.08 Z=(0.940503484951077 + 0.0943925044504593j)\r\nn=4 gamma/pi=1/2 eta=0.125 Z=(0.882783028772046 - 4.71263963760139e-94j)\r\nMaximum relative errors\r\n  gates vs complex full grid: 1.0539e-89\r\n  complex full grid vs residues: 3.05409e-89\r\n  full unit grid vs formula: 1.80842e-89\r\n  flat sparse residues vs deletion: 2.81033e-89\r\n  uniform h grid vs formula: 1.90398e-89\r\n  odd grid vs free point: 1.69608e-89\r\nPASS. All finite-size relative errors are below 1e-70.\r\n"}
+
+===========================================================================
+
+Event 27 | 2026-12-21T18:52:25.607Z | main | functions.exec
+
+--- Input ---
+
+store('p','pc14085/materials/');store("file",`async(name,body)=>eval(load("add"))(load("p")+name,body.replaceAll('§','$'))`);await eval(load('file'))('solution.md',String.raw`
+# When does the XXZ domain-wall return have a linear logarithm?
+
+We use the conventions of [Physics Commons PC-14085](https://openrsi.foundation/openrsi-physics/commons/p/PC-014085/). Write §\alpha=\gamma/\pi\in(0,1)§, §\Delta=\cos\gamma§, and
+
+§§
+ F(t)=-\log|\langle {\rm DW}|e^{-itH}|{\rm DW}\rangle|,\qquad
+ T=t\sin\gamma/2,\quad t>0.
+§§
+
+The bond Hamiltonian is §S^xS^x+S^yS^y+\Delta(S^zS^z-1/4)§ with §S^a=\sigma^a/2§. The initial occupied sites are §j\le0§. Occupation means spin up. All constants below may depend on the fixed angle.
+
+## Results
+
+1. If §\alpha=p/q§ is reduced, then with §h=q/(q-1)§,
+   §§
+     F(t)=\frac{h^2-1}{6}T^2+O_\alpha(T\log(2+T)).
+     \tag{1}
+   §§
+   Thus the conjectured amplitude coefficient is correct, including for numerators other than one.
+2. If §\alpha§ is irrational with continued-fraction denominators §q_j§, then
+   §§
+   \liminf_{t\to\infty}\frac{F(t)}T=1,\qquad F(t)=o(T^2),\qquad
+   \frac{F(t)}T\longrightarrow1\quad\Longleftrightarrow\quad
+   \frac{\log q_{j+1}}{q_j}\longrightarrow0 .
+   \tag{2}
+   §§
+   In particular this proves the candidate rate §\sin\gamma/2§ for every angle of finite irrationality exponent. It also disproves an unrestricted irrational linear law. In the exceptional cases there is no single asymptotic linear coefficient, even allowing an infinite one.
+3. Put §\beta=\limsup_j(\log q_{j+1})/q_j§. The upper limit of §F/T§ is finite exactly when §\beta<\infty§. A finer statement about possible powers uses
+   §§
+   b=\max\left(1,\limsup_j\frac{\log\log q_{j+1}}{\log q_j}\right).
+   \quad
+   \limsup_{t\to\infty}\frac{\log F(t)}{\log T}=2-\frac1b ,
+   \tag{3}
+   §§
+   with §1/\infty=0§. The lower power is always one for irrationals. For example, begin a continued fraction with §[0;2,\ldots]§ and recursively take §a_{j+1}=\lceil\exp(q_j^2)\rceil§ for §j\ge1§. This single fixed irrational has lower power one and upper power §3/2§.
+
+The proof gives estimates through all large real times. It takes the infinite-chain limit first. No joint uniformity as the angle varies, exact upper slope at finite positive §\beta§, or subleading logarithmic coefficient in (1) is asserted.
+
+## 1. The lattice hidden in the real-time determinant
+
+For a weight §w§ on points §x§ bounded below and tending to infinity, set
+§§
+ D_n(w)=\det\left[\sum_x w(x)e^{-2\eta x}x^{j+k}\right]_{0\le j,k<n},
+ \qquad G_n=\prod_{j=0}^{n-1}(j!)^2,\qquad \eta=T/n .
+§§
+Let §\omega=e^{2i\gamma}§. The reduction we need is
+§§
+ \langle {\rm DW}|e^{itH}|{\rm DW}\rangle
+ =\lim_{n\to\infty}\frac{(2\sinh\eta)^{n^2}}{G_n}
+ D_n\big(1-\omega^k,\ k=1,2,\ldots\big).
+ \tag{4}
+§§
+The sign of time in (4) is immaterial to the modulus.
+
+Our one external determinant input is the finite homogeneous six-vertex identity with domain-wall boundaries, reproduced in [Stéphan 2017, Eqs. (6)–(8) and Fig. 3](https://arxiv.org/pdf/1707.06625#page=8). With weights §a=1§, §b_0=\sin\epsilon/\sin(\gamma+\epsilon)§, §c_0=\sin\gamma/\sin(\gamma+\epsilon)§, the partition function is
+§§
+ Z_n=\frac{(\sin\epsilon)^{n^2}}{G_n}
+ \det[(-\partial_\epsilon)^{j+k}m(\epsilon)],\quad
+ m(\epsilon)=\cot\epsilon-\cot(\epsilon+\gamma).
+§§
+Indeed the moment integral in (7) of that paper is §m§ by expanding the denominator separately on the two half-lines and pairing the partial fractions of cotangent, initially for §0<\epsilon<\pi-\gamma§. The finite identity continues meromorphically. At §\epsilon=i\eta§ one has the absolutely convergent series
+§§
+ m(i\eta)=-2i\sum_{k\ge1}(1-\omega^k)e^{-2\eta k}.
+§§
+Each negative derivative introduces §-2ik§. All factors combine to give exactly the expression before the limit in (4). We use no analytic continuation of a large-time expansion.
+
+Here are details justifying the limit, including the slightly curved Trotter path. Put §\epsilon=z\sin\gamma/(2n)§. For even then odd bonds, apply parallel gates acting by one on equal spins and by §\left(\begin{smallmatrix}c_0&b_0\\b_0&c_0\end{smallmatrix}\right)§ on unequal spins. Repeat this pair of layers §n§ times. The domain-wall matrix element is §Z_n§. Indeed, number layers from zero with bond §j§ joining §j,j+1§ and §j\equiv\ell\bmod 2§. Forward and backward freezing give §|j|\le\min(\ell,2n-2-\ell)§ for any active vertex of a returning path. The coordinates §(\ell+j)/2,(\ell-j)/2§ thus run through the square §0,\ldots,n-1§ on each axis with the fixed domain-wall boundary arrows. The final odd layer is frozen.
+
+Since §b_0=z/(2n)+O(n^{-2})§ and §c_0=1-\Delta z/(2n)+O(n^{-2})§, one pair has first derivative §H§ in §z/n§. At fixed Taylor order §s§ no more than §s§ swaps can occur and all relevant coefficients can be computed on a fixed finite interval around the wall. Hence the coefficients converge to §\langle H^s\rangle/s!§ by the finite matrix product limit. To control the tails on §|z|\le R§, bound §|b_0|\le C_R/n§ and §|c_0|\le1+C_R/n§ for sufficiently large §n§. After at most §k§ swaps there are at most §k§ inversions (hole to the left of a particle). If there are §d§ adjacent hole-particle pairs there are at least §d(d+1)/2§ inversions. Thus each layer has at most §D_k=\lceil1+2\sqrt{2k}\rceil§ unequal bonds. Record, in fixed order, the binary swap decisions at active vertices and pad with zeros to length §2nD_k§. This code uniquely determines the path. The total absolute weight at §k\ge1§ swaps is at most
+§§
+ {2nD_k\choose k}(C_R/n)^k e^{2C_R D_k}
+ \le (2e C_R D_k/k)^k e^{2C_R D_k}.
+§§
+This is summable in §k§, and the zero-swap term is bounded too. Local boundedness and coefficient convergence therefore give convergence on compact sets. The same moment series describes the infinite wall: on states with at most §s§ inversions the Hamiltonian maps into at most §s+1§ and its norm there is §O(\sqrt{s+1})§ by the row and column sums. The resulting exponential series on the wall converges in norm at every fixed time, uniformly in open-chain size with polarized ends sufficiently far away (the inversion bound also holds on finite intervals). This proves (4) without an exchange of the Trotter and long-time limits.
+
+For later comparison, the reference grid §x_j=hj+c§, §j\ge1§, with constant mass §h>0§ has
+§§
+ \frac{(2\sinh\eta)^{n^2}}{G_n}D_n({\rm grid})
+ = e^{-(h+2c)T}
+ \left(\frac{h\sinh\eta}{\sinh(h\eta)}\right)^{n^2}.
+ \tag{5}
+§§
+To check this, the zeroth moment is §h e^{-(h+2c)\eta}/(2\sinh h\eta)§. Successive moments are obtained by differentiating in §-2\eta§. For the corresponding Hankel determinants, the adjacent-minor identity gives §D_{n+1}D_{n-1}=D_nD_n''-(D_n')^2§ in that variable. Substitution with §D_0=1§ gives (5). In particular the full integer lattice has prefactor §e^{-T}§.
+
+## 2. Proof map and interpretation
+
+The remaining arguments are in two short companion files. They are part of the proof.
+
+* [Lattice estimates and the rational theorem](lattice.md) proves (1). Zeros of the weight in (4) delete every §q§-th site. Comparing the surviving grid with an equally spaced grid of the same density gives the entire quadratic cost by (5). The nonconstant complex weights cost at most order §T§ in the logarithm at fixed §q§.
+* [Irrational angles and near resonances](irrational.md) proves (2) and (3). No sites disappear. The bulk of the determinant after (5) has zero linear logarithmic rate. A site whose weight is exponentially close to zero can nevertheless cause a macroscopic dip in the return amplitude. The first few multiples of a very good denominator are almost fully sampled by the polynomial subspace. This is the source of the exceptional times.
+
+The conjecture was stated for the probability in [Stéphan 2017, Eq. (29) and the paragraph following it](https://arxiv.org/pdf/1707.06625#page=15) and discussed again in [Stéphan 2022, Sec. 5, around Eqs. (129)–(130)](https://arxiv.org/pdf/2112.12092#page=27). We compare coefficients using the problem statement and the 2017 probability divided on the log scale by two. At §q=2§ the surviving sites are odd with mass two, so (5) with §h=2,c=-1§ gives exactly §F=t^2/8§. This checks the spin, time and amplitude normalization.
+`)
+
+
+--- Output at 2026-12-21T18:52:26.102Z ---
+
+{}
+
+===========================================================================
+
+Event 28 | 2026-12-21T18:53:40.673Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("lattice.md",String.raw`
+# Lattice estimates and the rational theorem
+
+Part of the [proof of PC-14085](solution.md). We use §\|\cdot\|§ for operator norm and §\|\cdot\|_1,\|\cdot\|_2§ for trace and Hilbert–Schmidt norms. All bounds are for §T\ge1§, uniformly in sufficiently large §n§ at each §T§.
+
+## 1. Difference estimates
+
+The orthonormal basis for the geometric reference grid in (5), after absorbing square roots of its masses including the exponential, gives an isometry into §\ell^2(\mathbb N_0)§ with range
+§§
+ V=\{ f_m=r^m p(m):\deg p<n \},\quad r=e^{-h\eta},\quad m=j-1.
+§§
+Here and below §p§ can be complex. The backward shift §Bf_m=f_{m+1}§ preserves §V§ and has only the eigenvalue §r§ there. Set §X=B-I§, §D=B-rI§ and §W=n h\eta=hT§. Write §P§ for orthogonal projection onto §V§. We have
+§§
+ \|X|_V\|_2^2\le2n(1-r)\le2W,\qquad
+ \|X^2|_V\|_1\le2W.
+ \tag{6}
+§§
+The first inequality follows by tracing §I+B^*B-B-B^*§ on §V§. The second uses invariance and Cauchy–Schwarz for singular values.
+
+For each integer §l\ge1§,
+§§
+ \sum_{m\ge0}(m+1)\cdots(m+l)|(D^l f)_m|^2
+ \le [n(1-r^2)]^l\|f\|^2,\quad f\in V.
+ \tag{7}
+§§
+Indeed §D^l§ sends §r^m p(m)§ to §r^{m+l}§ times the §l§-th forward difference of §p§. Multiplication by the rising product restores the degree, and its zeros at §-1,\ldots,-l§ eliminate boundary terms when applying §(D^*)^l§. The resulting positive operator preserves the degree filtration and has diagonal §j(j-1)\cdots(j-l+1)(1-r^2)^l§ at degree §j§, zero for §j<l§. This proves (7). In particular the case §l=1§ gives the tridiagonal operator used in the irrational proof.
+
+Write §\chi§ for restriction to §m\ge M§ with §M\ge1§, and put §\lambda=1-r+\sqrt{2W/M}§. Binomial expansion of §X=D-(1-r)I§ gives
+§§
+ \|\chi X^l|_V\|\le\lambda^l,\qquad
+ \|\chi X^l|_V\|_1\le2W\lambda^{l-2}\quad(l\ge2).
+ \tag{8}
+§§
+For the second estimate factor off §X^2|_V§ on the right. We can make §\lambda§ as small as needed by taking §M/W§ sufficiently large and then §n§ sufficiently large.
+
+## 2. Tails of two sampling grids
+
+Let §F_m:V\to\mathbb C§ denote evaluation at §m§, with §f(x)=r^x p(x)§ also defined off the integers. Put §L_m=F_m^*F_m§ and write §\nabla§ for the forward difference of a sequence. For bounded real displacements §a_m§ and bounded complex coefficients §b_m§ define
+§§
+ J=\sum_{m\ge M}\left(b_m F_{m+a_m}^*F_{m+a_m}-L_m\right).
+§§
+Suppose §b_m-1§ and §b_m a_m§ are periodic, with the first of mean zero. Then for small enough §\lambda§,
+§§
+ \|J\|\le C\lambda,\qquad \|J\|_1\le C W.
+ \tag{9}
+§§
+Constants may depend on bounds and periods. We will also use the undisplaced estimate on the entire half-line
+§§
+ \left\|\sum_{m\ge0}u_m L_m\right\|_1\le C_u W
+ \tag{10}
+§§
+when §u_m§ is a single nonconstant unit-modulus exponential or a mean-zero periodic sequence.
+
+Here are details. Newton expansion gives
+§§
+ F_{m+a_m}=F_m+a_m\nabla F_m+
+ \sum_{l\ge2}{a_m\choose l}F_m X^l.
+§§
+For a fixed real exponent the binomial series for §B^{a}§ on §V§ converges since the spectrum of §X§ is §\{r-1\}§. It translates the argument by §a§: the nilpotent polynomial difference gives the finite Newton interpolation formula after factoring out §r^a§. This identity can be used separately at each row. The binomial coefficients grow at most polynomially in §l§ uniformly for bounded §a_m§. By (8) the last sum as an operator to the tail has norm §O(\lambda^2)§ and trace norm §O(W)§. In the Gram product every term containing this remainder, and the product quadratic in §\nabla F§, have the same bounds by (6)–(8). The linear term uses
+§§
+ F_m^*\nabla F_m+(\nabla F_m)^*F_m
+ =\nabla L_m-(\nabla F_m)^*\nabla F_m .
+§§
+Thus it suffices to sum §(b_m-1)L_m§ and §b_m a_m\nabla L_m§.
+
+A zero-mean periodic sequence has bounded periodic first and second discrete primitives (choose each primitive to have zero mean). The same holds for a nonconstant exponential by division by its difference multiplier. Sum by parts twice against §L_m§ or once against §\nabla L_m§. A constant times §\nabla L_m§ telescopes. The remaining sums have bounded coefficients times §\nabla^2 L_m§, with boundary terms involving only §L_m,\nabla L_m§ at the first two rows. Explicitly, for §u_m=v_m-v_{m-1}§ one gets §-v_{M-1}L_M-\sum_{m\ge M}v_m\nabla L_m§. The boundary row satisfies §\|F_m\|^2\le2\lambda§ on the tail by telescoping §|f_m|^2§ to infinity and applying Cauchy–Schwarz. To bound the remaining sums, expand
+§§
+ \nabla^2L_m=(\nabla^2 F_m)^*F_{m+2}
+   +2(\nabla F_m)^*(\nabla F_{m+1})+F_m^*\nabla^2 F_m.
+§§
+With any bounded scalar multiplier the sum has norm §O(\lambda^2)§ and trace norm §O(W)§, by factoring the three products as operators through the tail and using (6)–(8). This proves (9). For (10) use the identical summation on the full grid with (6), the contraction bound on §B§ and unit boundary bounds. No small operator norm is required in (10).
+
+## 3. Positive rational grid
+
+For §\alpha=p/q§, enumerate the positive integers not divisible by §q§ as §x_j§. With §h=q/(q-1)§,
+§§
+ x_{(q-1)l+s}=ql+s=h((q-1)l+s)-s/(q-1),\qquad 1\le s\le q-1 .
+§§
+Let §D_S§ denote their determinant with constant mass §h§. Compare it to reference grids §y_j=hj+c§ for §c=-1,0§. Choose §M§ a multiple of §q-1§ of order §C_q W§, sufficiently large for (9) to have norm below §1/2§ for both choices. A hybrid grid uses §y_j§ for §j\le M§ and §x_j§ thereafter. Both hybrids are strictly increasing, including at the splice since §x_{M+1}=hM+1§. In the orthonormal basis for the corresponding §y§ grid, the hybrid Gram matrix is §I+J§ with §b_m=1§ and §a_m=(x_{m+1}-y_{m+1})/h§. By (9) its log determinant is §O_q(T)§ relative to the reference, since §|\log(1+s)|\le2|s|§ for real §|s|\le1/2§.
+
+To compare a hybrid with §S§ itself use Cauchy–Binet, summing the nonnegative products of masses, exponentials and squared Vandermonde determinants over increasing tuples of indices. The exponential changes in log by at most §2\eta n§. Head-head distances change in log by at most §C_q/(j-i)§ for each pair §i<j\le M§, since gaps are bounded below and displacements are bounded. Summing even over the whole head costs §O_q(M\log(2+M))§. For head-tail pairs, moving the head to §hj-1\le x_j§ can only increase the distance and moving it to §hj\ge x_j§ can only decrease it. Thus the former hybrid gives an upper bound for §D_S§ and the latter a lower bound up to the stated exponential factors. This one-sided comparison avoids summing an absolute harmonic series over the infinite tail. The two reference determinants differ only by §e^{2T}§ by (5).
+
+## 4. Complex weights on the surviving sites
+
+Relative to constant mass §h§ the multiplier is §b_m=(1-\omega^{x_{m+1}})/h§, periodic of mean one with real part bounded below by a positive constant depending on §q§. In the same reference basis (§c=0§) let §G§ be the full positive Gram matrix on §S§ and §C§ the complex one. Both are §I§ plus a matrix of rank at most §2M§ and a tail of trace norm §O_q(T)§ and norm below §1/2§ by (9), increasing §M§ as necessary.
+
+The relative matrix §A=G^{-1/2}CG^{-1/2}§ is a compression of the diagonal multiplier on §S§. Hence §\|A\|\le\sup|b_m|§ and §\operatorname{Re}A\ge c_q I§. On the spectral subspace of §G§ with eigenvalues at least §1/2§, compression of §A-I§ is the sum of a rank §O(M)§ matrix and a matrix of trace norm §O_q(T)§ and bounded norm. The low-rank part has bounded norm too by subtraction. The omitted spectral subspace has dimension at most §2M§ by the rank bound for §G-I§ after removing the tail. Restoring its rows and columns adds rank §O(M)§ and bounded norm. Therefore §\|A-I\|_1=O_q(T)§. Along §(1-u)I+uA§ the inverse norm is uniformly bounded for §0\le u\le1§. Integration of the derivative of the log modulus of the determinant now gives §|\log|\det A||=O_q(T)§.
+
+Combining with (5) and taking §n\to\infty§ at fixed §T§, the logarithm from the hyperbolic sines is §-(h^2-1)T^2/6§. All remaining terms cost §O_q(T\log(2+T))§. This proves (1).
+`)
+
+
+--- Output at 2026-12-21T18:53:41.192Z ---
+
+{}
+
+===========================================================================
+
+Event 31 | 2026-12-21T18:54:50.892Z | main | functions.exec
+
+--- Input ---
+
+await eval(load('file'))("irrational.md",String.raw`
+# Irrational angles and near resonances
+
+Part of the [proof of PC-14085](solution.md), using (6)–(10) of the [lattice estimates](lattice.md). This section also proves the stronger upper slope
+§§
+ \limsup_{t\to\infty} F(t)/T=1+\beta/2,\qquad
+ \beta=\limsup_j (\log q_{j+1})/q_j\in[0,\infty].
+ \tag{11}
+§§
+
+## 1. The regularized determinant
+
+Use the full integer grid, so §h=1§, §r=e^{-T/n}§ and §W=T§. Write §k=m+1\ge1§ for the site index. On this grid let §U_{kk}=\omega^k§. On the §n§-dimensional polynomial space §V§ let §A=PU|_V§, §Y=I-A§, and write §s_1\le\cdots\le s_n§ for the singular values of §Y§ in **increasing** order. By change of polynomial basis, (4) and (5) give
+§§
+ F(t)=T-\lim_{n\to\infty}\log|\det Y|.
+ \tag{12}
+§§
+All estimates below are uniform as §n\to\infty§ at fixed §T§. We use §O_\alpha§ constants without marking their dependence. Only after that limit does §T§ go to infinity.
+
+By (10), §\|A\|_1=O(1+T)§. For every fixed positive integer §l§ we have §|\operatorname{tr} A^l|=O_{\alpha,l}(1)§. To see this, extend §A§ by zero and let §S=B^*§ be the forward shift. Since §BV\subset V§ and §SV\subset V+\operatorname{span}\{e_1\}§ (translate the polynomial, correcting its first entry), §[P,S]§ has rank at most one and bounded norm. Move §S§ left through §(PUP)^l§, using §US=\omega SU§. Thus §S^* A^l S-\omega^l A^l§ has trace norm §O(l)§. On taking traces the left conjugation loses at most one diagonal entry. Now §\omega^l\ne1§. For fixed §0<\rho<1§ it follows that
+§§
+ \log|\det(I-\rho A)|=o(T).
+ \tag{13}
+§§
+Indeed the first finitely many traces in the log series are bounded and the tail divided by §T§ is bounded by a constant times §\sum_{l>N}\rho^l/l§.
+
+Let §d=1-\rho§ and §Q=Y(I-\rho A)^{-1}§. For clarity write §s_j^\downarrow§ for decreasing singular values. We give the details of removing the regularization because very small singular values matter here.
+
+* For §a_j=s_j^\downarrow(A)§ the minimax principle gives §s_j^\downarrow(Q-I)\le d a_j/(1-\rho a_j)§ by testing vectors §(I-\rho A)v§ with §v§ orthogonal to the first §j-1§ right singular vectors of §A§. Also §\|Q\|\le2/(1+\rho)§. The latter follows by squaring §(1+\rho)\|v-Av\|\le2\|v-\rho Av\|§, using §\|Av\|\le\|v\|§ (the worst cross term is at antiparallel vectors). Splitting at §a_j=1/2§ shows that the sum of all positive log singular values of §Q§ is §O(dT)§ for §T\ge1§. For the **negative** logs, §|s_j^\downarrow(Q)-1|§ individually need not be bounded by §s_j^\downarrow(Q-I)§. Instead use the increasing singular values §s_j^\uparrow(Q)\ge1-s_j^\downarrow(Q-I)§ by the same minimax principle. Thus outside the first §N=\#\{j:a_j>1/2\}=O(T)§ smallest ones the negative log sum in absolute value is §O(dT)§ for §d\le1/2§.
+* For each §j§, minimax also gives
+  §§
+   \frac{s_j}{s_j+d}\le s_j^\uparrow(Q)\le \frac{s_j}{d}.
+   \tag{14}
+  §§
+  Use §d\|v\|\le\|(I-\rho A)v\|\le\|Yv\|+d\|v\|§. In particular the first §N§ indices with §s_j\ge x_0§ contribute at most §O(Td/x_0)§ to the negative log sum for any fixed §0<x_0<1/4§. A family of extremely small §s_j§ gives a lower bound for the total deficit by the right-hand side of (14), allowing the §O(dT)§ positive logs.
+
+Consequently §F(t)\ge T-o(T)§ by first sending §T§ to infinity and then §d§ to zero. For upper bounds we need the lower tail of §s_j§.
+
+## 2. Counting small singular values
+
+Choose §L=2T§ and §M=\lfloor C L\rfloor§ with a sufficiently large angle-dependent constant §C§, which may be increased below. Define §w_k=1-\cos(2\pi k\alpha)§. For all large §n§,
+§§
+ \#\{j:s_j<x\}\le\#\{k\le M:w_k<2x\}\qquad (0<x<1/4).
+ \tag{15}
+§§
+Indeed, on unit vectors §v\in V§,
+§§
+ |\sum_{k>M}\omega^k |v_k|^2|\le1/4
+§§
+by one summation by parts and (8) for §l=1§ (i.e. the preceding bound §\|\chi X\|\le\lambda§). The boundary mass and the sum of differences of squared moduli are each at most §2\lambda§. Now §\operatorname{Re}\langle v,Yv\rangle=\sum w_k|v_k|^2§. If at least half the mass is in the tail this is at least §1/4§. Otherwise imposing zero coordinates at the sites on the right of (15) makes it at least §x§. Apply minimax.
+
+Take consecutive convergent denominators §q\le M<q'§, and let §p/q§ be the first convergent of the pair. We use only the elementary inequalities
+§§
+ \frac1{q+q'}<\|q\alpha\|_{\mathbb R/\mathbb Z}<\frac1{q'},\quad
+ \|k\alpha\|_{\mathbb R/\mathbb Z}\ge\|q\alpha\|_{\mathbb R/\mathbb Z}
+ \quad(1\le k<q').
+ \tag{16}
+§§
+For completeness, writing the continued fraction with its next complete quotient gives the first pair of bounds since that quotient is between its integer part and the next integer. Consecutive convergent vectors form a unimodular basis and their signed errors have opposite signs. In the expansion of §(k,l)§ in §(q,p),(q',p')§ for §0<k<q'§ the first coefficient is nonzero, and the second is zero or has opposite sign to the first. Thus the errors add in modulus, proving the second assertion.
+
+In each block of §q§ consecutive sites the points mod one are separated by at least §1/(2q)§ using (16) for the preceding pair. Since §w_k\ge8\|k\alpha\|_{\mathbb R/\mathbb Z}^2§, (15) gives
+§§
+ N(x):=\#\{j:s_j<x\}\le C_1 T(\sqrt x+1/q),\quad s_1\ge c/(q')^2.
+ \tag{17}
+§§
+Here and below constants also allow the fixed choice of §C§. For §q^{-3}\le s_j<x_0§, the sum of §\log(1+d/s_j)§ is bounded by
+§§
+ N(x_0)\log(1+d/x_0)+\int_{q^{-3}}^{x_0}N(x)\frac{dx}{x}
+ \le O(Td/x_0)+O(T\sqrt{x_0}+T\log(q)/q).
+ \tag{18}
+§§
+This follows by integrating the elementary log bound at each point. For limits of slopes the right side divided by §T§ can be made arbitrarily small by taking §T\to\infty§, then §d\downarrow0§, then §x_0\downarrow0§. Only §s_j<q^{-3}§ can leave an extra linear cost. There are at most §O(T/q)§ of these.
+
+Along the sequence §M=q'-1§ (choose §T§ accordingly) the entire head has mutual spacing at least §1/(2q')§ and the same separation from zero. Thus §N(x)\le O(T\sqrt x)§ for all §0<x<1/4§, counting from zero. The integral in (18) can start at zero. This proves §\liminf F/T=1§.
+
+## 3. A uniform floor and a bound for all irrational angles
+
+We need a second lower bound for §s_1§ that does not depend on §q'§. Choose §a>0§ so small that two consecutive sites cannot both have §w_k<a§ (their phases differ by the fixed nontrivial rotation). Write §G=\{k:w_k\ge a\}§. We show that §\|v|_G\|\ge e^{-C_2(1+T)}\|v\|§ on §V§.
+
+Let §J=\lceil C_3(1+T)\rceil§. For every starting site §k§ choose §J§ distinct offsets §0\le u_i\le2J§ with §k+u_i\in G§. The Lagrange weights §b_i§ for evaluation at zero from these nodes obey §\sum|b_i|\le C_4^J§. Indeed each ordered denominator is at least §(i-1)!(J-i)!§ and each numerator at most §(2J)^{J-1}§. In
+§§
+ \sum_i b_i r^{-u_i}v_{k+u_i}
+ =\sum_i b_i\sum_{l=0}^{u_i}\binom{u_i}l r^{-l}(D^lv)_k
+§§
+the terms of orders §0,\dots,J-1§ sum to §v_k§ by polynomial interpolation. The error over all §k§ has norm at most
+§§
+ C_5^J\sum_{l=J}^{2J}\sqrt{(2T)^l/l!}\,\|v\|.
+§§
+This uses (7), the bound on the weights, §r^{-2J}\le2§ for sufficiently large §n§, and the uniform coefficient bound even when the nodes vary with §k§. By increasing §C_3§ this is at most §\|v\|/2§. The left-hand side has norm at most §C_6^J\|v|_G\|§, since each coordinate is used only within distance §2J§. This proves the assertion. The real part of §Y§ therefore gives §s_1\ge e^{-C_7(1+T)}§ after changing constants. The proof did not use irrationality. Together with (10) this also justifies taking the logarithm in (12) at each fixed time: for §s_j<1/2§ there are at most §2\|A\|_1§ indices by minimax, and the rest of the negative log sum is at most §2\|A\|_1§ by §s_j\ge1-s_j^\downarrow(A)§. In particular the limiting amplitude has no real zero.
+
+Combining (13)–(18) and this floor gives
+§§
+ F(t)\le O(T)+O(T/q)\min(T,\log q').
+ \tag{19}
+§§
+For (19) one can keep §d,x_0§ fixed. Since §q\to\infty§, §F=o(T^2)§. If §\log q'=o(q)§, the exceptional contribution is §o(T)§, so (18) gives the strict linear law.
+
+The [sharp slope and upper power proof](resonances.md) establishes the converse, including (11), and completes (2)–(3).
+`)
+
+
+--- Output at 2026-12-21T18:54:51.379Z ---
+
+{}
+
+===========================================================================
+
+Event 35 | 2026-12-21T18:55:53.914Z | main | functions.exec
+
+--- Input ---
+
+await eval(load('file'))('resonances.md',String.raw`
+# Sharp slope and upper power
+
+Continuation of [the irrational proof](irrational.md). Recall §L=2T§, §M=\lfloor CL\rfloor§, §q\le M<q'§ consecutive denominators, and §s_j§ the increasing singular values of §Y=I-PU|_V§. In this file §k§ starts at one. The constants in bounds may depend on the angle and on any fixed margin §0<\epsilon<1§.
+
+## 1. Lower bound from sites almost contained in the polynomial space
+
+For §k\le(1-\epsilon)T/2§, the coordinate vector §e_k§ satisfies
+§§
+ \|(I-P)e_k\|\le e^{-c_\epsilon T}
+ \tag{20}
+§§
+for large §T§ and sufficiently large §n§. To prove it identify sequences with their functions §\sum_{k\ge1} v_k z^{k-1}§ of square-summable Taylor coefficients. Put §B_r(z)=(z-r)/(1-rz)§. Orthogonality to §V§ is exactly vanishing of the first §n§ Taylor data at §r§ (orders zero through §n-1§). Thus §V^\perp=B_r^n H^2§ where §H^2§ is this sequence space. Multiplication by §B_r§ is isometric by its unit modulus on the circle. Conversely a zero at §r§ permits division by §B_r§ in §H^2§ since its reciprocal is bounded on circles sufficiently near the boundary and the pole is removable. Parseval on the basis §B_r^n z^j§ of the complement gives
+§§
+ \|(I-P)e_k\|^2=\sum_{l=0}^{k-1}|[z^l] B_r(z)^n|^2.
+§§
+For §0<u<1§ the modulus on §|z|=u§ is at most §((r+u)/(1+ru))^n§, tending to §\exp[-T(1-u)/(1+u)]§. Cauchy's estimate costs at most §u^{-k}§ per coefficient. Taking §u§ fixed sufficiently close to one proves (20) since §(1-u)/(1+u)+(1-\epsilon)(\log u)/2>0§.
+
+Now use **any** consecutive denominators §q,q'§, without imposing the relation to §M§ in this lower bound. Set §J=\lfloor(1-\epsilon)T/(2q)\rfloor§. The coordinate span of §e_{jq}§ for §1\le j\le J§ has projection error at most §\sqrt J e^{-c_\epsilon T}§. The phases on these sites are within §2\pi J/q'§ of one. Projecting this span into §V§ and using §Yv=P(I-U)v§ gives
+§§
+ s_J\le C_8\big(J/q'+\sqrt J e^{-c_\epsilon T}\big)\quad(J\ge1).
+ \tag{21}
+§§
+For a subsequence with §(\log q')/q\to\beta\in(0,\infty)§ take §T=q^2§. Then §-\log s_J\ge\log q'-O(\log q)§. Use the upper bound in (14) on the first §J§ singular values, the positive log bound on all remaining values and (13). Thus for fixed §d=1-\rho>0§ small,
+§§
+ F(t)\ge T+J(\log q'-O(\log q)+\log d)-O(dT)-o_d(T).
+§§
+Letting first §T§ grow, then §d,\epsilon§ go to zero gives §\limsup F/T\ge1+\beta/2§. The case §\beta=0§ already follows from the lower limit. If §(\log q')/q\to\infty§ on a subsequence, take §T=A_0\log q'§ with fixed §A_0§ large enough that §c_\epsilon A_0>2§. Since §\log J=o(\log q')§, the same bound from (21) gives §F(t)\ge c T^2/q§ there. This proves (11) for infinite §\beta§.
+
+## 2. How many singular values can be exponentially small?
+
+We prove the reverse bound for §\beta<\infty§. Return to §q\le M<q'§. Choose §C§ sufficiently large both for (15) and for §(2/3)\log(2C)>\beta+1§. Set
+§§
+ R=\{k\ge1:\|k\alpha\|_{\mathbb R/\mathbb Z}<1/(4q)\}.
+§§
+By (16) its first element is at least §q§ and gaps are at least §q§. For §v\in V§ of norm one write §s=\|Yv\|§. The real part estimate gives
+§§
+ \|v_{R^c}\|^2\le O(q^2 s).
+ \tag{22}
+§§
+
+Let §H_* =D^*(m+1)D§ from (7). In one-based indices its diagonal is §k-1+r^2 k§ and its §(k,k+1)§ entry is §-rk§. The restriction to §V§ has norm at most §n(1-r^2)\le L§. For integers §1\le l<q/2§ and real §K\ge 2(l+1)§ we claim
+§§
+ \|v_{R\cap[K,\infty)}\|^2
+ \le C_9 l \exp\!\left[O(l^2/K)+2lT/n\right]
+ \left[(L/(4K))^{2l}+q^2 s\right].
+ \tag{23}
+§§
+For each §k\in R§, §k\ge K§, the row of §H_*^l§ meets no other site in §R§. Its diagonal element is at least §[r(k-l-1)]^l\binom{2l}l§. Indeed every returning path has an even number of off-diagonal steps and the diagonal at site §j§ is at least §2r(j-1)§. The sum of returning path weights for steps with weights §1,2,1§ is the central binomial coefficient. The absolute row sum is at most §[4(k+l+1)]^l§. Solve the row equation for §v_k§, bounding the off-diagonal contribution by this row sum times the local norm of §v_{R^c}§ within distance §l§. These neighborhoods are disjoint. Square and sum, using §\|H_*^l v\|\le L^l§, (22), and §4^l/\binom{2l}l\le2\sqrt l§. This proves (23).
+
+Take §K=(1+\epsilon)L/4§, then §l§ a sufficiently large constant depending on §\epsilon§. On the right singular subspace with §s_j<q^{-3}§ every unit vector has §s<q^{-3}§. By (22)–(23) it has positive mass on §R\cap[1,K)§ for all large §T§ and sufficiently large §n§. Restriction there is injective. Thus there are at most §\lfloor K/q\rfloor§ such singular values.
+
+## 3. Cost per small singular value
+
+When §q'<q^3§, (17) already bounds the total contribution of the exceptional values by §O((T/q)\log q)=o(T)§. Suppose §q'\ge q^3§. In (23) take §K=q'/2§ and §l=\lfloor q/3\rfloor§. Since §q'>CL§, §L/(4K)<1/(2C)§. By the choice of §C§, §\log q'\le(\beta+o(1))q§ and the first term including its prefactor is §o(1/q')§. Also §l^2/K=o(1)§. For each fixed §T§ we may make §lT/n§ arbitrarily small. Together with (22), the squared mass outside §R\cap[1,q'/2)§ is therefore at most
+§§
+ o(1/q')+O(q^3 s).
+ \tag{24}
+§§
+For §k<q'/2§ a nonmultiple of §q§ has distance at least §1/(2q)§ from an integer after multiplication by §\alpha§, by comparison with §p/q§. On the remaining sites in §R§ all §\sin(2\pi k\alpha)§ have the same sign and modulus at least §c/q'§: the unwrapped error §k(\alpha-p/q)§ has size below §1/(2q)§ and at least §1/(q+q')§. Using the imaginary part of §\langle v,Yv\rangle§ on this set and bounding the rest by (24) gives
+§§
+ s\ge c/q'-o(1/q')-O(q^3s),\qquad
+ s_1\ge c'/(q^3 q').
+ \tag{25}
+§§
+The imaginary part prevents counting twice the logarithmic loss from a near-zero phase.
+
+By (14) the negative log cost for each exceptional value is at most §\log q'+O(\log q)§. With (18) and the count in Section 2, this gives
+§§
+ \limsup F/T\le1+(1+\epsilon)\beta/2 .
+§§
+Here the nonexceptional errors vanish in the order given after (18). Sending §\epsilon§ to zero proves (11).
+
+## 4. Power exponents
+
+For finite §b§ in (3), each §b_1>b§ gives §\log q'\le q^{b_1}§ eventually. Then
+§§
+ \min(T,\log q')/q\le T^{1-1/b_1}
+§§
+by splitting at §q=T^{1/b_1}§. Equation (19) implies the required upper power; when §b=\infty§ use §F=o(T^2)§. The lower power is one by the lower limit and its attaining sequence. For §b>1§ take a subsequence with §\log\log q'/\log q\to b§, so §(\log q')/q\to\infty§. Section 1 gave §F\ge c T^2/q§ for §T=A_0\log q'§, proving the matching upper power. For §b=1§ the lower power suffices. This finishes the proof.
+`.replace('upper power; when','upper power. When'))
+
+
+--- Output at 2026-12-21T18:55:54.462Z ---
+
+{}
+
+===========================================================================
+
+Event 38 | 2026-12-21T18:56:28.222Z | main | functions.exec
+
+--- Input ---
+
+store("edit",`async(name,ops)=>{let p=load("p")+name;let res=await tools.exec_command({cmd:"Get-Content -LiteralPath .\\\\"+p.replaceAll("/","\\\\")+" -Raw -Encoding UTF8",workdir:load('wd'),max_output_tokens:20000});if(res.exit_code!==0){text(res.output);return}let old=res.output.trimEnd().replaceAll("\\r\\n","\\n"); let next=old;for(let [a,b] of ops){if(typeof a=="string")a=a.replaceAll("§","$");b=b.replaceAll("§","$");let updated=next.replace(a,()=>b);if(updated===next)text("miss "+a);next=updated}const lines=(s,c)=>s.split("\\n").map(l=>c+l).join("\\n");if(next!==old)text(await tools.apply_patch("*** Begin Patch\\n*** Update File: "+p+"\\n@@\\n"+lines(old,"-")+"\\n"+lines(next,"+")+"\\n*** End Patch"))}`);const edit=eval(load('edit')),s=String.raw;await edit('solution.md',[[s`O_\alpha(T\log(2+T))`,s`O_\alpha(T)`],[s`The upper limit of §F/T§ is finite exactly when §\beta<\infty§.`,s`We prove §\limsup F/T=1+\beta/2§, allowing infinity.`],[/No joint uniformity[^\n]+/,s`No joint uniformity as the angle varies or subleading logarithmic coefficient in (1) is asserted. The proof also shows that the amplitude has no real zero.`],["two short companion files","three companion files"],["This is the source of the exceptional times.","This is the source of the exceptional times. The [sharp slope and power argument](resonances.md) supplies the matching constants."],["Stéphan 2022, Sec. 5, around","Stéphan 2022, around"]]);await edit('lattice.md',[[s`\right\|_1\le C_u W`,s`\right\|_1\le C_u (1+W)`],["when §u_m§ is a single",s`also valid at §0<T<1§, when §u_m§ is a single`],[/Head-head distances.+?For head-tail pairs,/,s`For the selected head indices §I\subseteq\{1,\ldots,M\}§ put §\delta_j=x_j-hj§. The log of each head-head distance ratio is
+§§
+ \log\frac{x_j-x_i}{h(j-i)}
+ =\frac{\delta_j-\delta_i}{h(j-i)}+O_q((j-i)^{-2})\qquad(i<j).
+§§
+The remainder sums to §O_q(M)§. The first terms sum to §h^{-1}\sum_{j\in I}\delta_j\sum_{i\in I,\,i\ne j}1/(j-i)§, also §O_q(M)§ by Cauchy–Schwarz. Indeed convolution on the integers with §1/k§ (zero at the origin) has §\ell^2§ norm at most §\pi§ by Parseval: its Fourier series is the sawtooth §i(\pi-\theta)§ on §0<\theta<2\pi§ with the positive-exponent convention, as follows directly by integrating for the Fourier coefficients.
+
+For head-tail pairs,`],[s`O_q(T\log(2+T))`,s`O_q(T)`]]);await edit("log.md",[[/02:45–02:46/,`02:45–02:46`]])
+
+
+--- Output at 2026-12-21T18:56:31.065Z ---
+
+{}
+{}
+miss /02:45–02:46/
+
+===========================================================================
+
+Event 39 | 2026-12-21T18:57:59.554Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))('check_projection.py',String.raw`
+"""Independent tests of the polynomial compression, singular values and (7).
+
+No finite-time fit is used in the proof. The rational arithmetic test uses
+infinite sums by a polynomial moment recurrence. Numerical tests use the
+rational generating function for the compressed rotation, not a time stepper.
+"""
+from fractions import Fraction as F
+from math import comb, factorial
+import mpmath as mp
+
+
+def check_differences():
+    r = F(3, 5)
+    z = r*r
+    moments = [1/(1-z)]
+    for j in range(1, 17):
+        moments.append(z/(1-z)*sum(comb(j, i)*moments[i] for i in range(j)))
+
+    def integral(poly, degree):
+        # Expand the polynomial in falling factorials, then sum each one.
+        a = [poly(i) for i in range(degree+1)]
+        value = F(0)
+        for i in range(degree+1):
+            value += a[0]*z**i/(1-z)**(i+1)
+            a = [y-x for x, y in zip(a, a[1:])]
+        return value
+
+    def monic(j):
+        def p(x):
+            # Meixner M_j(x;1,r^2) with leading coefficient 1.
+            return (factorial(j)/(1-1/z)**j
+                    * sum(comb(j, l)*comb(x, l)*(1-1/z)**l for l in range(j+1)))
+        return p
+
+    count = 0
+    for j in range(9):
+        p = monic(j)
+        assert all(integral(lambda x: p(x)*x**k, j+k) == 0 for k in range(j))
+        norm = integral(lambda x: p(x)**2, 2*j)
+        assert integral(lambda x: x**(2*j), 2*j) == moments[2*j]
+        for l in range(1, j+2):
+            def term(m):
+                diff = sum((-1)**(l-i)*comb(l, i)*p(m+i) for i in range(l+1))
+                return (r**(2*l)*diff**2 * factorial(m+l)//factorial(m)
+                        if False else r**(2*l)*diff**2 * (factorial(m+l)//factorial(m)))
+            exact = integral(term, 2*j)
+            assert exact == norm*comb(j, l)*factorial(l)*(1-z)**l
+            count += 1
+    print("Exact weighted difference identities:", count, "passed")
+
+
+def rotation(n, T, alpha):
+    # e_j(z) = sqrt(1-r^2) (z-r)^j / (1-r z)^(j+1).
+    # The bivariate generating series for <e_i, U e_j> is
+    # w(1-r^2)/((1+r s)(1+r u)-w(r+s)(r+u)).
+    r = mp.exp(-T/n)
+    w = mp.expjpi(2*alpha)
+    a, b, c = 1-w*r*r, r*(1-w), r*r-w
+    A = mp.matrix(n)
+    for i in range(n):
+        for j in range(n):
+            value = w*(1-r*r) if i == j == 0 else 0
+            if i:
+                value -= b*A[i-1, j]
+            if j:
+                value -= b*A[i, j-1]
+            if i and j:
+                value -= c*A[i-1, j-1]
+            A[i, j] = value/a
+    return A
+
+
+def checks():
+    mp.mp.dps = 70
+    print("mpmath", mp.__version__, "decimal precision", mp.mp.dps)
+    check_differences()
+    n, T = 32, mp.mpf(8)
+    Y = mp.eye(n)-rotation(n, T, mp.mpf('0.5'))
+    err = abs(mp.exp(-T)*mp.det(Y)*mp.cosh(T/n)**(n*n)-1)
+    print("Free point relative error:", mp.nstr(err, 7))
+    assert err < mp.mpf('1e-50')
+    for alpha in (mp.sqrt(2)-1, mp.mpf(2)/5, mp.mpf(2)/5+mp.sqrt(2)/10**8):
+        A = rotation(n, T, alpha)
+        I = mp.eye(n)
+        Y = I-A
+        s = list(reversed(list(mp.svd(Y, compute_uv=False))))
+        rho = mp.mpf('0.91')
+        Q = Y*(I-rho*A)**-1
+        y = list(reversed(list(mp.svd(Q, compute_uv=False))))
+        tol = mp.mpf('1e-50')
+        assert y[-1] <= 2/(1+rho)+tol
+        assert all(a/(a+1-rho)-tol <= b <= a/(1-rho)+tol for a, b in zip(s, y))
+        w = mp.expjpi(2*alpha)
+        power = I.copy()
+        for j in range(1, 7):
+            power = power*A
+            tr = mp.fsum(power[i, i] for i in range(n))
+            assert abs((1-w**j)*tr) <= 2*j+1+tol
+        print("alpha", mp.nstr(alpha, 14), "min singular value", mp.nstr(s[0], 10),
+              "finite n log loss", mp.nstr(T-mp.log(abs(mp.det(Y))), 12))
+    print("PASS. Finite n only. These checks do not estimate the asymptotic rates.")
+
+
+if __name__ == "__main__":
+    checks()
+`.replace(/return \(r\*\*\(2\*l\)\*diff\*\*2 \* factorial.*\n +if False else (.+)\)/,'return $1'));store("mat",`async(cmd,opts={})=>eval(load("night"))(cmd,{workdir:load("wd")+"\\\\pc14085\\\\materials",...opts})`);await eval(load("mat"))("python -B -I check_projection.py; Get-Date -Format o",{yield_time_ms:1000})
+
+
+--- Output at 2026-12-21T18:58:05.900Z ---
+
+{}
+mpmath 1.3.0 decimal precision 70
+Exact weighted difference identities: 45 passed
+Free point relative error: 9.431992e-63
+alpha 0.4142135623731 min singular value 0.3210093291 finite n log loss 7.21196479114
+alpha 0.4 min singular value 0.233641588 finite n log loss 7.54526292559
+alpha 0.40000001414214 min singular value 0.2336414555 finite n log loss 7.54526341455
+PASS. Finite n only. These checks do not estimate the asymptotic rates.
+2026-12-22T02:58:05.8660847+08:00

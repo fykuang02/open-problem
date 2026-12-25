@@ -1,0 +1,10 @@
+D 2 length 3 last ranks [2, 3, 4]
+D 3 length 6 last ranks [6, 7, 9]
+D 4 length 12 last ranks [13, 15, 16]
+D 5 length 20 last ranks [23, 24, 25]
+D 6 length 30 last ranks [34, 35, 36]
+mixed recurrence D=5 length 11
+scalar pencil D 3 length 4
+scalar pencil D 4 length 9
+scalar pencil D 5 length 16
+scalar pencil D 6 length 25

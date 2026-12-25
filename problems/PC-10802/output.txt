@@ -1,0 +1,8 @@
+L 13 cumulants per site 1/128 633/16384
+L 14 cumulants per site 1/128 633/16384
+M 5 sector states checked 32
+M 9 sector states checked 64
+M 20 sector states checked 152
+D 40 scaled free boundary probability 3.500000
+D 80 scaled free boundary probability 3.500000
+D 160 scaled free boundary probability 3.500000

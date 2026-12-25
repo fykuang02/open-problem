@@ -1,0 +1,9 @@
+Open chains, 1..5 sites per side: 912 configurations and 2H columns OK
+m  m^2  H_square  shortest_paths  leading_amplitude_modulus_coefficient
+1 1 1 1 1/2
+2 4 12 2 1/192
+3 9 8640 42 1/4423680
+4 16 870912000 24024 1/57076088832000
+XX adjacency exponential through order 16: 3370 coefficients OK
+Sum of squared upward path counts equals k! for k=0..16
+All finite identities passed.

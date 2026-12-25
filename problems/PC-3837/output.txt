@@ -1,0 +1,7 @@
+wall flux boxes checked: 720
+length 1 per-flight flux 1/2
+length 2 per-flight flux 1/8
+length 10 per-flight flux 1/200
+length 50 per-flight flux 1/5000
+length 200 per-flight flux 1/80000
+PASS for every directed edge at lengths 1 through 200.

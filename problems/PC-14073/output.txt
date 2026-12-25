@@ -1,0 +1,3 @@
+L 5  polar bound slack 0.409190  wall gap 0.448130  ground central mass 1.893e-02
+L 7  polar bound slack 0.374949  wall gap 0.293118  ground central mass 3.059e-03
+L 9  polar bound slack 0.359657  wall gap 0.294885  ground central mass 4.984e-04

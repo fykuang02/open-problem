@@ -1,0 +1,5 @@
+N 100 draw 21 window refinement 1.97e-11  K(1500) error 5.263e-10
+N 300 draw 3 window refinement 3.447e-12  K(1500) error 2.666e-10
+N 300 draw 58 window refinement 2.641e-13  K(1500) error 2.752e-10
+N 1000 draw 73 window refinement 3.999e-12  K(1500) error 3.774e-11
+N 1000 draw 91 window refinement 3.519e-12  K(1500) error 6.343e-11

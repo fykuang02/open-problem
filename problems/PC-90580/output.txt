@@ -1,0 +1,5 @@
+Exact replacement tests 1300
+log(1/eps)=1e+06, steps=857, normalized log final size=0.00072791
+log(1/eps)=1e+07, steps=7347, normalized log final size=0.00482651
+log(1/eps)=1e+08, steps=64287, normalized log final size=0.00577865
+target for fixed delta=0.00592105, limiting current coefficient=0.00438596

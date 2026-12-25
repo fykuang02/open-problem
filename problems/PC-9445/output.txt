@@ -1,0 +1,5 @@
+t 0.31 xyz 021  connected 0.0000000  Wick 0.0000001  current 0.0000010  edge -0.0000012
+t 0.31 xyz 123  connected -0.0000012  Wick 0.0000614  current -0.0000606  edge 0.0000004
+t 1.23 xyz 021  connected 0.0004756  Wick 0.0008907  current -0.0001216  edge -0.0012447
+t 1.23 xyz 123  connected -0.0011498  Wick 0.0033943  current -0.0020325  edge -0.0002120
+Ward and inversion tests PASS

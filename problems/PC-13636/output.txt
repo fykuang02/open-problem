@@ -1,0 +1,5 @@
+density 4996711/10000000 per half-cell 4996711/20000000
+rational ceilings [Fraction(855634683, 10000000000), Fraction(17144217, 400000000), Fraction(1214080267, 10000000000)]
+strict margin 281/80000000
+words checked 8 55
+words checked 16 2584

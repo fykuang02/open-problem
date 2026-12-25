@@ -1,0 +1,5 @@
+b     witness^2   r^2*derivative^2   inverse test norm
+0    0.96606524   0.04182663          2.59678788
+1    0.96606461   0.04184657          2.59051044
+2    0.96606462   0.04184694          2.57717848
+Boundary partial trace and all spectral checks passed.

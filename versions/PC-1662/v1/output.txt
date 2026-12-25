@@ -1,0 +1,8 @@
+strip equality, common value 3551188/5740875
+strip equality, common value 3588773/2551500
+strip equality, common value 18247133/5740875
+shift -4 60 terms 0.1352728, envelope 0.1353353
+shift -1 60 terms 0.6063942, envelope 0.6065307
+shift 0 60 terms 0.9998244, envelope 1.0000000
+shift 1 60 terms 0.9997750, envelope 1.0000000
+shift 4 60 terms 0.9995386, envelope 1.0000000

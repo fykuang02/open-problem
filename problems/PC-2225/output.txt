@@ -1,0 +1,5 @@
+p 13 max gap multiplicity 2 dephased error 0.076923
+p 17 max gap multiplicity 2 dephased error 0.029412
+p 31 max gap multiplicity 2 dephased error 0.032258
+p 101 max gap multiplicity 2 dephased error 0.009901
+All nine word-channel tests passed with complex position coherences

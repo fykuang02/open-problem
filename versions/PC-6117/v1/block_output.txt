@@ -1,0 +1,3 @@
+width 6 cuts 20 positive power 4 four-row words 21286
+width 8 cuts 70 positive power 4 four-row words 569734
+width 10 cuts 252 positive power 6 four-row words 16024298

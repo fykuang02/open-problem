@@ -1,0 +1,8 @@
+3 marked endpoints 6 loops 6
+4 marked endpoints 48 loops 16
+5 marked endpoints 280 loops 40
+6 marked endpoints 1380 loops 96
+7 marked endpoints 6174 loops 224
+8 marked endpoints 25872 loops 512
+9 marked endpoints 103464 loops 1152
+10 marked endpoints 399420 loops 2560

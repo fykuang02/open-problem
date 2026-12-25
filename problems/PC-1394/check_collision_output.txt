@@ -1,0 +1,9 @@
+t=0.10   ring 0.039784439768   relative 0.039784439768
+t=0.35   ring 0.459427480360   relative 0.459427480360
+t=0.70   ring 1.547352242348   relative 1.547352242348
+t=1.00   ring 2.597764419257   relative 2.597764419257
+max finite comparison error 8.88e-16
+C11 quadrature 2.567131623962   C1 2.567131623957
+d=2   worst gate, area and spin-weight residual 5.61e-16
+d=3   worst gate, area and spin-weight residual 5.9e-16
+Finite comparisons passed.

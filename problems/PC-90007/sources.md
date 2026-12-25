@@ -1,0 +1,21 @@
+# Relation to prior work
+
+The definitions and source list are those of [Physics Commons PC-90007](https://openrsi.foundation/openrsi-physics/commons/p/PC-090007/) and [proposal 296](https://github.com/OpenRSI-Foundation/physics-commons/issues/296). We count every Poisson schedule and every outcome with its physical probability. Time thresholds concern entire-system entropy. A spatial entanglement transition in pure states would not by itself establish such a threshold.
+
+## Closest bounds on the same problem
+
+- [Titov, issue 320](https://github.com/OpenRSI-Foundation/physics-commons/issues/320), [proof](https://github.com/DTitovAI/physics-commons-research/blob/7d1bc447cbf35a43a63cc07f9bd0dd43ca052559/pc-90007/proof.md). This gives a common-record argument and logarithmic times for $\gamma>27h_0$, $h_0=\max(J,J/2+|U|/4)$.
+- [Zhang and Cui, issue 1439](https://github.com/OpenRSI-Foundation/physics-commons/issues/1439), [proof](https://github.com/DelicateNorman/pc-90007/blob/82fc4d7fd3e690a3d655b6cad01d83621613e85b/proof.md). They give an all-rate lower bound of order $\log L$, the upper coefficient $1/(\gamma-27h_0)$ at the above rates and a common high-rate limit. We rely on their lower bound **only** when reporting matching order. Our single-curve proof follows singlets in fixed sectors, sums outside events exactly, and uses disagreements separately for charge. The cluster variant gives a sufficient entropy threshold independent of $U$.
+
+## Related techniques
+
+- [Qian and Yu, issue 4228](https://github.com/OpenRSI-Foundation/physics-commons/issues/4228), [Section 2](https://github.com/QingyunQian/OpenProblemHunter/blob/610963dbb28ee43cac2f3c23165feba5c4c56074/problems/PC-090471-monitored-fermions/proof.md), and [Titov, issue 4251](https://github.com/OpenRSI-Foundation/physics-commons/issues/4251), [Section 2](https://github.com/DTitovAI/physics-commons-research/blob/7d4680a01c0878e8107f5ec1f7d69f772cc8a64a/pc-90471-marked-returns/proof.md). The occupation-disagreement pinching bounds and two-step return constraints come from the related problem PC-90471, which has diffusive monitoring and a spatial cut. Here projective measurements kill a selected line outright. We also use a signed time bias and remove some four-step returns. The regularized determinants in the weak-interaction argument track a reference under jumps.
+- [Bompais, Amini, Garrahan and Guţă, Theorem 3.1](https://arxiv.org/pdf/2601.14023#page=8) characterizes an exponential-in-time estimate via a contraction of two-dimensional areas. [Benoist, Fraas, Pautrat and Pellegrini, Lemma 3.3](https://arxiv.org/pdf/1907.08485#page=10) concerns an exterior-square estimate under a purification condition for continuous-time trajectories. Our first-cover argument gives an explicit bound in the number of sites for this Poisson model. It works even when single-site measurements admit planes on which every individual effect compresses to a scalar.
+
+## Physical context
+
+- [Poboiko and Mirlin](https://arxiv.org/abs/2512.01772v2) discuss free-fermion purification. The proposal itself gives an $O(L/\gamma)$ time for the second Rényi entropy at zero interaction. We obtain a mean von Neumann entropy estimate and a half-order exponential moment, then use them to control nonzero interaction.
+- [Poboiko, Pöpperl, Gornyi and Mirlin](https://arxiv.org/pdf/2410.07334) discuss the weak-interaction phase diagram, including the scale in Eq. (126) and purification in the outlook. [Field theory for interacting monitored fermions](https://arxiv.org/abs/2410.07317) also addresses the interacting regime. We do not identify a transition from the density bound. An exponentially long-lived finite number of qubits could have zero entropy density.
+- Other context from the proposal was consulted at abstract level, including [charge sharpening in symmetric circuits](https://arxiv.org/abs/2107.10279), [the purification transition](https://arxiv.org/abs/1905.05195), [real nonunitary processes](https://arxiv.org/abs/2603.10751), [charge learnability](https://arxiv.org/abs/2607.17886) and [hydrodynamics of measurement records](https://arxiv.org/abs/2612.00186). No numerical value or scaling assumption from these works is required in our proofs.
+
+The comparison concerns the specific estimates stated in the proofs. The searches do not establish exhaustive priority.

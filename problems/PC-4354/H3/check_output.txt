@@ -1,0 +1,137 @@
+Lean 4.36.0
+Endpoints.lean and the local Bridge.lean compiled successfully.
+'LocalH3.h3_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalH3.h3_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- verify_all.py (six workers, offline) ---
+-- verify.py --
+Verified four SHA-256 digests and identical model declarations.
+cell 0 digit 0 positive slack 4061110380020672960000000
+cell 0 digit 1 positive slack 2084702956071360000000
+cell 1 digit 0 positive slack 2088997146438046408800000000
+cell 1 digit 1 positive slack 1505247991260701876320000000
+cell 2 digit 0 positive slack 12737502929690163184000000
+cell 2 digit 1 positive slack 2773866329566738416000000
+t <= 12791/156250 P <= 163609681/12207031250 A < 231542/1000000
+PASS six exact finW inequalities and strict amplitude conversion.
+Uses the original field interval, Gram and residual theorems and the H13 energy theorem.
+
+-- kernel.py --
+Verified four SHA-256 digests and identical model declarations.
+Verified Lean input for all six endpoints.
+
+-- algebra/verify.py --
+Cell 0 verified projected Gram products and stationarity coefficients
+  endpoint 16 /16   l1 11279283480016   8192*residual <= 9720081451554632   pair <= 81414385999 / 10^12
+  endpoint -64 /16   l1 9138666363456   8192*residual <= 8336500409809183   pair <= 81592299137 / 10^12
+Cell 1 verified projected Gram products and stationarity coefficients
+  endpoint 36 /16   l1 227568495849568   8192*residual <= 188755709520705977   pair <= 81476053664 / 10^12
+  endpoint 16 /16   l1 233283047619516   8192*residual <= 200111571924353564   pair <= 81577393153 / 10^12
+Cell 2 verified projected Gram products and stationarity coefficients
+  endpoint 152 /16   l1 5084984986968   8192*residual <= 4002359636561977   pair <= 79097989343 / 10^12
+  endpoint 36 /16   l1 4431276844340   8192*residual <= 3653690216567618   pair <= 80865523628 / 10^12
+PASS at mu >= -16/7 with pair <= 40788697/500000000 and amplitude < 14421/62500
+PASS all six reconstructed residuals agree with rows.json
+
+-- wang/prepare34.py --
+PASS integer trial coefficients, 2854359 entries, maximum 8192
+
+-- wang/verify34.py --
+Integer trial body SHA-256 8ad19b53a380215dda0225dc04511f89aa551c838f59558686899af151fd5bf5
+primes 84 B bits 1829
+verified 1 elapsed 21.1
+verified 10 elapsed 38.8
+verified 20 elapsed 73.2
+verified 30 elapsed 91.0
+verified 40 elapsed 125.7
+verified 50 elapsed 160.6
+verified 60 elapsed 178.6
+verified 70 elapsed 212.5
+verified 80 elapsed 247.1
+norm 822268009141342274885412846867362351876799968098745252427701823964458169184049977121467651188669248303323280640005532464664482477803000145114684754272566638961546110531757093982875178338664033427598764300195398250553736680401279951965589556045096408846579722134818262894207179473938493253282434136843739913391539773670902451045535574437863162862589827550034804577991455040893045773588245267683897567937147232149305571403673508282851288365370012706183616351914237876880236255621264487720388479397396480 energy numerator -45183507323487188121657558678779272887489932406426118121061650147690004075956574923639655714144315456736013213317988222061139035688333521748312163275331055934562201880193799360714412468118321650068949814238102396835082458839470316146530025303670378280149113442338951695078403117622928374059540289161562009363868872127084724949933133828510586953227520102917679430123772817317625974803852908547097549572070354561415632149127809628414622348705773903821662873925711960446672348423832470132277985785522683904
+energy per site upper in billionths -858591473
+PASS energy per site < -858591473/10^9, reproduced both stored integers
+
+-- wang/verify_fields.py --
+Half-filled Slater energy upper in millionths -465351
+Trial input at n=3/4 gives e < -858591473/10^9, subject to verify34.py
+Switching fields 137247473/125000000 32043/15625
+cell 0 interval -4 1 positive Bernstein coefficients (floor) [4571901309001411, 2472914499853644, 87463385963477]
+Bound for 0.23 holds in cell 0 over -4 1
+cell 1 interval 1 137247473/125000000 positive Bernstein coefficients (floor) [33039815441823391, 16592605285144619, 117927770470]
+cell 1 interval 137247473/125000000 32043/15625 positive Bernstein coefficients (floor) [117927770470, 712028319558496, 1423938711346521]
+cell 1 interval 32043/15625 9/4 positive Bernstein coefficients (floor) [1423938711346521, 36899959295146935, 72976755704732167]
+Bound for 0.23 holds in cell 1 over 1 541/500
+Bound for 0.23 holds in cell 1 over 1031/500 9/4
+cell 2 interval 9/4 19/2 positive Bernstein coefficients (floor) [70118827382950, 1320609564082538, 4911550574361134]
+Bound for 0.23 holds in cell 2 over 9/4 19/2
+PASS exact comparisons for A < 230781/1000000 with pair expectation <= 1631867/20000000
+Only (1.082, 2.062) remains to check for 0.23.
+
+-- combine.py --
+Trial input at n=3/4 gives e < -858591473/10^9, subject to verify34.py
+Half-filled Slater energy upper in millionths -465351
+Cell 0 on -4 to 1 floors of Bernstein coefficients (57370441912005, 31132051210911, 1312856700538)
+Cell 1 on 1 to 137247473/125000000 floors of Bernstein coefficients (1651980572143977, 829622780738545, 1129298344)
+Cell 1 on 137247473/125000000 to 32043/15625 floors of Bernstein coefficients (1129298344, 35623063904214, 71244998510084)
+Cell 1 on 32043/15625 to 9/4 floors of Bernstein coefficients (71244998510084, 1845051551726848, 3648896896232853)
+Cell 2 on 9/4 to 19/2 floors of Bernstein coefficients (679052167365, 11458961266734, 42415165827990)
+PASS global bound A < 0.230714 with pair expectation <= 81569451/1000000000
+Cell 0 on -4 to 1 floors of Bernstein coefficients (57143297446782, 30904906764859, 1085712273657)
+Cell 1 on 1 to 1083/1000 floors of Bernstein coefficients (1419384656915616, 722754251221595, 20911289973040)
+Cell 1 on 2061/1000 to 9/4 floors of Bernstein coefficients (21194316890876, 1705233519315191, 3416300983746113)
+Cell 2 on 9/4 to 19/2 floors of Bernstein coefficients (639889343965, 11419798436029, 42376002989980)
+PASS A < 0.23 comparison outside (1.083, 2.061)
+At mu = 137247473/125000000 this affine combination still allows t >= 8131729/10^8
+At t=8131727/10^8, normalized deficit in billionths, rounded up: 252180
+
+-- ideas/delta.py --
+Verified correction at u = 0 residual numerator 4570059394060422153000000
+Verified correction at u = 39/500 residual numerator 1520960525084402002852104600
+Verified correction at u = 3919/50000 residual numerator 1525044370052038261172651190
+Verified correction at u = 17/100 residual numerator 2603541109855946486279846000
+Verified correction at u = 7/25 residual numerator 3476043717950703009186096000
+Verified correction at u = 39/100 residual numerator 3991805945208836398322687000
+Verified correction at u = 1/2 residual numerator 4196258287695905586513400000
+Verified correction at u = 31/50 residual numerator 4086172296707508096319952000
+Verified correction at u = 37/50 residual numerator 3618790509165178697985964000
+Verified correction at u = 421/500 residual numerator 2844976922837680108431905600
+Verified correction at u = 1 residual numerator 4682129436123094908400000
+PASS all onsite corrections verified
+
+-- sharpen.py --
+PASS outer cells at A < 0.23
+Middle field 1 to 9/4 t = 1629851/20000000 minimum Bernstein coefficient floors [7930785493298, 88126508805, 8818143527, 8818143527, 62893299834732, 120104926109927, 158644680742284, 178951327607130, 159817438091540, 125189015412669, 125189015412669, 155743368413649]
+Middle field 1 to 136/125 t = 8131727/100000000 minimum Bernstein coefficient floors [3481519529197]
+Middle field 1497/1000 to 963/500 t = 8131727/100000000 minimum Bernstein coefficient floors [204424874564, 19302644021292, 549629106222, 275194724018]
+Middle field 2053/1000 to 9/4 t = 8131727/100000000 minimum Bernstein coefficient floors [5249541301458]
+At mu = 137247473/125000000 zero of this margin in [k,k+1)/10^12, k = 81492540371
+At mu = 32043/15625 zero of this margin in [k,k+1)/10^12, k = 81354673012
+PASS pair expectation <= 1629851/20000000 P <= 2656414282201/200000000000000 A < 230496/1000000
+PASS all finite computations including the integer strip contraction.
+
+--- wang/audit_reverse.py ---
+PASS half-filled trial via closed walks, energy per site <= -10235863102806472943907515438570844845653103988815453569/21995976535742258116852132072337415372055123919565225984
+PASS integer square-root reconstruction of 2854359 coefficients
+PASS right-to-left int64 contraction modulo 67108859 norm and energy residues (35109271, 17273062)
+One extra prime only. Use verify34.py for full reconstruction.
+
+--- ideas/audit_nodes.py ---
+Nonempty operator pairs 10518
+PASS node 0 at mu 1 error 4570059394060422153000000
+PASS node 7800 at mu 439/400 error 1520960525084402002852104600
+PASS node 7838 at mu 43919/40000 error 1525044370052038261172651190
+PASS node 17000 at mu 97/80 error 2603541109855946486279846000
+PASS node 28000 at mu 27/20 error 3476043717950703009186096000
+PASS node 39000 at mu 119/80 error 3991805945208836398322687000
+PASS node 50000 at mu 13/8 error 4196258287695905586513400000
+PASS node 62000 at mu 71/40 error 4086172296707508096319952000
+PASS node 74000 at mu 77/40 error 3618790509165178697985964000
+PASS node 84200 at mu 821/400 error 2844976922837680108431905600
+PASS node 100000 at mu 9/4 error 4682129436123094908400000
+PASS coverage of [-4, 19/2] by 14 quadratic pieces
+PASS t 1629851/20000000 minimum margin floor 8818143527 at mu 137247473/125000000
+PASS global squared amplitude slack 6018599/50000000000000
+Testing 0.23 only on the three claimed closed subintervals
+PASS t 8131727/100000000 minimum margin floor 204424874564 at mu 1497/1000
+PASS independent node and interpolation audit

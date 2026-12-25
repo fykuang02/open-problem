@@ -1,0 +1,9 @@
+N=2 quotient m[-2..2]=[0.0, 0.0, 0.0, 0.0, 0.0]
+N=3 quotient m[-2..2]=[1024.0, 128.0, 16.0, 2.0, 0.25]
+N=4 quotient m[-2..2]=[8448.0, 384.0, 32.0, 8.0, 6.5]
+N=4 representative m[2]=6.5  exact residual=0
+N=5 quotient m[-2..2]=[27648.0, 768.0, 48.0, 16.0, 26.0]
+N=5 representative m[2]=26  exact residual=0
+N=6 representative m[2]=62  exact residual=0
+N=7 representative m[2]=114  exact residual=0
+N=8 representative m[2]=182  exact residual=0

@@ -1,0 +1,2 @@
+clock length 10 orthonormal probes 5
+compressed energy 33.33333333, minimum heat 0.62661303, Jensen floor 0.51341712

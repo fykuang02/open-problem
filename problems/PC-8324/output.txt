@@ -1,0 +1,12 @@
+m=40 k=2 q=1 error=0.0141679  frequency ratio=0.9998996501
+m=40 k=2 q=1.5 error=0.0180608  frequency ratio=0.9998369436
+m=40 k=2 q=2 error=0.0224018  frequency ratio=0.9997491743
+m=40 k=5 q=1 error=0.0141432  frequency ratio=0.9999000000
+m=40 k=5 q=1.5 error=0.0180293  frequency ratio=0.9998375121
+m=40 k=5 q=2 error=0.0223627  frequency ratio=0.9997500487
+m=40 k=12 q=1 error=0.0141432  frequency ratio=0.9999000000
+m=40 k=12 q=1.5 error=0.0180293  frequency ratio=0.9998375121
+m=40 k=12 q=2 error=0.0223627  frequency ratio=0.9997500487
+N=6 phase=0.150000 spin error=6.63e-13 range=[0.088660,0.107143]
+N=6 phase=0.785398 spin error=1.12e-11 range=[1.989560,1.997317]
+N=6 phase=1.250000 spin error=1.04e-11 range=[3.566252,3.602867]

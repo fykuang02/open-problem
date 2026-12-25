@@ -1,0 +1,7 @@
+q 2 kernel and domination checks through n=40
+localized forcing identity OK
+q 3 kernel and domination checks through n=40
+localized forcing identity OK
+q 7 kernel and domination checks through n=40
+localized forcing identity OK
+uniform constants H=32, R=12, N0=2^40 checked

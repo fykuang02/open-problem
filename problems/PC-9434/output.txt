@@ -1,0 +1,6 @@
+t 1 one-site marker correlation 0.25
+t 4 one-site marker correlation 0.28515625
+t 7 one-site marker correlation 0.18585205078125
+t 10 one-site marker correlation 0.15778064727783203
+postselected temporal pairing verified through 60 emitted words
+controlled rotation sanity checks passed

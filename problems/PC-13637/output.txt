@@ -1,0 +1,5 @@
+states, edges, potential range 8192 16384 -200 0
+minimum slack, tight edges 0 6801
+alpha 0 smaller root in 0.32861321 0.32861322
+alpha 3/4 smaller root in 0.66330912 0.66330913
+quoted exclusion upper bound exceeds 0.32869

@@ -1,0 +1,11 @@
+Maximum absolute discrepancies at the sampled times or over the full matrix
+B4a errors use equal-time normalization for all degrees at y=0.91
+N=2  B1 1.110e-16  B2 0.000e+00  B4a 1.570e-16  commutator 3.062e-17
+N=3  B1 2.346e-16  B2 1.110e-16  B4a 4.484e-16  commutator 5.111e-16
+N=4  B1 1.776e-15  B2 4.003e-16  B4a 5.520e-16  commutator 5.551e-16
+     m=2 exact expression verified, periodic finite-difference guess excluded
+N=5  B1 1.251e-16  B2 4.965e-16  B4a 6.028e-16  commutator 1.614e-15
+N=6  B1 1.207e-15  B2 2.095e-15  B4a 7.165e-16  commutator 1.776e-15
+N=7  B1 2.061e-15  B2 9.334e-16  B4a 3.064e-15  commutator 7.434e-15
+N=8  B1 6.557e-16  B2 4.094e-15  B4a 3.225e-15  commutator 1.066e-14
+All finite checks passed. No asymptotic claim is tested.

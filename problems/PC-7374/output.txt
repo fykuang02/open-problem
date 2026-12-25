@@ -1,0 +1,3 @@
+transient states 247
+exit probability 0.324258615, E(sum H)^2 0.576720994, E(sum H^2) 0.576720994
+linear and mixed product residuals below 1e-12

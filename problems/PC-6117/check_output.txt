@@ -1,0 +1,13 @@
+('wheel', 3, [1], 5) states 12 components at 4 4 threshold 6
+('wheel', 4, [1, 2], 5) states 80 components at 6 3 threshold 8
+('wheel', 5, [1, 3], 4) states 92 components at 4 14 threshold 6
+('fan', 2, 4) states 2048 components at 10 2 threshold 12
+('fan', 3, 4) states 8192 components at 14 2 threshold 16
+('prism', 2) states 9 components at 10 2 threshold 12
+('prism', 3) states 24 components at 10 2 threshold 12
+('prism', 4) states 68 components at 10 2 threshold 12
+('prism', 5) states 192 components at 10 2 threshold 12
+('prism', 6) states 545 components at 10 2 threshold 12
+diamond (3,2) states 1536 components at 10 24 threshold 12
+diamond (3,2) diameter 10 projected square rate 4
+all checks passed

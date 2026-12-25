@@ -1,0 +1,7 @@
+Exact critical checks in Z[sqrt(2)] (pair gaps rounded for display)
+Pair gap = E[XY] - E[projected(X) projected(Y)].
+4 x 3, plus  pins: 4096 states, 1024 conditioned pairs, 16 coefficients, pair gap 0.03189483
+4 x 3, mixed pins: 4096 states, 1024 conditioned pairs, 16 coefficients, pair gap 0.09231237
+7 x 1, plus  pins:  128 states,   32 conditioned pairs, 16 coefficients, pair gap 0.01637103
+7 x 1, mixed pins:  128 states,   32 conditioned pairs, 16 coefficients, pair gap 0.07609466
+All checks passed.

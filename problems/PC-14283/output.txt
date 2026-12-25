@@ -1,0 +1,5 @@
+paired Fock determinant agrees to 1e-12
+speed-T variance limit 0.03342254
+20 variance/T 0.02438140 pair correction -0.00341108
+80 variance/T 0.03043487 pair correction -0.00121724
+320 variance/T 0.03249150 pair correction -0.00039963

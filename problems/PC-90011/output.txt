@@ -1,0 +1,4 @@
+p=1/2 increments 28/59 8/59 16/59 7/59 threshold 69303/236000
+Path weights through length eight match exhaustive subsets.
+Exact Haar second and third moments on 84 spectra.
+p=1/2 old and new deficit 3/320 13/1280

@@ -1,0 +1,15 @@
+spin-1 basis and endpoint identities OK
+signs -1 -1 all terminal systems full rank for r=2..16
+signs -1 1 all terminal systems full rank for r=2..16
+signs 1 -1 all terminal systems full rank for r=2..16
+signs 1 1 all terminal systems full rank for r=2..16
+N=11..29, anchored right extensions 32701
+multiple or shorter orientations 37
+unique-parent sparse probes including reflections 56
+N=8, equal exchange, K4,4 and swap(0,2) checked
+N 5 residual supports up to translation ['01']
+N 6 residual supports up to translation ['01', '02']
+N 7 residual supports up to translation ['01', '012', '02']
+N 8 residual supports up to translation ['01', '0123', '02', '03']
+N 9 residual supports up to translation ['01', '03']
+N 10 residual supports up to translation ['01', '0124', '0234', '024', '03']

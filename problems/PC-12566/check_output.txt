@@ -1,0 +1,6 @@
+L=4, k=2, lambda=1, harmonic checks=16
+max sink avoidance=6/7, max replacement TV=1457/4368 <= 24/7
+L=5, k=3, lambda=1/5, harmonic checks=50
+max sink avoidance=17526116/87360341, max replacement TV=422632200056/19347891350111 <= 105156696/436801705
+L=5, k=3, lambda=3/2, harmonic checks=50
+max sink avoidance=125604/149801, max replacement TV=504965826/1172574209 <= 1130436/149801

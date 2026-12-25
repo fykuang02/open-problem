@@ -1,0 +1,6 @@
+lambda 0.700000 m 1 max residual x 1e9 0.02280
+lambda 0.700000 m 4 max residual x 1e9 0.44719
+lambda 2.094395 m 1 max residual x 1e9 0.00490
+lambda 2.094395 m 4 max residual x 1e9 1.05839
+V 0.00 near-pole return 0.0000000 0.0000000 1.0000000 trace 0.3399343
+V 0.10 near-pole return -0.1966790 0.1755948 0.9646159 trace 0.4393817

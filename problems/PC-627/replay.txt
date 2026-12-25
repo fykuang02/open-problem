@@ -1,0 +1,20 @@
+deleted=set(), G >= 6042307976291/10^14
+deleted={(-1, 0, 0)}, G >= 5988923540406/10^14
+pins=1, extra omission (-1, 0, 0), G >= 5988923540406/10^14
+pins=1, extra omission (0, -1, 0), G >= 5988923540406/10^14
+pins=1, extra omission (0, 0, -1), G >= 5756764673146/10^14
+pins=1, extra omission (0, 0, 1), G >= 5756764673146/10^14
+pins=2, extra omission (-2, 0, 0), G >= 5986935593027/10^14
+pins=2, extra omission (-1, -1, 0), G >= 5983376637472/10^14
+pins=2, extra omission (-1, 0, -1), G >= 5962218995220/10^14
+pins=2, extra omission (-1, 0, 1), G >= 5962218995220/10^14
+pins=2, extra omission (-1, 1, 0), G >= 5906731633714/10^14
+pins=2, extra omission (0, -1, 0), G >= 5954506309019/10^14
+pins=2, extra omission (0, 0, -1), G >= 5720234389350/10^14
+pins=2, extra omission (0, 0, 1), G >= 5720234389350/10^14
+five-neighbour square < 205496053607924/10^14
+pins=1, g=3021/50000, R >= 442583642416/10^14
+pins=1, g=1, R >= 3490553237870/10^14
+pins=2, g=1497/25000, R >= 133148229841/10^14
+pins=2, g=1, R >= 938879077556/10^14
+PASS 111127/20000000 > 1/180

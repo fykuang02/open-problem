@@ -1,0 +1,7 @@
+PASS transfer Gram matrix and 576 star environment counts
+Q = 69557405743047146274327818123/70164788638405222951000000000
+Exact residuals: 3236 shell representatives.
+Shell orbits: 3236 monomials after grouping: 483
+Ceil(1e15 times residual error budget): 28287
+Ceil(max residual deviation x 1e15) = 522
+PASS 3 deletion sums, all shell indices and residual errors

@@ -1,0 +1,9 @@
+half-hierarchy cancellation checked through mode 8
+nearest-hopping divided difference (P + 1)/P
+wedge 0 1 forward quotient / i = -1
+wedge -1 1 forward quotient / i = -(x + y)/(x*y)
+wedge 2 3 forward quotient / i = -x**2*y**2
+wedge -3 -1 forward quotient / i = -(x + y)/(x**3*y**3)
+wedge 0 -2 forward quotient / i = (x + y)/(x**2*y**2)
+wedge -2 2 forward quotient / i = -(x + y)*(x**2 + y**2)/(x**2*y**2)
+six bilocal residues verified

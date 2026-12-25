@@ -1,0 +1,6 @@
+range 1 first-order rotation identities and spectral bound passed
+range 2 first-order rotation identities and spectral bound passed
+ratio 0.25 | analytic 0.3922239 | sampled 0.3920513
+ratio 0.50 | analytic 0.6673405 | sampled 0.6664393
+ratio 0.75 | analytic 0.8590425 | sampled 0.8582558
+ratio 1.00 | analytic 1.0000000 | sampled 1.0000000

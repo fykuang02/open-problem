@@ -1,0 +1,4 @@
+a, c 1.0 0.5 axial period 8.58037042 axial mean 0.333333333333 max residuals 2.779e-06 7.133e-07
+a, c 1.0 -0.75 axial period 8.34055379 axial mean 0.333333333333 max residuals 2.014e-06 5.505e-07
+a, c 1.0 0.94 axial period 8.13987836 axial mean 0.333333333333 max residuals 1.223e-06 3.078e-07
+PASS. Diagnostic tests only.

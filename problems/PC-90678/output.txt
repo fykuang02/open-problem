@@ -1,0 +1,9 @@
+ring 3 beta 9.0477868 duality error 6.66e-16
+ring 3 beta 12.5663706 duality error 7.77e-16
+ring 3 beta 17.5929189 duality error 6.66e-16
+ring 4 beta 9.0477868 duality error 4.44e-16
+ring 4 beta 12.5663706 duality error 3.33e-16
+ring 4 beta 17.5929189 duality error 3.33e-16
+ring 5 beta 9.0477868 duality error 1.33e-15
+ring 5 beta 12.5663706 duality error 5.55e-16
+ring 5 beta 17.5929189 duality error 8.88e-16

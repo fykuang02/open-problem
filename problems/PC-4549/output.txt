@@ -1,0 +1,4 @@
+dimension 2 q 3 extremal coefficient error 2.363e-15
+dimension 2 q 4 extremal coefficient error 3.577e-14
+dimension 3 q 3 extremal coefficient error 1.212e-10
+Triangle kernel passed.

@@ -1,0 +1,6 @@
+225 rational flux identities passed (J=1)
+L 4 rms current 0.89003387 commutator passed
+L 5 rms current 0.91139468 commutator passed
+L 6 rms current 0.92474058 commutator passed
+L 7 rms current 0.93943638 commutator passed
+L 8 rms current 0.95704510 commutator passed

@@ -1,0 +1,10 @@
+m 1 predicted loss 0.110285252
+96 sqrt(N) edge 0.707175 loss 0.146516176
+192 sqrt(N) edge 0.746494 loss 0.130155240
+384 sqrt(N) edge 0.760680 loss 0.121109381
+768 sqrt(N) edge 0.767120 loss 0.116145306
+m 2 predicted loss 0.020054775
+96 sqrt(N) edge 0.471214 loss 0.100704351
+192 sqrt(N) edge 0.455347 loss 0.063893023
+384 sqrt(N) edge 0.477235 loss 0.043655444
+768 sqrt(N) edge 0.518030 loss 0.032724512

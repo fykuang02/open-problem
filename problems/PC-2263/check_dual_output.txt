@@ -1,0 +1,12 @@
+s=1 n=2 N=4  F=-0.145047545  A=0.336620644  interior=0.00e+00  flux_err=2.78e-17  A_err=1.11e-16
+s=1 n=3 N=5  F=-0.145047545  A=0.354547188  interior=5.89e-17  flux_err=2.78e-17  A_err=1.11e-16
+s=1 n=4 N=6  F=-0.145047545  A=0.393358566  interior=1.58e-17  flux_err=2.78e-17  A_err=5.55e-17
+s=1 n=5 N=7  F=-0.145047545  A=0.446253756  interior=7.39e-17  flux_err=2.78e-17  A_err=1.11e-16
+s=2 n=2 N=4  F=-0.159316406  A=0.406107476  interior=0.00e+00  flux_err=8.33e-17  A_err=3.89e-16
+s=2 n=3 N=5  F=-0.159316406  A=0.408281757  interior=1.15e-16  flux_err=1.11e-16  A_err=4.44e-16
+s=2 n=4 N=6  F=-0.159316406  A=0.414105624  interior=1.27e-16  flux_err=1.11e-16  A_err=4.44e-16
+s=2 n=5 N=7  F=-0.159316406  A=0.422962010  interior=9.28e-17  flux_err=1.11e-16  A_err=4.44e-16
+s=4 n=2 N=4  F=-0.164492357  A=0.432923768  interior=0.00e+00  flux_err=2.78e-17  A_err=1.67e-16
+s=4 n=3 N=5  F=-0.164492357  A=0.433109086  interior=8.30e-33  flux_err=8.33e-17  A_err=5.00e-16
+s=4 n=4 N=6  F=-0.164492357  A=0.433668507  interior=8.28e-17  flux_err=8.33e-17  A_err=5.00e-16
+s=4 n=5 N=7  F=-0.164492357  A=0.434579366  interior=1.47e-16  flux_err=1.11e-16  A_err=2.78e-16

@@ -1,0 +1,11 @@
+width 3 words 6 rows 24 caps 6 polygon sectors 1
+width 4 words 36 rows 168 caps 48 polygon sectors 1
+width 5 words 150 rows 840 caps 250 polygon sectors 2
+width 6 words 540 rows 3720 caps 1080 polygon sectors 3
+width 7 words 1806 rows 15624 caps 4214 polygon sectors 4
+quotient [0, 8, 7, 14] (1, -2)
+quotient [1, 2, 9] (0, 0)
+quotient [3, 4, 11, 10] (-1, 2)
+quotient [5, 12] (1, -2)
+quotient [6, 13] (-1, 2)
+limitation C111 C210 C300 and e3 coefficient 132 54 18 24

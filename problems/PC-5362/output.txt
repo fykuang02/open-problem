@@ -1,0 +1,6 @@
+R, shapes, normalized cost 8 5 0.36011229
+R, shapes, normalized cost 32 17 0.29504185
+R, shapes, normalized cost 128 65 0.28074905
+R, shapes, normalized cost 512 257 0.27728684
+Passed all wrap, cost and repeated-spectator partitions.
+Overlapping and disjoint pair inclusion-exclusion passed.

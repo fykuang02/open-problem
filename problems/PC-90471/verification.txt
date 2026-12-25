@@ -1,0 +1,15 @@
+frames 300
+Largest absolute residual divided by 1 + larger entry norm
+L0 9.61e-13
+L1 1.29e-12
+cut spectrum 1.67e-15
+linear cancellation 4.44e-15
+matrix diffusion 3.11e-15
+matrix drift 1.08e-15
+oblique compression 7.39e-16
+potential diffusion 4.5e-13
+potential drift 6.05e-12
+projection diffusion 1.11e-15
+projection drift 1.94e-15
+singular basis 4.24e-15
+All projection and localization checks passed.

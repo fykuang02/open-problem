@@ -1,0 +1,3 @@
+8 sites, nonzero XOR determinant and first-empty-block cancellation checked
+reverse Pauli and swap tests agree on every 8-site support through 7 slices
+entropy and exponential-moment slack verified

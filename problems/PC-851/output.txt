@@ -1,0 +1,14 @@
+1000 I ceiling per million 0 margin floor per 1000 118
+4900 I ceiling per million 7 margin floor per 1000 649
+5400 I ceiling per million 36 margin floor per 1000 599
+5700 I ceiling per million 87 margin floor per 1000 440
+5900 I ceiling per million 373 margin floor per 1000 249
+6100 I ceiling per million 199 margin floor per 1000 207
+6250 I ceiling per million 445 margin floor per 1000 84
+6400 I ceiling per million 374 margin floor per 1000 310
+6500 I ceiling per million 373 margin floor per 1000 256
+6600 I ceiling per million 303 margin floor per 1000 211
+6700 I ceiling per million 163 margin floor per 1000 368
+6800 I ceiling per million 161 margin floor per 1000 464
+6900 I ceiling per million 190 margin floor per 1000 531
+7000 I ceiling per million 160 margin floor per 1000 664

@@ -1,0 +1,3 @@
+6 directed bonds, 9 checks passed
+12 directed bonds, 9 checks passed
+24 directed bonds, 9 checks passed

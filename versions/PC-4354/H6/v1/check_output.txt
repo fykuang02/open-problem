@@ -1,0 +1,23 @@
+Checked 25 spin sectors with 256 positive leading minors.
+Sylvester's criterion gives M < (19/20) I on the full four-orbital space.
+All 65536 entries agree exactly with the independent exterior-power construction.
+Rounded values for orientation only
+Radial coefficient at U=8 1.5984555753109617
+Sufficient coefficient for T=0.25 1.2732395447351628
+Angular parameter upper bound 0.22164008921761388
+All U threshold 0.3183098861837907
+  T 0.35 exponent 0.2748893571891069
+  T 0.25 exponent 0.19634954084936207
+U=8 threshold 0.3141592653589793
+  T 0.35 exponent 0.2785211504108168
+  T 0.25 exponent 0.1989436788648692
+Six-orbital certificate passed in all 49 spin sectors (4096 pivots).
+sign -1, reciprocal False, leaves 33, depth 10
+sign -1, reciprocal True, leaves 5, depth 3
+sign +1, reciprocal False, leaves 30, depth 10
+sign +1, reciprocal True, leaves 68, depth 13
+Exact radial coefficient 158288955408243/104857600000000 < 151/100
+Decimal approximation 1.5095611134361553
+Local weights, shown rounded [0.2150092, 0.1559168, 0.0802293, 0.0131148, 0.31927, 0.21646]
+Strictly positive 3x3 Hankel coefficient matrices 144
+Exact feasible kinetic moment 27/20

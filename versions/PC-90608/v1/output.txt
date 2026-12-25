@@ -1,0 +1,11 @@
+m 2 nontrivial signs 1 max modulus 1/3
+m 3 nontrivial signs 3 max modulus 2/5
+m 4 nontrivial signs 7 max modulus 7/15
+m 5 nontrivial signs 15 max modulus 9/19
+m 6 nontrivial signs 31 max modulus 17/35
+m 7 nontrivial signs 63 max modulus 20/41
+m 8 nontrivial signs 127 max modulus 31/63
+m 9 nontrivial signs 255 max modulus 83/165
+m 10 nontrivial signs 511 max modulus 107/209
+m 11 nontrivial signs 1023 max modulus 67/129
+m 12 nontrivial signs 2047 max modulus 41/78

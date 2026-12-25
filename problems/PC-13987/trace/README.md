@@ -1,0 +1,3 @@
+# Selected public records
+
+[Original records](original.jsonl) reproduce the v1 excerpts. [Revision excerpts](updates.jsonl) contain 17 timed tool records including exploratory runs, creation of scripts and checks. UTC times were read immediately before tools and after each reply, including polls. Script creation records give excerpts. Commands are relative to the working directory in which the files were developed. The pilot raw.txt has the first 40 draws of each size and is superseded by [samples.txt](../samples.txt). The final 300 rows use those same 40 seeds plus 60 more per size. Truncated outputs are selective and do not include any additional independent observations.

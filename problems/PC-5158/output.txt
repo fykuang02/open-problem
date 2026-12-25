@@ -1,0 +1,5 @@
+m Fourier 164/365 164/365 164/365 -128/365
+weighted at log 2 666/365
+first certified r, block length 1454 4362
+cost upper bounds 2181002/4361997 2181001/4361996 436200/872399 4362002/4361997 1090500/1090499
+net loss in units of p 11/150

@@ -1,0 +1,5 @@
+legal addition and switch checks 486
+c 1/7 M=30 TV 0.1797518
+c 1/4 M=30 TV 0.1274474
+c 3/8 M=30 TV 0.0944292
+all 24 reservoir thresholds passed

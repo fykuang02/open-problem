@@ -1,0 +1,4 @@
+N 2 removal 0.2925807 addition 0.3284062 creation bound 0.5475713
+inner radius 4 interval 0.012361 coercivity ratio 0.022935
+inner radius 7 interval 0.012361 coercivity ratio 0.022906
+inner radius 11 interval 0.012361 coercivity ratio 0.023007

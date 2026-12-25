@@ -1,0 +1,4 @@
+vertices 2 routes 72
+vertices 3 routes 1530
+vertices 4 routes 28704
+Binomial maximum and unit-shift TV checked through 200

@@ -1,0 +1,2571 @@
+PC-2169 | Selected calls and results from events.jsonl
+
+Read README.md for scope, redactions and the event index. This reading copy uses the same event numbers. Inputs, including drafts, are shown as recorded in the redacted file. Some calls contain earlier versions of the argument.
+
+===========================================================================
+
+Event 23 | 2026-12-21T23:36:16.044Z | aux1 | functions.exec
+
+--- Input ---
+
+store("izDpath","pc2169/drude_notes.md")
+store("izD1",String.raw`# The vanishing spin Drude weight at every fixed positive range parameter
+
+We take the thermodynamic limit first throughout. The state is the product of normalized one-site traces $\tau$, the exchange is
+$$
+ H_\Lambda=\sum_{i<j\in\Lambda} h_{j-i}\, S_i\cdot S_j,
+ \qquad h_r=J\frac{\sinh^2\kappa}{\sinh^2(\kappa r)},\qquad
+ J>0,\quad 0<\kappa<\infty,
+$$
+on intervals with open ends. Write $S^a=\sigma^a/2$ for Pauli matrices divided by two, $\chi=\tau((S^a)^2)=1/4$, and
+$C_{ij}=S_i\times S_j$. The spin current in direction $a$ in a translation sum has representative
+$$
+               j^a=\sum_{r\ge1} r h_r C_{0,r}^a .
+$$
+Indeed $i[H,S_i^a]=\sum_{r\ge1}h_r(C_{i-r,i}^a-C_{i,i+r}^a)$. A cut current includes each bond crossing the cut once, so its translation sum has the same representative.
+
+**Theorem.** The zero-frequency atom of the infinite-temperature spin-current spectral measure per site is zero. Equivalently, for each $a$,
+$$
+ \lim_{T\to\infty}\frac1T\int_0^T
+        \sum_{x\in\mathbb Z}\tau\!\left(j^a\,\alpha_t(\mathsf T_x j^a)\right) dt=0 ,
+ \tag{D1}
+$$
+where $\alpha_t$ is Heisenberg time evolution and $\mathsf T_x$ denotes spatial translation by $x$. This also forces a persistent part defined via Abel averaging, or via a pointwise limit if it exists, to vanish.
+
+The proof has two ingredients. A bounded change of the Liouvillian with momentum gives an exact ballistic-scale limit of spin fluctuations on the entire conserved subspace. A finite-interval Yangian identity preserves their ordered antisymmetric area in correlations with bulk probes. The resulting identity for two independent draws from a single velocity distribution forces that distribution to be a point mass. Its mean is zero. We make no completeness assumption on conserved charges.
+
+## 1. Moving the left endpoint of a Pauli word
+
+In the trace Hilbert space with $\langle A,B\rangle=\tau(A^\dagger B)$ let $\mathcal H$ be the orthogonal complement of the identity. It has an orthonormal basis of finite nonempty Pauli words, including arbitrary gaps. Let $\mathcal K$ have the basis of these words with leftmost occupied site zero. Identifying each word by its shape and leftmost site gives
+$$
+ \mathcal H=\ell^2(\mathbb Z,\mathcal K),\qquad
+       \widehat A(k)=\sum_x e^{-ikx} A_x,\qquad -\pi\le k<\pi .
+$$
+Here $A_x\in\mathcal K$ are coefficient vectors and the inverse Fourier measure is $dk/(2\pi)$. For centered finite observables $A,B$ the inner product per site of translation sums is
+$$
+ \sum_x \tau(A^\dagger\mathsf T_x B)=\langle\widehat A(0),\widehat B(0)\rangle .
+$$
+The same identity holds when both sequences of shape vectors are absolutely summable.
+
+On finite words define $\mathcal L=[H,\cdot]$, with only the bonds meeting the support acting, and use the same symbol for its self-adjoint closure. Here and below the commutator series on any finite word is absolutely convergent. We record the domain details. The operator is symmetric by traciality. A commutator with a two-site interaction maps the sector of exactly $b$ occupied sites into sectors of sizes $b-1,b,b+1$. Indeed the partial trace over the pair of a pair commutator vanishes. The norm on the entire $b$-site sector is at most $C(b+1)$, by the row and column sum bound in the Pauli basis. For a word the sum of absolute outgoing entries is bounded by a fixed constant times the sum of $|h_r|$ over bonds meeting its support. Symmetry gives the incoming bound for every possible target. This also holds for finite interval truncations. By closure, each fixed finite collection of size sectors lies in the domain, using approximation by finite linear combinations of words. On the first $b$ sectors the same norm bound holds with an enlarged constant, by the three-block bandwidth. Thus a vector $A$ supported in sizes $\le b$ has
+$$
+                   \|\mathcal L^n A\|_2\le
+         C^n\frac{(b+n)!}{b!}\|A\|_2 .
+$$
+The closure is self-adjoint by the analytic vector theorem applied to this dense set of analytic vectors. Finite-volume commutator operators on the full trace space converge on the finite-word core, hence their unitaries converge strongly at each fixed time. One can also see the last claim by the uniform power-series bound for small times, inductive strong convergence of powers between bounded size sectors and composition. On local observables $e^{it\mathcal L}$ is therefore the trace-space Heisenberg dynamics, denoted by $\alpha_t$. We extend it by the identity on constants. In particular it preserves products of bounded local observables and their tracial norms. These properties follow by passing to the trace-normed limits of the finite-volume evolutions, whose operator norms stay fixed.
+
+Let $B_u$ be the off-diagonal block from leftmost site $0$ to $u$, with both shapes referred to zero. For $u<0$ a shift to $u$ requires a bond from $u$ to a site $\ge0$. Each bond commutator has norm $\le 2\|S_i\cdot S_j\|_\infty |h_{j-i}|$. Positive shifts obey the same estimate by adjoints and translation. Hence
+$$
+                  \|B_u\|\le C\sum_{r\ge |u|}|h_r|,
+             \qquad u\ne0.                                      \tag{D2}
+$$
+This estimate also holds for individual off-diagonal blocks on any open finite interval, uniformly in the initial leftmost site. Reflection gives the rightmost-site version.
+
+The sum of the off-diagonal blocks, acting on all translates, is bounded self-adjoint. Subtracting it preserves self-adjointness and the finite-word core. The remaining diagonal operator is the direct sum of copies of a self-adjoint operator $D$ on $\mathcal K$. Indeed projection onto each leftmost-site summand commutes on the core and hence reduces the closure. The Fourier fibers of $\mathcal L$ are consequently
+$$
+ L(k)=D+\sum_{u\ne0} e^{-iku}B_u,\quad
+ \operatorname{Dom} L(k)=\operatorname{Dom}D,\qquad
+ \|L(k)-L(0)-kL'(0)\|\le C k^2.                               \tag{D3}
+$$
+In particular $L'(0)$ is bounded self-adjoint. These are statements about bounded differences on a common domain.
+
+For use with moving boundaries we give a propagation estimate. Write $X$ for the leftmost or rightmost site of a nonempty word and take $0<\eta<2\kappa$. In an open finite interval conjugating $\mathcal L_\Lambda$ by $e^{\pm\eta X}$ changes it by a bounded operator of norm at most
+$$
+       b_\eta=C\sum_{u\ne0}(e^{\eta |u|}-1)\sum_{r\ge |u|}|h_r|<\infty
+$$
+by (D2) and the block row and column sum bound. The conjugated unitary thus has norm at most $e^{b_\eta|t|}$ by Duhamel's formula. If $A$ is centered and supported in an interval $I$, then
+$$
+ \left\|\big(1-\mathbb E_{I^{+l}}\big)\alpha_t^\Lambda A\right\|_2
+          \le 2e^{b_\eta|t|-\eta l}\|A\|_2.                    \tag{D4}
+$$
+Here $I^{+l}$ enlarges by $l$ sites at each end, $\mathbb E$ is partial normalized trace over its complement, and $\alpha^\Lambda$ is the open evolution. Indeed a word outside the enlarged interval must violate a left or right endpoint bound. This passes to infinite volume for each fixed $I,t,l$. It implies absolute summability of the leftmost-site coefficients at fixed time for local observables and for $j^a$ by exponential decay of its terms. For example, for a bond of length $r$ one can sum (D4) beyond the original support and bound the $r+1$ remaining positions individually. Thus at fixed time the per-site correlation in (D1) is
+$\langle j^a,e^{itL(0)}j^a\rangle_{\mathcal K}$, since both sides of the Fourier evolution are continuous at zero by (D3) and absolute summability. Here and henceforth a vector already anchored at zero also denotes its element of $\mathcal K$.
+
+A second consequence will be used at growing times. Fix $A_0>0$ and let $I_N=[-A_0 N,A_0N]\cap\mathbb Z$, $\Lambda_N=[-RN,RN]\cap\mathbb Z$. For $R$ sufficiently large depending on $A_0,\eta,b_\eta$ and $|t|\le N$, a centered $A$ supported in $I_N$ satisfies
+$$
+        \|\alpha_t A-\alpha_t^{\Lambda_N}A\|_2
+                     \le C e^{-\epsilon N}\|A\|_2 .              \tag{D5}
+$$
+Indeed in the Duhamel comparison only bonds crossing the boundary of $\Lambda_N$ act on $\alpha_s^{\Lambda_N}A$. Their summed commutator norm is bounded by $C\sum_r r|h_r|$. Use (D4) with $l=\lfloor (R-A_0)N/2\rfloor$ to discard the tail. The remaining word supports have distance at least $l-O(1)$ from the exterior, and the sum of crossing norms with such lengths is exponentially small. This proves (D5) after time integration, absorbing a polynomial in $N$. The comparison may first be done in any larger interval. Passing that interval to infinity at fixed $N$ gives the displayed bound.
+`)
+
+
+--- Output at 2026-12-21T23:36:16.072Z ---
+
+
+
+===========================================================================
+
+Event 25 | 2026-12-21T23:36:19.708Z | aux1 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch("*** Begin Patch\n*** Add File: "+load("izDpath")+"\n+"+load("izD1").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"));text((await tools.exec_command({cmd:'Get-Date -Format "HH:mm:ss"'})).output)
+
+
+--- Output at 2026-12-21T23:36:20.553Z ---
+
+{}
+07:36:20
+
+===========================================================================
+
+Event 30 | 2026-12-21T23:37:16.204Z | aux1 | functions.exec
+
+--- Input ---
+
+store("izD2",String.raw`
+## 2. Exact linear propagation on the ballistic scale
+
+Let $P$ be the orthogonal projection onto $\mathcal C=\ker L(0)$ and let
+$$
+                   V=P L'(0) P\big|_{\mathcal C}.
+$$
+This is a bounded self-adjoint operator. For $s^a=S_0^a\in\mathcal K$ the microscopic continuity equation reads
+$$
+          iL(k)s^a=\sum_{r\ge1} h_r(e^{ikr}-1) C_{0,r}^a .
+$$
+Hence
+$$
+   s^a\in\mathcal C,\qquad L'(0)s^a=j^a,\qquad
+            Vs^a=Pj^a,\qquad \langle s^a,Vs^a\rangle=0 .           \tag{D6}
+$$
+The last equality uses orthogonality of one-site and two-site words.
+
+For each $p\in\mathbb R$ and $w\in\mathcal C$ we have the strong limit
+$$
+              e^{-iN L(p/N)}w\ \longrightarrow\ e^{-ipV}w .
+ \tag{D7}
+$$
+No isolation of zero in the spectrum is needed. By (D3) it suffices to replace $N L(p/N)$ by $G_N=N L(0)+p L'(0)$. Write $u(t)=e^{-itpV}w$ and $g(t)=p(1-P)L'(0)u(t)$. These paths are continuously differentiable. Also $u(t)\in\mathcal C\subset\operatorname{Dom} L(0)$. By Duhamel it suffices to show
+$$
+                    \int_0^1 e^{-i(1-t)G_N}g(t)\,dt\to0 .
+$$
+For $\rho>0$ put $z(t)=(L(0)+i\rho)^{-1}g(t)$. Replacing $g(t)$ by $L(0)z(t)$ in the integral makes an error tending to zero uniformly in $N$ as $\rho\downarrow0$, by the spectral theorem on $\mathcal C^\perp$ and dominated convergence in $t$. At fixed $\rho$, write $L(0)z=N^{-1}(G_N-pL'(0))z$ and integrate the $G_N$ term by parts. The resulting norm is bounded by
+$$
+ N^{-1}\left(2\sup_t\|z(t)\|+\sup_t\|z'(t)\|
+                  +|p|\,\|L'(0)\|\sup_t\|z(t)\|\right).
+$$
+Here $z(t)$ is continuously differentiable in the graph norm. This proves (D7), taking $N\to\infty$ first.
+
+For a smooth compactly supported scalar $f$ put
+$$
+              F_N^a(f)=N^{-1/2}\sum_x f(x/N) S_x^a.
+$$
+We need a precise version of (D7) allowing products even though vectors in $\mathcal C$ may be very nonlocal. For a test profile $b\in C_c^\infty(\mathbb R,\mathcal K)$ taking values in the span of finitely many finite words define
+$$
+             [b]_N=N^{-1/2}\sum_x \mathsf T_x b(x/N).
+$$
+The bracket uses the actual anchored words as local observables. For the continuum profile
+$$
+   B_f^a(x)=\int f(x-v)\,dE_V(v)s^a,\qquad
+   \widehat B_f^a(p)=\widehat f(p)e^{-ipV}s^a,                   \tag{D8}
+$$
+where $E_V$ is the spectral resolution and $\widehat f(p)=\int e^{-ipx}f(x)\,dx$, one has
+$$
+       \lim_{N\to\infty}
+       \|\alpha_{-N}F_N^a(f)-[b]_N\|_2
+                   =\|B_f^a-b\|_{L^2(\mathbb R,\mathcal K)} .     \tag{D9}
+$$
+Indeed for a lattice vector $A$ embed it isometrically in momentum space with measure $dp/(2\pi)$ by
+$$
+           {\bf1}_{[-\pi N,\pi N)}(p) N^{-1/2}\widehat A(p/N).
+$$
+For $[b]_N$ these are Riemann sums tending to $\widehat b$ in $L^2$. They converge locally uniformly, and their norms converge to the norm of $\widehat b$ by real-space Riemann sums and Plancherel, which gives strong convergence. The same holds initially for $F_N^a(f)$. Applying the unitary multiplier in (D7) to the latter profiles gives strong convergence to $\widehat B_f^a$ by dominated convergence on the limiting profile. This proves (D9). In particular the evolved fields admit arbitrarily close asymptotic trace $L^2$ approximations by these finite-word profiles, by density. We do not require any higher norm of the projection $P$.
+
+Spin rotations act on each site by conjugation, preserve the anchored spaces and commute with all $L(k)$, hence with $P,V$ and its spectral projections on $\mathcal C$. Consequently
+$$
+      \langle s^a,dE_V(v)s^b\rangle=\chi\,\delta_{ab}\,d\mu(v) ,
+ \tag{D10}
+$$
+for a single probability measure $\mu$ supported in $[-\|V\|,\|V\|]$. Rotations by $\pi$ about coordinate axes kill the off-diagonal entries and rotations exchanging axes identify the diagonal ones.
+
+## 3. The ordered area of the spins
+
+Define for any interval $\Lambda$
+$$
+ Y_\Lambda=\sum_{i<j\in\Lambda} w_{j-i} C_{ij}^3,\qquad
+ w_r=\coth(\kappa r),\qquad
+ Z_\Lambda=\sum_{i<j\in\Lambda} C_{ij}^3 .
+$$
+The positive constant limit of $w_r$ at large distance has been normalized to one. The finite-interval identity is
+$$
+     i[H_\Lambda,Y_\Lambda]
+       =\frac12\sum_{i<j\in\Lambda}
+                 h_{j-i}w_{j-i}(S_i^3-S_j^3).                   \tag{D11}
+$$
+To check the same-bond term, let $P_{ij}$ swap the two sites. Then $S_i\cdot S_j=P_{ij}/2-1/4$ and $i[S_i\cdot S_j,S_i]=-C_{ij}$. A second commutator gives $i[S_i\cdot S_j,C_{ij}]=(S_i-S_j)/2$. For $i<j<k$ write $a=j-i$, $b=k-j$. The three triple products
+$$
+           C_{ij}\times S_k,\quad C_{jk}\times S_i,\quad
+           C_{ki}\times S_j
+$$
+in the commutator have respective coefficients
+$$
+          h_a(w_b-w_{a+b}),\quad
+          h_b(w_a-w_{a+b}),\quad
+          h_{a+b}(w_a+w_b).
+$$
+All equal $J\sinh^2\kappa/(\sinh(\kappa a)\sinh(\kappa b)\sinh(\kappa(a+b)))$ by addition formulas, and the triple products sum to zero. Operators at the three distinct sites commute with each other. This proves (D11).
+
+The coefficient of $S_i^3$ in (D11) is exponentially small in the distance from $i$ to the nearer end. Indeed the sums over the two sides cancel up to that distance. Thus (D11) has bounded norm and can be approximated by terms within $l$ sites of the ends with operator norm error $O(e^{-\epsilon l})$. Also
+$$
+             \|Y_\Lambda-Z_\Lambda\|_2^2
+             =2\chi^2\sum_{i<j\in\Lambda}(w_{j-i}-1)^2
+                        =O(|\Lambda|) .                           \tag{D12}
+$$
+Here and in propagation estimates constants can depend on the fixed $\kappa$. The nonzero long-distance limit in (D12) is crucial.
+
+Let $f,g$ be real smooth scalar functions supported in $[-A_0,A_0]$ and put $B_N=F_N^1(f)F_N^2(g)$. This observable is centered by orthogonality, supported in $I_N$ of Section 1 and has bounded trace $L^2$ norm independently of $N$. Indeed each $F_N^a$ has bounded trace $L^4$ norm by expansion over site indices, where no index may occur just once. Choose $R$ large enough for (D5), with $R>A_0+\|V\|+1$. We obtain
+$$
+ \lim_{N\to\infty}
+  \tau\left(\frac{Z_{\Lambda_N}}N
+                \big(\alpha_{-N}B_N-B_N\big)\right)=0.            \tag{D13}
+$$
+First take $Y_{\Lambda_N}$ and finite-interval time evolution. Move the evolution to the Yangian operator using the trace, differentiate and move it back in the resulting integral. At times $0\le t\le N$ the integrand before division by $N$ is
+$$
+       \tau\!\left(i[H_{\Lambda_N},Y_{\Lambda_N}]
+                             \alpha^{\Lambda_N}_{-t} B_N\right).
+$$
+By (D4) the second factor can be restricted to $I_N^{+l}$ at exponentially small trace $L^2$ cost, with $l=\lfloor (R-A_0)N/2\rfloor$. By (D11) the first can be restricted to within $\lfloor l/2\rfloor$ sites of the ends at exponentially small cost, remaining traceless. The resulting disjoint supports give zero. This proves (D13) with finite evolution and $Y$. Equation (D12) permits the replacement by $Z$ since $R$ is fixed. Finally (D5) gives infinite evolution since $\|Z_{\Lambda_N}/N\|_2=O_R(1)$. This argument never evolves a boundary term for times long enough to reach the bulk probes.
+`)
+let end=load("izD1").trimEnd().split("\n").at(-1);text(await tools.apply_patch("*** Begin Patch\n*** Update File: "+load("izDpath")+"\n@@\n "+end+"\n+"+load("izD2").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"))
+
+
+--- Output at 2026-12-21T23:37:16.716Z ---
+
+{}
+
+===========================================================================
+
+Event 31 | 2026-12-21T23:37:54.153Z | aux1 | functions.exec
+
+--- Input ---
+
+store("izD3",String.raw`
+## 4. Taking products and identifying the velocity measure
+
+For two test profiles $b,c$ as in (D9), set $b_a(x)=\langle s^a,b(x)\rangle$, $c_a(y)=\langle s^a,c(y)\rangle$. The relevant bilinear form is
+$$
+ \mathfrak A_R(b,c)=
+ \int_{[-R,R]^2}\operatorname{sgn}(y-x)
+     \big(b_1(x)c_2(y)-b_2(x)c_1(y)\big)\,dx\,dy .
+$$
+It is continuous for the two profile $L^2$ norms by Cauchy-Schwarz on this bounded interval. The exact product trace gives
+$$
+           \lim_{N\to\infty}\tau\left(
+                 \frac{Z_{\Lambda_N}}N [b]_N[c]_N\right)
+                         =\mathfrak A_R(b,c).                    \tag{D14}
+$$
+Here are details of the counting, to control possible noncommuting terms. For each pair of profiles use a fixed common upper bound on word diameters. Expand in the four factors consisting of single spins at $i<j$ and two translated centered words, with prefactor $N^{-2}$. Connect factors whose supporting intervals intersect. A singleton component gives zero by the product trace. Connected quadruples give $O(N)$ terms for each choice of word shapes, since all locations are within a fixed distance of one another, so their total tends to zero. In the remaining two-pair case the two spins cannot pair with each other. A spin at $i$ can pair with a translated word only for a one-site word anchored at $i$, by orthogonality. The two possible pairings give
+$$
+ \int_{-R\le x<y\le R}
+  \left(b_1(x)c_2(y)-b_2(x)c_1(y)+
+        b_2(y)c_1(x)-b_1(y)c_2(x)\right)dx\,dy ,
+$$
+which equals the displayed form. The exchange of factors from different components is legitimate because they have disjoint support.
+
+For passage to the evolved fields, the fourth norms needed are
+$$
+ \sup_N\|Z_{\Lambda_N}/N\|_4<\infty,\qquad
+ \sup_N\|[b]_N\|_4<\infty\quad\text{for each fixed test profile }b .
+$$
+Here $\|X\|_p=\tau(|X|^p)^{1/p}$. In the first fourth power every contributing assignment of the eight spin indices uses at most four distinct sites, giving $O_R(N^4)$ terms before normalization. The second follows by the same component counting as above for four translated centered words with possibly different shapes and adjoints. At most two components contribute and hence at most $O_b(N^2)$ choices before normalization.
+
+Write $X_N=\alpha_{-N}F_N^1(f)$, $Y_N'=\alpha_{-N}F_N^2(g)$, $B=B_f^1$, $C=B_g^2$ and $Z_N'=Z_{\Lambda_N}/N$. By tracial Hölder,
+$$
+\begin{aligned}
+ &\left|\tau(Z_N' X_N Y_N')-\tau(Z_N'[b]_N[c]_N)\right|\\
+ &\ \le \|Z_N'\|_4\left(
+      \|X_N-[b]_N\|_2\,\|Y_N'\|_4+
+      \|[b]_N\|_4\,\|Y_N'-[c]_N\|_2\right).
+\end{aligned}
+$$
+The fourth norm of $Y_N'$ is uniformly bounded by trace preservation. In the limit superior the first error is bounded by a fixed constant times $\|B-b\|_{L^2}$. For each fixed $b$ the second is bounded by a finite constant depending on $b$ times $\|C-c\|_{L^2}$, by (D9). First choose $b$ close to $B$, then $c$ close enough to $C$ for this $b$. By (D14) and continuity of the form this gives
+$$
+              \lim_N \tau(Z_N'\alpha_{-N}B_N)
+                      =\mathfrak A_R(B_f^1,B_g^2).
+$$
+This sequential approximation needs no uniform fourth-norm bound for the finite-word approximants to conserved vectors.
+
+By (D8) and (D10), the spin components of the two profiles are
+$$
+ \langle s^a,B_f^1(x)\rangle
+    =\chi\,\delta_{a1}\int f(x-v)\,d\mu(v),\qquad
+ \langle s^a,B_g^2(y)\rangle
+    =\chi\,\delta_{a2}\int g(y-w)\,d\mu(w).
+$$
+They vanish outside $[-R,R]$ by the choice of $R$. Applying (D13) and (D14) also to the initial fields, dividing by $\chi^2$ and changing variables gives the identity
+$$
+ \int_{\mathbb R^2} f(x)g(y)\operatorname{sgn}(y-x)\,dx\,dy
+   =
+ \int_{\mathbb R^2} f(x)g(y)
+       \iint\operatorname{sgn}(y+w-x-v)\,d\mu(v)d\mu(w)\,dx\,dy .
+ \tag{D15}
+$$
+In particular choose nonnegative smooth $f,g$, each of integral one, with supports in $(-\delta,0)$ and $(0,\delta)$ respectively. The left side is one. The right side is at most $1-2(\mu\otimes\mu)\{v-w>2\delta\}$. Since $\delta>0$ is arbitrary, independent draws from $\mu$ agree almost surely by symmetry. Thus $\mu$ is a point mass, necessarily at zero by (D6).
+
+Finally the atom in (D1) is exactly
+$$
+            \|Pj^a\|^2=\|Vs^a\|^2=\chi\int v^2\,d\mu(v)=0
+$$
+by (D6), (D10) and the spectral theorem for $L(0)$. This proves the theorem. It also gives $\|\int_0^T e^{itL(0)}j^a\,dt\|=o(T)$, without fixing a subballistic exponent.
+
+## 5. Role of the range parameter
+
+The proof uses exponential decay for bounded endpoint motion and an almost conserved operator with a nonzero constant tail on ordered spin pairs. The factor $w_r=\coth(\kappa r)$ supplies precisely this tail. Its size relative to the nearest-pair coefficient is $\tanh\kappa$. At the inverse-square endpoint the corresponding normalization $w_1=1$ gives the kernel $1/r$, which is square summable and has zero tail limit. The ordered-area identity above then has no nonzero macroscopic coefficient. The endpoint bounds (D2) also cease to be summable by this estimate. Thus no interchange of the large-time and small-$\kappa$ limits is used.
+`)
+let end=load("izD2").trimEnd().split("\n").at(-1);text(await tools.apply_patch("*** Begin Patch\n*** Update File: "+load("izDpath")+"\n@@\n "+end+"\n+"+load("izD3").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"));text((await tools.exec_command({cmd:'Get-Date -Format "HH:mm:ss"; Get-Item pc2169/drude_notes.md | Select-Object Length'})).output)
+
+
+--- Output at 2026-12-21T23:37:55.346Z ---
+
+{}
+07:37:55
+
+Length
+------
+ 20729
+
+===========================================================================
+
+Event 32 | 2026-12-21T23:37:55.597Z | aux3 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Add File: pc2169/yangian_notes.md
++# A two-end estimate for the hyperbolic chain
++
++These are internal proof notes. Units are $J=1$, lattice spacing one. Fix
++$0<\kappa<\infty$ and write
++$$
++ h_a=\sinh^2\kappa/\sinh^2(\kappa a),\quad
++ \tau=\tanh\kappa,\quad S^u=\sigma^u/2,\quad
++ B_{ij}=\mathbf S_i\times\mathbf S_j,\quad
++ H=\sum_{i<j}h_{j-i}\mathbf S_i\cdot\mathbf S_j .
++$$
++Use $L=[H,\cdot]$, $\alpha_t=e^{itL}$, the product tracial state $\omega$,
++and the current across the cut just to the right of $x$,
++$$
++ \mathbf j_x=\sum_{i\le x<j}h_{j-i}B_{ij},\qquad
++ \partial_t\mathbf S_x(t)=\mathbf j_{x-1}(t)-\mathbf j_x(t).
++$$
++The zero-momentum vector of $j_0^z$ is denoted by $\mathcal J$.
++For a centered density $X$ let $X(k)$ be its vector in the anchored Pauli
++string fiber with Fourier factor $e^{-ikx}$ for anchor $x$. In particular
++$$
++ \|X(k)\|^2=\sum_{u\in\mathbb Z} e^{iku}\omega(X^*\,\theta_u X),
++$$
++where $\theta_u$ translates to the right. With the above Fourier convention,
++expand the right side by matching an anchor of $X$ at $y+u$ against one at
++$y$ to verify the sign. All estimates below also work with reversed momentum.
++For products use centering before taking the norm. A formal sum over translates
++in a zero-momentum formula means its per-site Hilbert vector. In particular
++$$
++ \mathcal J=\sum_{i,a\ge1}^{\phantom{a}} a h_a B_{i,i+a}^z ,
++ \quad
++ \mathbf I_x(t)=\int_0^t\mathbf j_x(s)\,ds,\quad
++ w(t)=\|I_0^z(t)(0)\|,\quad W(t)=\sup_{0\le s\le t} w(s).
++$$
++In every such pair sum $i$ runs over the entire line and only the distance
++$a$ is restricted to be positive. Bounds for one component apply to each by
++rotation invariance. Constants can depend on $\kappa$ except where expressly
++stated.
++
++The estimate proved below is
++$$
++ t\le C W(t)\left(\sqrt R+\frac{tW(R)}{R^{3/2}}\right)
++ \qquad(t\ge1,\ R\ge R_0).                                      \tag{Y1}
++$$
++It gives **unconditionally**
++$$
++ W(t)\ \gtrsim\ t^{3/5},\qquad
++ \limsup_{t\to\infty}\frac{\log W(t)}{\log t}
++ \ \ge\ \frac{3-\sqrt3}{2}.
++$$
++The same bounds hold for the root mean square of $w$ up to $t$, as well
++as for its Abel analogue. These lower bounds alone allow a ballistic part.
++They leave the pointwise behavior of $w(t)$ and the exact exponent open.
++
++## 1. Frequency and locality conventions
++
++Here are details of the small-momentum estimate needed later. An independent
++account of the anchored fibers may be used in its place. Equip nonidentity
++finite Pauli strings with the tracial inner product. Translation orbits
++are free and are represented by strings with leftmost site at zero. A
++matrix element from such a string to a string of new anchor $y$ in the
++commutator gets a factor $e^{-iky}$ and its output is recentered. Each
++Pauli component of one bond contributes at most $h_a/2$ in absolute value.
++Terms moving the anchor left can be summed using all bonds $x<0\le z$ with
++displacement $|x|$. Terms moving it right must remove the initial anchor
++with a bond $(0,z)$, $z>0$, leaving a nonidentity at $z$ and moving
++the anchor by at most $z$. Thus the column sum of the absolute changes
++between $k$ and zero is at most
++$$
++ C|k|\left(\sum_{x<0\le z}|x|h_{z-x}+\sum_{z>0}zh_z\right).
++$$
++The same holds for row sums by symmetry, giving
++$\|L(k)-L(0)\|\le C|k|$. On finite strings the matrices are symmetric.
++For a string with $m$ nonidentity sites the absolute column sum is at
++most $C m$ and each commutator adds at most one site. To avoid a domain
++point for infinite range, take as common dense core the union over $m$
++of absolutely summable coefficient vectors on strings of at most $m$
++nonidentities. It is invariant, symmetry follows by absolute summation,
++and iterates have norm bounded by $C^n(m+n)!/m!$ times the starting
++$\ell^1$ norm. Nelson's analytic vector theorem gives essential
++self-adjointness. The same estimates identify this fiber evolution with
++the physical dynamics on local operators by the small-time Taylor series.
++Equivalently, the direct integral represents the physical tracial unitary
++group almost everywhere by applying that argument on the unrecentered
++space and using the Fourier transform of its generator. Equality holds
++for every $k$ on exponentially localized observables at any fixed time
++by continuity, using the bounded difference of the fiber generators and
++the localization estimate below.
++
++We use the usual exponential Lieb-Robinson estimate in its local
++approximation form. If $X$ is one component of $\mathbf S_0$ or
++$\mathbf j_0$, and $\mathbb E_l$ is tracial conditional expectation
++on $[-l,l]$, then
++$$
++ \|(1-\mathbb E_l)\alpha_s(X)\|_\infty\le C e^{v|s|-\mu l}.
++                                                               \tag{Y2}
++$$
++The interaction has finite exponential norm for sufficiently small
++$\mu>0$. The current at time zero has an exponentially decaying
++operator-norm shell expansion since there are $a$ bonds of length
++$a$ crossing the cut. Summing the local bound over those shells
++after decreasing $\mu$ gives (Y2). For a centered operator supported
++in an interval of length $b$, the norm in any fiber is at most
++$\sqrt{2b+1}$ times its operator norm by product factorization.
++Consequently (Y2) with an adjusted exponent applies also to the
++fiber norm of the remainder, by shell expansion. This justifies
++continuity in momentum as well.
++
++Write $I(k,s)=I_0^u(s)(k)$ and $j(k)=j_0^u(k)$ for one component.
++The initial current obeys $\|j(k)-j(0)\|\le C|k|$ by summing bond lengths
++and the distances of their anchors. The integrated current solves
++$\partial_s I(k,s)=iL(k)I(k,s)+j(k)$ with zero initial value.
++Variation of constants, with $D=L(k)-L(0)$, gives
++$$
++ I(k,s)-I(0,s)=
++ \int_0^s e^{i(s-u)L(k)}
++     [j(k)-j(0)+iD I(0,u)]\,du .
++$$
++Since $W(1)>0$ by the nonzero current and strong continuity,
++$$
++  \sup_{0\le s\le T}\|I(k,s)\|\le C W(T)(1+|k|T),
++       \qquad T\ge1,\quad |k|\le\pi .                          \tag{Y3}
++$$
++In the same range $\|j_0^u(s)(k)\|$ and $\|S_0^u(s)(k)\|$ are bounded
++uniformly by fiber unitarity. The source term in the difference formula
++is essential to get (Y3) in place of a bound of order $|k|T^2$.
++
++## 2. The cut-off charge and its exact commutator
++
++Take a smooth real function $\phi$ on $[0,\infty)$ equal to one up to
++one and zero from two onwards, decreasing between. Write $G=-\phi'$.
++Define
++$$
++ f_a=\tau[\coth(\kappa a)-1+\phi(a/R)],\qquad
++ Q_R=\sum_{i<j} f_{j-i} B_{ij}^z .
++$$
++This is the zero-momentum vector of an exponentially localized density
++for each finite $R$. Hilbert orthogonality of Pauli strings yields
++$$
++ \|Q_R\|^2=\tfrac18\sum_{a\ge1} f_a^2,\qquad
++ (\mathcal J,Q_R)=\tfrac18\sum_{a\ge1} a h_a f_a\ge\tfrac18 .
++                                                               \tag{Y4}
++$$
++Indeed $h_1=f_1=1$ for $R\ge1$. Since
++$0\le\tau(\coth(\kappa a)-1)\le 1/a$, one has
++$\|Q_R\|\le C(1+\tau\sqrt R)$ with absolute constant.
++
++For $i<j<k$ use $a=j-i$, $b=k-j$, $c=a+b$, and write
++$T_i=S_i^z(\mathbf S_j\cdot\mathbf S_k)$ and cyclic permutations for
++$T_j,T_k$. A single-bond computation gives
++$$
++ i[\mathbf S_i\cdot\mathbf S_j,B_{ik}^z]=T_i-T_j,\qquad
++ i[\mathbf S_i\cdot\mathbf S_j,B_{ij}^z]=(S_i^z-S_j^z)/2 .
++$$
++The latter term telescopes in the zero fiber. Contributions to
++$iLQ_R$ on three sites have the form
++$$
++ A(T_i-T_j)+B(T_j-T_k)+C(T_i-T_k),
++ \quad
++ A=h_a(f_c-f_b),\quad B=h_b(f_c-f_a),\quad C=h_c(f_a+f_b).
++$$
++The uncut coefficient $\tau\coth(\kappa a)$ gives $A=B=-C$ by the
++addition formulas for hyperbolic sine. With $\phi_a=\phi(a/R)$ the
++remaining coefficient is exactly
++$$
++ A+C=\tau\{h_a(\phi_c-\phi_b)+h_c(\phi_a+\phi_b-2)\},            \tag{Y5}
++$$
++and $B+C$ is obtained by interchanging $a,b$. For distinct sites,
++$T_i-T_j=-(B_{ij}\times\mathbf S_k)^z$.
++The analogous identity for $T_j-T_k$ uses the spectator $i$.
++Every component of these differences is a three-site Pauli string.
++Distinct ordered distance pairs are therefore orthogonal.
++
++For clarity, the cutoff error obeys the uniform estimate
++$$
++                 \|LQ_R\|\le C\tau/\sqrt R.                     \tag{Y6}
++$$
++For the first term of (Y5), use $|\phi_c-\phi_b|\le C a/R$ with
++$b\le2R$ and $\sum a^2h_a^2\le\sum a^{-2}$ since $h_a\le a^{-2}$.
++For the second term use $\sum_{c>R} c h_c^2=O(R^{-2})$.
++These estimates also prove absolute convergence of the squared
++coefficients independently of the small-$\kappa$ limit.
++
++For fixed $\kappa$ there is a more useful expansion
++$$
++ iLQ_R=\tau B_R+E_R,\qquad \|E_R\|\le C_\kappa R^{-3/2},\qquad
++ B_R=\frac1R\sum_{x,n}G(|n-x|/R)(\mathbf j_x\times\mathbf S_n)^z .
++                                                               \tag{Y7}
++$$
++Products on the right have the order shown. To verify (Y7), first
++discard bonds of length at least $R/4$ in $B_R$, with exponentially
++small norm error. For example, the centered norm of one monomial
++of diameter $D$ is at most $C\sqrt{1+D}$ times the product of the
++operator norms. There are $O(R)$ spectator offsets and $a$ placements
++at each cut for bonds of length $a$. The discarded error is bounded
++by a polynomial times an exponential. In (Y5) the $h_c$ term has
++exponentially small norm since $c>R$ whenever its cutoff factor
++is nonzero. Large $a$ in its first term likewise cost exponentially
++little by the preceding squared-coefficient bounds. For a short
++bond $(i,j)$ and spectator $k>j$, compare
++$$
++ h_a(\phi_b-\phi_{a+b})
++   = h_a\int_0^a G((b+u)/R)\,\frac{du}{R}
++ \quad\text{with}\quad
++ \frac{h_a}{R}\sum_{x=i}^{j-1}G((k-x)/R).
++$$
++The difference is bounded by $C a h_a/R^2$ and only $O(R)$
++values of $b$ contribute. A spectator to the left uses the other
++endpoint Riemann sum with the same bound. Squaring and summing
++over the triples gives $O(R^{-3})$, as claimed.
++
++## 3. A factorization estimate for separated products
++
++Choose $T=\epsilon R$ with a fixed $\epsilon>0$ small enough that
++the remainder in (Y2) at $l=\lfloor R/12\rfloor$ is exponentially
++small uniformly for $0\le s\le T$. Increase $R_0$ so $T\ge1$.
++In products below take $X,Y$ to be components at the origin of
++$\mathbf I(s)$, $\mathbf j(s)$, or $\mathbf S(s)$, and consider
++$$
++ \mathcal B_u(X,Y)=\frac1R\sum_{x,r}u_r\,\theta_x(X)\theta_{x+r}(Y).
++$$
++Split offsets into the positive and negative groups before taking
++norms. In each group $R-1\le|r|\le2R+1$. All weights are bounded.
++One can replace both entries with their centered truncations at
++radius $l$ with norm error $O(e^{-cR})$, uniformly in time. Indeed
++expand the remainders in shells from (Y2), with at most an extra
++factor $T$ for an integrated entry. The centered norm of each
++product at radii $m,n$ is at most
++$C\sqrt{1+R+m+n}$ times its operator-norm bounds, and there are
++only $O(R)$ offsets with prefactor $1/R$.
++
++For such truncated entries the following identity is exact for
++one group of offsets, with $U(k)=\sum_r u_r e^{ikr}$:
++$$
++ \|\mathcal B_u(X,Y)\|^2=
++ \frac1{R^2}\int_{-\pi}^{\pi}|U(k)|^2
++             \|X(k)\|^2\|Y(-k)\|^2\,\frac{dk}{2\pi}.             \tag{Y8}
++$$
++For real weights the sign of $k$ in the last two factors may
++equivalently be reversed after integration. In the product of
++the terms at offsets $r,r'$ and relative translation $b$, the
++four centers are $0,r,b,b+r'$. A center isolated from the other
++three by distances exceeding $2l$ gives zero expectation. Since
++each of the original pairs has separation greater than $4l$,
++the only remaining possibility is two disjoint pairs. The crossed
++pairing is impossible since the offsets have the same sign.
++The expectation then factors as
++$\omega(X^*\theta_b X)\omega(Y^*\theta_{b+r'-r}Y)$.
++Summing proves (Y8) for the real weights used here. Replacing
++the truncated fiber norms on its right by the full ones incurs
++only exponentially small errors by the same shell estimate.
++
++Take $g_r=G(|r|/R)$ and $\Delta g_r=g_{r+1}-g_r$.
++For either half of the offsets, Parseval and first and second
++finite differences give
++$$
++ \int_{-\pi}^{\pi}|U(k)|^2(1+R|k|)^2\frac{dk}{2\pi}
++       \le C R^{1-2a},\qquad
++    u=g\ (a=0),\quad u=\Delta g\ (a=1).                         \tag{Y9}
++$$
++Indeed $|k|\le(\pi/2)|e^{ik}-1|$ on this interval and the
++differences of order $j$ are bounded by $C_j/R^j$ on $O(R)$
++sites. Splitting the halves creates no jump near zero.
++Combining (Y3), (Y8), (Y9) for the two groups separately gives,
++uniformly for $s\le T$ and components $u,v$,
++$$
++ \begin{split}
++ \|\mathcal B_g(I^u(s),S^v(s))\|&\le C R^{-1/2}W(T),\\
++ \|\mathcal B_{\Delta g}(I^u(s),j^v(s))\|&\le C R^{-3/2}W(T).
++ \end{split}                                                   \tag{Y10}
++$$
++This argument uses no spatial decorrelation hypothesis on the
++current within its light cone.
++
++## 4. Averaging and the variational inequality
++
++Let $A_R=T^{-1}\int_0^T\alpha_s Q_R\,ds$. By (Y4),
++$\|A_R\|\le C\sqrt R$. For $s\le T$,
++$(\mathcal J,\alpha_s B_R)=O(e^{-cR})$. To see this truncate the
++three respective entries at radius $l$ as before. No translate
++of the current at time zero can touch both ends at distance
++at least $R$, so at least one centered operator is isolated.
++Consequently (Y4) and (Y7) give
++$$
++  |(\mathcal J,A_R)|\ge \tfrac18-C T R^{-3/2}-C T e^{-cR}
++                          \ge\tfrac1{16}
++                                                               \tag{Y11}
++$$
++for all sufficiently large $R$.
++
++Use the product rule, integrate the first current in time, and
++use the continuity equation on the spectator. In the notation
++of (Y7) the result is
++$$
++ \begin{split}
++ \int_0^T\alpha_s B_R\,ds
++  ={}&\frac1R\sum_{x,n}g_{n-x}
++          (\mathbf I_x(T)\times\mathbf S_n(T))^z\\
++   &-\int_0^T\frac1R\sum_{x,n}\Delta g_{n-x}
++          (\mathbf I_x(s)\times\mathbf j_n(s))^z ds .
++ \end{split}
++$$
++Indeed the term involving $j_{n-1}$ shifts the weight to
++$g_{n+1-x}$. Products need no commutation at coincident support.
++All identities are of centered densities, and for finite $R,T$
++the exponentially localized expansions justify the integrations.
++It follows from (Y7) and (Y10) that
++$$
++ \|LA_R\|\le C\left[\frac{W(T)}{T\sqrt R}
++                        +\frac{W(T)}{R^{3/2}}+\frac1{R^{3/2}}\right]
++                 \le C \frac{W(R)}{R^{3/2}} .                   \tag{Y12}
++$$
++
++For any $A$ in the domain of $L$ one has
++$$
++ t|(\mathcal J,A)|
++  \le w(t)\|A\| + \|LA\|\int_0^t w(s)\,ds.                      \tag{Y13}
++$$
++This follows by writing the left side as the absolute value of
++$\int_0^t(\alpha_s\mathcal J,\alpha_s A)\,ds$ and integrating
++by parts on the first factor. Substituting (Y11) and (Y12)
++proves (Y1).
++
++## 5. Consequences and limitations
++
++Put $R=t^{4/5}$ in (Y1). Since $W(R)\le W(t)$, one gets
++$1\le C(y+y^2)$ with $y=t^{-3/5}W(t)$. If
++$W(t)=O(t^\beta)$, $0\le\beta\le1$, choose instead
++$R=t^{1/(2-\beta)}$ to get
++$W(t)\gtrsim t^{1-1/(4-2\beta)}$. This proves the claimed
++limsup exponent bound by taking $\beta$ down to that limsup
++when it is less than one. In particular a genuine power law for
++the root mean square width must have exponent at least
++$(3-\sqrt3)/2$.
++
++For the spectral measure $\mu$ of $\mathcal J$ under $L(0)$,
++$$
++ \frac1t\int_0^t w(s)^2 ds
++  =\int\frac{2(1-\sin(\lambda t)/(\lambda t))}{\lambda^2}\,d\mu(\lambda)
++  \asymp \int\frac{t^2}{1+t^2\lambda^2}\,d\mu(\lambda)
++  \asymp W(t)^2 .                                               \tag{Y14}
++$$
++Use continuous values at zero and the uniform inequality
++$|(\exp(i\lambda s)-1)/\lambda|^2\le C t^2/(1+t^2\lambda^2)$
++for $0\le s\le t$. Thus the Abel current integral
++$\int_0^\infty e^{-s/t}(\mathcal J,\alpha_s\mathcal J)\,ds$
++is $\gtrsim t^{1/5}$ in the tracial state. The current correlation
++is real and even. If a Drude term is excluded independently, this
++gives an ascending lower bound on the Abel-regularized regular part.
++Without that exclusion the estimate concerns the full integral.
++
++The usual second moment is exactly $w(t)^2$ in unnormalized spin
++units. In fact $\|S^z(t)(k)-S^z(0)(k)\|^2
++=|e^{ik}-1|^2\|I(k,t)\|^2$ by continuity. The left side equals
++$2\sum_x(1-\cos kx)\omega(S_x^z(t)S_0^z)$ since the total spin
++is conserved and the tracial correlations are real. Divide by
++$k^2$ and pass to the limit using (Y2) for each fixed $t$.
++Divide by susceptibility $1/4$ for the normalized second
++moment. No positivity of the individual two-point values is
++assumed. A lower bound on a time average alone need not give
++a pointwise lower bound of the same order because a sharp-time
++spectral multiplier has zeros.
++
++## 6. Uniform small-$\kappa$ statements from the unaveraged trial
++
++The constants in (Y4), (Y6) are absolute. With
++$R=\max(1,t)$, (Y13) gives
++$$
++ W(t)\ge \frac{c t}{1+\tau\sqrt t}\quad (t\ge1),\qquad
++ \int_0^\infty e^{-s/t}(\mathcal J,\alpha_s\mathcal J)\,ds
++       \ge \frac{c t}{1+\tau^2 t}.
++$$
++The second follows from (Y14). This argument takes the
++thermodynamic limit at each positive $\kappa$.
++
++A pointwise statement holds through the crossover window. For
++$0<\kappa\le1$, set $b_a=\tau(\coth(\kappa a)-1)$ and $p_a=a h_a$.
++Then $\sum_a(b_a-p_a)^2\le C\kappa$. For $a\le1/\kappa$ compare
++each to $1/a$, using the bounded Taylor remainders on $[0,1]$
++of $x\coth x$, $(x/\sinh x)^2$, $\tanh x/x$ and
++$(\sinh x/x)^2$ to get error $O(\kappa)$ per coefficient.
++On the tail both are bounded by $1/a$. Therefore
++$$
++ \|\alpha_t\mathcal J-\mathcal J\|
++ \le 2\|\mathcal J-Q_R\|+t\|LQ_R\|
++ \le C(\sqrt\kappa+\tau\sqrt R+t\tau/\sqrt R).
++$$
++Take $R=\max(1,t)$ and square. For $t\ge0$ this gives
++$$
++ 0\le \|\mathcal J\|^2-(\mathcal J,\alpha_t\mathcal J)
++       \le C(\kappa+\kappa^2 t).
++$$
++In particular the correlation stays bounded below by a positive
++constant for $\kappa$ sufficiently small and $0\le t\le c/\kappa^2$.
++For $\kappa\to0$ and $\kappa^2 t\to0$ it converges uniformly on
++$[0,t]$ to $\sum_{a\ge1} a^{-2}/8=\pi^2/48$ by dominated convergence.
++This last assertion identifies a near-ballistic interval and does
++not specify the actual crossover time.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:37:56.116Z ---
+
+{}
+
+===========================================================================
+
+Event 36 | 2026-12-21T23:38:43.761Z | aux3 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Update File: pc2169/yangian_notes.md
+@@
+- \mathcal J=\sum_{i,a\ge1}^{\phantom{a}} a h_a B_{i,i+a}^z ,
++ \mathcal J=\sum_{i\in\mathbb Z,\ a\ge1} a h_a B_{i,i+a}^z ,
+@@
+-We use the usual exponential Lieb-Robinson estimate in its local
+-approximation form. If $X$ is one component of $\mathbf S_0$ or
++We use the tracial propagation bound (D4) in the companion Drude
++argument. If $X$ is one component of $\mathbf S_0$ or
+ $\mathbf j_0$, and $\mathbb E_l$ is tracial conditional expectation
+ on $[-l,l]$, then
+ $$
+- \|(1-\mathbb E_l)\alpha_s(X)\|_\infty\le C e^{v|s|-\mu l}.
++ \|(1-\mathbb E_l)\alpha_s(X)\|_2\le C e^{v|s|-\mu l}.
+                                                                \tag{Y2}
+ $$
+@@
+-operator-norm shell expansion since there are $a$ bonds of length
++operator-norm shell expansion since there are $a$ bonds of length
+ $a$ crossing the cut. Summing the local bound over those shells
+ after decreasing $\mu$ gives (Y2). For a centered operator supported
+ in an interval of length $b$, the norm in any fiber is at most
+-$\sqrt{2b+1}$ times its operator norm by product factorization.
++$\sqrt{2b+1}$ times its tracial $L^2$ norm by product factorization.
+@@
+-expand the remainders in shells from (Y2), with at most an extra
+-factor $T$ for an integrated entry. The centered norm of each
+-product at radii $m,n$ is at most
+-$C\sqrt{1+R+m+n}$ times its operator-norm bounds, and there are
+-only $O(R)$ offsets with prefactor $1/R$.
++expand each product simultaneously in truncation radii $b$ from
++$l$ to infinity. In its increment from radius $b$ to $b+1$ put
++the changing factor in trace $L^2$ and the other in operator
++norm. The latter is at most $C(1+T)$ by contractivity of
++conditional expectation. The former has the bound
++$C(1+T)e^{vT-\mu b}$ by (Y2). Centering is an $L^2$ contraction.
++Passing to a fiber costs at most $C\sqrt{1+R+b}$ by the support
++length of the product. The sum over $b\ge l$ is exponentially
++small and there are only $O(R)$ offsets with prefactor $1/R$.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:38:44.275Z ---
+
+{}
+
+===========================================================================
+
+Event 37 | 2026-12-21T23:40:10.489Z | aux3 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Update File: pc2169/yangian_notes.md
+@@
+ This last assertion identifies a near-ballistic interval and does
+ not specify the actual crossover time.
++
++## 7. Optional strengthening uniform in the interaction range
++
++The preceding argument gives, with absolute constants and $t\ge1$,
++$$
++ W(t)\ge c\min\{t,\ \max(\tau^{-1}\sqrt t,\,
++                           \tau^{-7/10}t^{3/5})\}.              \tag{Y15}
++$$
++The second superdiffusive estimate improves over the first bound of
++Section 6 at $t\gtrsim\tau^{-3}$. Here are the additional details.
++
++The key improvement in propagation is orthogonality of the ranges
++of the blocks moving the leftmost occupied point strictly to the
++left by distinct positive distances $u$. Indeed this movement
++must add a new site. The old leftmost site is still occupied,
++since a nonzero Pauli commutator with one endpoint outside the
++support cannot remove the other endpoint. Thus the first two
++occupied positions in the output have gap exactly $u$. The same
++argument works on finite intervals for the full shift-$u$ operators
++with all initial anchors, and after reflection for the right end.
++The opposite shifts are adjoints. Hence the bound (D2) may be summed
++in quadrature for the negative shifts and again for the positive
++shifts, using adjoints in the latter case.
++
++There are absolute $C,c>0$ with
++$$
++ h_a\le C a^{-2}e^{-c\tau a},\qquad
++ H_u=\sum_{a\ge u} h_a\le C u^{-1}e^{-c\tau u/2}.
++$$
++For $\kappa\le1$ this follows from the boundedness of
++$(x/\sinh x)^2e^x$ on $x\ge0$, and for $\kappa\ge1$ use
++$h_a\le C e^{-2\kappa(a-1)}$. With $\eta=c\tau/8$ and a possible
++adjustment of $c$, the improved bounds give
++$$
++ \begin{split}
++ \|L(k)-L(0)\| &\le C |k|(\sum_{u\ge1}u^2H_u^2)^{1/2}
++                \le C |k|/\sqrt\tau,\\
++ b_\eta &\le C(\sum_{u\ge1}(e^{\eta u}-1)^2H_u^2)^{1/2}
++                \le C \sqrt\tau .
++ \end{split}
++$$
++The second bound is the one in (D4). The cut current has
++$\|j(k)\|\le C$ and
++$\|j(k)-j(0)\|\le C|k|(\sum_{a\ge1}a^4 h_a^2)^{1/2}
++\le C|k|/\sqrt\tau$ by orthogonality of distance-$a$ words.
++The lower bound $W(1)\ge c>0$ is uniform, since
++$\|\mathcal J\|\ge1/\sqrt8$ and $\|L(0)\mathcal J\|\le C$
++by the two-occupied-site sector bound from the proof of (D2)
++and $\sum_a h_a\le\sum_a a^{-2}$. Thus (Y3) becomes
++$C W(T)(1+|k|T/\sqrt\tau)$.
++
++Now take $R\ge C_0\tau^{-2}$ and $T=\epsilon\sqrt\tau\, R$,
++with absolute small $\epsilon$ and sufficiently large $C_0$.
++In (Y2) at radii $l\ge R/12-1$, the current bound follows by
++splitting the initial bonds at length $l/2$, using (D4) on
++the shorter ones and summing the longer ones directly. This
++costs at most a fixed polynomial in $1/\tau$ in front of an
++exponential $e^{-c'\tau l}$ with an absolute $c'>0$. The shell
++estimates of Sections 3 and 4 retain only fixed polynomial
++losses in $R,1/\tau$ multiplying $e^{-c''\tau R}$, as do the
++discarded long bonds in (Y7). All are smaller than any fixed
++inverse power of $R$, uniformly since $\tau R\ge\sqrt{C_0R}$.
++The Riemann sum error in (Y7) is at most $C\tau R^{-3/2}$
++by $\sum a^2 h_a^2\le C$. The modified (Y3) is sufficient for
++(Y9) since $T/\sqrt\tau=\epsilon R$. Thus (Y10) holds with an
++absolute constant and (Y11) remains true uniformly, while
++$$
++ \|LA_R\|\le C\sqrt\tau\, W(T)R^{-3/2}.
++$$
++Plugging into (Y13) gives
++$$
++ t\le C W(t)\big(1+\tau\sqrt R+
++                         t\sqrt\tau\, W(T)R^{-3/2}\big).
++$$
++For $t\ge C_1\tau^{-3}$ with $C_1$ sufficiently large take
++$R=t^{4/5}\tau^{-3/5}$. Then $T\le t$, $R\ge C_0\tau^{-2}$
++and $\tau\sqrt R\ge1$. It follows that
++$1\le C(y+y^2)$ for $y=\tau^{7/10}t^{-3/5}W(t)$.
++For smaller $t$ the bound of Section 6 suffices, after changing
++the constant. This proves (Y15).
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:40:11.006Z ---
+
+{}
+
+===========================================================================
+
+Event 40 | 2026-12-21T23:42:13.572Z | main | functions.exec
+
+--- Input ---
+
+let s=load("yn2"); s=s.replace("These are internal proof notes. Units are","The notation is local to this proof. Units are").replace("These lower bounds alone allow a ballistic part.\nThey leave the pointwise behavior of $w(t)$ and the exact exponent open.","[The Drude argument](drude.md) separately rules out a ballistic part. The powers here concern a running maximum and two mean squares. They do not fix the exact exponent or give the same polynomial lower bound at each sharp time.").replace(/Here are details of the small-momentum[\s\S]*?(?=We use the tracial propagation bound)/,String.raw`Use [Section 1 of the Drude argument](drude.md) for the trace-space dynamics, its Fourier fibers, the common operator domain and the bounded estimate $\|L(k)-L(0)\|\le C|k|$. Here $\tau$ denotes the scalar range parameter above, and $\omega$ denotes the trace. For a per-site vector, time evolution means the unitary group of $L(0)$.
+
+`).replace("If a Drude term is excluded independently, this\ngives an ascending lower bound on the Abel-regularized regular part.\nWithout that exclusion the estimate concerns the full integral.","By (D1) in [the Drude proof](drude.md), the entire estimate concerns spectral weight away from the atom at zero. No absolute continuity assumption is needed.").replace("## 7. Optional strengthening uniform in the interaction range","## 7. A superdiffusive lower bound uniform in the interaction range")
+await eval(load("file"))("lower.md",s);text(s.slice(s.indexOf("For such truncated")-740,s.indexOf("For such truncated")+120));text(await tools.clock__curr_time({}))
+
+
+--- Output at 2026-12-21T23:42:14.096Z ---
+
+{}
+ In each group $R-1\le|r|\le2R+1$. All weights are bounded.
+One can replace both entries with their centered truncations at
+radius $l$ with norm error $O(e^{-cR})$, uniformly in time. Indeed
+expand each product simultaneously in truncation radii $b$ from
+$l$ to infinity. In its increment from radius $b$ to $b+1$ put
+the changing factor in trace $L^2$ and the other in operator
+norm. The latter is at most $C(1+T)$ by contractivity of
+conditional expectation. The former has the bound
+$C(1+T)e^{vT-\mu b}$ by (Y2). Centering is an $L^2$ contraction.
+Passing to a fiber costs at most $C\sqrt{1+R+b}$ by the support
+length of the product. The sum over $b\ge l$ is exponentially
+small and there are only $O(R)$ offsets with prefactor $1/R$.
+
+For such truncated entries the following identity is exact for
+one group of offsets, with $U(k)=\sum_r u_r e^{ikr}$:
+$$
+
+{"current_time":"2026-12-21 23:42:14 UTC"}
+
+===========================================================================
+
+Event 43 | 2026-12-21T23:43:19.096Z | aux1 | functions.exec
+
+--- Input ---
+
+store('izTrPath','pc2169/triple_notes.md')
+store("izTr1",String.raw`# A three-spin multiplier for the current
+
+Take $h_r=J\sinh^2\kappa/\sinh^2(\kappa r)$ with $0<\kappa<\infty$, $\chi=1/4$, $C_{ij}=S_i\times S_j$, and $L=[H,\cdot]$ on translation sums. Thus $iL$ is the time derivative. Use $W(r)=\coth(\kappa r)$ for signed nonzero integers $r$ and $W(0)=0$. Throughout this argument a sum over all translates stands for a vector in the trace Hilbert space per site, with norm $\|\cdot\|$. Coefficients and norms are taken before any thermodynamic time limit. Constants may depend on $\kappa,J$ and on the fixed smooth cutoff.
+
+Choose an even $\theta\in C_c^\infty(\mathbb R)$ with $0\le\theta\le1$, equal to one on $[-1,1]$ and zero outside $(-2,2)$. Write
+$$
+ \begin{aligned}
+ \Phi(u,v)&=\theta(u)\theta(v)\theta(v-u),&
+ \Phi_R(i,j,k)&=\Phi\big((j-i)/R,(k-i)/R\big),\\
+ \Psi(u,v)&=-(\partial_u+\partial_v)\Phi(u,v),&
+ \Delta_{x,r}(y,z)&=\Phi_R(x+r,y,z)-\Phi_R(x,y,z).
+ \end{aligned}
+$$
+In particular $\Phi_R$ is symmetric in all three sites. For $R\ge1$ put
+$$
+ T_R=\sum_{i,j,k}'\Phi_R(i,j,k)\,W(j-i)\,S_i^1S_j^2S_k^2,
+ \qquad
+ j^1=\sum_x\sum_{r\ge1}r h_r C_{x,x+r}^1 ,
+$$
+where the prime means pairwise distinct sites. We prove
+$$
+ \boxed{\quad \|T_R\|\le C R,\qquad
+             iL T_R=2\chi j^1 + U_R+E_R,\qquad
+                 \|E_R\|\le C R^{-1/2}.\quad}                    \tag{T1}
+$$
+The error bound holds at fixed $\kappa$ with no time averaging. Write $d(l,m)=\min(|l|,|m|,|m-l|)$. The entire leading error is
+$$
+ \begin{aligned}
+ U_R={}&\sum_x\sum_{r\ge1}\sum_{l,m\ :\ d(l,m)>4r}
+       \frac{r h_r}{R}
+       \bigg[
+       F_{122}(l/R,m/R)\, C_{x,x+r}^1 S_{x+l}^2 S_{x+m}^2\\
+ &\hspace{49mm}
+       +F_{212}(l/R,m/R)\, C_{x,x+r}^2 S_{x+l}^1 S_{x+m}^2
+       \bigg],\\
+ F_{122}(u,v)={}&\operatorname{sgn}(u)\,\Psi(u,v),\\
+ F_{212}(u,v)={}&\big[\operatorname{sgn}(v-u)-\operatorname{sgn}(u)\big]\Psi(u,v).
+ \end{aligned}                                                   \tag{T2}
+$$
+Both functions are supported in $1\le\max(|u|,|v|,|v-u|)\le2$ and are restrictions of fixed smooth functions on each of the six open ordering regions determined by $0,u,v$. In (T2) all four sites are distinct.
+
+We use a simple norm bound. For sums over distinct sites of fixed spin components, the squared norm per site is bounded by a constant times the sum of the squared coefficients with one position anchored. Indeed the centered products are multiples of orthonormal Pauli words, and each support and labeling can arise from at most a fixed permutation multiplicity. This also applies to the bounded number of terms in a cross product. It yields the claimed bound for $T_R$ from $O(R^2)$ triples per anchor. Below, the same bound is always applied after any coefficients with a free, unobserved site have been summed. In particular the two-site terms require separate treatment.
+
+## 1. The two-site terms
+
+A bond acting on two occupied sites of a triple can reduce it to two sites. Using the spin-half anticommutator $\{S^a,S^b\}=2\chi\delta_{ab}$ gives
+$$
+ i[S_i\cdot S_j,S_i^1 S_j^2]=\chi(S_i^3-S_j^3),
+ \qquad i[S_j\cdot S_k,S_j^2 S_k^2]=0 .
+$$
+Thus the total from such bonds is
+$$
+ \chi\sum_{i,j,k}' h_{|j-i|}\Phi_R(i,j,k)
+              \big[W(j-i)+W(k-i)\big](S_i^3-S_j^3)S_k^2 ,
+$$
+where symmetry combines the two possible partners of $i$. For $x\ne0$ the coefficient of $S_i^3 S_{i+x}^2$ is consequently
+$$
+ b_R(x)=\chi\sum_{r\ne0,x} h_{|r|}\Phi_R(i,i+r,i+x)
+                \big[2W(r)+W(x)-W(x-r)\big].
+$$
+Replacing $\Phi_R(i,i+r,i+x)$ by $\Phi_R(i,i,i+x)$ changes this coefficient by $O(1/R)$, since the bracket is bounded and $\sum |r|h_{|r|}<\infty$. Both expressions vanish for $|x|>2R$. Hence the norm error is $O(R^{-1/2})$.
+
+For the unweighted sum use the addition formulas
+$$
+ h_{|r|}\big[W(x)-W(x-r)\big]=-h_{|x|}\big[W(r)+W(x-r)\big].
+$$
+The sum of $W(r)+W(x-r)$ over $r\ne0,x$ is $2x-2W(x)$. Indeed the summand decays exponentially at both ends. Over all integers the sign parts sum to $2x$, and the two absolutely summable odd remainders sum to zero. Removing $r=0,x$ gives the claim. The sum of $2h_{|r|}W(r)$ over $r\ne0,x$ is $-2h_{|x|}W(x)$. Thus the replacement above yields $-2\chi x h_{|x|}\Phi_R(i,i,i+x)$. The cutoff may be dropped at exponentially small norm cost since it is one for $|x|\le R$. Combining $x>0$ and $x<0$ gives exactly $2\chi j^1$.
+
+## 2. The four-site terms
+
+The remaining bonds meet exactly one site of the triple. In the following sums all displayed physical sites are distinct.
+
+First let the bond act on the last spin $S_k^2$. For a bond $(x,x+r)$ write the other sites as $y=i,z=j$. Combining $k=x$ and $k=x+r$ gives
+$$
+   \sum_{x,r>0,y,z}^{*} h_r W(z-y)\Delta_{x,r}(y,z)
+                      C_{x,x+r}^2 S_y^1 S_z^2 .                 \tag{T3}
+$$
+In starred sums $x$ ranges over the whole chain, $r$ over positive bond lengths and $x,x+r,y,z$ are distinct. In particular $|\Delta_{x,r}|\le Cr/R$.
+
+For bonds acting on one of $i,j$ group those two sites as $i<j$, replacing $W(j-i)S_i^1 S_j^2$ summed over both orders by $W(j-i) C_{ij}^3$. Keep the spectator $k$ fixed. For three ordered sites $u<v<w$ different from $k$, let $a=v-u$, $b=w-v$ and denote $\Phi_R(i,j,k)$ by $\phi_{ij}$. The coefficients of
+$$
+   (C_{uv}\times S_w)^3 S_k^2,\qquad
+   (C_{vw}\times S_u)^3 S_k^2,\qquad
+   (C_{wu}\times S_v)^3 S_k^2
+$$
+are respectively
+$$
+ \begin{aligned}
+       &h_a\big(W(b)\phi_{vw}-W(a+b)\phi_{uw}\big),\\
+       &h_b\big(W(a)\phi_{uv}-W(a+b)\phi_{uw}\big),\\
+       &h_{a+b}\big(W(a)\phi_{uv}+W(b)\phi_{vw}\big).
+ \end{aligned}
+$$
+These signs follow from $i[S_i\cdot S_j,S_i]=-C_{ij}$ and the opposite sign for $S_j$. If all three cutoff values are set equal to $\phi_{uw}$, the three coefficients coincide by
+$$
+ h_a(W(b)-W(a+b))=h_b(W(a)-W(a+b))=h_{a+b}(W(a)+W(b)).
+$$
+The three spin products sum to zero by the vector triple product identity, so this common-cutoff term can be subtracted. With $\Delta_1=\phi_{vw}-\phi_{uw}$ and $\Delta_2=\phi_{uv}-\phi_{uw}$ the coefficients become
+$$
+      h_a W(b)\Delta_1,\qquad h_b W(a)\Delta_2,\qquad
+      h_{a+b}\big[W(a)\Delta_2+W(b)\Delta_1\big] .
+$$
+
+The last term can be discarded at norm cost $O(R^{-1/2})$. Indeed $|\Delta_1|\le Ca/R$ and $|\Delta_2|\le Cb/R$, and for each $a,b$ at most $O(R)$ values of $k-u$ contribute. Thus its norm squared is bounded by
+$C R^{-1}\sum_{a,b\ge1}(a+b)^2 h_{a+b}^2$.
+In the first two terms replace $W(b),W(a)$ by one at the same cost, using
+$\sum_{a,b\ge1}a^2 h_a^2 |W(b)-1|^2<\infty$ and its counterpart. In (T3) replace $W(z-y)$ by $\operatorname{sgn}(z-y)$ with norm error $O(R^{-1/2})$. For given $r$ and $z-y$ only $O(R)$ choices of $y-x$ contribute, and $W(n)-\operatorname{sgn}(n)$ decays exponentially.
+
+In the first remaining triple product put $x=u$, $r=a$, $y=w$, $z=k$. In the second put $x=v$, $r=b$, $y=u$, $z=k$. Then $\Delta_1=\Delta_{x,r}(y,z)$ in the first and $\Delta_2=-\Delta_{x,r}(y,z)$ in the second. Together they give
+$$
+ \sum_{\substack{x,r>0,y,z\\y\notin[x,x+r]}}^{*}
+   h_r\operatorname{sgn}(y-x)\Delta_{x,r}(y,z)
+                    (C_{x,x+r}\times S_y)^3 S_z^2 .             \tag{T4}
+$$
+
+## 3. Separation and smooth coefficients
+
+In (T3) after the sign replacement and in (T4), put $l=y-x$ and $m=z-x$. Discard terms with $d(l,m)\le 4r$. For each $r$ the support in $(l,m)$ is contained in two squares of side $4R$ centered at $(0,0)$ and $(r,r)$, respectively. Its intersection with any of the three strips of width $O(r)$ contains $O(rR)$ lattice points for $R,r\ge1$. Thus the discarded norm squared is at most
+$$
+                 C R^{-1}\sum_{r\ge1} r^3 h_r^2 .
+$$
+On the remaining terms the restriction $y\notin[x,x+r]$ is automatic. Replace
+$$
+ \Delta_{x,r}(y,z)=\frac rR\,\Psi(l/R,m/R)+O(r^2/R^2)
+$$
+by its leading term. For each $r$ the difference is supported in the same two squares and costs at most $C R^{-2}\sum_{r\ge1}r^4 h_r^2$ in squared norm. Finally expand $(C_{x,x+r}\times S_y)^3=C_{x,x+r}^1 S_y^2-C_{x,x+r}^2 S_y^1$. Adding (T3) yields exactly (T2). This proves (T1).
+`)
+let m=load('izTr1').replaceAll('x,r>0,y,z','x\\in\\mathbb Z,r>0,y,z');store('izTr1',m);
+text(await tools.apply_patch("*** Begin Patch\n*** Add File: "+load("izTrPath")+"\n+"+m.trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"));text((await tools.exec_command({cmd:'Get-Date -Format "HH:mm:ss"'})).output)
+
+
+--- Output at 2026-12-21T23:43:19.951Z ---
+
+{}
+07:43:19
+
+===========================================================================
+
+Event 44 | 2026-12-21T23:43:20.849Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("upper.md",String.raw`# A quantitative upper bound from the cubic spin operator
+
+Set §J=1§. All constants here may depend on the fixed §\kappa>0§. We use the anchored Hilbert spaces of [the Drude argument](drude.md), the current conventions of [the lower bound](lower.md) and the identity proved in [the cubic calculation](triple.md). Write §L=L(0)§, §\alpha_s=e^{isL}§ on the zero fiber, and take any component of the current §\mathcal J§. Define
+§§
+  w(t)=\left\|\int_0^t\alpha_s\mathcal J\,ds\right\|,\quad
+  W(t)=\sup_{0\le u\le t}w(u),\quad
+  b(t)=\tfrac18\sqrt{\log t\,\log\log t}\quad(t>e).
+§§
+We prove
+§§
+                       W(t)\le C t e^{-b(t)}\quad(t\ge e^2).       \tag{U1}
+§§
+In particular this gives a second proof of zero Drude weight. No statement about a fixed power strictly below one is needed as an input.
+
+## 1. Structure of the error
+
+Use component one and let §T_R§ be the translation sum of the cubic density of [the cubic calculation](triple.md), in per-site norm. That calculation gives §\|T_R\|\le C R§ and
+§§
+                 iL T_R=2\chi\mathcal J+B_R+E_R,\qquad
+                       \|E_R\|\le C R^{-1/2}.                     \tag{U2}
+§§
+Here §\chi=1/4§. Each of a fixed number of terms of §B_R§ has the form
+§§
+ \sum_{x,l,m}\frac1R F(l/R,m/R)
+       \left(\sum_{1\le r<\delta(l,m)/4} r h_r C_{x,x+r}^a\right)
+                S_{x+l}^b S_{x+m}^c ,
+ \qquad \delta(l,m)=\min(|l|,|m|,|l-m|).
+§§
+The vector §C_{x,x+r}§ is the spin cross product. The function §F§ is supported where §1\le\max(|u|,|v|,|u-v|)\le2§. In each of the six orderings of §0,u,v§ it has a smooth extension with bounded derivatives to the chamber boundary. Sums over §x§ in this proof always mean per-site vectors, centered first where appropriate.
+
+We will simultaneously use spatial scales §R_j=16^j R§, §0\le j<K§, and a common separation parameter §D§. Assume §1\ll D\le R/20§ and §R_{K-1}\le D^2§. On all scales use a common time average
+§§
+                 M_s=\frac1s\int_0^s\alpha_u\,du,\qquad
+                  s=\epsilon D
+§§
+for small fixed §\epsilon>0§. The central estimate is
+§§
+      \left\|\frac1K\sum_{j=0}^{K-1} M_s B_{R_j}\right\|
+       \le \frac C{\sqrt K}\frac{W(s)}s+C\sqrt{D/R}.              \tag{U3}
+§§
+The constants do not depend on the number of scales. We prove this next.
+
+## 2. Removing nearby points
+
+In this and the next section §R'§ denotes any one of the scales. Multiply each weight of §B_{R'}§ by
+§§
+          \eta(l/D)\eta(m/D)\eta((l-m)/D),
+§§
+where §\eta§ is smooth, zero for absolute argument at most one and one for absolute argument at least two. This changes the vector by at most §C\sqrt{D/R'}§. In fact the removed terms have at most §C D R'§ pairs of offsets, and §\sum_r r^2 h_r^2<\infty§. Each summand uses **four distinct sites**. In the anchored Pauli basis any given word can occur with only bounded multiplicity, by the possible assignments of its four sites to the four ordered roles. Orthogonality thus gives the claimed bound by summing squared coefficients. The time average is contractive.
+
+For the retained terms the inner sum can be extended to the full left-anchored current §J_x^a=\sum_{r\ge1} r h_r C_{x,x+r}^a§, at exponentially small cost in §D§. The added lengths are at least §D/4§. Even an absolute sum of the product norms suffices, since the fiber norm of a centered local operator is bounded by a constant times the square root of its support interval length times its trace norm in §L^2§, and §R'\le D^2§. The same conclusion holds if the added terms have coincident sites.
+
+Split the resulting expression into its six chambers. Each piece has the form
+§§
+  \mathcal P_p(X,Y,Z)=
+        \sum_{x,l,m} p_{lm}\,\theta_x X\,\theta_{x+l}Y\,\theta_{x+m}Z,
+§§
+initially with §X=J_0^a,Y=S_0^b,Z=S_0^c§. Here §\theta_x§ denotes translation, and §p_{lm}§ includes the factor §1/R'§. For either one-coordinate forward difference §\Delta_i§ and for any mixed differences of total order §j\le2§,
+§§
+        \|\Delta_{i_1}\cdots\Delta_{i_j}p\|_{\ell^2}\le C D^{-j}.
+ \tag{U4}
+§§
+This follows from the derivative bounds on the cutoffs and at most §C(R')^2§ lattice points. The weight vanishes near the chamber walls. Differences of order one have the same ordering and separations at least §D-1§.
+
+## 3. Time averaging three separated factors
+
+Write §A^a(u)=\int_0^u\alpha_v J_0^a\,dv§ on the observable space. We only use the left-anchored current here to integrate the first factor. Use the **cut current** §j_0^b§ of [the lower bound](lower.md) to differentiate spins in the other two factors. For §0\le u\le s§, in the momentum fibers,
+§§
+       \|A^a(u)(k)\|\le C W(s)(1+s|k|).
+ \tag{U5}
+§§
+This is (Y3) with the same proof. The left-anchored current has constant initial fiber vector equal to the physical current at zero. The initial spin and cut current have uniformly bounded fiber norms, preserved at all times.
+
+For any three of these time-dependent entries, truncate to radius §\lfloor D/20\rfloor§ by normalized partial trace. The error in the product sum and in the individual fiber norms is exponentially small in §D§, uniformly up to §s§, if §\epsilon§ is small enough. This follows from (D4) by exactly the shell estimate of (Y2) and (Y8). In a telescoping product increment, bound the changing entry in trace §L^2§ and the others in operator norm, at most polynomial in §D§. The support and weight sum cost only polynomial factors since §R'\le D^2§. Every entry remains centered.
+
+For truncated entries one has, within a fixed chamber,
+§§
+ \|\mathcal P_p(X,Y,Z)\|^2
+   =\int |\widehat p(k,l)|^2
+        \|X(-k-l)\|^2\|Y(k)\|^2\|Z(l)\|^2
+                  \frac{dk\,dl}{(2\pi)^2},                       \tag{U6}
+§§
+with both integrals on the momentum circle, §\widehat p(k,l)=\sum p_{ab}e^{-i(ak+bl)}§ and real weights. Indeed, in the norm square a center without a partner from the other triple gives zero by centering. Each center can have at most one such partner and the order fixes the pairing. The three disjoint pairs then give the product of autocorrelations. Summing over their common translation enforces zero total momentum, giving (U6), with simultaneous momentum reversal equivalent for the squared Fourier weight. The same pairing argument gives zero inner product for products on **different scales**, even in different chambers or at different times up to §s§. Their diameters lie between §R'-2§ and §2R'+2§ before truncation, and pairing all centers would require the two diameters to differ by at most §D/5§.
+
+Using (U4), (U5), Parseval and §|k|\le(\pi/2)|1-e^{ik}|§ on the principal interval gives, for §X=A^a(u)§ and either spins or cut currents evolved to §u§ in the two other entries,
+§§
+   \|\mathcal P_p(X,Y,Z)\|\le C W(s),\qquad
+   \|\mathcal P_{\Delta_i p}(X,Y,Z)\|\le C W(s)/D .              \tag{U7}
+§§
+The multiplier §1+s|k+l|§ with distance measured on the circle is controlled by one difference in each coordinate in the sense of the bound §1+s(|k|+|l|)§. This uses up to second differences for the second estimate. The exponentially small errors may be absorbed since §W(s)\ge W(1)>0§.
+
+Integrate the current in the first entry by parts in time. The endpoint at §s§ gives the first bound in (U7) divided by §s§. On either spectator, the continuity equation replaces its time derivative by a difference of cut currents. Summation by parts puts one difference on §p§. Thus the time integral divided by §s§ costs at most §C W(s)/D§. These identities are applied to the full operators before truncation, preserving factor order. They follow first at finite times on local approximations and then by the exponentially convergent shell bounds. The terms after integration by parts can each be approximated by the corresponding truncated products in (U6). In particular the whole average at one scale, after the separation cutoff, is within exponential accuracy of a vector of norm at most §C W(s)/s§, orthogonal to the approximants at the other scales. Summing in quadrature and restoring the errors of Section 2 proves (U3).
+
+## 4. Closing the estimate
+
+Put §\mathcal T=K^{-1}\sum_j T_{R_j}§, with norm at most §C R_{K-1}§. Apply §M_s§ to (U2) averaged over scales. Integrating this equality further over a time interval of length §t§ gives
+§§
+         w(t)\le C\left(s+R_{K-1}+t\sqrt{D/R}\right)
+                      +\frac{C t}{\sqrt K}\frac{W(s)}s.             \tag{U8}
+§§
+Indeed, replacing the current by its §s§-average changes the integrated current by at most §2s\|\mathcal J\|§, and integrating the derivative of §M_s\mathcal T§ gives two endpoint vectors. The error in (U2) is absorbed in the displayed square root.
+
+Take §R=t e^{-2b(t)}§, §D=t e^{-4b(t)}§ and §K=\lfloor b(t)/\log16\rfloor+1§. Then §R_{K-1}\le t e^{-b(t)}§. All scale requirements hold eventually. For sufficiently large §t§,
+§§
+           \frac{C}{\sqrt K}\exp\{b(t)-b(s)\}\le\frac12 .          \tag{U9}
+§§
+To verify this put §u=\log t§ and §f(u)=\sqrt{u\log u}/8§. Then §\log s=u-4f(u)+\log\epsilon§, so
+§§
+     b(t)-b(s)=(1/32+o(1))\log u,\qquad
+          \tfrac12\log K=(1/4+o(1))\log u.
+§§
+The first relation follows by the mean value theorem since §4f(u)f'(u)=(\log u+1)/32§.
+
+Finally §t e^{-b(t)}§ increases for large §t§. Choose a constant §A§ covering all bounded initial times and at least twice the constant multiplying §t e^{-b(t)}§ from the first terms of (U8). If §W(s)\le A s e^{-b(s)}§, then (U8) and (U9) give §w(t)\le A t e^{-b(t)}§. Since §s\le t/2§ eventually, induction on doubling intervals proves (U1). This estimate controls the sharp-time upper envelope without a regular-variation assumption.`)
+text(await tools.clock__curr_time({}))
+
+
+--- Output at 2026-12-21T23:43:21.397Z ---
+
+{}
+{"current_time":"2026-12-21 23:43:21 UTC"}
+
+===========================================================================
+
+Event 48 | 2026-12-21T23:43:50.624Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("triple.md",load('tn').replace("Use $W(r)=", "In this calculation only, use $W(r)=").replace("Coefficients and norms are taken before any thermodynamic time limit.", "The per-site space is defined in [the fiber construction](drude.md). The thermodynamic limit is taken before the long-time limit.").replace("where the prime means pairwise distinct sites.","where the prime means pairwise distinct sites. The cubic operator comes from the part of the Yangian times the total second spin component involving three separate sites. The cutoff is applied symmetrically. This proposition supplies the operator identity for [the quantitative upper bound](upper.md)."))
+await eval(load('edit'))("upper.md",[["Here §\\chi=1/4§.","Here §\\chi=1/4§ and §B_R§ is the term called §U_R§ in (T2)."]])
+text(await tools.clock__curr_time({}));text((await eval(load('readn'))('pc2169/lit_notes.md')).slice(-3500))
+
+
+--- Output at 2026-12-21T23:43:53.019Z ---
+
+{}
+{}
+{"current_time":"2026-12-21 23:43:52 UTC"}
+earised Euler equation](https://arxiv.org/pdf/2112.12747#page=34), extend the projection perspective to oscillatory modes. These works provide background for the projection step. A model-specific argument that the spin spectral measure of the compressed velocity is supported at zero is a separate task.
+
+For the submission, cite the known generator, the earlier general inequalities, the nearest-neighbour positive-moment result, and the direct numerical Inozemtsev study. Describe the exact thermodynamic and temporal limits and any subsequence in the theorem itself. A superlinear limsup for a signed moment, even combined with zero Drude weight, leaves the exact KPZ exponent and shape unresolved.
+
+## Independent comparison with the instantaneous-variance estimate
+
+The following computation is an additional check for this project. It quantifies what one gets by applying the instantaneous-variance idea above to the bare current in this model.
+
+Use $J=1$ and $S=\sigma/2$. For $i<j<k$ let $a=j-i$, $b=k-j$, $c=a+b$, $h_a=\sinh^2\kappa/\sinh^2(\kappa a)$ and $f_a=a h_a$. Set $T_i=S_i^z(\mathbf S_j\cdot\mathbf S_k)$ with the two cyclic variants. For the uniform spin current $\mathcal J$ in the per-site Hilbert space, the same-bond commutator telescopes. The coefficient of $T_i-T_j$ in $i[H,\mathcal J]$ is
+$$
+ D(a,b)=h_a(f_c-f_b)+h_c(f_a+f_b)
+       =(2a+b)h_ch_a+b h_ch_b-b h_a h_b,
+$$
+and that of $T_j-T_k$ is $D(b,a)$. The Gram matrix of these two differences has diagonal entries $1/16$ and off-diagonal entries $-1/32$, by orthogonality of Pauli strings. Distinct pairs of spacings are orthogonal. Therefore
+$$
+ \|[H,\mathcal J]\|^2
+ =\frac{1}{16}\sum_{a,b\ge1}\left(2 D(a,b)^2-D(a,b)D(b,a)\right).
+$$
+With $u=\kappa a$, $v=\kappa b$, $w=u+v$, the addition formula for $\sinh$ gives
+$$
+ D(a,b)=\frac{2\sinh^4\kappa}{\kappa}
+ \frac{u\sinh v-v\sinh u\cosh w}{\sinh^2u\,\sinh v\,\sinh^2 w}.
+$$
+For $w\le1$ the numerator of the fraction is $O(uv w^2)$. For $w\ge1$ bound its terms separately, using $u/\sinh^2u\le1/u$, $v/\sinh v\le1$ and $\cosh w/\sinh^2 w\lesssim e^{-w}$. Thus uniformly for $0<\kappa\le1$,
+$$
+ |D(a,b)|\lesssim \frac{\kappa^2}{a}e^{-\kappa(a+b)}.
+$$
+At fixed $a$ and $\kappa b\to x>0$, one has $\kappa^{-2}D(a,b)\to 2(1-x\coth x)/(a\sinh^2x)$. Use dominated convergence on $\mathbb N\times(0,\infty)$ with $b=\lceil x/\kappa\rceil$. The mixed term in the squared norm costs $O(\kappa^4\log^2(1/\kappa))$ as $\kappa\downarrow0$. This proves
+$$
+ \|[H,\mathcal J]\|^2\sim
+ \frac{\zeta(2)}{2}\,\kappa^3
+ \int_0^\infty \frac{(x\coth x-1)^2}{\sinh^4 x}\,dx,
+ \qquad
+ \|\mathcal J\|^2\longrightarrow\frac{\zeta(2)}8 .
+$$
+The integral equals $1/3-\pi^2/45$. Indeed set $Q=\operatorname{csch}^4x$ and $F(z)=\int_0^\infty x^{z-1}Q(x)\,dx$. Expansion in powers of $e^{-2x}$ for $\Re z>4$ gives
+$$
+ F(z)=\frac{8\Gamma(z)}{3\cdot 2^z}\left(\zeta(z-3)-\zeta(z-1)\right).
+$$
+Use $Q''=16Q+20Q\operatorname{csch}^2x$ and $Q'=-4Q\coth x$. For $\Re s>3$, integration by parts gives
+$$
+ \int_0^\infty x^s (x\coth x-1)^2 Q(x)\,dx
+ =\left(1-\frac{s+1}{2}+\frac{(s+1)(s+2)}{20}\right)F(s+1)+\frac{F(s+3)}5.
+$$
+The left side is analytic for $\Re s>-1$. Evaluate the continued identity at zero using $F(1)=2/3$ and $F(3)=-1/3-\pi^2/9$.
+
+The direct estimate $\|\mathcal J(t)-\mathcal J\|\le |t|\|[H,\mathcal J]\|$ therefore guarantees a window of order $\kappa^{-3/2}$. A truncated Yangian estimate reaching $\kappa^{-2}$ improves on that scale. Neither lower bound locates the actual crossover.
+
+===========================================================================
+
+Event 49 | 2026-12-21T23:44:46.173Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("sharp.md",String.raw`# Fixed times and typical times
+
+Take §J=1§, fix §0<\kappa<\infty§ and use the definitions of §w,W,\mathcal J,Q_R§ in [the lower bound](lower.md). Write §M_2(t)=\sum_x x^2\omega(S_x^z(t)S_0^z)§ for the actual spatial second moment, without division by the susceptibility. We have §M_2(t)=w(t)^2§. No absolute values or positive parts are inserted into the spatial sum.
+
+## 1. An all-time lower bound
+
+For all sufficiently large §t§,
+§§
+                             w(t)\ge c_\kappa \sqrt t .             \tag{P1}
+§§
+Take the unaveraged charge §Q_R§ with §R=C_0 t§ for a large fixed §C_0§. For §0\le u\le t§ the proof of (Y11) gives
+§§
+     \operatorname{Re}(\mathcal J,\alpha_{-u}Q_R)
+               \ge\tfrac18-C u(R^{-3/2}+e^{-cR})\ge\tfrac1{16}.
+§§
+Indeed the separated factors in (Y7) stay outside the current's common range of influence, by (Y2) with negative time as well. Equivalently integrate §(\mathcal J,\alpha_{-s}iLQ_R)§ on this interval. Thus §t/16\le w(t)\|Q_R\|§ and §\|Q_R\|\le C\sqrt R§, proving (P1). In particular the signed second moment grows at least linearly at every sufficiently late time.
+
+A useful conditional strengthening retains the first term in (Y13) exactly. Equations (Y11)–(Y13) give
+§§
+            1\le C\left(\frac{w(t)\sqrt R}{t}
+                       +\frac{W(t)W(R)}{R^{3/2}}\right).
+§§
+If §W(t)\le C' t^\beta§ for all large §t§ with §0<\beta\le1§, take §R=C''t^{\beta/(3/2-\beta)}§ and choose the constant large enough to make the last term at most §1/2§. We obtain
+§§
+                    w(t)\ge c t^{1-\beta/(3-2\beta)} .            \tag{P2}
+§§
+Thus an upper exponent strictly below §3/4§ would imply faster than diffusive growth in the second moment at every sufficiently large time.
+
+## 2. How often can the moment be small?
+
+For every interval §I§ of length §H>0§ and every §\delta>0§,
+§§
+       |\{s\in I:w(s)\le\delta W(H)\}|\le C\delta H .              \tag{P3}
+§§
+Here and below bars on time sets denote Lebesgue measure. At negative times extend §w§ evenly. The constant in this estimate is absolute. Write §\mu§ for the spectral measure of §\mathcal J§ in the zero fiber. Then
+§§
+  w(s)^2=\int K_\lambda(s)\,d\mu(\lambda),\qquad
+  K_\lambda(s)=4\sin^2(\lambda s/2)/\lambda^2,\qquad K_0(s)=s^2 .
+§§
+For any measurable §E\subset I§ of measure §pH§,
+§§
+  \int_E K_\lambda(s)\,ds\ge c p^3 H\min(H^2,\lambda^{-2}) .
+§§
+For §\lambda\ne0§, §\sqrt{K_\lambda}§ is at least §2/\pi§ times distance to the nearest point of §(2\pi/|\lambda|)\mathbb Z§. Intervals of radius §c_0p\min(H,1/|\lambda|)§ about these points cover at most §pH/2§ in §I§ for a sufficiently small absolute §c_0§, by counting at most §2+H|\lambda|/(2\pi)§ relevant centers. The zero-frequency case uses only the point zero. This proves the inequality. Since §W(H)^2\le4\int \min(H^2,\lambda^{-2})\,d\mu§, integration in frequency gives §\int_E w^2\ge c' p^3 H W(H)^2§. Taking §E§ to be the set in (P3) gives the claim.
+
+Combining (P3) with §W(H)\gtrsim H^{3/5}§ gives the following consequences at fixed §\kappa§.
+
+* On §[T,2T]§ the fraction of times with §w(t)\le T^{3/5-\epsilon}§ is §O_\kappa(T^{-\epsilon})§ for each §\epsilon>0§. For any fixed §B>0§ the fraction with §M_2(t)\le Bt§ is §O_\kappa(\sqrt B\,T^{-1/10})§.
+* Outside a set of asymptotic density zero, §w(t)\ge t^{3/5}/\log t§ for large §t§. Apply (P3) on successive dyadic intervals and sum their exceptional lengths. In particular §M_2(t)/t§ diverges along a set of density one.
+* A whole interval within §[T,2T]§ on which §M_2(t)\le Bt§ can have length at most §C_{\kappa,B} T^{5/6}§. This follows by applying (P3) to that interval itself.
+
+The conclusion about density one does not exclude sparse exceptional times. A statement about §M_2§ also does not identify the width of the central part of a profile if its tails have a different scale.`)
+let s=load("lit").slice(load("lit").indexOf("## Independent comparison"));s=s.replace("## Independent comparison with the instantaneous-variance estimate","## Instantaneous current variance").replace("the instantaneous-variance idea above","the [instantaneous-variance estimate](https://arxiv.org/pdf/2503.15756#page=2)").replace("The following computation is an additional check for this project. It quantifies what one gets by applying","Here we quantify the time scale obtained by applying").replace("A truncated Yangian estimate reaching $\\kappa^{-2}$ improves on that scale.","[The truncated Yangian estimate](lower.md) gives a longer guaranteed interval of order $\\kappa^{-2}$.")
+await eval(load('file'))("crossover.md",String.raw`# The inverse-square limit
+
+Use §J=1§ and the standard spin-half normalization. At §\kappa=0§ the current kernel and the level-one kernel with nearest-pair coefficient one both equal §1/r§, which is square summable. The current at this endpoint is [the conserved rapidity operator](https://arxiv.org/pdf/2407.08727#page=3), up to conventions. With one ordered orientation §i<j§ its squared norm per site in the tracial state is §\pi^2/48§.
+
+For every fixed positive §\kappa§ the Yangian kernel with the same normalization has a constant tail §\tanh\kappa§. The corresponding finite-chain charge has a quadratic leading variance, and its ordered spin area is preserved at Euler scale. [The velocity argument](drude.md) uses that tail to eliminate a spin Drude atom. This concerns the realization of the symmetry, without inferring a change of abstract symmetry algebra or postulating a gas of independent thermal quasiparticles.
+
+Nevertheless, with §C_\kappa(t)=(\mathcal J,\alpha_t\mathcal J)§, the uniform estimate of [Section 6 of the lower bound](lower.md) gives
+§§
+ \sup_{0\le t\le T}\left|C_\kappa(t)-\frac{\pi^2}{48}\right|
+                    \le C(\kappa+\kappa^2 T),\qquad 0<\kappa\le1 .
+§§
+Indeed the equal-time discrepancy §\frac18\sum_r(r^{-2}-r^2 h_r^2)§ is §O(\kappa)§ by splitting at §1/\kappa§ and using §1-r^2 h_r\le C(\kappa r)^2§ below the split. Since §M_2(t)=2\int_0^t (t-u)C_\kappa(u)\,du§, the same bound applies to the discrepancy of §M_2(t)/t^2§ from §\pi^2/48§ uniformly for §0<t\le T§. Thus the almost ballistic window is quantified without interchanging limits. For instance the two iterated limits of §M_2(t)/t^2§ as §t\to\infty§ and §\kappa\downarrow0§ are zero when time goes first and §\pi^2/48§ when the range parameter goes first.
+
+`+s)
+text(await tools.clock__curr_time({}))
+
+
+--- Output at 2026-12-21T23:44:47.235Z ---
+
+{}
+{}
+{"current_time":"2026-12-21 23:44:47 UTC"}
+
+===========================================================================
+
+Event 50 | 2026-12-21T23:46:01.233Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("algebra.py",String.raw`"""Exact finite-spin checks. All coefficients use the S=sigma/2 basis."""
+from itertools import combinations, permutations, product
+from fractions import Fraction as F
+from collections import defaultdict
+
+
+def eps(a, b):
+    assert a != b
+    return 1 if (b-a) % 3 == 1 else -1
+
+
+def add(poly, word, value):
+    assert len({i for i, a in word}) == len(word)
+    poly[tuple(sorted(word))] += value
+
+
+def cross(poly, i, j, a, value, extra=()):
+    b, c = a % 3+1, (a+1) % 3+1
+    add(poly, ((i, b), (j, c))+extra, value)
+    add(poly, ((i, c), (j, b))+extra, -value)
+
+
+def cross_cross(poly, i, j, k, spectator, value):
+    # ((S_i x S_j) x S_k)^3 S_spectator^2
+    cross(poly, i, j, 1, value, ((k, 2), (spectator, 2)))
+    cross(poly, i, j, 2, -value, ((k, 1), (spectator, 2)))
+
+
+def commute(poly, bonds):
+    """Compute i[H,A] by Pauli multiplication at the two ends of each bond."""
+    out = defaultdict(F)
+    for word, val in poly.items():
+        for i, j, h in bonds:
+            if not any(x == i or x == j for x, _ in word):
+                continue
+            for a in (1, 2, 3):
+                w = dict(word)
+                z, phase = val*h, 0
+                for x in (i, j):
+                    b = w.pop(x, 0)
+                    if b == 0:
+                        w[x] = a
+                    elif b == a:
+                        z /= 4
+                    else:
+                        phase += eps(a, b)
+                        z /= 2
+                        w[x] = 6-a-b
+                if phase % 2:
+                    # i times the difference of an imaginary coefficient
+                    # and its conjugate. The only odd phases here are +/-1.
+                    add(out, tuple(w.items()), -2*phase*z)
+    return out
+
+
+def compare(actual, expected):
+    keys = set(actual) | set(expected)
+    for word in keys:
+        assert actual[word] == expected[word], (word, actual[word], expected[word])
+    return sum(actual[w] != 0 for w in keys)
+
+
+def run(n, q):
+    # q=exp(-2*kappa). q=0 is the nearest-neighbor limit.
+    def h(a):
+        return (1-q)**2*q**(a-1)/(1-q**a)**2
+
+    def w(a):
+        assert a
+        return (1 if a > 0 else -1)*(1+q**abs(a))/(1-q**abs(a))
+
+    sites = range(n)
+    bonds = [(i, j, h(j-i)) for i, j in combinations(sites, 2)]
+    counts = []
+    for mode in ("yangian", "cut", "current"):
+        def f(a):
+            if mode == "yangian":
+                return w(a)
+            if mode == "cut":
+                return w(a)-1+F(max(0, n-2*a+2), n)
+            return a*h(a)
+
+        A, B = defaultdict(F), defaultdict(F)
+        for i, j, hij in bonds:
+            cross(A, i, j, 3, f(j-i))
+            add(B, ((i, 3),), hij*f(j-i)/2)
+            add(B, ((j, 3),), -hij*f(j-i)/2)
+        if mode != "yangian":
+            for i, j, k in combinations(sites, 3):
+                a, b, c = j-i, k-j, k-i
+                common = h(c)*(f(a)+f(b))
+                x = h(a)*(f(c)-f(b))+common
+                y = h(b)*(f(c)-f(a))+common
+                for v in (1, 2, 3):
+                    add(B, ((i, 3), (j, v), (k, v)), x)
+                    add(B, ((j, 3), (k, v), (i, v)), y-x)
+                    add(B, ((k, 3), (i, v), (j, v)), -y)
+        counts.append(compare(commute(A, bonds), B))
+
+    # Use a symmetric weight which also depends on absolute position.
+    # This tests the cancellation for nonconstant cutoffs before a Taylor step.
+    def phi(i, j, k):
+        return F((i+j+k+1)**2 + i*j*k, 1 + (i-j)**2+(j-k)**2+(k-i)**2)
+
+    T, D = defaultdict(F), defaultdict(F)
+    for i, j, k in permutations(sites, 3):
+        g = phi(i, j, k)
+        add(T, ((i, 1), (j, 2), (k, 2)), g*w(j-i))
+        factor = h(abs(j-i))*g*(2*w(j-i)+w(k-i)-w(k-j))/4
+        add(D, ((i, 3), (k, 2)), factor)
+
+    for u, v, y in combinations(sites, 3):
+        for k in sites:
+            if k in (u, v, y):
+                continue
+            a, b = v-u, y-v
+            p = phi(v, y, k)-phi(u, y, k)
+            s = phi(u, v, k)-phi(u, y, k)
+            cross_cross(D, u, v, y, k, h(a)*w(b)*p)
+            cross_cross(D, v, y, u, k, h(b)*w(a)*s)
+            cross_cross(D, y, u, v, k, h(a+b)*(w(a)*s+w(b)*p))
+
+    for i, j, h0 in bonds:
+        for y, z in permutations((k for k in sites if k != i and k != j), 2):
+            cross(D, i, j, 2, h0*w(z-y)*(phi(j, y, z)-phi(i, y, z)),
+                  ((y, 1), (z, 2)))
+    counts.append(compare(commute(T, bonds), D))
+
+    # For nonzero q check the hyperbolic identity used in the contraction.
+    if q:
+        for x, r in product(range(-8, 9), repeat=2):
+            if x*r*(x-r):
+                assert h(abs(r))*(w(x)-w(x-r)) == -h(abs(x))*(w(r)+w(x-r))
+    print("sites", n, "q", q, "nonzero words after commutation", *counts)
+
+
+if __name__ == "__main__":
+    for size in (4, 7, 9):
+        for nome in (F(0), F(1, 3), F(4, 5)):
+            run(size, nome)`)
+await eval(load("night"))('Set-Location -LiteralPath .\\pc2169\\materials; python -B .\\algebra.py | Tee-Object -Variable checks; if ($LASTEXITCODE -eq 0) { $checks | Set-Content -LiteralPath .\\algebra_output.txt -Encoding ASCII }')
+
+
+--- Output at 2026-12-21T23:46:03.309Z ---
+
+{}
+sites 4 q 0 nonzero words after commutation 2 18 10 22
+sites 4 q 1/3 nonzero words after commutation 4 24 24 28
+sites 4 q 4/5 nonzero words after commutation 4 24 24 28
+sites 7 q 0 nonzero words after commutation 2 94 22 280
+sites 7 q 1/3 nonzero words after commutation 6 198 198 602
+sites 7 q 4/5 nonzero words after commutation 6 198 198 602
+sites 9 q 0 nonzero words after commutation 2 174 30 742
+sites 9 q 1/3 nonzero words after commutation 8 480 480 2088
+sites 9 q 4/5 nonzero words after commutation 8 480 480 2088
+
+===========================================================================
+
+Event 52 | 2026-12-21T23:47:34.814Z | aux1 | functions.exec
+
+--- Input ---
+
+store('izPoPath','pc2169/power_notes.md')
+store('izPo1',String.raw`# A power saving by iterating the cubic identity
+
+We prove that for each fixed $\kappa>0$ there is a $\gamma>0$ such that
+$$
+ \left\|\int_0^t e^{iuL}\mathcal J^a\,du\right\|
+                   \le C(1+t)^{1-\gamma}.                         \tag{P1}
+$$
+Here $L=[H,\cdot]$ on the zero-momentum trace Hilbert space per site, $S^a=\sigma^a/2$, $C_{ij}=S_i\times S_j$ and
+$$
+ h_r=J\sinh^2\kappa/\sinh^2(\kappa r),\qquad
+ \mathcal J^a=\sum_x\sum_{r\ge1} r h_r C_{x,x+r}^a,\qquad
+ W(r)=\coth(\kappa r)\quad(r\ne0),\quad W(0)=0 .
+$$
+The sum over translates always denotes a per-site vector. We use the trace state and anchored word convention of [the Drude proof](drude.md). Constants below may depend on $J,\kappa$ and fixed smooth functions. The power obtained here can be very small.
+
+The main point is that the derivative error of a cubic primitive consists, to leading order, of products with a single current and two extra spins. We apply a local version of the primitive to the new current. A broad but fixed set of spatial scales reduces the norm of the leading error. When differentiating earlier spins we again get exactly one current. To control the growing number of spins we use normalized Pauli matrices, a prescribed spatial order of the factors and a norm that pays for derivatives summed over all coordinates.
+
+## 1. Weights and ordered products
+
+For a smooth complex function $f$ of $m$ real coordinates invariant under common translation and compactly supported in relative coordinates, write
+$$
+ \begin{aligned}
+ |f|_*&=\sup_{\xi\in[0,1]^m}
+     \left(\sum_{n\in\mathbb Z^m/\mathbb Z{\bf1}}|f(n+\xi)|^2\right)^{1/2},\\
+ N_\sigma(f)&=\sum_{p\ge0}\frac{\sigma^p}{(p!)^2}
+       \sum_{i_1,\ldots,i_p=1}^m
+          |\partial_{i_1}\cdots\partial_{i_p}f|_* .
+ \end{aligned}                                                    \tag{P2}
+$$
+One coordinate of $n$ may be fixed to zero. The supremum would be the same over arbitrary real shifts, by reindexing each integer coordinate. In particular a specified coordinate may be held at any fixed real value when summing in the others. The norm is invariant under permutations of the coordinates. Direct comparison of the series gives
+$$
+      \sum_{i=1}^m N_{\sigma/2}(\partial_i f)
+                        \le C\sigma^{-1} N_\sigma(f).               \tag{P3}
+$$
+Indeed the coefficient ratio at order $p+1$ is $(p+1)^2 2^{-p}/\sigma$. Also the sum of the $|\cdot|_*$ norms of derivatives of order two is at most $4\sigma^{-2}N_\sigma(f)$.
+
+We use the following product rule for inserting three positions in place of one. Write the original arguments as $(u,\mathbf y)$ in any order, let $p=(x_1+x_2+x_3)/3$, and let $g$ be a translation-invariant function of those three coordinates. Then
+$$
+ N_\sigma\big(g(x_1,x_2,x_3)f(p,\mathbf y)\big)
+                       \le N_\sigma(g)N_\sigma(f).                 \tag{P4}
+$$
+For the zeroth derivative anchor $x_1$, fix the other two new coordinates in the shifted lattice sum, and use the bound for $f$ with its first coordinate held at the resulting real $p$. Now sum the squares for $g$. For derivatives, each differentiation of $f$ with respect to a new coordinate contributes $1/3$ of the old $u$ derivative, and the three choices sum to one. Other coordinates differentiate $f$ alone. Leibniz's rule for $n$ derivatives with $j$ falling on $g$ gives a binomial factor $\binom nj$, absorbed by the factorial weights because $\binom nj(j!)^2((n-j)!)^2\le(n!)^2$. This proves (P4) with no dimension factor.
+
+Use throughout a large parameter $R$, a common bond cutoff $A=\lfloor R^{1/8}\rfloor$, and two distances
+$$
+                       H=R^{1/2},\qquad H_0=R^{1/4}.
+$$
+Write $L_A$ for the commutator with bonds of lengths $\le A$ and $J_x^a=\sum_{1\le r\le A}r h_r C_{x,x+r}^a$. At fixed $R$ all expressions below are finite sums in relative coordinates. In the per-site space the Pauli words up to translation are orthonormal. On vectors supported on at most $m$ occupied sites,
+$$
+                    \|(L-L_A)X\|\le C(m+1)e^{-cA}\|X\|.           \tag{P5}
+$$
+For one anchored word of size $b$ the absolute sum of matrix entries from discarded bonds is bounded by $C b\sum_{r>A}h_r$. This follows by listing bonds touching the word and folding translates onto their anchored shapes. The opposite row bound follows by symmetry of the matrix, and the output sizes are at most $m+1$. The row and column sum bound proves (P5).
+
+A node consists of a scale $d$, a weight $f$ as above supported in the order $x_1<\cdots<x_m$, a specified current slot $q$ and components $a_1,\ldots,a_m\in\{1,2,3\}$. The corresponding vector is
+$$
+      B(f)=\sum_{\mathbf x} f(\mathbf x)\,
+            J_{x_q}^{a_q} \prod_{i\ne q}\sigma_{x_i}^{a_i}.
+$$
+All retained nodes have actual gaps at least $H_0$, including terminal nodes, and gaps at least their declared scale $d$. For $m=1$ gap conditions are empty. For large $R$, $A<H_0/10$. Thus the two current sites are consecutive in the ordered list of occupied sites. Their positions in the list are known, so a word determines its positions and bond length up to translation. The other factors have norm one. Consequently
+$$
+                    \|B(f)\|\le C |f|_*                           \tag{P6}
+$$
+with no dependence on $m$, by $\sum r^2 h_r^2<\infty$. We use the same elementary counting whenever one slot is replaced by a cluster of at most four distinct sites inside its gap. The order of the old slots outside this cluster is fixed. Even if the order within the cluster is unspecified the multiplicity is bounded by $4!$ times fixed spin-component factors. If an old spectator becomes a current as well as the original slot becoming a three-spin cluster, the position of that spectator slot is fixed in each such estimate. We sum over its possible indices using (P3).
+
+## 2. The local replacement
+
+Fix an active node $d\ge H$, take $H_0\ll s\le d/100$, and write $\mathbf y$ for all old slots except the current slot, whose argument in $f$ is written first. Abbreviate
+$$
+                         M=N_{\rho d}(f)
+$$
+for a small fixed $\rho>0$ to be chosen below. For the local calculation rotate spin axes cyclically so the current component is one, taking $\chi=1/4$. Choose a smooth even $\theta$ equal to one on $[-1,1]$ and zero beyond $[-2,2]$, with $|\theta^{(n)}|\le C^{n+1}(n!)^2$. Such a function is obtained from the integral of $g(x-1)g(2-x)$ on $[1,2]$ for $g(x)={\bf1}_{x>0} e^{-1/x}$, normalizing to decrease from one to zero and extending evenly. The derivative bound for $g$ follows by Cauchy's estimate on the circle of radius $x/2$ about $x>0$, giving $n!(2/x)^n e^{-c/x}$, and the bound is preserved by products and the integral.
+
+Put
+$$
+ \begin{aligned}
+ \Phi(u,v)&=\theta(u)\theta(v)\theta(v-u),&
+ \Psi(u,v)&=-(\partial_u+\partial_v)\Phi(u,v),\\
+ \Phi_s(i,j,k)&=\Phi((j-i)/s,(k-i)/s),&
+ G(i,j,k)&=\Phi_s(i,j,k) f((i+j+k)/3,\mathbf y).
+ \end{aligned}
+$$
+The coordinate dependence on $\mathbf y$ in $G$ is understood. The symmetry of $G$ in its three displayed coordinates is important. Define
+$$
+ P_s(f)=\frac1{2\chi}
+ \sum_{\mathbf y}\sum_{i,j,k}' G(i,j,k) W(j-i)
+       S_i^1 S_j^2 S_k^2 \prod_{b\ne q}\sigma_{y_b}^{a_b},           \tag{P7}
+$$
+where the three new sites are distinct. They lie within $2s$ of the old current coordinate and stay separated from every old spectator by at least $d-2s$. Expansion over the $O(s^2)$ relative triples, with (P2) for the old coordinates, gives
+$$
+                           \|P_s(f)\|\le C s M .                   \tag{P8}
+$$
+
+We detail the derivative of (P7), including errors from the spatially varying weight. All constants from derivative bounds in this section can depend on fixed $\rho$. We use the product rule and first let $iL_A$ act just on the new three spins. In all formulas below the remaining factors are the old spectator Pauli matrices, summed with the weight's $\mathbf y$ dependence. No bond of length $\le A$ can touch both a new site and an old spectator.
+
+### 2.1. Terms on two new sites
+
+Before the prefactor $1/(2\chi)$, the coefficient of $S_i^3 S_{i+x}^2$ for $x\ne0$ is
+$$
+ \chi\sum_{\substack{0<|r|\le A\\r\ne x}}h_{|r|}G(i,i+r,i+x)
+                    [2W(r)+W(x)-W(x-r)].                         \tag{P9}
+$$
+Indeed $i[S_i\cdot S_j,S_i^1 S_j^2]=\chi(S_i^3-S_j^3)$, and the bond between the two spins of component two commutes with their product. Combining both partners of site $i$ and collecting the negative terms by exchanging the endpoints gives (P9).
+
+We give the norm estimates with $\mathbf y$ still arbitrary. At each fixed choice of relative offsets the square sum over the other slots with $i$ anchored is bounded by the $|\cdot|_*$ norm of the relevant old function. Replacing $G(i,i+r,i+x)$ by $G(i,i,i+x)$ costs at most $C |r| M/s$ in that norm by the cutoff derivative, (P3) and the mean value formula. Only $|x|\le2s$ can contribute. Thus the norm error after summing over $r$ in each coefficient and then over the pairs is at most $C M/\sqrt s$. Restoring the missing $r$ in the scalar sum costs at most $C\sqrt s e^{-cA}M$. The uncut scalar sum without $\chi$ is exactly $-2x h_{|x|}$. In fact
+$$
+     h_{|r|}[W(x)-W(x-r)]=-h_{|x|}[W(r)+W(x-r)] .
+$$
+The sum of the two $W$ terms on the right over $r\ne0,x$ is $2x-2W(x)$ by writing $W$ as the sign plus an absolutely summable odd remainder. The $2h_{|r|}W(r)$ terms in (P9) sum to $-2h_{|x|}W(x)$.
+
+Drop $|x|>A$ at exponentially small cost, so $\Phi_s(i,i,i+x)=1$. Replace the remaining $f(i+x/3,\mathbf y)$ by $f(\min(i,i+x),\mathbf y)$, at total norm cost $CM/d$ using (P3) and the exponential moments of $h$. Combining $x>0$ and $x<0$ now gives **exactly** $B(f)$ after the prefactor in (P7). This accounts for the term with no derivative of the weight.
+`)
+text(await tools.apply_patch("*** Begin Patch\n*** Add File: "+load("izPoPath")+"\n+"+load("izPo1").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"))
+
+
+--- Output at 2026-12-21T23:47:35.325Z ---
+
+{}
+
+===========================================================================
+
+Event 54 | 2026-12-21T23:48:36.057Z | aux1 | functions.exec
+
+--- Input ---
+
+store('izPo2',String.raw`
+### 2.2. Terms on four new sites
+
+For this calculation we continue to suppress the prefactor in (P7). Write $\Delta G=G(x+r,y,z)-G(x,y,z)$. The bond acting on the third spin contributes
+$$
+          h_r W(z-y)\,\Delta G\, C_{x,x+r}^2 S_y^1 S_z^2 ,           \tag{P10}
+$$
+summed over all $x$, $1\le r\le A$, and $y,z$ with $x,x+r,y,z$ distinct.
+
+For the other two spins combine their orders as $C_{ij}^3$ with $i<j$. Keep $k$ fixed and let $u<v<w$ be the three other output sites. Put $a=v-u$, $b=w-v$, and abbreviate $G(i,j,k)=G_{ij}$ and $h_l^{[A]}={\bf1}_{l\le A}h_l$ for $l>0$. As follows by applying $i[S_i\cdot S_j,S_i]=-C_{ij}$ and the opposite sign at $j$, the coefficients of
+$$
+  (C_{uv}\times S_w)^3 S_k^2,\quad
+  (C_{vw}\times S_u)^3 S_k^2,\quad
+  (C_{wu}\times S_v)^3 S_k^2
+$$
+are respectively
+$$
+ \begin{aligned}
+  &h_a^{[A]}\big(W(b)G_{vw}-W(a+b)G_{uw}\big),\\
+  &h_b^{[A]}\big(W(a)G_{uv}-W(a+b)G_{uw}\big),\\
+  &h_{a+b}^{[A]}\big(W(a)G_{uv}+W(b)G_{vw}\big).
+ \end{aligned}
+$$
+Subtract the terms obtained by setting every $G$ equal to $G_{uw}$. With all three bonds present this gives zero change, since
+$$
+ h_a[W(b)-W(a+b)]=h_b[W(a)-W(a+b)]
+                      =h_{a+b}[W(a)+W(b)]
+$$
+and the three spin products sum to zero. With missing bonds the cost in norm is $C\sqrt s e^{-cA} M$. Indeed the subtracted coefficients can only fail to cancel for $a+b>A$, where each is bounded in the norm over the old slots by $C h_{a+b}M$. For each $a,b$ there are $O(s)$ possible positions of $k-u$. The remaining three coefficients are
+$$
+    h_a^{[A]}W(b)\Delta_1,\quad h_b^{[A]}W(a)\Delta_2,\quad
+    h_{a+b}^{[A]}[W(a)\Delta_2+W(b)\Delta_1],
+ \qquad \Delta_1=G_{vw}-G_{uw},\quad \Delta_2=G_{uv}-G_{uw}.
+$$
+Their differences $\Delta_1,\Delta_2$ are bounded by $C a M/s,C b M/s$ respectively in the norm over the old slots. The third coefficient can therefore be dropped at squared norm cost
+$C M^2 s^{-1}\sum_{a,b\ge1}(a+b)^2 h_{a+b}^2$. Likewise replace $W(b),W(a)$ by one in the first two terms, using $\sum_{a,b\ge1}a^2 h_a^2 |W(b)-1|^2<\infty$ and its counterpart. In (P10) replace $W(z-y)$ by $\operatorname{sgn}(z-y)$ at the same order of cost, using $O(s)$ possible $y-x$ for each $r,z-y$.
+
+In the first product set $(x,r,y,z)=(u,a,w,k)$ and in the second $(x,r,y,z)=(v,b,u,k)$. Thus their sum is
+$$
+  h_r \operatorname{sgn}(y-x)\,\Delta G\,(C_{x,x+r}\times S_y)^3 S_z^2 ,
+                                                                   \tag{P11}
+$$
+summed over the same positions as (P10) with $y\notin[x,x+r]$. For the leading terms we will impose separations greater than $A$ before removing this restriction.
+
+Put $l=y-x$, $m'=z-x$, $p=(x+y+z)/3$, and $(u',v')=(l/s,m'/s)$. Taylor's formula gives
+$$
+ \Delta G=
+       \frac r s \Psi(u',v') f(p,\mathbf y)
+           +\frac r3 \Phi(u',v')(\partial_q f)(p,\mathbf y)
+           +O_*\big(r^2 M/s^2\big).                            \tag{P12}
+$$
+The symbol $O_*$ denotes the norm bound over the old slots with offsets fixed. For the second derivative bound use (P2) and $s\le d$, and for the shift use the real-coordinate supremum in (P2). For each $r$ the difference is supported on $O(s^2)$ pairs of offsets. The squared norm cost after multiplication by $h_r$ and summing over distinct four-site supports is at most $C M^2 s^{-2}\sum_r r^4 h_r^2$.
+
+Inserting the leading terms in (P10), (P11) and expanding the cross product gives the following weights for the new ordered-current expressions before sorting the three centers. For any function $Z$ put
+$$
+     F_{122}[Z](u,v)=\operatorname{sgn}(u)\,Z(u,v),\qquad
+     F_{212}[Z](u,v)=\big(\operatorname{sgn}(v-u)-\operatorname{sgn}(u)\big)Z(u,v).
+$$
+For $(a,b,c)=(1,2,2),(2,1,2)$ the corresponding product is
+$J_x^a\sigma_y^b\sigma_z^c$ times the old spectators, with weight
+$$
+ \frac1{8\chi}\left[
+     \frac1s F_{abc}[\Psi](u',v')\, f(p,\mathbf y)
+       +\frac13 F_{abc}[\Phi](u',v')\,(\partial_q f)(p,\mathbf y)
+              \right].                                           \tag{P13}
+$$
+Here both the prefactor in (P7) and the conversion of the two fresh spins to Pauli matrices are included. Formula (P13) is used only where the three centers have mutual distances greater than $A$. Elsewhere we discard the original distinct-site terms with the estimate in Section 3 below, avoiding any replacement by products at coincident sites.
+
+### 2.3. Derivatives on the old spectators
+
+For each slot $b\ne q$, fix its position $x$ in $\mathbf y$ and write $f(x)$ temporarily for the dependence on that slot with every other argument held fixed. Applying $iL_A$ to $\sigma_x^{a_b}$ and collecting the two ends of each bond yields a sum of
+$$
+                       2h_r[f(x+r)-f(x)] C_{x,x+r}^{a_b} .
+$$
+This follows directly by shifting the summation index at one end. Nonzero terms retain the order of the old slots, since the shift is at most $A$. Replace the difference by $r\partial_b f(x)$. The sum of the norm errors over these choices of $b$ is bounded by
+$$
+          C s\left(\sum_{r\ge1} r^2 h_r\right)
+                       \sum_{b\ne q}|\partial_b^2 f|_*
+                 \le C s M/d^2\le C M/s .
+$$
+Here $s$ is the square root of the bound on the number of relative triples, and fractional shifts are covered by (P2).
+
+For each $b\ne q$ the resulting product has $J_{y_b}^{a_b}$ in place of the old Pauli matrix at $y_b$. The three new sites $i,j,k$ carry $\sigma_i^1\sigma_j^2\sigma_k^2$ and the remaining old factors are unchanged. Its weight, including all normalization factors, is
+$$
+     \frac1{8\chi}\Phi_s(i,j,k) W(j-i)
+               (\partial_b f)((i+j+k)/3,\mathbf y).               \tag{P14}
+$$
+On separated triples we replace $W(j-i)$ by $\operatorname{sgn}(j-i)$. Even on all distinct triples the norm error summed in $b$ is at most $C\sqrt s M/d$, by summability of $|W(n)-\operatorname{sgn}(n)|^2$ and (P3).
+
+## 3. Dividing according to the new gaps
+
+We now give the separation cutoff used in (P13) and (P14). For a triple $(x,y,z)$ write
+$$
+ \begin{aligned}
+   \delta&=\min(|x-y|,|x-z|,|y-z|),&
+   \mathcal D&=\max(|x-y|,|x-z|,|y-z|),\\
+   \zeta_u&=\prod_{\{i,j\}\subset\{x,y,z\}}
+          \left[1-\theta((i-j)/u)\right].
+ \end{aligned}
+$$
+The product is over the three coordinate pairs. For $n\ge0$ let $u_n=2^{-n}s$, and use the smooth factors
+$$
+             \lambda_{s,n}=\zeta_{u_n}-\zeta_{2u_n},
+                     \qquad u_n\ge H_0.                           \tag{P15}
+$$
+The support lies in $u_n\le\delta\le4u_n$. On the support $\mathcal D\le2s$ of the leading kernels the sum of these factors equals $\zeta_{u_*}$ with $H_0\le u_*<2H_0$, by telescoping. Thus any remainder has $\delta\le4H_0$. The restriction $y\notin[x,x+r]$ in (P11) and all distinct-site restrictions are automatic for the retained factors since $A<H_0$.
+
+For the discarded part of (P10), (P11) use distinct-site terms with $|\Delta G|_*\le C r M/s$. For each $r$ the set $\delta\le4H_0$ on their support has at most $C H_0 s$ pairs of offsets, by intersecting three strips with a square of side $O(s)$ since $r\le A<s$. Thus the norm cost is at most $C\sqrt{H_0/s}\,M$ after summing squares with $\sum r^2 h_r^2<\infty$. For (P14) the discarded part costs at most $C\sqrt{H_0s}\,M/d$ after summing in $b$ by (P3). This proves that each active node admits a representation
+$$
+          iL_A P_s(f)=B(f)+\sum_{\nu} B(f_{\nu,s})+E_s(f),
+ \qquad \|E_s(f)\|\le C\big(\sqrt{H_0/s}+\sqrt s\,e^{-cA}\big)M.      \tag{P16}
+$$
+The children in this formula are exactly (P13) and the sign version of (P14), multiplied by (P15) and split into the six orders of the three new centers. Each order is a smooth piece since the weights vanish near coincidences. Relabel the coordinates in their spatial order. Inserting the three new centers at the old current slot respects every old ordering constraint, since the shift of each from their mean is $\le2s\le d/50$. Thus the resulting number of slots is $m+2$. Each child has exactly one current. All bounds above are independent of $m$, using (P3) for sums over old slots.
+`)
+let e=load("izPo1").trimEnd().split("\n").at(-1)
+text(await tools.apply_patch("*** Begin Patch\n*** Update File: "+load("izPoPath")+"\n@@\n "+e+"\n+"+load("izPo2").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"));text((await tools.exec_command({cmd:'Get-Date -Format "HH:mm:ss"'})).output)
+
+
+--- Output at 2026-12-21T23:48:36.933Z ---
+
+{}
+07:48:36
+
+===========================================================================
+
+Event 55 | 2026-12-21T23:49:23.019Z | aux1 | functions.exec
+
+--- Input ---
+
+store("izPo3",String.raw`
+## 4. A contraction uniform in the number of spins
+
+Choose $K\ge1$ and $0<\epsilon\le1/100$, both fixed independently of $R$. We specify their sizes below. Set
+$$
+      \lambda=\epsilon\,16^{1-K},\qquad
+      s_j=16^j\lambda d\quad(0\le j<K).
+$$
+For every active node and large enough $R$, $s_j\ge\lambda H\gg H_0$. Replace $P_s$ and (P16) by their averages over these $K$ choices, denoting the averaged primitive by $P(f)$. For a given order of the three new centers, term in (P13) or (P14), and integer $n$ in (P15), combine the weights over $j$ **before taking norms**. A missing $n$ for a scale is interpreted as a zero weight. The child scale, common to the combined expression, is
+$$
+                           d_n=2^{-n}\lambda d .                  \tag{P17}
+$$
+The actual new gaps are at least $2^{-n}s_j\ge d_n$ and at least $H_0$ on every nonzero piece. The gaps to the other slots are at least $d-2s_j$. For the child use the norm $N_{\rho d_n}$. The averaged formula gives
+$$
+ \begin{aligned}
+ iL_A P(f)&=B(f)+\sum_{\nu}B(f_\nu)+E(f),\\
+ \|P(f)\|&\le C d M,\qquad
+ \|E(f)\|\le C_{K,\epsilon} R^{-1/8} M .                          \tag{P18}
+ \end{aligned}
+$$
+For the error we used $H\le d\le R$, $H_0=R^{1/4}$ and (P16).
+
+Here are uniform bounds for the weights of the combined children. In any one order, each function on the three new positions multiplying the old $f$ in the first term of (P13), including (P15), has all derivatives of order $p$ bounded by
+$$
+             s_j^{-1} C^{p+1}(p!)^2(2^{-n}s_j)^{-p}.
+$$
+This follows by the cutoff derivative bounds, Leibniz's rule and the fact that the signs are constant on the order region. For $\Psi$ the extra derivative of $\Phi$ is harmless since $(p+1)^2$ is bounded by a fixed exponential in $p+1$. The corresponding bounds for the other term of (P13) and for (P14) with signs have the same form **without** $s_j^{-1}$. These statements concern only the three-coordinate factors, before multiplying by the old function or its derivative.
+
+For each fixed shifted lattice and with one new center anchored, the support of these derivatives contains at most $C s_j(2^{-n}s_j)$ pairs of offsets, since $\mathcal D\le2s_j$ and the minimum distance is at most $4\cdot2^{-n}s_j$. Both lengths are at least one. Therefore the preceding derivative bounds, in $|\cdot|_*$, gain a factor at most $C2^{-n/2}s_j$. For the first term of (P13), there is also the restriction $s_j\le\mathcal D\le2s_j$ coming from $\Psi$. These supports are disjoint as $j$ varies, including on any one shifted lattice. Thus the $|\cdot|_*$ bound for each derivative of the averaged three-coordinate factor is at most
+$$
+        C^{p+1}(p!)^2 d_n^{-p}\,2^{-n/2}K^{-1/2}
+$$
+by summing squares. For the other terms use the triangle inequality and $s_j\le\epsilon d$ to get the bound
+$$
+        C^{p+1}(p!)^2 d_n^{-p}\,2^{-n/2}\epsilon d .
+$$
+The constants in these bounds are independent of $K,\epsilon,n,m$. There are only $3^p$ choices of ordered derivatives of the three-coordinate factors. Fix $\rho>0$ sufficiently small that the series (P2) with $\sigma=\rho d_n$ converges geometrically after these bounds, uniformly in all parameters.
+
+The old function is evaluated at the same arithmetic mean on every scale, so it factors out of the average. Apply (P4) at $\rho d_n\le\rho d/2$. The first term of (P13) uses $N_{\rho d_n}(f)\le M$. For the other terms use (P3), including the derivative in the old current slot and the sum over all spectator derivatives. We conclude that for a fixed $n$, summing over all new orders and all component and slot choices,
+$$
+              \sum_{\nu\,:\,d_\nu=d_n}N_{\rho d_n}(f_\nu)
+                   \le C_0 (K^{-1/2}+\epsilon)\,2^{-n/2} M .       \tag{P19}
+$$
+The constant $C_0$ may depend on the chosen $\rho$ and is independent of $K,\epsilon,n,m$. In particular the number of spectator slots does not enter this estimate.
+
+Choose $K$ large and $\epsilon$ small so that
+$$
+           C_0(K^{-1/2}+\epsilon)
+                    \sum_{n\ge0} 2^{-n/2}<1/4 .
+$$
+Now $\lambda>0$ is fixed. By continuity there exists $0<\beta<1/4$ such that
+$$
+      C_0(K^{-1/2}+\epsilon)\lambda^{-\beta}
+                    \sum_{n\ge0}2^{-n(1/2-\beta)}\le1/2 .
+$$
+Equations (P17) and (P19) give the contraction
+$$
+          \sum_\nu (d/d_\nu)^\beta N_{\rho d_\nu}(f_\nu)
+                                     \le M/2 .                    \tag{P20}
+$$
+
+## 5. Iterating the replacement
+
+Start at $d=R$ with $m=1$, $f=1$ and current component $a$, so $M=1$ and $B(f)=\sum_x J_x^a$. Iterate (P18) on every node with $d\ge H$. There are finitely many children per node by (P15), and every child has $d_\nu\le\lambda d$, so the depth is $O(\log R)$. Actual spacings remain at least $H_0$ and each node has $O(1+\log R)$ slots. All weights are compactly supported in relative coordinates by induction since the new triple has bounded diameter and its mean is an old coordinate.
+
+By (P20) the sum of $(R/d)^\beta N_{\rho d}(f)$ over **all** nodes of generation $h$ is at most $2^{-h}$. In particular the sum of the unweighted norms $M$ over the tree is at most two, and the sum over terminal nodes is at most $2(H/R)^\beta$. This estimates the full branching sum without a bound on the number of paths.
+
+Solve (P18) for $B(f)$ at each node and substitute recursively. Sum the primitives with the resulting alternating signs into $P_R^{\rm tot}$. By (P6), (P18) and the preceding tree sums,
+$$
+ \|P_R^{\rm tot}\|\le C R,\qquad
+ \left\|\sum_x J_x^a-iL_A P_R^{\rm tot}\right\|
+                       \le C(R^{-1/8}+R^{-\beta/2}).               \tag{P21}
+$$
+Every term of the primitive has $O(1+\log R)$ occupied sites. Hence (P5) allows $L_A$ to be replaced by $L$ at an extra cost $C (1+\log R)R e^{-cA}$. The full $\mathcal J^a$ differs from the truncated vector by $O(e^{-cA})$ by orthogonality of the distance components. With $\eta=\beta/2<1/8$ this proves for all sufficiently large $R$
+$$
+              \|P_R^{\rm tot}\|\le C R,\qquad
+              \|\mathcal J^a-iL P_R^{\rm tot}\|\le C R^{-\eta}.   \tag{P22}
+$$
+The primitive for each $R$ is in the finite-word core. Integrating its derivative and using unitarity therefore gives
+$$
+        \left\|\int_0^t e^{iuL}\mathcal J^a\,du\right\|
+                             \le C(R+t R^{-\eta}).
+$$
+Taking $R=t^{1/(1+\eta)}$ proves (P1) with $\gamma=\eta/(1+\eta)>0$. A constant covers bounded times. This gives a subballistic power upper bound for each sharp time and, in particular, excludes a zero-frequency atom. It does not identify a sharp exponent.
+`)
+let e=load('izPo2').trimEnd().split('\n').at(-1)
+text(await tools.apply_patch("*** Begin Patch\n*** Update File: "+load("izPoPath")+"\n@@\n "+e+"\n+"+load("izPo3").trimEnd().replaceAll("\n","\n+")+"\n*** End Patch"));text((await tools.exec_command({cmd:'Get-Date -Format "HH:mm:ss"; Get-Item pc2169/power_notes.md | Select-Object Length'})).output)
+
+
+--- Output at 2026-12-21T23:49:24.199Z ---
+
+{}
+07:49:24
+
+Length
+------
+ 24357
+
+===========================================================================
+
+Event 69 | 2026-12-21T23:53:12.922Z | aux3 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Add File: pc2169/power_audit_prior.md
++# Audit of the cubic iteration
++
++I checked the version of power_notes.md with equations (P1) through
++(P22). I found no invalid step in the proof of a strictly positive,
++possibly tiny power saving at fixed $\kappa>0$. Below are the checks
++most relevant to possible counterexamples. The finite Pauli calculation
++at the end is an independent diagnostic. All substantive bounds are
++analytic.
++
++## Collisions and signs
++
++Use $D=i[H_A,\cdot]$. The only short-bond collisions involving two new
++spins are between unlike axes in the triple. The two equal axes give
++zero by the swap operator. For the other two bonds,
++$i[S_i\cdot S_j,S_i^1 S_j^2]=\chi(S_i^3-S_j^3)$, which one can also
++get by expanding the Pauli product. With the final axis three at $i$,
++axis two at $i+x$ and the erased site at $i+r$, the four contributions
++to (P9) after suppressing $h_{|r|}\chi G$ are
++$$
++  W(r),\qquad W(x),\qquad -W(-r),\qquad -W(x-r).
++$$
++The second term is essential when the erased site had been the last
++slot of the triple. The symmetry of $G$ is used here as well as in
++the four-site calculation.
++
++For clarity I would replace the phrase "restoring the missing $r$"
++by "restoring the terms $|r|>A$ with $r\ne x$". The excluded collision
++$r=x$ must stay excluded. Write $W(n)=\operatorname{sgn}(n)+V(n)$
++with $V$ odd and summable. Then for either sign of $x\ne0$,
++$$
++ \sum_{r\ne0,x}\big(W(r)+W(x-r)\big)
++  =2x-2\operatorname{sgn}(x)-2V(x)=2x-2W(x).
++$$
++The pair of sign terms has finite support even though each term
++separately does not. The hyperbolic identity stated after (P9) gives
++the full scalar coefficient $-2xh_{|x|}$. The prefactor $\chi/(2\chi)$
++and pairing of the two signs of $x$ therefore give exactly the
++positive $r h_r C_{i,i+r}^1$. In particular a factor of two cannot
++be lost by symmetrizing the axis-two sites in advance.
++
++The third-spin action (P10) has the positive difference
++$G(x+r,y,z)-G(x,y,z)$ because the right endpoint of a bond contributes
++the positive current in the continuity equation. On the first two
++spins, summing over their orders produces $C_{ij}^3$ once for $i<j$.
++For $u<v<w$, the signs of the terms in the three coefficients before
++subtracting the common weight $G_{uw}$ are $(+,-),(+,-),(+,+)$ in
++the cyclic products in Section 2.2. The common-weight subtraction
++therefore cancels for all bonds present. For $a+b>A$ every residual
++coefficient in this subtraction is bounded by
++$C h_{a+b}|G_{uw}|$, including when $a$ is small. This follows by
++applying the hyperbolic identity to the small bond before truncating.
++Using an estimate by $h_a$ alone here would give the wrong conclusion.
++
++After subtracting, $\Delta_1$ with $x=u,r=a,y=w$ is $+\Delta G$.
++For $x=v,r=b,y=u$ one instead gets
++$\Delta_2=G_{uv}-G_{uw}=-\Delta G$. This yields exactly
++$\operatorname{sgn}(y-x)$ in (P11). Expansion of the cross product gives
++$C^1 S_y^2-C^2 S_y^1$ and hence the two sign functions in (P13).
++Converting the two spectators from spin to Pauli gives
++$1/(2\chi)\cdot1/4=1/(8\chi)$. For a derivative on an old Pauli slot,
++converting that Pauli to spin for the continuity equation instead
++gives $1/(2\chi)\cdot2\cdot1/8=1/(8\chi)$ in (P14). The cyclic
++axis relabeling does not alter these signs.
++
++## Norms, supports and tail bounds
++
++For a fixed labeling and order of the old slots, the translated
++Pauli word has a cluster of a prescribed number of positions at a
++prescribed rank. Its internal labels can create at most a fixed
++permutation factor, at most $4!$ in the new cluster. In (P14) fix
++the old derivative slot before computing its norm, then sum the
++norms over such slots. The current in that slot uses a consecutive
++pair in the ordered support. A contribution in an old gap cannot
++interleave the new cluster because $s\le d/100$ and $A<H_0/10$.
++All Taylor remainders only shift positions by $O(A)$ apart from
++the original $O(s)$ spread within the cluster. When $x<0$ in
++(P9), replacement of the argument by the left endpoint still
++preserves this property. The change of anchor under these shifts
++is allowed because translation sums are taken in the quotient by
++common integer translations. No factorial in the number of old
++slots occurs.
++
++For fixed offsets, the old-coordinate $\ell^2$ norm always admits
++the bound by the real-shift supremum in (P2). In particular the
++arithmetic mean need not be an integer. Denote $N_{\rho d}(f)$ by
++$M$ as in the draft. The following table gives separate upper
++bounds on the norm costs, suppressing fixed constants and $M$.
++
++| Operation | Cost | Main reason |
++| --- | --- | --- |
++| (P9) freezing $G$ in the hidden offset | $s^{-1/2}$ | Sum $|r|h_{|r|}/s$ first, then square sum over $O(s)$ values of $x$ |
++| Restoring long bonds, including the incomplete common-weight cancellation | $\sqrt s\,e^{-cA}$ | The collision scalar has an exponentially small tail. In the triple there are $O(s)$ spectator offsets per $a,b$ and the bound uses $h_{a+b}$ |
++| Changing the mean to the left endpoint in (P9) | $1/d$ | After the scalar sum only $|x|h_{|x|}$ remains, and changing the center costs $O(|x|/d)$ |
++| Third coefficient in Section 2.2 | $s^{-1/2}$ | Squared sum bounded by $C s^{-1}\sum_{a,b}(a+b)^2 h_{a+b}^2$ |
++| Replacing hyperbolic factors by signs | $s^{-1/2}$ | A difference of weights costs the short bond length divided by $s$, and $W-\operatorname{sgn}$ has finite square sum |
++| Four-site Taylor remainder | $1/s$ | $O(s^2)$ offsets for each $r$, with $\sum r^4 h_r^2<\infty$ |
++| Taylor remainder on old slots | $s/d^2$ | Sum the diagonal second derivatives using (P2) |
++| (P14) sign replacement | $\sqrt s/d$ | One offset has an exponentially summable square and the other $O(s)$ choices |
++| Removing small gaps in (P10) and (P11) | $\sqrt{H_0/s}$ | $O(H_0s)$ offset pairs and the $O(r/s)$ coefficient |
++| Removing small gaps in (P14) | $\sqrt{H_0s}/d$ | Same number of pairs and the summed first-derivative bound |
++
++For the use of (P15) one can first remove the Taylor remainder,
++then split the retained leading terms. If splitting the original
++difference instead, its diameter is at most $2s+A$ on either
++summand. The minimum gap is at most half this diameter since the
++three points are on a line. Thus the initial $\zeta_{2s}$ still
++vanishes, including at the edge of the shifted support. The discarded
++four-site terms are always counted on distinct sites. Extending a
++Pauli product arbitrarily across collisions before taking the norm
++would require extra estimates, and the draft avoids doing so.
++
++## Dimension-independent contraction
++
++The product estimate (P4) is valid also for the first derivatives
++of the old weight. Anchor one of the new positions. Conditional
++on the two other new positions, the mean is a real number and
++specifies the old anchor. The sum over the old spectator positions
++is then bounded by the corresponding shifted-lattice norm.
++Leibniz differentiation gives $\binom pj$ terms by positions in
++the derivative list, and every derivative on the old mean contributes
++three choices times $1/3$. The sum over ordered derivative indices
++in (P2), rather than a maximum, is important both here and in (P3).
++The order-$p+1$ coefficient ratio for (P3) is exactly
++$(p+1)^2 2^{-p}/\sigma$. The total norm of the diagonal second
++derivatives is at most $4M/(\rho d)^2$.
++
++The signs and the order indicators have no derivative singularity
++after multiplication by (P15), which vanishes on a neighborhood
++of every coincidence plane. All derivatives of the term containing
++$\Psi$ lie in $s_j\le\mathcal D\le2s_j$ because $\Phi$ is constant
++for $\mathcal D<s_j$. These annuli are disjoint **before**
++multiplication by the old weight. For fixed $n$ the old mean
++argument and all old spectator coordinates are the same functions
++of the new positions on every scale. Consequently one can average
++the three-variable factor first and use the square sum for
++each derivative, including after a common real shift. The number
++of lattice pairs is $O(s_j 2^{-n}s_j)$ uniformly under those shifts.
++The derivatives in the other terms have only the triangle bound
++on scale averages, but their size before multiplication by
++$\partial f$ is $O(\epsilon d\,2^{-n/2})$ in the new norm.
++This suffices since (P3) pays for all old derivative slots together.
++
++The constants in the three-variable Gevrey estimates can be set
++before selecting $\rho$. In particular they do not depend on the
++ratio of the largest to smallest scale. In every nonzero term,
++$2^{-n}s_j\ge d_n$ and $2^{-n}s_j\ge H_0$, even if $d_n<H_0$.
++The latter child is terminal. The smooth weights have support
++strictly inside the specified ordering region with the stated
++minimal gaps. Old spectators need not subsequently retain the
++doubled separation of any earlier scale. Only the newly declared
++gap and $H_0$ enter the next estimates.
++
++Thus (P19) has no hidden growth with $m$ or $K$. First make the
++unweighted sum strictly below $1/4$, then hold $\lambda$ fixed and
++take a small positive $\beta$ in (P20). This order of choices is
++legitimate even though the threshold in $R$ may become extremely
++large. Since $\lambda H/H_0=\lambda R^{1/4}\to\infty$ there is
++no failure at the last active scale. The total mass of terminal
++weights is $O(R^{-\beta/2})$ and the total absolute error mass is
++$O(R^{-1/8})$, including all branches. The long-bond replacement
++is applied once to the full primitive. Its word sizes grow by at
++most two per generation, so the discarded operator norm is bounded
++by $C R(1+\log R)e^{-cA}$ using the symmetric matrix row and column
++bounds. The primitive is a finite linear combination of anchored
++words for each $R$. The integration producing (P1) is valid at every
++sharp time.
++
++## Independent finite coefficient diagnostic
++
++I separately computed $i[H_A,P]$ for six sites $0,\dots,5$, with
++and without a further spectator $\sigma_m^3$ whose position is summed
++over $20,\ldots,24$. Use $e^{-2\kappa}=1/2$, $J=1$, and choose the
++arbitrary symmetric coefficient
++$$
++  G(i,j,k,m)=(x+1)(2y+1)(z+3)-(m-x-y-z)^2+10,\qquad
++             (x,y,z)=\operatorname{sort}(i,j,k).
++$$
++Take $m=0$ in $G$ in the case without a spectator. Calculate in
++rational arithmetic in the normalized Pauli-word basis. An input
++monomial has coefficient $W(j-i)G/4$. For a bond term
++$h_{v-u}\sigma_u^a\sigma_v^a/4$ the commutator contributes only when
++exactly one of its endpoints meets an occupied different axis.
++At that endpoint replace the axis $b$ by $c$ and multiply the input
++coefficient by $-h_{v-u}\epsilon_{abc}/2$. At the other endpoint
++toggle the letter $a$ between identity and $\sigma^a$. I compared
++every resulting coefficient to the independent expansions of
++(P9), (P10), the three cyclic coefficients before common-weight
++subtraction, and the full spectator difference before Taylor
++expansion. All coefficients agree, including zeros.
++
++| Bond cutoff | Nonzero words on two and four sites without spectator | Nonzero words on three and five sites with spectator |
++| --- | --- | --- |
++| 1 | 28 and 156 | 140 and 1212 |
++| 2 | 30 and 213 | 150 and 1826 |
++| 5 | 30 and 239 | 150 and 2280 |
++
++This verifies the short-distance algebra on arbitrary nonconstant
++weights in these samples. It does not address asymptotics or replace
++the preceding estimates.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:53:13.443Z ---
+
+{}
+
+===========================================================================
+
+Event 73 | 2026-12-21T23:53:40.608Z | main | functions.exec
+
+--- Input ---
+
+let p=await eval(load("readn"))('pc2169/power_notes.md');p=p.replace('The power obtained here can be very small.',String.raw`The power obtained here can be very small. Section 4 makes the exponent independent of the exchange parameters. The [uniform estimate](uniform.md) also controls the prefactor and the onset scale in exchange-one units. Here §W§ denotes the odd kernel, not the time-dependent width of the overview. The labels (P1)–(P22) refer only to this file.`).replace('Restoring the missing $r$','Restoring the terms with §|r|>A§ and §r\\ne x§').replace('For the discarded part of (P10), (P11) use distinct-site terms with',String.raw`For precision, multiply the original distinct-site expressions in (P10), (P11) after sign replacement by §\zeta_{u_*}§ before Taylor expansion. Apply (P12) to that part with its full remainder bound. The leading terms are supported in §\mathcal D\le2s§ so the telescoping statement applies to them, even though the original difference can extend to §2s+A§. For the discarded part with factor §1-\zeta_{u_*}§ use distinct-site terms with`).replace('is independent of $K,\\epsilon,n,m$. In particular','is independent of $K,\\epsilon,n,m,J,\\kappa$. Indeed the new weights contain only the cutoff and signs, with the exchange coefficients absorbed into the current slot. In particular')
+await eval(load('file'))('power.md',p)
+
+
+--- Output at 2026-12-21T23:53:41.787Z ---
+
+{}
+
+===========================================================================
+
+Event 74 | 2026-12-21T23:53:51.397Z | main | functions.exec
+
+--- Input ---
+
+store('mps1',String.raw`import numpy as np
+import itertools as it
+from scipy.sparse import kron,eye,csr_matrix,vstack
+from scipy.sparse.linalg import lsmr
+eps=np.zeros((3,3,3))
+for i in range(3):
+ eps[i,(i+1)%3,(i+2)%3]=1
+ eps[i,(i+2)%3,(i+1)%3]=-1
+def A(n,j):return kron(eye(3**j),kron(csr_matrix(eps.reshape(3,9)),eye(3**(n-2-j))),format='csr')
+def extend(f,n):
+ B=vstack([A(n+2,j)-A(n+2,j+1) for j in range(n)])
+ y=np.zeros((n,3**(n+1)))
+ y[0]=A(n+1,0).T@f
+ y[-1]=-A(n+1,n-1).T@f
+ y=y.flatten()
+ r=lsmr(B,y,atol=1e-13,btol=1e-13)
+ g=r[0];print(n,'res',r[3],'norm',np.linalg.norm(g),'vs',np.linalg.norm(f),'count',sum(abs(g)>1e-6))
+ if n<=2:
+  for j in np.where(abs(g)>1e-7)[0]:print(np.base_repr(j,3).zfill(n+2),g[j])
+ return g
+f=eps[2].flatten()
+for n in [2,4,6]:f=extend(f,n)
+`)
+await eval(load("py"))(load("mps1"))
+
+
+--- Output at 2026-12-21T23:53:52.518Z ---
+
+2 res 2.764433037591714e-16 norm 2.0 vs 1.4142135623730951 count 20
+0001 -0.6000000000000001
+0010 -0.2
+0100 0.2
+0111 -0.6000000000000001
+0122 0.4
+0212 -0.20000000000000004
+0221 -0.8
+1000 0.6000000000000001
+1011 -0.2
+1022 -0.4
+1101 0.2
+1110 0.6000000000000001
+1202 0.20000000000000004
+1220 0.8
+2012 0.4000000000000001
+2021 -0.20000000000000004
+2102 -0.4000000000000001
+2120 0.20000000000000004
+2201 0.4
+2210 -0.4
+4 res 1.6855660645208699 norm 3.0448942668941132 vs 2.0 count 182
+6 res 2.3312265123823233 norm 4.664996009529872 vs 3.0448942668941132 count 1640
+
+===========================================================================
+
+Event 75 | 2026-12-21T23:54:02.362Z | main | functions.exec
+
+--- Input ---
+
+store('mps2',load("mps1").split("def extend")[0]+String.raw`
+def B(n):return vstack([A(n+2,j)-A(n+2,j+1) for j in range(n)])
+def U(n):return vstack([A(n+1,j).T*int((j==0)-(j==n-1)) for j in range(n)])
+def tr(n,j):
+ return kron(eye(3**j),kron(csr_matrix(np.eye(3).reshape(1,9)),eye(3**(n-2-j))),format='csr')
+f=eps[2].flatten()
+from scipy.sparse import bmat
+def both(n):
+ mat=bmat([[B(n),None],[-U(n+2),B(n+2)]])
+ y=np.concatenate([U(n)@f,np.zeros((n+2)*3**(n+3))])
+ sol=lsmr(mat,y,atol=1e-12,btol=1e-12,maxiter=5000)
+ print('res',sol[3],'norm',sol[7])
+ return sol[0][:3**(n+2)]
+g=both(2)
+for j in np.where(abs(g)>1e-7)[0]:print(np.base_repr(j,3).zfill(4),g[j])
+N=vstack([B(2),tr(4,0),tr(4,2)])
+y=np.concatenate([U(2)@f,np.zeros(18)])
+print('trace test',lsmr(N,y)[3])
+`)
+await eval(load('py'))(load("mps2"))
+
+
+--- Output at 2026-12-21T23:54:03.474Z ---
+
+res 1.0156655908381813 norm 5.480969885836873
+0001 -0.38927418581608286
+0010 0.4377257183034965
+0100 -0.43772571830349594
+0111 -0.3892741858160695
+0122 0.45980216689570974
+0212 0.48167886477677935
+0221 -1.3307552174886337
+1000 0.38927418581607937
+1011 0.4377257183034553
+1022 -0.4598021668956695
+1101 -0.4377257183034516
+1110 0.3892741858160636
+1202 -0.48167886477685623
+1220 1.3307552174886383
+2012 0.41584902042251987
+2021 0.48167886477683036
+2102 -0.41584902042250377
+2120 -0.4816788647767999
+2201 0.4598021668956812
+2210 -0.4598021668956958
+trace test 3.782583900549063e-15
+
+===========================================================================
+
+Event 76 | 2026-12-21T23:54:40.454Z | aux2 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Add File: pc2169/materials/uniform.md
++# A crossover scale uniform in the interaction range
++
++Use $J=1$, $S=\sigma/2$ and the infinite-temperature trace per site. Write $L=L(0)$ and take one component of the uniform current $\mathcal J$. Define
++$$
++ \xi=\min(1,\kappa),\qquad D=\xi^{-2},\qquad
++ V_\kappa=\|\mathcal J\|^2,\qquad
++ C_\kappa(t)=(\mathcal J,e^{itL}\mathcal J),\qquad
++ w(t)=\left\|\int_0^t e^{iuL}\mathcal J\,du\right\|.
++$$
++Here $1/8\le V_\kappa=\sum_{r\ge1}r^2h_r^2/8\le\pi^2/48$ because $h_1=1$ and $h_r\le r^{-2}$. For absolute $C<\infty$ and $\gamma>0$ we have, simultaneously for all $\kappa>0$ and $t>0$,
++$$
++ \frac{w(t)}{t}\le C(1+t/D)^{-\gamma},\qquad
++ 0\le V_\kappa-C_\kappa(t)\le C\min(1,t/D).
++ \tag{R1}
++$$
++The first estimate concerns a time integral. The second gives a short-time bound directly on the correlation. Together they determine the order of the first crossing of every fixed fractional threshold and the order of every fixed interior quantile of the absolute current frequency.
++
++## 1. Choice of scales in the iterative proof
++
++We use the notation and local identities of [the power estimate](power.md), including (P2)–(P22). The shift variable in (P2) is unrelated to the scalar $\xi$ here. Take a dimensionless $X$ above a sufficiently large absolute constant and set
++$$
++ R=DX,\qquad H=DX^{1/2},\qquad H_0=DX^{1/4},\qquad
++ A=\lfloor DX^{1/8}\rfloor .
++ \tag{R2}
++$$
++Keep $s_j=16^j\lambda d$ and $d_n=2^{-n}\lambda d$ unchanged. The constants $\rho,K,\epsilon,\lambda,\beta$ of (P17)–(P20) can be chosen once. Indeed the only coefficients propagated to children in (P13)–(P15) are functions of the fixed cutoffs, signs, component labels and $\chi=1/4$. The truncated current including $h_r$ remains a single slot. The product and derivative inequalities (P3)–(P4) have no Hamiltonian dependence. Thus one can choose the same contraction before bounding the local errors. Enlarge the absolute lower threshold on $X$ so $A<H_0/10$ and $\lambda H\ge 10H_0$. Each local scale $s$ then satisfies $D\le s\le d/100$.
++
++We record uniform bounds that will control the errors. For $r\ge1$,
++$$
++ h_r\le C r^{-2}e^{-\xi r},\qquad
++ |W(\pm r)\mp1|\le(\xi r)^{-1}.
++ \tag{R3}
++$$
++For $\kappa\le1$ use boundedness of $e^u(u/\sinh u)^2$ on $u\ge0$. For $\kappa\ge1$ use $h_r\le C e^{-2\kappa(r-1)}$. The second estimate follows from $\coth u-1=2/(e^{2u}-1)$. In particular
++$$
++ \begin{aligned}
++ \sum r h_r&\le C\log(2/\xi),&
++ \sum r^2h_r&\le C/\xi,&
++ \sum r^2h_r^2&\le C,\\
++ \sum r^3h_r^2&\le C\log(2/\xi),&
++ \sum r^4h_r^2&\le C/\xi,&
++ \sum |W(r)-1|^2&\le CD .
++ \end{aligned}
++ \tag{R4}
++$$
++All sums here run over positive integers. A fixed polynomial in $X$ and $\xi^{-1}$ times $e^{-c\xi A}$ is $O_N(X^{-N})$ for every fixed $N$, uniformly in $\kappa$, since $\xi A\ge X^{1/8}/(2\xi)$. In particular the discarded-bond estimate (P5) holds with $C(m+1)e^{-c\xi A}$ in place of $C(m+1)e^{-cA}$. By (R4) the current-slot estimate (P6) is uniform.
++
++## 2. Uniform local remainder
++
++At an active node let $M=N_{\rho d}(f)$. The estimates we need in place of (P8) and (P16) are
++$$
++ \|P_s(f)\|\le CsM,\qquad
++ \|E_s(f)\|\le C\sqrt{H_0/s}\,M .
++ \tag{R5}
++$$
++All bounds below use the ordered-word multiplicities in (P6) and the shifted lattice norms in (P2). For fixed relative offsets of the inserted sites the arithmetic mean is fixed after one of these sites is anchored. Taking the square sum over the old slots therefore costs at most the shifted norm of the old weight or its indicated derivative. The offset counts below are in addition to that square sum.
++
++**Primitive.** For each offset $j-i$ in (P7) there are $O(s)$ choices of $k-i$. The squared sum of $W(j-i)$ over $0<|j-i|\le 2s$ is at most $C(s+D)$. This gives $C\sqrt{s(s+D)}\,M\le CsM$. We will use this same estimate with derivatives of $f$.
++
++**Two-site contraction.** In (P9) the error of replacing the weight at $i+r$ by that at $i$ is at most $C|r|M/s$ in the norm over the old slots. Put $l_r=|r|h_{|r|}$ for $r\ne0$ and $l_0=0$. For each nonzero $x$,
++$$
++ \sum_{r\ne0,x}l_r\big(2|W(r)|+|W(x-r)|\big)
++   \le C\left(\log(2/\xi)+\xi^{-1}\|l\|_2
++               \left(\sum_{r\ne0}r^{-2}\right)^{1/2}\right)
++   \le C/\xi .
++$$
++This uses Cauchy-Schwarz also for the translated sequence $1/|x-r|$, omitting its singular point. The term $|W(x)|\sum_r l_r$ has $\ell^2$ norm over $0<|x|\le2s$ at most $C\log(2/\xi)\sqrt{s+D}\le C\sqrt s/\xi$. The whole replacement thus costs at most $CM/(\xi\sqrt s)$. Restoring the omitted $|r|>A$ in the scalar sum costs at most $C\sqrt s\,\xi^{-1}e^{-c\xi A}M$. After the exact scalar identity in (P9), dropping $|x|>A$ costs at most $Ce^{-c\xi A}M$ by (R3). For the remaining $x$ the cutoff is one. The shift from $i+x/3$ to $\min(i,i+x)$ has size at most $|x|$, for either sign of $x$. Its norm cost, including the factor $|x|h_{|x|}$, is bounded by
++$$
++ C\,\frac M d \sum_{x\ge1} x^2 h_x \le \frac{CM}{\xi d}
++$$
++by (P3). This recovers the same current coefficient as in (P16).
++
++**Four-site contraction.** In the subtraction preceding (P11) the noncancelling triples have $c=a+b>A$. Each scalar coefficient is bounded by $C h_c(|W(a)|+|W(b)|)$ by the hyperbolic identity there. The squared sum over $a,b$ is at most $C\xi^{-2}\sum_{c>A} c h_c^2\le C\xi^{-2}e^{-2\xi A}$. The extra site costs $O(s)$ choices in the squared norm. For the omitted third difference coefficient use
++$$
++ \begin{aligned}
++ &\sum_{a,b\ge1} h_{a+b}^2
++       \big(b|W(a)|+a|W(b)|\big)^2\\
++ &\hspace{15mm}\le C\sum_{c\ge2} c^2 h_c^2(c+D)\le CD .
++ \end{aligned}
++$$
++Indeed $\sum_{a<c}|W(a)|^2\le C(c+D)$ and (R4) applies. The difference bounds $CaM/s,CbM/s$ and the $O(s)$ choices of the extra site yield norm cost $CM/(\xi\sqrt s)$. For each of the two retained difference coefficients the replacement of $W$ by a sign costs the same, since
++$$
++ \sum_{a,b\ge1}a^2h_a^2 |W(b)-1|^2\le CD.
++$$
++For (P10) sum first at fixed $r$ and $z-y$, with $O(s)$ choices of $y-x$, and use (R4) on the two remaining offsets. This gives the same estimate.
++
++After these replacements, the Taylor remainder in (P12) costs at most
++$$
++ \frac{CM}{s}\left(\sum_{r\ge1}r^4 h_r^2\right)^{1/2}
++       \le \frac{CM}{s\sqrt\xi}.
++$$
++In this estimate one uses the full $O(s^2)$ offset count, including the region where the shifted cutoff alone is nonzero. Equivalently, first multiply the actual differences by $\zeta_{u_*}$ of (P15), charge the discarded near-coincidence strips using $CrM/s$, and perform Taylor expansion on the retained differences. The telescoping of (P15) is needed only for the leading kernels supported on $\mathcal D\le2s$. As in (P16), the discarded strips cost $C\sqrt{H_0/s}\,M$ by $\sum r^2h_r^2\le C$.
++
++**Old spectators.** The second-order error of the shift of an old slot, summed over all such slots before (P14), is at most
++$$
++ Cs\sum_{r\ge1}r^2 h_r\sum_{b\ne q}|\partial_b^2 f|_*
++       \le \frac{CsM}{\xi d^2}.
++$$
++Here $Cs$ comes from the primitive estimate, which already includes the full $W$ factor. In (P14) replace $W(j-i)$ by its sign on all distinct triples before discarding any strips. By (R4) the cost is at most $C\sqrt{sD}\,M/d$, using (P3) to sum the spectator derivatives. The remaining near-coincidence loss is $C\sqrt{H_0s}\,M/d$ as before.
++
++Since $s\le d$, $s\ge D$ and $H_0\ge D$, all of these errors are bounded by the second estimate in (R5). The exponentially small terms are absorbed uniformly using $s\le DX$ and $\sqrt{H_0/s}\ge X^{-3/8}$. In particular no factor depending on the number of old slots occurs in (R5).
++
++## 3. Iteration and time integration
++
++In (P18) the averaged error is now bounded by $CX^{-1/8}M$ since $s_j\ge\lambda H$. The contraction (P20) is unchanged. The ratio $H/R=X^{-1/2}$ bounds the sum of terminal norms by $2X^{-\beta/2}$. The maximum number of occupied sites is $O(1+\log X)$, since an active path multiplies the scale by at most $\lambda$ at each generation. Summing the primitives and restoring all bonds as in (P21)–(P22) gives
++$$
++ \|P_R^{\rm tot}\|\le CDX,\qquad
++ \|\mathcal J-iL P_R^{\rm tot}\|\le C X^{-\eta},
++ \qquad \eta=\beta/2<1/8 .
++ \tag{R6}
++$$
++In particular the cost of restoring $L$ is at most $C(1+\log X)DX e^{-c\xi A}$, which is absorbed as above. Hence $w(t)\le C(DX+t X^{-\eta})$. Taking $X=(t/D)^{1/(1+\eta)}$ when it exceeds the fixed lower threshold gives the first part of (R1) with $\gamma=\eta/(1+\eta)$. Otherwise $w(t)\le t\sqrt{V_\kappa}$ suffices after increasing the absolute constant.
++
++## 4. Time thresholds and frequency quantiles
++
++The [instantaneous current variance calculation](crossover.md) gives $\|L\mathcal J\|^2\le C\kappa^3$ for $0<\kappa\le1$. This upper estimate alone follows by squaring its coefficient bound $C\kappa^2 e^{-\kappa(a+b)}/a$ and summing. For $\kappa\ge1$, the two-occupied-site sector bound and $\sum_r h_r\le C$ give $\|L\mathcal J\|\le C$. The correlation is real and even by traciality. Thus
++$$
++ 0\le V_\kappa-C_\kappa(t)
++  =\tfrac12\|(e^{itL}-1)\mathcal J\|^2
++  \le \tfrac12 t^2\|L\mathcal J\|^2\le Ct/D
++ \quad(0\le t\le 1/\xi).
++$$
++For $\kappa\le1$ and $t\ge1/\kappa$, [Section 6 of the lower bound](lower.md) gives $C(\kappa+\kappa^2t)\le 2Ct/D$ as an upper bound on the difference. Together with $|C_\kappa(t)|\le V_\kappa$ this proves the second part of (R1).
++
++Put $F_\kappa(t)=w(t)^2/t^2$, extended by $F_\kappa(0)=V_\kappa$. This is the signed second spin moment divided by $t^2$ in the conventions of the lower bound. Its time-average representation is
++$$
++ F_\kappa(t)=\frac{2}{t^2}\int_0^t(t-u)C_\kappa(u)\,du .
++$$
++For any fixed $0<\theta<1$ the following three times lie between $c_\theta D$ and $C_\theta D$, with positive constants depending only on $\theta$,
++$$
++ \inf\{t>0:C_\kappa(t)\le\theta V_\kappa\},\qquad
++ \inf\{t>0:F_\kappa(t)\le\theta V_\kappa\},\qquad
++ \sup\{t>0:F_\kappa(t)>\theta V_\kappa\}.
++ \tag{R7}
++$$
++Indeed both functions exceed the threshold on $[0,c_\theta D]$ by (R1), while $F_\kappa(t)<\theta V_\kappa$ for all $t\ge C_\theta D$. By the positive triangular averaging kernel, $C_\kappa$ must have crossed by $C_\theta D$ as well. This permits later revivals of $C_\kappa$.
++
++Let $\mu_\kappa$ be the current spectral measure for $L$ with total mass $V_\kappa$. For all $\Omega>0$ we have
++$$
++ \mu_\kappa([-\Omega,\Omega])\le C(\Omega D)^{2\gamma},
++ \qquad
++ \mu_\kappa(\{|\omega|\ge\Omega\})\le \frac{C}{\Omega D}.
++ \tag{R8}
++$$
++In fact $F_\kappa(t)=\int\operatorname{sinc}^2(\omega t/2)\,d\mu_\kappa(\omega)$, with $\operatorname{sinc} x=\sin(x)/x$ defined by continuity. Take $t=1/\Omega$ to lower bound this kernel by a positive constant on the central interval and apply (R1). Take $t=4/\Omega$ to upper bound the kernel by $1/4$ outside the interval and use $0\le V_\kappa-F_\kappa(t)\le Ct/D$. It follows that for every fixed $0<\theta<1$,
++$$
++  c_\theta D^{-1}\le
++  \inf\{\Omega>0:\mu_\kappa([-\Omega,\Omega])\ge\theta V_\kappa\}
++  \le C_\theta D^{-1}.
++$$
++These are bounds on scales. They leave open any limiting rescaled profile, as well as the long-time dynamical exponent at fixed $\kappa$.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:54:40.978Z ---
+
+{}
+
+===========================================================================
+
+Event 88 | 2026-12-21T23:57:28.773Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("profiles.md",String.raw`# Long-wavelength probes and uniform lower bounds
+
+Set §J=1§, §\xi=\min(1,\kappa)§, §D=\xi^{-2}§ and use the notation of [the uniform estimate](uniform.md). In particular §\eta=\beta/2§ in (R6) and §\gamma=\eta/(1+\eta)§. Define
+§§
+           B(t)=t(1+t/D)^{-\gamma}.
+§§
+The following bounds hold with absolute constants. Here §W(t)§ is the running maximum of the signed second-moment width. We use §I(k,t)§ for the fiber of the time-integrated current through a cut, as in [the lower proof](lower.md).
+§§
+ \begin{aligned}
+ \sup_{-\pi\le k\le\pi}\|I(k,t)\|&\le C B(t),\\
+ \left\|\int_0^t j_0^3(s)\,ds\right\|_2^2
+          &\le C\min\{B(t),B(t)^2\},\\
+ \frac{W(t)}{t}&\ge c(1+t/D)^{-(1-\gamma)/2}\quad(t>0).
+ \end{aligned}                                                     \tag{F1}
+§§
+The middle line is in the trace norm §\|X\|_2^2=\omega(X^*X)§ for an operator at one **fixed cut**. The last line also holds for the root mean square over §[0,t]§ by (Y14). For sufficiently large §t§ at fixed §\kappa§ one should use the stronger lower bound in (Y1). The purpose of the last line is to have a strictly superdiffusive power beyond the scale §D§ without a range-dependent delay.
+
+## 1. The primitive with an initial weight
+
+We give the details of two variations of [the iteration](power.md). Retain all scales in (R2). For §X§ larger than the absolute threshold, take a root of §m§ slots with scale §d=R=DX§ and weight §f§ as in Section 1 there. For our applications §m=1,2§. Write §M=N_{\rho R}(f)§ and §B_\infty(f)§ for the ordered product with its current slot now using all positive bond lengths. In this paragraph use the truncated product §B(f)§ of that proof. Allow also the equivariance condition
+§§
+       f(\mathbf x+u{\bf1})=e^{iku}f(\mathbf x)\qquad(u\in\mathbb R).
+§§
+In this case the sum is read as the §k§-fiber, taking one translate of each configuration with the phase shown. Indeed for a word with anchor §b§, summing its translates with coefficient §e^{iku}§ gives the coefficient §e^{-ikb}§ at anchor zero, exactly the Fourier convention of the lower proof.
+
+In (P2) all absolute values of derivatives are still invariant under simultaneous translation. Its shifted-lattice estimates, including (P3)–(P4), apply unchanged to the product of an invariant three-coordinate factor with the equivariant old weight. All norm estimates that count Pauli words use absolute values and the shifts of anchors contribute only unit phases. The bounded sector estimates (P5) are uniform in §k§ by the same row and column bounds. The local identities are calculations on absolute coordinates before translation and only the arguments of §f§ change. The arithmetic mean of the three new coordinates shifts by §u§, hence all new weights have the same equivariance. The entire tree estimate (P20) is thus unchanged.
+
+By (R5)–(R6) there is a vector §P§ with
+§§
+       \|P\|\le CRM,\qquad
+       \|B(f)-iL(k)P\|\le C X^{-\eta}M .                          \tag{F2}
+§§
+Indeed the sums of all root and descendant norms, and of terminal norms, are bounded by §2M§ and §2X^{-\eta}M§ respectively. The initial number of slots is bounded and every primitive contains **at least §m+2§ occupied sites**, since it replaces one slot by three distinct spins. Descendants only increase that count. We use (F2) with the truncated current throughout, estimating discarded initial long bonds separately.
+
+## 2. The current at nonzero momentum
+
+Take §m=1§ and §f(x)=e^{ikx}§. Then §M=\sum_{p\ge0}(\rho R |k|)^p/(p!)^2§ is bounded for §|k|R\le1§. The missing bonds in the left-end current cost §Ce^{-c\xi A}§ by (R3). In the fiber the actual cut current has coefficient §h_r\sum_{l=0}^{r-1}e^{ikl}§ on §C_{0,r}^3§. Replacing this coefficient by §rh_r§ incurs an error in norm at most
+§§
+       C |k|\left(\sum_{r\ge1}r^4 h_r^2\right)^{1/2}
+             \le C|k|/\sqrt\xi\le C/X
+§§
+by (R4) when §|k|R\le1§. Consequently (F2) and unitarity imply
+§§
+               \|I(k,t)\|\le C(R+t X^{-\eta})\quad (|k|R\le1).
+§§
+For all §k\ne0§ the continuity equation also gives §\|I(k,t)\|\le 2\sqrt\chi/|e^{ik}-1|\le C/|k|§. Take §X=(t/D)^{1/(1+\eta)}§ above threshold. Then §R=DX\asymp B(t)§ and the two bounds cover all §k§. For smaller §t/D§ use §\|j(k)\|\le C§ from (R4) and increase the absolute constant. This proves the first line of (F1). Integrating §C\min(B(t)^2,k^{-2})§ over the Brillouin zone and using Plancherel proves the second.
+
+Write §\widehat S(k,t)=\sum_x e^{ikx}\omega(S_x^3(t)S_0^3)§. It is real by reflection and traciality. The continuity equation in Section 5 of the lower proof implies
+§§
+     0\le \chi-\widehat S(k,t)
+         =\tfrac12|e^{ik}-1|^2\|I(k,t)\|^2
+         \le C\min\{1,k^2 B(t)^2\}.                              \tag{F3}
+§§
+Consequently if §\ell/B(t)\to\infty§ and §\ell\to\infty§, then for every §g\in C_c^\infty(\mathbb R)§,
+§§
+          \sum_x g(x/\ell)\,\omega(S_x^3(t)S_0^3)\to \chi g(0).
+§§
+Indeed apply Fourier inversion for §g§, bound the difference by §C B(t)^2\ell^{-2}\int p^2|\widehat g(p)|\,dp§ and use periodicity. This gives a subballistic bound for smooth probes without assuming that real-space correlations are nonnegative.
+
+## 3. Dressing the two-end trial operator
+
+Take §\tau=\tanh\kappa\asymp\xi§ and §Q_R§ as in (Y4). Use for §\phi§ the positive half of the Gevrey cutoff of Section 2 of the power proof. For §G=-\phi'§ put
+§§
+   U_R=\frac1R\sum_{x,n}G(|n-x|/R)
+         \left(\sum_{1\le a\le A} a h_a C_{x,x+a}
+                    \times\mathbf S_n\right)^3 ,
+§§
+where the cross product acts on each current term. Then
+§§
+           \|iL Q_R-\tau U_R\|\le C\,\tau R^{-1/2} X^{-\eta}.    \tag{F4}
+§§
+To check this directly in (Y5), the term with §h_c§ is exponentially small since §c>R§ on its support. The terms with §a>A§ in §h_a(\phi_c-\phi_b)§ are bounded in squared norm, excluding the prefactor §\tau^2§, by §C R^{-1}\sum_{a>A}a^2 h_a^2§, using §b\le2R§. For §a\le A§ the difference §\phi_b-\phi_{a+b}§ for the right-hand spectator equals §(a/R)G((a+b)/R)+O(a^2/R^2)§. For the left-hand spectator use §(a/R)G(b/R)§ with §b§ now the distance to the left bond endpoint. In each case there are §O(R)§ offsets. The squared Taylor loss is bounded by §C R^{-3}\sum_a a^4 h_a^2\le C/(\xi R^3)§ by (R4). These bounds give (F4), using the exponential estimate following (R4).
+
+Split §U_R§ by order of the two slots and by component. Each piece is a root in (F2) with §m=2§, §k=0§, one old Pauli spectator and weight §\pm G(|n-x|/R)/(2R)§ in its order region, zero elsewhere. Its support has gap at least §R§ and §M\le C R^{-1/2}§. Indeed each derivative of order §p§ is bounded by §C^{p+1}(p!)^2 R^{-p-1}§ and the shifted sum has §O(R)§ terms. Decrease §\rho§ before choosing the contraction constants if necessary to allow these finitely many kernels as well. The estimates above use this common choice.
+
+Sum the corresponding primitives into §P§. Then
+§§
+          \|P\|\le C\sqrt R,\quad
+          \|U_R-iLP\|\le C R^{-1/2}X^{-\eta},\quad
+          (\mathcal J,P)=0 .
+§§
+The last identity follows because every term has at least four occupied sites. Set §A_R=Q_R-\tau P§. By (Y4), (F4) and §R=DX§,
+§§
+    |(\mathcal J,A_R)|\ge1/8,\qquad
+    \|A_R\|\le C\sqrt X,\qquad
+    \|LA_R\|\le C D^{-1} X^{-1/2-\eta} .
+§§
+Use (Y13) and take §X=(t/D)^{1/(1+\eta)}§ above threshold. Both terms in the parenthesis in
+§§
+          t\le C W(t)(\sqrt X+(t/D) X^{-1/2-\eta})
+§§
+then have order §(t/D)^{(1-\gamma)/2}§. For bounded §t/D§ use Section 6 of the lower proof for §t\ge1§. For §t<1§ one may take §R=1§ directly in (Y4), (Y6), (Y13). This proves the last line of (F1).
+`)
+
+
+--- Output at 2026-12-21T23:57:29.291Z ---
+
+{}
+
+===========================================================================
+
+Event 93 | 2026-12-21T23:58:01.018Z | aux2 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Update File: pc2169/materials/uniform.md
+@@
+-These are bounds on scales. They leave open any limiting rescaled profile, as well as the long-time dynamical exponent at fixed $\kappa$.
++## 5. A matching spectral tail and the initial loss of current memory
++
++There are absolute constants $c_0,c_1>0$ such that
++$$
++ \begin{aligned}
++ \mu_\kappa(\{|\omega|>\Omega\})&\asymp
++        \min\{1,1/(D\Omega)\}
++           &&(0<\Omega\le c_0\xi),\\
++ V_\kappa-C_\kappa(t)&\asymp \min\{\xi^3 t^2,t/D\}
++           &&(0<t\le c_1D),\\
++ V_\kappa-F_\kappa(t)&\asymp \min\{\xi^3 t^2,t/D,1\}
++           &&(t>0).
++ \end{aligned}
++ \tag{R9}
++$$
++All comparison constants are absolute. This section uses the high-frequency upper bound of (R8), which follows from the short-time estimate alone. It needs only one cubic primitive and is independent of the recursive contraction.
++
++**A single probe.** Use (P7) with $f=1$, no old spectators and the full Hamiltonian. Denote the primitive by $P_s$. It is a finite-word vector at every fixed $s$. For all $s\ge1/\xi$,
++$$
++ \|P_s\|^2\le Cs(s+D),\qquad
++ \|L P_s\|^2\le C(1+D/s),\qquad
++ \left|(\mathcal J,iLP_s)-V_\kappa\right|\le \frac{C}{\xi s}.
++ \tag{R10}
++$$
++Here $s$ can be much smaller than $D$. The first bound is the primitive count of Section 2 before using $s\ge D$. To justify the commutator calculation one may take the bond truncation to infinity at fixed $\kappa,s$, by (P5). The identities for each fixed output support then involve all bonds. In particular the three-term cancellation preceding (P11) is exact.
++
++Write the two-site part of $iLP_s$ as $\mathcal J+E_2$. By (P9) with $G=\Phi_s$, only $|x|\le 2s$ occurs. Replacing $\Phi_s(i,i+r,i+x)$ by $\Phi_s(i,i,i+x)$ gives a norm error at most
++$$
++ \frac C s\left(\frac{\sqrt s}{\xi}
++              +\log(2/\xi)\sqrt{s+D}\right)
++ \le \frac C{\xi\sqrt s}.
++$$
++The first bound follows from the sums with $l_r$ in Section 2, with no bond cutoff. For the second use $\log(2/\xi)\le C\sqrt s$ and $\log(2/\xi)\le C/\xi$. By the scalar identity the replaced expression agrees with $\mathcal J$ for $|x|\le s$, and its difference outside this region has norm bounded by $C(\sum_{x>s}x^2h_x^2)^{1/2}\le C/\sqrt s$. Thus $\|E_2\|\le C/(\xi\sqrt s)$.
++
++For the overlap, the part of $\mathcal J$ with distances above $s/4$ has norm at most $C/\sqrt s$, so it pairs with $E_2$ at cost $C/(\xi s)$. For $0<|x|\le s/4$ the original cutoff equals one whenever $|r|\le s/2$. For $|r|>s/2$ we have $|x-r|>s/4$, so both $|W(r)|$ and $|W(x-r)|$ are bounded by an absolute constant. By (P9) the coefficient error at such $x$ is bounded by
++$$
++ C(1+|W(x)|)\sum_{r>s/2}h_r\le \frac C s(1+|W(x)|).
++$$
++Pairing this error with $\mathcal J$ costs at most $C/(\xi s)$ by $\sum_{x\ge1}xh_x(1+|W(x)|)\le C/\xi$. The four-site part is orthogonal to the current. This proves the last bound in (R10).
++
++For the four-site norm, keep the actual differences and the full $W$ factors in (P10) and in the three coefficients just before (P11). In (P10), $|\Delta G|\le Cr/s$ for every $r$. For each fixed $r$ and $z-y$ the two support regions are centered at $x$ and $x+r$. Thus there are $O(s)$ choices of $y-x$ in their union even when $r\gg s$, and $|z-y|\le2s$. The squared norm costs at most
++$$
++ C s^{-2}\sum_{r\ge1}r^2h_r^2\cdot s\sum_{0<|b|\le2s}|W(b)|^2
++             \le C(1+D/s).
++$$
++For the first difference coefficient $h_a W(b)\Delta_1$, nonzero terms require $b\le2s$ and $|k-w|\le2s$ in the notation $u<v<w$ of (P11). Since $|\Delta_1|\le Ca/s$, this gives the same bound. For $h_b W(a)\Delta_2$ use $a\le2s$, $|k-u|\le2s$ and $|\Delta_2|\le Cb/s$. For the third coefficient use the sum with $h_{a+b}^2$ in Section 2, with $O(s)$ possible extra sites for each $a,b$. Its squared norm is at most $CD/s$. In all these counts, assigning the four sites of an output word to the four roles has bounded multiplicity. This completes (R10).
++
++**Low-frequency subtraction.** Choose an absolute $B\ge1$ large enough that $(\mathcal J,iLP_s)$ has modulus at least $1/16$ for every $s\ge B/\xi$, by (R10). Use the nonempty interval
++$$
++                        B/\xi\le s\le BD .
++$$
++Let $E_{\le y}$ denote the spectral projection of $L$ onto $[-y,y]$. By the second inequality in (R8),
++$$
++ \|E_{\le y} L\mathcal J\|^2
++ \le \int_0^y 2u\,\mu_\kappa(\{|\omega|>u\})\,du\le Cy/D .
++$$
++For $y=\alpha/s$ the overlap with the low-frequency part of $\mathcal J$ is bounded by
++$$
++ |(E_{\le y}\mathcal J,iLP_s)|
++ \le \|E_{\le y}L\mathcal J\|\,\|P_s\|
++ \le C\sqrt{\alpha(1+s/D)}\le C\sqrt{\alpha(1+B)} .
++$$
++Fix $0<\alpha<1$ small enough for this to be at most $1/32$. The remaining overlap and Cauchy-Schwarz imply
++$$
++ \mu_\kappa(\{|\omega|>\alpha/s\})
++       \ge \frac{1}{32^2\|LP_s\|^2}\ge c\frac{s}{s+D}.
++$$
++Take $s=\alpha/\Omega$ for $\alpha/(BD)\le\Omega\le\alpha\xi/B$. For smaller $\Omega$ use monotonicity and $s=BD$. This proves the first assertion in (R9) with $c_0=\alpha/B$, using (R8) and bounded total mass for the other direction.
++
++**A frequency band.** Let $c_*>0$ be the lower comparison constant in the first line of (R9) and $C_*$ the upper constant in the second inequality of (R8). Choose
++$$
++ 0<c_1\le\min(1,c_* /(2C_*)),\qquad
++ 0<b<\min(1,c_0 c_1,c_* /(2C_*)),\qquad t_0=b/(c_0\xi).
++$$
++Then $t_0\le c_1 D$. For $t_0\le t\le c_1D$ the band $b/t<|\omega|<1/t$ has mass at least
++$$
++ c_*\min(1,t/(bD))-C_*t/D\ \ge\ (c_*/2)t/D .
++$$
++For $t\le bD$ this follows from the choice of $b$, and for $t\ge bD$ from the choice of $c_1$. On this band $1-\cos(\omega t)\ge 1-\cos b$. For $0<t<t_0$ use instead the band at $t_0$, of mass at least $(c_*/2)t_0/D$. There $1-\cos(\omega t)\ge c b^2(t/t_0)^2$, giving a lower bound of order $t^2/(D t_0)\asymp\xi^3t^2$. The upper bounds were proved in Section 4. This proves the second line of (R9).
++
++For $t\le c_1D$ the same comparison holds for $V_\kappa-F_\kappa(t)$ by the triangular average, restricting to $t/4\le u\le t/2$ for the lower bound. For $t\ge c_1D$ the set $|\omega|>c_0/D$ has mass bounded below by an absolute constant by the first line of (R9). On this set $1-\operatorname{sinc}^2(\omega t/2)$ is bounded below by a positive constant since $|\omega t/2|\ge c_0c_1/2$. This proves the final line of (R9).
++
++For example, in the joint limit $\kappa\downarrow0$, $a\downarrow0$ with $a\ge\kappa$, the loss $V_\kappa-C_\kappa(a\kappa^{-2})$ is of order $a$. These estimates leave open its precise coefficient, any limiting rescaled profile, and the long-time dynamical exponent at fixed $\kappa$.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T23:58:01.541Z ---
+
+{}

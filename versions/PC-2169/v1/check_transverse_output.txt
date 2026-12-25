@@ -1,0 +1,24 @@
+Prime 232792561 verified by trial division
+N=2..15, all Fourier modes, orders 1..6, S+ evolved with S- probe
+u=1/3, 56 rows per degree
+  order 1  rank 3  zero residual  Beta moment mod P = 155195041
+  order 2  rank 6  zero residual  Beta moment mod P = 215548668
+  order 3  rank 10  zero residual  Beta moment mod P = 229918579
+  order 4  rank 15  zero residual  Beta moment mod P = 82387491
+  order 5  rank 21  zero residual  Beta moment mod P = 84835698
+  order 6  rank 28  zero residual  Beta moment mod P = 33671718
+u=-3/5, 56 rows per degree
+  order 1  rank 3  zero residual  Beta moment mod P = 139675536
+  order 2  rank 6  zero residual  Beta moment mod P = 192441851
+  order 3  rank 10  zero residual  Beta moment mod P = 81942981
+  order 4  rank 15  zero residual  Beta moment mod P = 198227522
+  order 5  rank 21  zero residual  Beta moment mod P = 108100174
+  order 6  rank 28  zero residual  Beta moment mod P = 182920573
+u=0/1, 56 rows per degree
+  order 1  rank 3  zero residual  Beta moment mod P = 0
+  order 2  rank 6  zero residual  Beta moment mod P = 155195041
+  order 3  rank 10  zero residual  Beta moment mod P = 0
+  order 4  rank 15  zero residual  Beta moment mod P = 186234049
+  order 5  rank 21  zero residual  Beta moment mod P = 0
+  order 6  rank 28  zero residual  Beta moment mod P = 199536481
+All finite-field checks passed.

@@ -1,0 +1,8 @@
+drift 32/33 first residual 544/20625
+post-emission 141/1325 post-absorption 21/325
+stationary coefficient 1823/7579
+single-interval comparison (4715) 15449/1789425
+n 1 variance floor 544/20625
+n 2 variance floor 24397/268125
+n 10 variance floor 162997/268125
+n 100 variance floor 1722247/268125

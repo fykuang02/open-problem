@@ -1,0 +1,7 @@
+length 3 ticks 0 nonzero eigenvalues 1 agreement True
+length 1 ticks 1 nonzero eigenvalues 8 agreement True
+length 2 ticks 1 nonzero eigenvalues 25 agreement True
+length 3 ticks 1 nonzero eigenvalues 25 agreement True
+length 1 ticks 2 nonzero eigenvalues 9 agreement True
+length 2 ticks 2 nonzero eigenvalues 49 agreement True
+Homogeneous one-pair growth factor 0.5390983741

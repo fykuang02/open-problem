@@ -1,0 +1,18 @@
+Source odds floor at 1e9 = 78616624
+Q = 69557405743047146274327818123/70164788638405222951000000000
+Exact residuals: 3236 shell representatives.
+source 0 max upper integer at 2^40 = -263319
+source 1 max upper integer at 2^40 = -43988
+source 3 max upper integer at 2^40 = -55864
+source 6 max upper integer at 2^40 = -45822
+source 7 max upper integer at 2^40 = -53467
+source 15 max upper integer at 2^40 = -75144
+source 22 max upper integer at 2^40 = -48267
+source 23 max upper integer at 2^40 = -79111
+source 24 max upper integer at 2^40 = -107409
+source 25 max upper integer at 2^40 = -53921
+source 27 max upper integer at 2^40 = -62444
+source 30 max upper integer at 2^40 = -48087
+source 60 max upper integer at 2^40 = -47745
+source 105 max upper integer at 2^40 = -42997
+PASS arbitrary precision fields: 3670016

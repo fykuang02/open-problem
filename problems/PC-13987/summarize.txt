@@ -1,0 +1,30 @@
+N=100 draws=100
+  open mean 0.000934849254 SE 0.00025 median 0.00023601936 largest share 0.25195
+  N*mean 0.09348493 N^2*mean 9.348493
+  open terms / open mean, first 0.617635 D 0.958589 P 0.0414113 DP -5.569e-08 A 0.915259 B 0.0486073 AB -0.0052772
+  closed mean 0.00304732537 median 0.0006697294 D/closed 0.98325 A/closed 0.952456
+  A count mean 51.4600 max photon in D 0.0017707
+  mesh and extrapolation max 2.6e-08 6.674e-10
+  full vs closed sample Pearson 0.476249 rank correlation 0.889373
+  dominant open draw 21, closed draw 73
+  omit largest open draw, N*mean 0.07063744 D/open 0.946551 A/open 0.888075
+N=300 draws=100
+  open mean 0.000401879009 SE 0.000145 median 3.9943668e-05 largest share 0.24985
+  N*mean 0.1205637 N^2*mean 36.16911
+  open terms / open mean, first 0.638349 D 0.987132 P 0.0128683 DP -1.847e-08 A 0.937797 B 0.0529114 AB -0.0035772
+  closed mean 0.00198120974 median 8.9732631e-05 D/closed 0.997138 A/closed 0.972652
+  A count mean 144.2900 max photon in D 0.00083894
+  mesh and extrapolation max 3.548e-08 2.582e-10
+  full vs closed sample Pearson 0.824982 rank correlation 0.936778
+  dominant open draw 3, closed draw 97
+  omit largest open draw, N*mean 0.09135442 D/open 0.983142 A/open 0.917388
+N=1000 draws=100
+  open mean 0.000264969401 SE 0.000139 median 6.7715165e-06 largest share 0.40343
+  N*mean 0.2649694 N^2*mean 264.9694
+  open terms / open mean, first 0.595177 D 0.998096 P 0.00190366 DP -2.389e-09 A 4.04671 B 3.06992 AB -6.1185
+  closed mean 0.00269613249 median 1.1119295e-05 D/closed 0.99981 A/closed 0.968502
+  A count mean 467.1600 max photon in D 0.00044787
+  mesh and extrapolation max 8.929e-08 1.728e-10
+  full vs closed sample Pearson 0.727625 rank correlation 0.971701
+  dominant open draw 91, closed draw 73
+  omit largest open draw, N*mean 0.1596682 D/open 0.996867 A/open 6.10436

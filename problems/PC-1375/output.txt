@@ -1,0 +1,4 @@
+L 2 rank H 3 prefix/suffix ranks 2 2 last power 0
+L 4 rank H 15 prefix/suffix ranks 8 8 last power 4
+L 6 rank H 63 prefix/suffix ranks 32 32 last power 16
+L 8 rank H 255 prefix/suffix ranks 128 128 last power 64

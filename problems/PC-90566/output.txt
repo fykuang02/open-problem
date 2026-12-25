@@ -1,0 +1,4 @@
+q 2 gate and path checks OK, return through 64 steps 0.250000000000 limit 1/4
+q 3 gate and path checks OK, return through 64 steps 0.111111111111 limit 1/9
+q 7 gate and path checks OK, return through 64 steps 0.020408163265 limit 1/49
+exiting legs and gate counts checked through h=100

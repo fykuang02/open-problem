@@ -1,0 +1,19 @@
+Verified endpoint signs, normalizations, tails and high-mode slope.
+Cells: 4096 degree: 22 integer scale: 1000000000000000000000000000000
+Certified lower bounds (rounded down)
+P                        99999/100000
+Q                        99999/100000
+V                        144737/100000
+k0 complement exterior   9897/50000
+k1 complement exterior   4369/50000
+k1 complement interior   13/500
+k1 scalar exterior       41829/6250
+k1 scalar interior       18073/25000
+k2 complement exterior   27013/50000
+k2 complement interior   14151/12500
+k2 scalar exterior       29329/6250
+k2 scalar interior       17299/20000
+k3 complement exterior   70763/50000
+k3 complement interior   37013/10000
+k3 scalar exterior       74459/25000
+k3 scalar interior       3409/50000

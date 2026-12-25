@@ -1,0 +1,6 @@
+N 8 two-buffer CMI 0.040363855
+N 12 two-buffer CMI 0.015105112
+N 16 two-buffer CMI 0.007374067
+Ising N 8 entropy defect -0.0577191279
+Ising N 16 entropy defect -0.00146319315
+Ising N 32 entropy defect -3.97747119e-07

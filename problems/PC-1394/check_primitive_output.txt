@@ -1,0 +1,9 @@
+weights=(3, 3, 10) N=4 epsilon=+1 narrow=False U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(2, 2, 5, 7) N=3 epsilon=+1 narrow=False U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(3, 3, 10) N=4 epsilon=+1 narrow=True U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(2, 2, 5, 7) N=3 epsilon=+1 narrow=True U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(3, 3, 10) N=4 epsilon=-1 narrow=False U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(2, 2, 5, 7) N=3 epsilon=-1 narrow=False U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(3, 3, 10) N=4 epsilon=-1 narrow=True U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+weights=(2, 2, 5, 7) N=3 epsilon=-1 narrow=True U3=0 U10=0 U13=0 U12=0 U2=0 U17=0
+All checks passed, including omission controls.

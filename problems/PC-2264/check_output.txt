@@ -1,0 +1,6 @@
+Order 0 uncancelled Pauli orbits 0
+Order 1 uncancelled Pauli orbits 0
+Order 2 uncancelled Pauli orbits 0
+Orbits of [V, P]/(2i) in Pauli normalization: 48
+Squared trimer chirality norm (spin normalization): 6 / 64
+PASS

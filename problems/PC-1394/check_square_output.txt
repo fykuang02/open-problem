@@ -1,0 +1,22 @@
+All momentum branches, q = [0.0, 0.17, 0.61, 0.93, 1.0]
+m=2   final permutations=2   full block exchanges=0   branch-resolved tests=8
+m=3   final permutations=6   full block exchanges=0   branch-resolved tests=48
+m=4   final permutations=24   full block exchanges=4   branch-resolved tests=384
+Finite momentum law   nonzero ordered quartets=532   I=0.00243339520627
+  q      ordered K2 + cuts      F1 + F5
+  0.00    0.000000000000     0.000000000000
+  0.17    0.000141570675     0.000141570675
+  0.61    0.000961909566     0.000961909566
+  0.93    0.002107415759     0.002107415759
+  1.00    0.002433395206     0.002433395206
+F1 vs F5 integrated            max error below 3e-12
+F2 conditional vs weighted     max error below 3e-12
+F2 sums                        max error below 3e-12
+F3 all cuts                    max error below 3e-12
+F4 marked displacement         max error below 3e-12
+K2 braid amplitudes            max error below 3e-12
+q=0 two-color reduction        max error below 3e-12
+Continuum F5 diagnostics with a uniform midpoint momentum mesh
+  N= 32   I=0.0103637078
+  N= 64   I=0.0103636314
+  N=128   I=0.0103636270

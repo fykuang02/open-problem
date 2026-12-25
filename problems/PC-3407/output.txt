@@ -1,0 +1,4 @@
+50 radial identities and Hamiltonian drifts, spherical sum check passed
+k 10 rescaled leakage 1.11073 residence 1.01756
+k 30 rescaled leakage 1.02462 residence 0.98694
+k 80 rescaled leakage 1.00888 residence 0.98505

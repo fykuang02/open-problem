@@ -1,0 +1,13 @@
+w=1 L=1 depth=2 hits=1 NPT=True
+w=1 L=4 depth=8 hits=17 NPT=True
+w=1 L=16 depth=32 hits=129 NPT=True
+w=2 L=2 depth=5 hits=9 NPT=True
+w=2 L=8 depth=17 hits=65 NPT=True
+w=2 L=32 depth=65 hits=385 NPT=True
+w=4 L=4 depth=11 hits=49 NPT=True
+w=4 L=16 depth=35 hits=257 NPT=True
+w=4 L=64 depth=131 hits=1281 NPT=True
+w=8 L=8 depth=23 hits=225 NPT=True
+w=8 L=32 depth=71 hits=1025 NPT=True
+w=8 L=128 depth=263 hits=4609 NPT=True
+coarse covering tests 15696

@@ -1,0 +1,4 @@
+Current overlap, one-odd-site norm and bond gradient checks passed.
+Outer variable added at site 2
+Outer variable added at site 3
+Outer variable added at site 4

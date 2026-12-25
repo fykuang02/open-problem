@@ -1,0 +1,5 @@
+cutoff 1/100 response lower bound 0.3806297122855143
+cutoff 1/10000 response lower bound 0.5606497140857143
+early loss upper bound 0.24290833333333334 margin 0.31774138075238095
+Gaussian, b 5 time 0.044144 frequency 0.044148
+Gaussian, b 100 time -3.369615 frequency -3.369531

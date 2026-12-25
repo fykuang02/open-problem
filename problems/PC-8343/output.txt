@@ -1,0 +1,6 @@
+s 0 scaled ratios 1 1 1 1
+s 1 scaled ratios 2.13312 2.13333 2.13333 2.13333
+s 2 scaled ratios 8.51039 8.53333 8.53333 8.53333
+s 3 scaled ratios 20.0185 25.6232 27.6288 28.6581
+s 4 scaled ratios 17.0491 17.1235 17.1236 17.1236
+s 6 scaled ratios 3.34333 3.3438 3.3438 3.3438

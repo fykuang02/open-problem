@@ -1,0 +1,7 @@
+Linear arm first-arrival indices and signs passed, distances 2 to 9
+Quartic test period 7.416298709
+distance 2 mean square 1.233182848
+distance 3 mean square 2.393622516
+distance 4 mean square 4.646062292
+distance 5 mean square 9.018086769
+PASS. These tests do not simulate the rare-event or long-time limit.

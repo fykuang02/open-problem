@@ -1,0 +1,4 @@
+N 64 single-column relative entropy 0.0298732
+N 100 single-column relative entropy 0.0120156
+N 196 single-column relative entropy 0.0145686
+Clipped cell formula 1.175759107 = 1.175759107

@@ -1,0 +1,9 @@
+chi=2.549646778 count=1.699764519 crossing=1.442804935
+s=0.25 theta=0.30 unit, equation, deficit and zero pass
+s=0.40 theta=-0.65 unit, equation, deficit and zero pass
+s=0.80 theta=1.40 unit, equation, deficit and zero pass
+s=0.32 theta=0.00 unit, equation, deficit and zero pass
+step=0.05 curvature=0.8489183 exact=0.8498823
+step=0.02 curvature=0.8497278 exact=0.8498823
+step=0.005 curvature=0.8498726 exact=0.8498823
+step=0.001 curvature=0.8498819 exact=0.8498823

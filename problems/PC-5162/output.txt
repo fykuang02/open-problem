@@ -1,0 +1,8 @@
+predicted D 0.0771250992543
+k 0.04   apparent D 0.0771160676419
+k 0.02   apparent D 0.0771199458773
+k 0.01   apparent D 0.0771209155895
+periods    200   scaled charge 1.00711160975
+periods   2000   scaled charge 1.00099956119
+periods  20000   scaled charge 1.00010299003
+periods 200000   scaled charge 1.00001032928

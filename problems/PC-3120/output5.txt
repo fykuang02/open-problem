@@ -1,0 +1,20 @@
+Verified endpoint signs, normalizations, tails and boundary layer profile.
+Cells: 4096 degree: 22 integer scale: 1000000000000000000000000000000
+Certified lower bounds (rounded down)
+P                        99999/100000
+Q                        99999/100000
+V minus 7/5              5127/50000
+k0 complement exterior   6939/12500
+k1 complement exterior   3309/50000
+k1 complement interior   18737/100000
+k1 scalar exterior       702673/100000
+k1 scalar interior       8807/12500
+k2 complement exterior   52183/100000
+k2 complement interior   19963/25000
+k2 scalar exterior       502673/100000
+k2 scalar interior       88909/100000
+k3 complement exterior   192183/100000
+k3 complement interior   53903/10000
+k3 scalar exterior       302673/100000
+k3 scalar interior       171/100000
+profile bound            89/6250

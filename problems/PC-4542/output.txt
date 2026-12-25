@@ -1,0 +1,6 @@
+Disconnected exterior swaps and all weight slices through m=14 passed.
+time and clean annulus norm 2 0.9129888
+time and clean annulus norm 6 0.8543287
+time and clean annulus norm 14 0.8225250
+time and clean annulus norm 40 0.8168993
+time and clean annulus norm 100 0.8163577

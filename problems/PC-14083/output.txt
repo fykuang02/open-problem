@@ -1,0 +1,4 @@
+odd t 3 bracelets 4 Lie rank modulo 101 10 M2 2.00000000
+odd t 5 bracelets 8 Lie rank modulo 101 36 M2 4.00000000
+odd t 7 bracelets 18 Lie rank modulo 101 171 M2 7.11111111
+open-chain trace moduli and full-length alternating words passed

@@ -1,0 +1,6 @@
+N 5 scaled amplitude 0.32976182 scaled first term 0.24707381
+open 0.009883023 first 0.009882952
+N 12 scaled amplitude 0.32750450 scaled first term 0.23261944
+N 24 scaled amplitude 0.32748012 scaled first term 0.23235629
+N 48 scaled amplitude 0.32746794 scaled first term 0.23222489
+N 96 scaled amplitude 0.32746185 scaled first term 0.23215924

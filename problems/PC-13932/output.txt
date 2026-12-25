@@ -1,0 +1,5 @@
+delta 0.5 scaled H1 norms [2.01506, 2.06962, 2.08211] successive differences [0.16237, 0.04541]
+delta 0.05 scaled H1 norms [2.02043, 2.07094, 2.08244] successive differences [0.15226, 0.04257]
+delta 0.001 scaled mean 2.998618 scaled threshold 1.498643
+delta 1e-06 scaled mean 3.136887 scaled threshold 1.580492
+delta 1e-09 scaled mean 3.141444 scaled threshold 1.586732

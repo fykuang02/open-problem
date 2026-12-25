@@ -1,0 +1,19 @@
+Verified endpoints, radial mean estimate, coefficient tails and high-mode slope.
+Cells: 1024 degree: 22 integer scale: 1000000000000000000000000000000
+Certified lower bounds (rounded down)
+P                        99999/100000
+Q                        99999/100000
+V                        69149/50000
+k0 exterior              41011/50000
+k1 complement exterior   10931/50000
+k1 complement interior   59311/100000
+k1 scalar exterior       39507/6250
+k1 scalar interior       77959/100000
+k2 complement exterior   69011/50000
+k2 complement interior   80777/50000
+k2 scalar exterior       27007/6250
+k2 scalar interior       78367/100000
+k3 complement exterior   141011/50000
+k3 complement interior   19771/12500
+k3 scalar exterior       9441/3125
+k3 scalar interior       16329/100000

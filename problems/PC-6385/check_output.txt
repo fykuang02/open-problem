@@ -1,0 +1,31 @@
+python -B -I certificate.py
+3.14.0 2.4.3 1.17.1
+R=1, span=8, transpose sign=-1, 462 trials
+R=2, span=10, transpose sign=1, 439 trials
+delta in [2/5,2], mesh 1/20, minimum gap bound 0.035595113
+delta=1/2, frequency 1/2 lower R1, upper R2 0.659734492 0.556795524
+delta=1/2, frequency 3/4 lower R1, upper R2 0.746225725 0.615411118
+R=1, span=9, transpose sign=-1, 1203 trials
+R=2, span=11, transpose sign=1, 973 trials
+delta=1/2, frequency 1/4, lower R1, upper R2 0.5004005604247181 0.4843720522461752
+strict R1 > R2 at delta=1/2 for every frequency >= 1/4
+
+python -B -I check_twosite.py
+R=1 delta=1/2 s=1/4   0.380017791944 < two-site upper bound < 0.380017791945
+R=1 delta=1/2 s=1/2   0.577549055300 < two-site upper bound < 0.577549055301
+
+python -B -I test_ring.py
+R=1, L=12, dim=322, parity=-1, commutators=23, Gram=47x47, current norm per site=1320/3864: PASS
+R=1, L=12, dim=322, parity=+1, commutators=17, Gram=35x35, current norm per site=1320/3864: PASS
+R=2, L=17, dim=664, parity=-1, commutators=11, Gram=23x23, current norm per site=11152/11288: PASS
+R=2, L=17, dim=664, parity=+1, commutators=7, Gram=15x15, current norm per site=11152/11288: PASS
+
+python -B -I check_charge.py
+XXZ local divergence polynomial through degree 3 verified
+R=1 open-chain squeezing, L=17, N=1..4 verified
+R=2 open-chain squeezing, L=17, N=1..4 verified
+R=2 obstruction, isolated two-particle matrix element divided by i = 1
+R=1 normalized squared force in (763/1000, 765/1000)
+R=2 normalized squared force in (1666/1000, 1669/1000)
+Gamma mass outside [1,18] below 0.021
+

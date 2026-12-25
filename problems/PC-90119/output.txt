@@ -1,0 +1,4 @@
+N rank actual minimum / two-matrix minimum 6 5 0.9122824 0.9068888
+N rank actual minimum / two-matrix minimum 8 5 0.9184637 0.9156143
+N rank actual minimum / two-matrix minimum 10 5 0.9128587 0.9147648
+Quadrature and noncommuting ODE checks passed.

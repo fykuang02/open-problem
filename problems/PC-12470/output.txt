@@ -1,0 +1,13 @@
+Harmonic N=3, both conductances 0.241635688, matrix tests passed
+Harmonic N=6, both conductances 0.241635688, matrix tests passed
+Harmonic N=10, both conductances 0.241635688, matrix tests passed
+alpha=1.4, D=0.70464653, predicted kappa/L^(2-alpha)=0.82305803
+  L=  32, scaled transmission amplitude=0.72470884, ratio=0.880508
+  L= 128, scaled transmission amplitude=0.77563525, ratio=0.942382
+  L= 512, scaled transmission amplitude=0.80115208, ratio=0.973385
+  L=2048, scaled transmission amplitude=0.81318168, ratio=0.988000
+alpha=1.6, D=1.30848115, predicted kappa/L^(2-alpha)=1.28452599
+  L=  32, scaled transmission amplitude=0.94919339, ratio=0.738944
+  L= 128, scaled transmission amplitude=1.08407184, ratio=0.843947
+  L= 512, scaled transmission amplitude=1.16761656, ratio=0.908986
+  L=2048, scaled transmission amplitude=1.21705473, ratio=0.947474

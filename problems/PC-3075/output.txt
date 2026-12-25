@@ -1,0 +1,6 @@
+ground rank 4 tower kernel 8 complement 19
+telescoped three-site remainder kills all eight vectors
+all nine adjacent overlap matrix units verified
+length 4 tested register paths 12
+length 6 tested register paths 162
+length 8 tested register paths 1944

@@ -1,0 +1,10 @@
+dense L 6 edge, force and norm passed
+k 0.2500 R 8 force2 R/limit 0.9450121 distance2/(k+k2 R) 0.0262483
+k 0.2500 R 16 force2 R/limit 0.9562925 distance2/(k+k2 R) 0.0381102
+k 0.2500 R 32 force2 R/limit 0.9719769 distance2/(k+k2 R) 0.0473175
+k 0.1250 R 16 force2 R/limit 0.9880140 distance2/(k+k2 R) 0.0284946
+k 0.1250 R 32 force2 R/limit 0.9829729 distance2/(k+k2 R) 0.0402693
+k 0.1250 R 64 force2 R/limit 0.9872123 distance2/(k+k2 R) 0.0493683
+k 0.0625 R 32 force2 R/limit 1.0121561 distance2/(k+k2 R) 0.0291384
+k 0.0625 R 64 force2 R/limit 0.9975217 distance2/(k+k2 R) 0.0408656
+k 0.0625 R 128 force2 R/limit 0.9953760 distance2/(k+k2 R) 0.0499196

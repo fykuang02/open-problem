@@ -1,0 +1,16 @@
+# Replacement along trees
+
+A fan here has a path $1,\ldots,2r$ with $r\ge2$, and a hub adjacent to the entire path. Its two ports are the endpoints. With either port deleted, a matching is determined by the hub partner, at an odd position on the remaining path. Adjacent choices differ by a four-flip. Transfer between holes has length exactly two via the hub, since deleting the hub and both endpoints leaves an even path. The two deletion spaces together use every edge. Spokes follow by parity. Matching the hub at the far endpoint after deleting the first endpoint uses all even-starting path edges. Matching it at the remaining vertex nearest the deleted endpoint, once for each deletion, covers the odd-starting edges together (this uses $r\ge2$).
+
+Take a tree and replace its edges by such fans, identifying endpoints with the tree vertices. Allow external ports only at tree vertices. Once a tree vertex $v$ is deleted, the internal space is the product of fan matchings with the endpoint toward $v$ deleted in each fan. To see this, any branch off $v$ includes its first fan minus $v$ and further attached subtrees contributing even numbers of new vertices. Each such attached subtree excluding its attachment has even order and no other exit, so cannot use the attachment in the matching. Continue recursively. Thus the internal threshold is at most four. In transferring from $v$ to $w$ exactly the fans on the tree path change their deleted endpoints. Taking identical choices elsewhere gives
+$$
+ \delta(v,w)=2\,{\rm dist}_T(v,w).
+$$
+
+Suppose a balanced plane bipartite quotient has these parts on the black side and singleton whites, with embeddings respecting the connections. Replace each fan instead by a two-edge path. In this bipartite graph $J$ the same tree rule holds, with unique internal matchings and identical transfer costs. Consequently, for every $k\ge4$, the original and simplified graphs have the same connected components under projection in the sense of [R3](reduction.md). This works for a single fan as well. If every tree leaf is a usable port, every tree edge can see each direction of deletion, giving full internal edge coverage.
+
+For example start from an even cycle of length $f\ge4$. At each black site take two fork vertices at tree distance $D-2$, allowing one common vertex when $D=2$. Put two leaves at each fork, in separate consecutive groups even when the forks coincide. Connect each group by individual edges to the corresponding neighboring white. Expand the tree edges into fans. The result is simple, plane and nonbipartite. The quotient has pairs of parallel edges. Every quotient choice of cycle matching and one edge in each matched pair is possible. Hence every edge is allowed. The two possible cycle matchings interchange at cost
+$$
+ f+2D(f/2)=(D+1)f,
+$$
+whereas the parallel-edge switches cost six. Only a full circuit can change the cycle matching. The minimum uniform budget is therefore exactly $(D+1)f$, while the fans can grow arbitrarily. In fact there is no nontrivial cut consisting of pairwise vertex-disjoint edges. Every triangle, hence every tree of fans, must stay together. Each white has two edges to each neighbor part, forcing all parts to stay together.

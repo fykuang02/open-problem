@@ -1,0 +1,17 @@
+a/b, r, eta 0.45 0.8 0.6
+N 6 dominant-mode P 0.158568
+N 12 dominant-mode P 0.080236
+N 24 dominant-mode P 0.040119
+N 36 dominant-mode P 0.026746
+a/b, r, eta 0.65 0.51 0.6
+N 6 dominant-mode P 0.665342
+N 12 dominant-mode P 0.797562
+N 24 dominant-mode P 0.896788
+N 36 dominant-mode P 0.931184
+a/b, r, eta 1.45 0.8 1.2
+N 6 dominant-mode P 0.582489
+N 12 dominant-mode P 0.676021
+N 24 dominant-mode P 0.788877
+N 36 dominant-mode P 0.847081
+a/b, r, eta 1.45 0.8 0.45
+Gauge, finite-time, singular-vector, phase and distance checks passed.

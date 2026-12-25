@@ -1,0 +1,7 @@
+mpmath 1.3.0 decimal precision 70
+Exact weighted difference identities: 45 passed
+Free point relative error: 9.431992e-63
+alpha 0.4142135623731 min singular value 0.3210093291 finite n log loss 7.21196479114
+alpha 0.4 min singular value 0.233641588 finite n log loss 7.54526292559
+alpha 0.40000001414214 min singular value 0.2336414555 finite n log loss 7.54526341455
+PASS. Finite n only. These checks do not estimate the asymptotic rates.

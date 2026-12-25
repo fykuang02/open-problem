@@ -1,0 +1,4 @@
+width parameter 8 row denominator 2097152 states 6561 edges 4616638
+potential range in integer units -8281992 0
+integer residual bounds 2558567366784 2558569687040 denominator 20971520000000
+loss upper rounded up to ppm 122003

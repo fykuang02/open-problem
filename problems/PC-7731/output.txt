@@ -1,0 +1,3 @@
+4 N 491 error 0.00232680 sample ranks [4, 5, 4]
+6 N 1372 error 0.00187194 sample ranks [4, 4, 13, 4, 4]
+8 N 2968 error 0.00148041 sample ranks [4, 4, 12, 4, 12, 4, 4]

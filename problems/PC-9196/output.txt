@@ -1,0 +1,10 @@
+Interior and full dimensions: 55 144
+All 144 leading principal minors are positive.
+Field endpoints are related by excitation parity.
+Upper bound on norm of F: 68387/31250
+Endpoint correction in the integral: 68387/15625
+Exact commutator and pair inequalities passed at L = 6
+Exact commutator and pair inequalities passed at L = 8
+Exact commutator and pair inequalities passed at L = 10
+Exact commutator and pair inequalities passed at L = 12
+PASS

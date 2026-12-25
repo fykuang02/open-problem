@@ -1,0 +1,13 @@
+sites 3 single-reversal words 4
+sites 4 single-reversal words 10
+sites 5 single-reversal words 20
+sites 6 single-reversal words 35
+sites 7 single-reversal words 56
+sites 8 single-reversal words 84
+sites 9 single-reversal words 120
+width 1 Gram check passed
+width 2 Gram check passed
+width 3 Gram check passed
+width 4 Gram check passed
+width 5 Gram check passed
+width 6 Gram check passed

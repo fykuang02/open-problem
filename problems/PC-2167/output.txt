@@ -1,0 +1,6 @@
+runs [1, 1] cond(F) 1.414214, max residual < 1e-9
+runs [3, 3] cond(F) 3.741657, max residual < 1e-9
+runs [1, 1, 1] cond(F) 1.673320, max residual < 1e-9
+runs [2, 1, 1] cond(F) 2.000000, max residual < 1e-9
+runs [1, 2, 1] cond(F) 2.500000, max residual < 1e-9
+runs [0, 2, 1] cond(F) 1.581139, max residual < 1e-9

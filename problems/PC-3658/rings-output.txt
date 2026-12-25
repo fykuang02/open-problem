@@ -1,0 +1,6 @@
+24 exact discrete determinant comparisons passed
+4-point, N = 12 det / FH = 1.0102725 + i 0.0030286
+4-point, N = 24 det / FH = 0.9972881 + i 0.0008411
+4-point, N = 48 det / FH = 0.9974343 + i 0.0007018
+4-point, N = 96 det / FH = 0.9991305 + i 0.0003625
+4-point, N = 192 det / FH = 0.9997046 + i 0.0001833

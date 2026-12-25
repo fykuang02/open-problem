@@ -1,0 +1,9 @@
+eigenvalue moduli (fast,slow,slow) and slow-pair coefficient 0.5000000 0.9847772 0.9847772 0.1870640
+7 direct rectangular checks passed
+eigenvalue moduli (fast,slow,slow) and slow-pair coefficient 0.4993070 0.9844962 0.9779709 0.1912857
+7 direct rectangular checks passed
+word contraction matches, width 1 peripheral count 2
+word contraction matches, width 1 peripheral count 2
+word contraction matches, width 2 peripheral count 3
+word contraction matches, width 2 peripheral count 3
+Analytic gap lower bound 0.975948006 per square side

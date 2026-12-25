@@ -1,0 +1,14 @@
+sech(14.83/2) > 3/2500
+z / 0.001 = 0 time, minus and plus leaves 18 22 25
+z / 0.001 = 30 time, minus and plus leaves 20 30 23
+z / 0.001 = 48 time, minus and plus leaves 36 27 31
+z / 0.001 = 63 time, minus and plus leaves 41 29 28
+z / 0.001 = 75 time, minus and plus leaves 66 29 25
+z / 0.001 = 87 time, minus and plus leaves 90 27 27
+z / 0.001 = 99 time, minus and plus leaves 96 33 27
+z / 0.001 = 111 time, minus and plus leaves 86 32 33
+z / 0.001 = 123 time, minus and plus leaves 50 38 31
+z / 0.001 = 140 time, minus and plus leaves 38 40 35
+z / 0.001 = 160 time, minus and plus leaves 33 43 38
+z / 0.001 = 195 time, minus and plus leaves 25 43 38
+all knot certificates, continuous interpolation and final ray passed

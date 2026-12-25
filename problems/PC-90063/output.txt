@@ -1,0 +1,5 @@
+beta 0.015 energy drifts 0.13583420 0.24579140
+beta 0.4 energy drifts 3.25004591 5.10865545
+beta 2.0 energy drifts 4.86954317 6.80671132
+beta 12.0 energy drifts 4.87306008 6.80985369
+Adjoint-generator identity and 24 cold-form inequalities passed.

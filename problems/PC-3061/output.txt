@@ -1,0 +1,17 @@
+defect block divided by a^2-1
+0 0 a**2 0
+1 0 0 a**2
+0 0 0 0
+0 0 a**2 0
+cross traces 0 a**2*(a - 1)*(a + 1)*(a**2 + 1) (a - 1)*(a + 1)*(a**2 + 1) 0
+spin chain L, a, witness 8 1 0
+spin chain L, a, witness 8 2 9000
+spin chain L, a, witness 8 3 1728000
+spin chain L, a, witness 12 1 0
+spin chain L, a, witness 12 2 -900000
+spin chain L, a, witness 12 3 -1555200000
+row pair m, unnormalized witness / i 3 -4
+row pair m, unnormalized witness / i 4 -4
+row pair m, unnormalized witness / i 5 -4
+row pair m, unnormalized witness / i 6 -4
+row pair m, unnormalized witness / i 7 -4

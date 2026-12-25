@@ -1,0 +1,2 @@
+Delta = 1/2, length 11 steps 165 matrix shape (1278976, 393728)
+Integer residual test passed: 1000000 * numerator < 79815 * denominator

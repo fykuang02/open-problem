@@ -1,0 +1,3 @@
+a = 1 feasible at x=at? False plus margin -9/64
+a = 3/2 feasible at x=at? True plus margin 47/64
+616 rational block, principal-minor and Schur tests passed

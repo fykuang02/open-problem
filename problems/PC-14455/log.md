@@ -1,0 +1,13 @@
+- 2026-12-24T06:03:22.2008681+08:00 Read #3864 proof.md and front.md. The actual four-point deviation in the homogeneous XX chain is only bounded there. Try centered Pauli Z probes. Split the chain into two independent identical Majorana paths, so the raw deviation depends on Re(C²) for a single quarter-strip contraction C. First forward Matsubara residue has phase pi/4, suggesting its square cancels and the next scale is a pole-saddle cross term.
+- 2026-12-24T06:04:10.3842909+08:00 Factorized Re(C²) into two real Fourier integrals with alternating forward poles at imaginary sine a and 3a. The second receives a backward pole with parity sign. Since v3 < 8a/(mu3-mu1), three switches are separated. At the last switch the floor offset can cancel opposite residues for odd x, suggesting true zeros by continuity at fixed x. Plan to test the spin Wick identity and zeros independently.
+- 2026-12-24T06:05:00.3137177+08:00 Ran python -I -B -X utf8 check.py. Direct five- and six-spin traces agree with the Majorana expression within 9e-16. At beta=4, vc=5.07832790912, the two real-axis G- signs bracket the predicted offset 0.587592379045 for odd distances 55,95,145. Grids 1024 and 1536 differ by under 8e-42 after scaling. Strengthen pole-edge asymptotics to a uniform normal CDF crossover by shifting to Im k=mu-j minus 1/sqrt(t).
+- 2026-12-24T06:06:25.2768981+08:00 Completed the profile proof. The shifted pole integral has derivative equal to the normal density of variance 2ja, yielding half weights on both switching rays. Added an Airy scaling derivation and distinguished the slope of the limiting rate from an instantaneous derivative.
+- 2026-12-24T06:09:25.3474151+08:00 Extended check.py with two shifted-contour profiles and reran python -I -B -X utf8 check.py. At t=10^6 all six normalized values agreed with their CDF predictions to within 0.00029. Spin and real-axis zero tests still passed.
+
+## Independent local rerun and source check
+
+The [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-014455/) was checked against the contribution index and the issue search on 2026-12-24. This is an expert-reviewed question with no supplied program. The scripts here are local checks.
+
+- 2026-12-24T06:10:51+08:00 to 2026-12-24T06:10:52+08:00. Ran `python -I -B -X utf8 check.py`. Exit code 0. Compared [output.txt](output.txt) with the new output, ignoring line endings, the UTF-8 signature and trailing white space. They agree.
+
+Environment used for the rerun was python 3.14.0, numpy 2.4.3, scipy 1.17.1, sympy 1.14.0, mpmath 1.3.0, numba 0.67.0, threadpoolctl 3.6.0. [Tool excerpts](trace/README.md).

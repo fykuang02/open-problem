@@ -1,0 +1,4 @@
+At 0.5860 the certified upper bound is -0.0007632244, rounded.
+At 0.8761 the certified upper bound is -0.0005732152, rounded.
+At 0.7160 the certified upper bound is -0.0044705979, rounded.
+At 0.6620 the certified upper bound is -0.0091140213, rounded.

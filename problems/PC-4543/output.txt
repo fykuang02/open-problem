@@ -1,0 +1,6 @@
+path 11 scaled current 0.282952, trace/norm 1.057084
+ring 11 scaled current 0.074657, trace/norm 1.361317
+path 28 scaled current 0.292905, trace/norm 1.014666
+ring 28 scaled current 0.067814, trace/norm 1.061820
+path 61 scaled current 0.326714, trace/norm 1.003235
+ring 61 scaled current 0.062371, trace/norm 1.014907

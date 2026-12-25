@@ -1,0 +1,12 @@
+Verified all 12 Wang v5 inputs by SHA-256.
+Rebuilt a 50 blocks, 54892 moments
+Verified k_0.25_0.319_-1_0.25.npz 6 exact residual bounds
+Verified k_0.25_0.319_0.25_0.75.npz 6 exact residual bounds
+Verified k_0.25_0.319_0.75_1.25.npz 6 exact residual bounds
+Verified k_0.25_0.319_1.25_1.75.npz 6 exact residual bounds
+Verified k_0.25_0.319_1.75_2.25.npz 6 exact residual bounds
+Verified k_0.25_0.319_2.25_3.npz 6 exact residual bounds
+Verified k_0.25_0.319_3_4.npz 6 exact residual bounds
+Rebuilt b 46 blocks, 15476 moments
+Verified k_0.25_0.319_-99_-1.npz 3 exact residual bounds
+PASS 45 bounds, 16703 direct contractions, 816928352 table terms, angular bound 10436090317/1638400000

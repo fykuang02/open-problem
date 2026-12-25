@@ -1,0 +1,4 @@
+L, dim, weight at zero: 10 123 0.639764997
+shift average and triangle kernel: 0.405044619 0.405044619
+nonempty projected packet tests: 666
+L=10: exact rank, defect norm squared, zero mass: 110 140 2069/3234

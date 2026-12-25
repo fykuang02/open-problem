@@ -1,0 +1,3 @@
+5 sites, vacuum second order -3/2
+6 sites, vacuum second order -7/4
+7 sites, vacuum second order -2

@@ -1,0 +1,11 @@
+T =
+1 0 0 0 0 0
+1 0 0 0 0 0
+0 1 0 0 0 0
+0 1 0 0 1 0
+0 0 0 0 1 0
+0 0 0 0 0 1
+squared singular polynomial x**2*(x - 3)*(x - 2)*(x - 1)**2
+cut 3 9 gcd of 2x2 minors 1
+cut 9 3 gcd of 2x2 minors 1
+central eigenspace dimension 2 and both end cuts verified

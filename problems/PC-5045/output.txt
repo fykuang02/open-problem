@@ -1,0 +1,11 @@
+16 rank-one products modulo five checked
+L 4 primitive words 12 of 16
+return overlap magnitude 1.0 minimum ratio 1.0
+L 6 primitive words 54 of 64
+return overlap magnitude 1.0 minimum ratio 1.0
+L 8 primitive words 240 of 256
+return overlap magnitude 1.0 minimum ratio 1.0
+L 10 primitive words 990 of 1024
+return overlap magnitude 1.0 minimum ratio 1.0
+L 12 primitive words 4020 of 4096
+return overlap magnitude 1.0 minimum ratio 1.0

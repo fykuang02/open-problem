@@ -1,0 +1,13 @@
+limiting gap 0.15653487562802232
+16 3 1 0.01 absolute error 0.0065217
+16 3 1 0.002 absolute error 0.0013184
+16 4 0 0.01 absolute error 0.019253
+16 4 0 0.002 absolute error 0.0031684
+32 3 1 0.01 absolute error 0.0032788
+32 3 1 0.002 absolute error 0.00066012
+32 4 0 0.01 absolute error 0.0089952
+32 4 0 0.002 absolute error 0.0016865
+64 3 1 0.01 absolute error 0.001647
+64 3 1 0.002 absolute error 0.00033035
+64 4 0 0.01 absolute error 0.0049118
+64 4 0 0.002 absolute error 0.00083261

@@ -1,0 +1,6 @@
+d= 0.00 F=0.3750000 isolated error=2.25e-05 full error=2.26e-05
+d= 0.23 F=0.3656560 isolated error=6.69e-05 full error=6.27e-05
+d= 0.70 F=0.3145978 isolated error=5.84e-06 full error=1.22e-05
+d= 1.60 F=0.1782447 isolated error=1.84e-05 full error=1.42e-05
+d=-2.20 F=0.1051587 isolated error=5.18e-06 full error=6.72e-06
+h=1/4 radius=1.163275532 limiting void at L=W=0.312461027

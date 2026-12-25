@@ -1,0 +1,6 @@
+s 2 max residual 9.415e-16
+s 3 max residual 7.106e-15
+s 4 max residual 1.776e-14
+s 5 max residual 1.954e-14
+s 6 max residual 8.171e-14
+PASS. These tests check form identities on finite support, not the infinite-volume gap.

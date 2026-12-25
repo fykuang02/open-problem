@@ -1,0 +1,3 @@
+certified gamma > 0.000115, numerical 0.00011549469
+depth-four covariance tested at 32 angles
+spin one, loss fraction 1.00000000, derivative ratio 0.05740316

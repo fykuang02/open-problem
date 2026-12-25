@@ -1,0 +1,9 @@
+U/w 2  a 1.1353352832  b 0.0803883666
+U/w 6  a 1.0432863812  b 0.0000424081
+U/w 10  a 1.0256038729  b 0.0000000179
+Both dual seams checked.
+Distributed seam bound checked.
+deletion series 4.45472e-12, gap constant 0.000173287, bounded-part ratio 4.84118e-13
+seam -1 second order diagonal -1.08898353 swap -0.01276341
+seam  1 second order diagonal -1.08898353 swap -0.01276341
+Two-label time-slab trace 1.2527722841

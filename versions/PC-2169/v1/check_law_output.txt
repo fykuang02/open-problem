@@ -1,0 +1,15 @@
+Exact bond, L2, triple, L3 and word-trace checks at rational parameters
+  N=2  passed  unscaled moments 0..6 = [1, 0, 0, 0, 0, 0, 0]
+  N=3  passed  unscaled moments 0..6 = [1, 0, 1/6, 0, 1/6, 0, 1/6]
+  N=4  passed  unscaled moments 0..6 = [1, 0, 1/2, 0, 3/4, 0, 5/4]
+  N=5  passed  unscaled moments 0..6 = [1, 0, 1, 0, 23/10, 0, 27/4]
+Periodic versus equally spaced plus bilocal, normalized moments 0..10
+  N=2  max |difference| = 2.313e-33  variance = 0.0000000000
+  N=3  max |difference| = 1.388e-16  variance = 0.1827704519
+  N=4  max |difference| = 3.608e-16  variance = 0.3084251375
+  N=5  max |difference| = 1.021e-14  variance = 0.3947841760
+  N=6  max |difference| = 2.665e-15  variance = 0.4569261297
+  N=7  max |difference| = 1.025e-15  variance = 0.5035512450
+  N=8  max |difference| = 2.665e-15  variance = 0.5397439907
+  N=9  max |difference| = 8.882e-15  variance = 0.5686191836
+All finite checks passed.

@@ -1,0 +1,13 @@
+# PC-90648 · Supplement to the v1 research record
+
+The [original five entries](original.jsonl) and the [work log](../log.md) are retained. Some of the same events appear in both exports. Count the overlapping calls once. The supplementary file gives a broader selection from the same session.
+
+The [23 timestamped records](supplement.jsonl) are excerpts from the original 23 December 2026 tool history. Times ending in Z are UTC. Subtract eight hours from the +08:00 clock in the log and shell output. This export was prepared on 24 December in response to [the review](https://github.com/OpenRSI-Foundation/physics-commons/issues/5366#issuecomment-8000973794). It adds evidence to v1 without changing the proof.
+
+* 08:22:19–08:23:58. Problem and bibliography lookup, prior-submission check and retrieval of Hairer and Mattingly. The asynchronous result at 08:23:58 records the earlier fetch of the problem at 08:23:15. Issue 5011 posed the problem.
+* 08:24–08:33. This was a shared working session. There was a file listing and a batch shortlist. Intervening work included PC-3820 (file operations 08:28:44–08:30:54) and PC-10561 (08:31:30–08:33:38). No separate evolving proof of PC-90648 was saved in these tool calls.
+* 08:34:13. The stored PDF output named `osc` was searched again for stationarity and ergodicity, alongside a new literature query. The excerpt and returned URLs include search hits that were not used as proof sources. At 08:34:49 the exact problem page was checked. At 08:35:38 the research log recorded the difficulty with an initial hot state and the change to repeated return blocks. This is the first recorded description of that strategy. No intermediate scratch calculation is available in the tool record.
+* 08:35:57–08:39:04. Lookup metadata, two proof writes, test code, output and log update. Readbacks follow at 08:44, 08:49 and 08:53.
+* 08:57:53–08:58:07. The batch rerun launched before 08:58. The last event includes the saved PC-90648 row from local_checks.json, with the 08:58:00 UTC start and finish, stdout and match flag. The terminal shows the aggregate outcome. This tests local consistency only.
+
+Commands are original excerpts except that asynchronous waits identify the command being awaited. Tool wrappers are shorthand from that session. Outputs are excerpts. The export omits unrelated tasks, private metadata, local paths, identifiers, third-party texts and redundant output. URLs in search outputs are retained separately where available. A URL in a request does not certify a successful retrieval. No hidden reasoning or reconstructed missing calls are included.

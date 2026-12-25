@@ -1,0 +1,11 @@
+N=10, ordered signed terms=1, forbidden norm < 1e-9, p5 error < 1e-9
+  averaged upper harmonic energy / (N*t^10) at scale 1 = 3.657064558e-03
+N=20, ordered signed terms=71, forbidden norm < 1e-9, p5 error < 1e-9
+  averaged upper harmonic energy / (N*t^10) at scale 1 = 2.764482482e-07
+N=30, ordered signed terms=596, forbidden norm < 1e-9, p5 error < 1e-9
+  averaged upper harmonic energy / (N*t^10) at scale 1 = 1.735686926e-08
+g=0.01, scale^12=9.5647366e-13, log derivative=5.9559878
+g=0.1, scale^12=6.6601458e-07, log derivative=5.6311741
+g=1, scale^12=0.087791495, log derivative=4.5000000
+g=10, scale^12=797.397, log derivative=3.5388159
+g=100, scale^12=1676701.1, log derivative=3.1729171

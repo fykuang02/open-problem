@@ -1,0 +1,7 @@
+certified v < 2.455, numerical v = 2.454851018
+2 6 directed growth edges, certificate passed
+3 30 directed growth edges, certificate passed
+4 126 directed growth edges, certificate passed
+5 510 directed growth edges, certificate passed
+6 2046 directed growth edges, certificate passed
+7 8190 directed growth edges, certificate passed

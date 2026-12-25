@@ -1,0 +1,12 @@
+R 3 g 0 Pauli classes 89 residual zero
+R 3 g 1/7 Pauli classes 89 residual zero
+R 3 g -3/8 Pauli classes 89 residual zero
+R 4 g 0 Pauli classes 121 residual zero
+R 4 g 1/7 Pauli classes 121 residual zero
+R 4 g -3/8 Pauli classes 121 residual zero
+R 9 g 0 Pauli classes 281 residual zero
+R 9 g 1/7 Pauli classes 281 residual zero
+R 9 g -3/8 Pauli classes 281 residual zero
+R 21 g 0 Pauli classes 665 residual zero
+R 21 g 1/7 Pauli classes 665 residual zero
+R 21 g -3/8 Pauli classes 665 residual zero

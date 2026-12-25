@@ -1,0 +1,5 @@
+Pairs covered through K=128: 10537
+Retained events: 4054
+Discarded by strict bound and monotonicity: 6483
+Least rational slack: 157843510691/450000000000 at rank 2 and t = 310109/100000
+Large-K endpoint inequalities passed.

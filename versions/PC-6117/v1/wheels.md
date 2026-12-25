@@ -1,0 +1,21 @@
+# Arbitrarily large even-rim wheels in a ladder
+
+Let the quotient be a ladder $P_2\square P_m$ with $m\ge3$ columns. Color it as a checkerboard. Choose any nonempty set $I\subseteq\{2,\ldots,m-1\}$. At the white vertex of each chosen column insert a wheel with a rim of $2r_i$ vertices, $r_i\ge4$, and hub $p$. Attach the three external edges to $p,q,q'$, with $q,q'$ consecutive rim vertices. Use their common triangular face as the outside of the wheel and respect cyclic order, so the graph is simple and plane. Every other vertex remains a singleton. Existence and tightness follow from the ladder matchings and the black singleton count.
+
+**Theorem.** The least connecting flip length is
+$$
+ K=\max_{1\le j<m}\big(4+2|I\cap\{j,j+1\}|\big).
+$$
+It is six for separated insertions and eight if two are consecutive. This bound is independent of the wheel sizes. Every edge is allowed. With vertical edges attached to $q$ the diameter at this budget is of order the total number of vertices, with absolute constants.
+
+## Proof
+
+Removing the hub leaves the two matchings of the rim, whose internal transition needs length $2r_i$. Removing $q$ leaves a hub plus an odd path. Match the hub to any odd position on the path, with the rest uniquely paired. Changing this position by two takes a four-flip. The same holds for $q'$. All spokes occur for one or the other deletion since the two allowed parities on the rim are complementary. Both rim matchings and both types of rim deletion can be realized because every ladder edge belongs to a perfect matching. In fact the all-vertical matching and replacing any adjacent pair of verticals by horizontals suffice.
+
+From either rim matching the hub hole can move to $q$ by exchanging along the path from $p$ to the rim partner of $q$ and then to $q$. This takes length two, and likewise for $q'$. Between $q$ and $q'$ use the path through $p$ and match the remaining even path. Thus the maximum over local component pairs in (5) is two at every wheel for the required transfers. This holds even if the hub deletion space has already become connected. Faces of the ladder give the upper bound by [H2](heights.md).
+
+Every cycle of the ladder runs round a consecutive interval of columns. Indeed each crossed vertical cut forces both horizontal edges, and internal columns then have full degree in the cycle. In order to change from all verticals to a matching using a horizontal pair at a maximizing cut $j$, some projected cycle must cross it. Its length is at least four and at every marked column of the interval its two ports are distinct, forcing at least two more edges. Apply [R2](reduction.md) for the lower bound.
+
+For the diameter, remove horizontal pairs, then add target pairs from the vertical matching. At the all-vertical stage visit each inserted wheel by flipping an incident ladder square and immediately reversing, ensuring the last-touch choice in H2. Each column is touched a bounded number of times. The internal diameter of a component is $O(r_i)$, hence the cost is $O(m+\sum_i r_i)$. Conversely one can change a linear number of ladder edges, giving an $\Omega(m)$ bound. For the other lower bound take the all-vertical matching twice. At each wheel with hole $q$ choose an initial spoke as far along the rim from $q,q'$ as possible subject to parity, and take $pq'$ at the end. The initial distance is at least $r_i-2$. Each internal flip changing a spoke moves its rim endpoint by at most $K-2$ along the rim. At the first change of the external edge the transfer path must pass through the hub. Indeed between $q,q'$ both rim arcs have odd length, and transfer to $p$ has the hub as endpoint. Its length is at most $K-4$, so the old spoke must already be near $q$ or $q'$. This costs $\Omega(r_i)$ touches, also for bounded $r_i$ since at least one touch is necessary. One move touches at most $K$ wheels. Combining proves the diameter claim.
+
+This family has unbounded induced even cycles, each with two matchings isolated from each other at every smaller budget in the induced subgraph. Also the hub induces a claw with three suitably spaced rim vertices. For partitions whose crossing edges must be pairwise vertex-disjoint, a triangle cannot be split. Hence such partitions keep each wheel whole and do not give a bounded piece-size description.

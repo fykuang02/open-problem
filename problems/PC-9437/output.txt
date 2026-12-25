@@ -1,0 +1,21 @@
+t = 2 Haar image dimension = 4
+largest remaining modulus 0.17538485
+x=0.0300 k=0 branch= 1.00016582639  |error|/x^4=0.039223
+x=0.0300 k=1 branch= 0.99972369466  |error|/x^4=0.023495
+x=0.0150 k=0 branch= 1.00004145205  |error|/x^4=0.039229
+x=0.0150 k=1 branch= 0.99993091774  |error|/x^4=0.023497
+x=0.0075 k=0 branch= 1.00001036273  |error|/x^4=0.039230
+x=0.0075 k=1 branch= 0.99998272907  |error|/x^4=0.023497
+all assertions passed
+t = 3 Haar image dimension = 25
+largest remaining modulus 0.29083645
+x=0.0300 k=0 branch= 1.00027632589  |error|/x^4=0.042140
+x=0.0300 k=1 branch= 0.99983421575  |error|/x^4=0.039218
+x=0.0300 k=2 branch= 0.99983421575  |error|/x^4=0.039218
+x=0.0150 k=0 branch= 1.00006908354  |error|/x^4=0.042134
+x=0.0150 k=1 branch= 0.99995855058  |error|/x^4=0.039227
+x=0.0150 k=2 branch= 0.99995855058  |error|/x^4=0.039227
+x=0.0075 k=0 branch= 1.00001727101  |error|/x^4=0.042132
+x=0.0075 k=1 branch= 0.99998963744  |error|/x^4=0.039230
+x=0.0075 k=2 branch= 0.99998963744  |error|/x^4=0.039230
+all assertions passed

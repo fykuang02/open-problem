@@ -1,0 +1,4 @@
+k 1 projected coefficient 0.25
+k 2 projected coefficient 0.109375
+k 3 projected coefficient 0.06170654296875
+signed reflection checks passed

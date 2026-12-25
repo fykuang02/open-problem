@@ -1,0 +1,6 @@
+gate and twist checks passed, 4096 six-site inputs
+block Delta = 1.1941162985
+r=8   exact/FH: 0.99492473 0.94090859
+r=31   exact/FH: 1.00062395 1.0191555
+r=64   exact/FH: 0.99980043 0.98957705
+r=127   exact/FH: 1.00006939 1.00587426

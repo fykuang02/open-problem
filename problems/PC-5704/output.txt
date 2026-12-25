@@ -1,0 +1,7 @@
+degree 3 vertices 54 switches 6 equal neighbours 3
+degree 4 vertices 80 switches 10 equal neighbours 6
+degree 5 vertices 110 switches 15 equal neighbours 10
+degree 6 vertices 156 switches 21 equal neighbours 15
+degree 7 vertices 196 switches 28 equal neighbours 21
+degree 8 vertices 256 switches 36 equal neighbours 28
+all clique endpoint counts verified through length 50

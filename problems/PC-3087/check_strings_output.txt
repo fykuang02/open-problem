@@ -1,0 +1,7 @@
+All rank profiles, ordered strings and joint transfer tests passed.
+U =  4    U^2 times maximum spin profile difference = 2.001576
+U =  8    U^2 times maximum spin profile difference = 3.966552
+U = 16    U^2 times maximum spin profile difference = 4.092093
+U = 32    U^2 times maximum spin profile difference = 4.478488
+U = 64    U^2 times maximum spin profile difference = 4.475984
+Sign symmetry passed.

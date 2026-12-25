@@ -1,0 +1,15 @@
+c=1 sound=1.8341544 derivative=0.8359141
+N=24 max scaled curvature error=0.792244
+N=48 max scaled curvature error=0.387616
+N=96 max scaled curvature error=0.190690
+N=192 max scaled curvature error=0.094459
+c=4 sound=3.3043212 derivative=1.1723171
+N=24 max scaled curvature error=0.298410
+N=48 max scaled curvature error=0.148384
+N=96 max scaled curvature error=0.073932
+N=192 max scaled curvature error=0.036894
+c=15 sound=4.9408331 derivative=1.5873221
+N=24 max scaled curvature error=0.092358
+N=48 max scaled curvature error=0.046100
+N=96 max scaled curvature error=0.023027
+N=192 max scaled curvature error=0.011508

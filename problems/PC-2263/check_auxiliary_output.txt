@@ -1,0 +1,15 @@
+s=1 N=2  flux=-0.1450475449  max_flux_error=2.78e-17  interior_residual=0.00e+00
+s=1 N=3  flux=-0.1450475449  max_flux_error=2.78e-17  interior_residual=5.55e-17
+s=1 N=4  flux=-0.1450475449  max_flux_error=2.78e-17  interior_residual=0.00e+00
+s=1 N=5  flux=-0.1450475449  max_flux_error=2.78e-17  interior_residual=6.34e-17
+s=1 N=6  flux=-0.1450475449  max_flux_error=5.55e-17  interior_residual=1.24e-16
+s=2 N=2  flux=-0.1593164060  max_flux_error=8.33e-17  interior_residual=0.00e+00
+s=2 N=3  flux=-0.1593164060  max_flux_error=1.11e-16  interior_residual=1.11e-16
+s=2 N=4  flux=-0.1593164060  max_flux_error=1.11e-16  interior_residual=1.24e-16
+s=2 N=5  flux=-0.1593164060  max_flux_error=1.11e-16  interior_residual=8.51e-17
+s=2 N=6  flux=-0.1593164060  max_flux_error=1.11e-16  interior_residual=1.74e-16
+s=4 N=2  flux=-0.1644923570  max_flux_error=2.78e-17  interior_residual=0.00e+00
+s=4 N=3  flux=-0.1644923570  max_flux_error=8.33e-17  interior_residual=0.00e+00
+s=4 N=4  flux=-0.1644923570  max_flux_error=8.33e-17  interior_residual=7.85e-17
+s=4 N=5  flux=-0.1644923570  max_flux_error=1.11e-16  interior_residual=1.42e-16
+s=4 N=6  flux=-0.1644923570  max_flux_error=1.39e-16  interior_residual=3.05e-16

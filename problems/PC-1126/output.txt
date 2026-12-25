@@ -1,0 +1,9 @@
+n   <|S|^2>/n  <|S|^4>/n^2  max <|B2|^2>/n^2
+  8    0.500000    0.393376      0.629653
+ 16    0.500000    0.442868      0.627968
+ 32    0.500000    0.493105      0.572410
+ 64    0.500000    0.496435      0.818242
+128    0.500000    0.537419      0.723076
+energy -0.37 count change 1, complex product matched
+energy 0.22 count change 1, complex product matched
+energy 1.35 count change 1, complex product matched

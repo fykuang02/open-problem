@@ -1,0 +1,47 @@
+Unsigned K for r=sqrt(2)
+6595*sqrt(2)/108 + 6415/72 | 16991*sqrt(2)/216 + 24473/216 | 298/9 + 1387*sqrt(2)/54
+39571*sqrt(2)/432 + 28123/216 | 939*sqrt(2)/8 + 11983/72 | 2755/54 + 2635*sqrt(2)/72
+863*sqrt(2)/18 + 29317/432 | 8839*sqrt(2)/144 + 12503/144 | 724/27 + 19*sqrt(2)
+3.54714 < rho(K)^(1/5) < 3.54715
+Exact sign merger verified
+w=1 r=sqrt(2) gamma=4 a=1 rho(K)<1 (power 1)
+w=1 r=sqrt(2) gamma=6 a=3 rho(K)<1 (power 0)
+w=1 r=sqrt(2) gamma=10 a=7 rho(K)<1 (power 0)
+arc 1 4 z^2
+arc 2 10 z^5
+arc 3 15/2 z^5 12 z^6 14 z^7
+arc 4 42 z^7 8 z^8 45 z^9
+arc 5 9/2 z^6 21/2 z^7 30 z^8 315/2 z^9 40 z^10 77 z^11
+arc 6 3 z^8 7533/64 z^9 1575/32 z^10 8437/16 z^11 48 z^12 403/2 z^13
+loop 2 (4 beta*ell + 2) z^2
+loop 4 (12 beta*ell + 10) z^6
+beta 39/2
+  short arcs           0.4592129998
+  arc tail             0.0160726825
+  short loops const    0.0089963167
+  short loops slope    0.3459989381
+  loop tail const      0.0055610098
+  loop tail slope      0.0387370897
+  total const          0.4898430087
+  total slope          0.3847360279
+beta 26
+  short arcs           0.3058631515
+  arc tail             0.1669555481
+  short loops const    0.0048852811
+  short loops slope    0.2540346154
+  loop tail const      0.0049716974
+  loop tail slope      0.0783943015
+  total const          0.4826756780
+  total slope          0.3324289169
+All rational checks passed.
+81 memories, full Fock-space (P1) max residual 6.36e-14
+Age drift and overwrites (G3), max residual 2.31e-15
+Conjugated (H3) norm / y^2, x=y, y=1e-3 halved twice 3821.2 3828.54 3832.23
+60 Slater projections, affinity and sum-rule max residual 4.09e-14
+14 doubled gates, largest error 2.665e-15
+m=  2, absolute sums 4.55555556, scaled 4.44444444
+m=  5, absolute sums 3.86271862, scaled 3.73103138
+m= 10, absolute sums 3.78660568, scaled 3.65217505
+m= 30, absolute sums 3.76488508, scaled 3.62965008
+m=100, absolute sums 3.7624375, scaled 3.62711124
+9 cover densities and slit-weight substitutions passed

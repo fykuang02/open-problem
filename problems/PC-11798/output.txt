@@ -1,0 +1,4 @@
+q 2 exact interior check through 5 layers
+q 3 exact interior check through 5 layers
+first response identity, swap 0.6000000000000001 -0.15000000000000002
+contact sum / leading term 0.9999351

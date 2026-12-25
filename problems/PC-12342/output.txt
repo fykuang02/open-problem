@@ -1,0 +1,2 @@
+beta 1.2 derivative 0.0606020 signed 0.0606020 unsigned 0.0610207
+beta 2.3 derivative 0.1920107 signed 0.1920107 unsigned 0.1968455

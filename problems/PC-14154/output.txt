@@ -1,0 +1,5 @@
+Balanced attaining examples: 625
+Complex mixed-state and pure-state checks: 750
+Leakage <= 0.01, corrected contrast >= 0.98, fidelity floor 0.9788440
+Leakage <= 0.03, corrected contrast >= 0.95, fidelity floor 0.9388075
+Leakage <= 0.10, corrected contrast >= 0.60, fidelity floor 0.4500000

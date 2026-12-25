@@ -1,0 +1,17 @@
+6x6 symbol: 720 permutations, characteristic polynomial and both determinant forms OK
+  axial symbol: adjugate entries 00,33,03 and w discriminant OK
+Periods (3,0),(0,3): 512 spin strings, 4 physical boundaries, 4 Pfaffian twists
+  4 path parities, 28 points, 1008 integer Pfaffians, all coefficients OK
+  twisted Fourier products over F_97 OK
+  x=-3/5: T^tr=TS, shift/flip symmetry, normality, traces and odd sector OK
+Periods (3,0),(0,4): 4096 spin strings, 4 physical boundaries, 4 Pfaffian twists
+  4 path parities, 37 points, 1332 integer Pfaffians, all coefficients OK
+  twisted Fourier products over F_97 OK
+  x=-3/5: T^tr=TS, shift/flip symmetry, normality, traces and odd sector OK
+Periods (3,0),(1,4): 4096 spin strings, 4 physical boundaries, 4 Pfaffian twists
+  4 path parities, 37 points, 1332 integer Pfaffians, all coefficients OK
+  twisted Fourier products over F_97 OK
+  x=-3/5: T^tr=TS, shift/flip symmetry, normality, traces and odd sector OK
+N=3: exact joint spectrum traces, M=1..12, all 3 shifts, both flip sectors OK
+N=4: exact joint spectrum traces, M=1..16, all 4 shifts, both flip sectors OK
+All finite checks passed.

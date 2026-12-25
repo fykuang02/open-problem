@@ -1,0 +1,7 @@
+kappa= 0.050  max |residual|=2.189e-13
+kappa= 0.125  max |residual|=8.948e-14
+kappa= 0.400  max |residual|=2.598e-14
+kappa= 1.000  max |residual|=1.232e-14
+kappa= 4.000  max |residual|=1.077e-14
+kappa=12.000  max |residual|=1.055e-14
+Scattering residual checks passed. These are finite sums only.

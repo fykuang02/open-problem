@@ -1,0 +1,5 @@
+dimension 2 lambda 0.66666667 transpose 1.00000000 gap 0.58496250
+dimension 3 lambda 0.50000000 transpose 1.00000000 gap 1.00000000
+dimension 4 lambda 0.40000000 transpose 1.00000000 gap 1.32192809
+dimension 8 lambda 0.22222222 transpose 1.00000000 gap 2.16992500
+24 isometry, tensor and instrument checks passed

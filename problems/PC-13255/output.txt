@@ -1,0 +1,10 @@
+integer two-site reductions including cross terms 84
+w=1 first complete pair mixing depth=1
+w=2 first complete pair mixing depth=2
+w=3 first complete pair mixing depth=2
+w=4 first complete pair mixing depth=3
+w=5 first complete pair mixing depth=3
+w=6 first complete pair mixing depth=4
+w=7 first complete pair mixing depth=4
+w=8 first complete pair mixing depth=5
+w=9 first complete pair mixing depth=5

@@ -1,0 +1,5 @@
+N 4 time-square coefficient mean 1 variance 1/18
+N 6 time-square coefficient mean 32/27 variance 2048/164025
+N 8 time-square coefficient mean 9/8 variance 81/25088
+N 10 time-square coefficient mean 128/125 variance 32768/31640625
+factorial tail bound checks passed

@@ -1,0 +1,3 @@
+L 1 deg 2 ring dim 6 symbolic divisor OK embedding rank at g=3 2
+L 2 deg 4 ring dim 20 symbolic divisor OK embedding rank at g=3 4
+L 3 deg 8 ring dim 70 symbolic divisor OK embedding rank at g=3 8

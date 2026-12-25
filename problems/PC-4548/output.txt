@@ -1,0 +1,9 @@
+trimer 50 sqrt(n) times residual 1.68553464
+trimer 500 sqrt(n) times residual 1.69778506
+trimer 5000 sqrt(n) times residual 1.69903438
+trimer 50000 sqrt(n) times residual 1.69915956
+ring 3 dim 10 moving-label columns 7
+ring 4 dim 35 moving-label columns 23
+ring 5 dim 126 moving-label columns 80
+ring 6 dim 462 moving-label columns 285
+Finite algebra checks passed.

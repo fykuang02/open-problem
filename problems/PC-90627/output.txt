@@ -1,0 +1,9 @@
+L  8 Delta  4   Delta^2 d 1.0091248   Delta <V> -0.5045624
+L  8 Delta  8   Delta^2 d 1.0241794   Delta <V> -0.5120897
+L  8 Delta 16   Delta^2 d 1.0077224   Delta <V> -0.5038612
+L  8 Delta 32   Delta^2 d 1.0020389   Delta <V> -0.5010194
+L 10 Delta  4   Delta^2 d 0.8255772   Delta <V> -0.4127886
+L 10 Delta  8   Delta^2 d 0.9574069   Delta <V> -0.4787035
+L 10 Delta 16   Delta^2 d 0.9906935   Delta <V> -0.4953467
+L 10 Delta 32   Delta^2 d 0.9978986   Delta <V> -0.4989493
+commutator, projection, energy and resonant bound PASS

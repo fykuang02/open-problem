@@ -1,0 +1,2 @@
+Nine forward/backward variational and normalized density checks passed.
+Flux quadrature 0.1290059, exact 0.1290061

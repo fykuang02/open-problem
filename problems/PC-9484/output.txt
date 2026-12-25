@@ -1,0 +1,6 @@
+J 1.4 offsets [0, 1] [1, 2] minor 1.0139e-02
+J 1.4 offsets [0, 2] [1, 2] minor 1.2221e-02
+J 1.4 offsets [0, 1, 2] [1, 2, 3] minor 1.5561e-07
+J -1.4 offsets [0, 1] [1, 2] minor 3.0374e-04
+J -1.4 offsets [0, 2] [1, 2] minor 3.4928e-04
+J -1.4 offsets [0, 1, 2] [1, 2, 3] minor 4.4615e-08

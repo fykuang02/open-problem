@@ -1,0 +1,6 @@
+(12, 6, 1, 7, 39) D 49 chord 49 largest fiber 49 largest component 49
+(12, 6, 2, 7, 37) D 682 chord 682 largest fiber 682 largest component 678
+(14, 5, 1, 4, 26) D 55 chord 16 largest fiber 16 largest component 15
+(14, 5, 1, 5, 32) D 102 chord 85 largest fiber 85 largest component 85
+(9, 3, 2, 11, 44) D 138 chord 133 largest fiber 133 largest component 35
+(10, 4, 2, 7, 31) D 247 chord 247 largest fiber 247 largest component 238

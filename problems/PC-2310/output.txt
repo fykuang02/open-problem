@@ -1,0 +1,4 @@
+Odd primitive fibers with both kick signs: 424
+Fourier and Gauss phases within 1e-12: True
+All consecutive-block singular-value tests passed.
+Bottom harmonic measure Fourier tail test passed.

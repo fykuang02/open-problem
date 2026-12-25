@@ -1,0 +1,4 @@
+D 2 compression coefficients 0.4598332759499724 0.46184016998637856 gain >= 0.03553743523271036
+D 3 compression coefficients 0.5017697312445755 0.5132011322371152 gain >= 0.02361602941381411
+D 2 singular comparison checks passed
+D 3 singular comparison checks passed

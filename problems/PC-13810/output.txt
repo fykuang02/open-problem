@@ -1,0 +1,5 @@
+Lower bound for the least triple eigenvalue 1/54 product overlap 1/26244
+epsilon 1/10000000000
+tail 0 realignment rank 21 skew rank 6 witness -39995993689/262440000000000
+tail 1/100 realignment rank 25 skew rank 10 witness -39995993689/262440000000000
+Catalan degrees at m=3,5,9,17 [1, 5, 429, 9694845]

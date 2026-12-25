@@ -1,0 +1,20 @@
+N=6 beta=0.4 x=3 spin F=0.4573211641 error=3.89e-16
+N=5 beta=0.4 x=2 spin F=0.6378039747 error=8.88e-16
+N=6 beta=1.3 x=3 spin F=0.1134243730 error=5.56e-17
+N=5 beta=1.3 x=2 spin F=0.1541609536 error=3.33e-16
+N=6 beta=4.0 x=3 spin F=0.0005905376 error=7.06e-18
+N=5 beta=4.0 x=2 spin F=0.0000108478 error=1.23e-18
+v1, v3, vc, limiting offset 2.14868570877 3.09057478078 5.07832790912 0.587592379045
+x=55 offset=0.2937962 scaled G-=-0.1663427139 predicted=-0.1661905375
+x=55 offset=0.7937962 scaled G-=0.1358022603 predicted=0.1360568029
+x=95 offset=0.2937962 scaled G-=-0.1661913416 predicted=-0.1661905375
+x=95 offset=0.7937962 scaled G-=0.1360554494 predicted=0.1360568029
+x=145 offset=0.2937962 scaled G-=-0.1661905387 predicted=-0.1661905375
+x=145 offset=0.7937962 scaled G-=0.1360568008 predicted=0.1360568029
+maximum grid change 7.06822e-42
+j=1 xi=-0.999709 normalized=0.12966357 CDF=0.12964929
+j=1 xi=0.000291 normalized=0.50041863 CDF=0.50013110
+j=1 xi=1.000291 normalized=0.87050287 CDF=0.87048944
+j=3 xi=-0.999781 normalized=0.25752442 CDF=0.25741765
+j=3 xi=0.000219 normalized=0.50021286 CDF=0.50005697
+j=3 xi=1.000219 normalized=0.74278090 CDF=0.74267452

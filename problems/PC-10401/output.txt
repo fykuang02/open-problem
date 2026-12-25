@@ -1,0 +1,3 @@
+sigma 0.500 lost rate 0.000 sqrt coefficient 0.000000
+sigma 1.000 lost rate 0.000 sqrt coefficient 0.754775
+sigma 2.000 lost rate 1.000 sqrt coefficient 0.000000

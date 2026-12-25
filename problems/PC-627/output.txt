@@ -1,0 +1,10 @@
+pins 1 floors at 1e9 for g and smallest deletion 60423079 57567646
+ceil(1e9 * five-field normalizer squared) 2054960537
+  g = 3021/50000 floor(1e9 * response lower bound) 4425836
+  without pair corrections or raising target by 1e-6: insufficient
+  g = 1 floor(1e9 * response lower bound) 34905532
+pins 2 floors at 1e9 for g and smallest deletion 59889235 57202343
+  g = 1497/25000 floor(1e9 * response lower bound) 1331482
+  without pair corrections or raising target by 1e-6: insufficient
+  g = 1 floor(1e9 * response lower bound) 9388790
+PASS local coefficients 177/40000 1331/1000000 and directional sum 111127/20000000 > 1/180

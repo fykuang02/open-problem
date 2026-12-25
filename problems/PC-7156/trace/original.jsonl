@@ -1,0 +1,3 @@
+{"utc": "2026-12-24T13:49:56+00:00", "returned_utc": "2026-12-24T13:50:01+00:00", "tool": "GET https://arxiv.org/pdf/math-ph/0703014", "output_excerpt": "36743 characters extracted for local review"}
+{"utc": "2026-12-24T13:49:49+00:00", "returned_utc": "2026-12-24T13:50:08+00:00", "tool": "GET https://arxiv.org/pdf/2606.01358", "output_excerpt": "252543 characters extracted for local review"}
+{"utc": "2026-12-24T14:05:21.164+00:00", "returned_utc": "2026-12-24T14:05:21.646+00:00", "tool": "python -I -B -X utf8 check.py", "output_excerpt": "beta 0.3 eig(K) 0.1195143 3.4737988\nbeta -0.09 eig(K) 0.0723173 5.9258018\nkernel, parity, inverse variables and both response solves passed\n"}

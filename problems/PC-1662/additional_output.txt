@@ -1,0 +1,2 @@
+Cases checked 168
+Minimum fraction of envelope at 180 steps 0.9969648

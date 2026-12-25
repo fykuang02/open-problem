@@ -1,0 +1,2 @@
+Harmonics 0,+1,-1. Four linear-intertwiner tests and time reversal passed.
+Resonant splitting per bond 0.592592593, commutator bound 0.188628081

@@ -1,0 +1,26 @@
+Finite checks at lambda = 0. Columns are f, f' and f'' (not f''/2).
+Cylinder Wick sums use |dy| <= 8L. Free-end checks use integer moments
+and differences of log partition functions between heights M and M+2.
+ L   M          f                f'               f''        max |transfer-Wick|
+ 4  40  0.3292394742312  0.2559830641437  0.1039160872708      5.55e-17
+ 6  60  0.3072995395231  0.2511454608342  0.1134084642119      9.71e-17
+ 8  80  0.3001052753720  0.2503240916064  0.1144944379389      5.55e-17
+10 100  0.2969359257200  0.2501232576821  0.1147772954332      9.71e-17
+
+L^2 [F(L) - F(L+2)] / [1 - (L/(L+2))^2] for F = f, f', f''
+ L        free          first          second
+  4     0.63187012     0.13932298    -0.27338046
+  6     0.59198516     0.06758695    -0.08936012
+  8     0.56343994     0.03570381    -0.05028578
+ 12     0.54009766     0.01463015    -0.02680177
+ 16     0.53259677     0.00809156    -0.01637453
+ 24     0.52758123     0.00360872    -0.00771179
+ 32     0.52585271     0.00204602    -0.00444269
+ 48     0.52461112     0.00091995    -0.00201930
+ 64     0.52417211     0.00052119    -0.00114827
+ 96     0.52385559     0.00023352    -0.00051584
+128     0.52374386     0.00013193    -0.00029170
+pi/6 = 0.52359878
+Largest analytic cutoff bound for the scaled f'' differences = 4.351e-12
+The cutoff bound excludes floating-point error in the Wick calculations.
+Finite evidence only. No conclusion at fixed positive coupling follows.

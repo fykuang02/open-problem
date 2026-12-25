@@ -1,0 +1,4 @@
+order 1 slopes 0.3339735 0.3338872 predicted 0.3338814
+order 3 slopes 0.1177598 0.1137608 predicted 0.1112938
+order 2 circle 0.3002257 0.3005436, line 0.3005489
+order 4 circle 0.4046184 0.4091024, line 0.4095937

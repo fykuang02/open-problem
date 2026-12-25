@@ -1,0 +1,12 @@
+Tree and forest labels: 448 cases, all magnetization sectors OK
+Uniform triples and sorted unit flow: levels 0..24 OK, squared flow sum <= 12
+Projected count variance and ratio inequalities: 20821 cases OK, 1430 zero events excluded
+Projected vectors: 15 Schmidt decompositions and 75 singlet weights OK
+Central moment Jacobian on 42 sites, order and leading determinant
+1 1/2
+2 1/8
+3 3/128
+4 11/2048
+5 805/524288
+6 91875/134217728
+All finite checks passed.

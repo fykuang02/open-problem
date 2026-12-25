@@ -1,0 +1,17 @@
+sites 1 diagrams 1 full-cover variance trace at first order 2
+sites 2 diagrams 2 full-cover variance trace at first order 0
+sites 3 diagrams 5 full-cover variance trace at first order 4
+sites 4 diagrams 14 full-cover variance trace at first order 0
+sites 5 diagrams 42 full-cover variance trace at first order 48
+sites 6 diagrams 132 full-cover variance trace at first order 0
+sites 7 diagrams 429 full-cover variance trace at first order 1440
+sites 8 diagrams 1430 full-cover variance trace at first order 0
+sites 9 diagrams 4862 full-cover variance trace at first order 80640
+sites 10 diagrams 16796 full-cover variance trace at first order 0
+sites 11 diagrams 58786 full-cover variance trace at first order 7257600
+beta start in billionths 698627000 size threshold 12 intervals 22
+minimum margin in units of 1e-28 739239719932014729841
+ring 4 intervals 1 least slack on grid 717961800926738318102205097
+ring 6 intervals 1 least slack on grid 53290161550171780128185268
+ring 8 intervals 14 least slack on grid 806154417141180888499919
+ring 10 intervals 17 least slack on grid 829095866748159797454582

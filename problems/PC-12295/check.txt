@@ -1,0 +1,45 @@
+Exact spin and signed cycle sums vs. integer Pfaffians
+Three weight sets: 1/3, 1/2, signed nonuniform rationals
+Critical real-space checks include the normalized PP insertion.
+3 x 3:   512 spin configurations,   1024 even sets, passed
+3 x 4:  4096 spin configurations,   8192 even sets, passed
+4 x 3:  4096 spin configurations,   8192 even sets, passed
+4 x 4: 65536 spin configurations, 131072 even sets, passed
+
+Absolute log errors relative to the theta formulas
+ordinary = max over +-, -+, --; ratio = max over P^+/P_s
+scaled = ell^2 times largest of ordinary, ratio and spin
+
+L/ell = 1/2
+ ell    L     ordinary        ratio         spin      scaled
+  30   15   1.5464e-03   2.9911e-03   8.5711e-04     2.69203
+  64   32   3.3693e-04   6.5148e-04   1.8641e-04     2.66847
+ 126   63   8.6780e-05   1.6778e-04   4.7995e-05     2.66372
+ 256  128   2.1013e-05   4.0626e-05   1.1620e-05     2.66247
+ 510  255   5.2939e-06   1.0235e-05   2.9276e-06     2.66218
+
+L/ell = 1/1
+ ell    L     ordinary        ratio         spin      scaled
+  15   15   1.6857e-03   2.8185e-03   3.6802e-04     0.63417
+  32   32   3.6798e-04   6.1373e-04   7.9700e-05     0.62846
+  63   63   9.4814e-05   1.5805e-04   2.0502e-05     0.62731
+ 128  128   2.2961e-05   3.8270e-05   4.9627e-06     0.62701
+ 255  255   5.7848e-06   9.6415e-06   1.2502e-06     0.62694
+
+L/ell = 3/2
+ ell    L     ordinary        ratio         spin      scaled
+  30   45   3.2886e-04   6.2234e-04   1.2676e-04     0.56011
+  64   96   7.2122e-05   1.3647e-04   2.7779e-05     0.55897
+ 126  189   1.8600e-05   3.5193e-05   7.1629e-06     0.55873
+ 256  384   4.5054e-06   8.5246e-06   1.7350e-06     0.55867
+ 510  765   1.1351e-06   2.1478e-06   4.3709e-07     0.55865
+
+L/ell = 2/1
+ ell    L     ordinary        ratio         spin      scaled
+  15   30   1.5464e-03   2.9911e-03   8.5711e-04     0.67301
+  32   64   3.3693e-04   6.5148e-04   1.8641e-04     0.66712
+  63  126   8.6780e-05   1.6778e-04   4.7995e-05     0.66593
+ 128  256   2.1013e-05   4.0626e-05   1.1620e-05     0.66562
+ 255  510   5.2939e-06   1.0235e-05   2.9276e-06     0.66554
+
+All checks passed.

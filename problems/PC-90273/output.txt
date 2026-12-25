@@ -1,0 +1,2 @@
+9 complex profile, phase, compression and determinant checks passed
+45 contour coefficients agree with direct traces through degree five

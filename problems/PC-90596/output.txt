@@ -1,0 +1,3 @@
+A 1/2 diffusion coefficient 7/2 gap coefficient 4
+A 20/9 diffusion coefficient 140/9 gap coefficient 160/9
+corrector, Gaussian adjoint and intercept identities passed

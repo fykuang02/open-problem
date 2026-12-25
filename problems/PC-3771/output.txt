@@ -1,0 +1,4 @@
+L d k 6 4 3 states 4096 components 748 certified pairs of component and empty site 186
+L d k 7 3 4 states 2187 components 367 certified pairs of component and empty site 67
+L d k 8 2 5 states 256 components 123 certified pairs of component and empty site 45
+L d k 8 2 6 states 256 components 103 certified pairs of component and empty site 24

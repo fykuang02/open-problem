@@ -1,0 +1,30 @@
+== check_band.py ==
+Central, axial-two and diagonal coefficients vanish exactly.
+Candidate rational coefficient 3113809114477157622801/2147483648000000000000 approximately 1.4499803606780048
+Sign -1 reciprocal False leaves 145 depth 17
+Sign -1 reciprocal True leaves 29 depth 17
+Sign 1 reciprocal False leaves 104 depth 15
+Sign 1 reciprocal True leaves 222 depth 19
+Band certificate verified. Radial coefficient strictly below 29/20.
+Threshold strictly between 284702978059 and 284702978060 in units of 1e-12
+Exponent at T=1/4 strictly between 219527032790 and 219527032791 in units of 1e-12
+Target 4/pi strictly between 1273239544735 and 1273239544736 in units of 1e-12
+== check_star.py ==
+Passed 6 orbitals, 49 blocks, 4096 integer pivots.
+== full/verify8.py --all ==
+Exact leaf decomposition verified: 44 retained columns spanning 64 states with multiplicities.
+Eight-site positive residual verified. 597 sector representatives, 30976 integer pivots, 597 spin/irrep sectors, 65536 physical states. Largest block 524
+== obstruction.py ==
+Positive weights: 38 + 49 Equations: 118 including 102 transfer/stationarity rows.
+K strictly above 1391 / 1000, approximate 1.3918119029007394
+Strictly positive Hankel coefficient matrices: 1152
+four-neighbor parity mismatch (star minus joint) -0.05218784962270034 nonzero True
+whole-star parity mismatch (star minus joint) 0.0764675120397051 nonzero True
+== full/moments.py ==
+Exact moment pairing passed (0, 0, 0, 0) 1 dimensions 105 moments.
+Exact moment pairing passed (2, 2, 0, 2) 81 dimensions 105 moments.
+Exact moment pairing passed (4, 3, 1, 2) 223 dimensions 105 moments.
+Exact moment pairing passed (4, 4, 2, 2) 524 dimensions 105 moments.
+== thermal/audit6.py ==
+Exact recombination with check_star passed.
+All six exact checks passed.

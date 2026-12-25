@@ -1,0 +1,5 @@
+Ladder signs and local error bound passed.
+endpoint 2 commutator minimum 256.0000000
+endpoint 6 commutator minimum 256.0000000
+endpoint 20 commutator minimum 256.0000000
+Variable-weight commutators and clustering constants passed.

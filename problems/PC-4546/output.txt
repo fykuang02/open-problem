@@ -1,0 +1,8 @@
+q 0.001 raw 0.02919733247 exact 0.02919733248
+q 0.1 raw 1.46499595519 exact 1.46499595516
+q 0.4 raw 4.00924239074 exact 4.00924239073
+q 0.8 raw 5.89209386984 exact 5.89209386985
+q 1 raw 6.28318530712 exact 6.28318530718
+direct phase average /4 0.98676192097, closed 0.98676192097
+two-state exchange probability error 2.22e-16
+PASS. No extrapolation in disorder, chain length or time used for the theorem.

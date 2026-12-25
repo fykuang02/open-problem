@@ -1,0 +1,9 @@
+in_place round-1 target 1 L1 predecessors [(1, 'L0'), (2, 'L1')]
+weak_turn round-1 target 1 R0 predecessors [(1, 'L0'), (1, 'L1')]
+fixed round-1 target 1 R0 predecessors [(1, 'L0')]
+L=4 stationary path: B+ + B- occupies 7/29 vertices
+paths 4608
+vertices 112748
+blocked on outward turn 148
+reports of minus sign 1410
+All finite predecessor, clock, report and selector tests passed.

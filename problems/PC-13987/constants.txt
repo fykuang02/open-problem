@@ -1,0 +1,21 @@
+C estimate 2.3771118869   usable C 2.5
+direct cone 10874.1273138362    first N for direct < 1: 10875
+direct <=1/N for N >= 10884
+cavity amplitude constant 22511250000000.00 term <1 for N >= 22511250000001
+M <= R/N with R = 22511250000001.00
+  population coefficient (bounded source) 25464507922267887380625000050.250000
+  population < 1 (bounded source) from 159576025524726
+  renewal denominator positive from 225112500000011
+  population < 1 (renewal) from 226235262575968
+  population < 1/N (renewal sufficient) from 506756376562545022500000102
+h 0.0109511170319558 lower amplitude 0.00337294586946355/N
+lower coefficient 1.15869459612e-52   time-averaged coefficient 1.20149805569e-32
+direct lower test passes from N = 9 (old tail), N = 3 (first crossings)
+refined alpha 0.609040586894 tail 9.92066078737e-06 cavity constant 852170449660
+refined direct <= 1/N from N = 4089
+M <= R/N with R = 852300000000
+  population coefficient (bounded source) 36502368322500000000000000.00
+  population < 1 (bounded source) from 6041718987383
+  renewal denominator positive from 8523000000001
+  population < 1 (renewal) from 8565508991882
+  population < 1/N (renewal sufficient) from 726415290000000000000101

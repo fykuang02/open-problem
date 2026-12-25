@@ -1,0 +1,7 @@
+Secant test L=3..45: 4/81 17/486 59/2187 ... strictly decreasing
+Four-column tests passed: 495
+(2, 4) first phase degree 3 one-sided coefficient 3
+(3, 8) first phase degree 11 one-sided coefficient 165
+(6, 9) first phase degree 5 one-sided coefficient 10
+(4, 12) first phase degree 4 one-sided coefficient 4
+(7, 10) first phase degree 17 one-sided coefficient 19448

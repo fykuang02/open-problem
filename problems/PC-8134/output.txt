@@ -1,0 +1,4 @@
+Euler identities F and G: OK
+Reduced seventh-order weight (k is squared frequency): 8*(k - 4)*(9*k - 46)/3
+Reduced sixth angular coefficient: -225*b**3/4
+Weights for frequencies 3 through 8: [1400/3, 3136, 10024, 71168/3, 47400, 84800]

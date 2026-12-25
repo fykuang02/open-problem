@@ -1,0 +1,7 @@
+Exact symplectic tests 125 minimum t -3969/256 maximum t 1/2
+Pairs of opposite transmissivity at unit thermal input
+Joint optimum 1.5600538120 bits
+All ancillas on one side 2.5639638137 bits
+Two active pairs with opposite idlers at unit thermal input
+Joint optimum 4.0000000000 bits
+All ancillas on one side 4.7548875022 bits

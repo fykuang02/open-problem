@@ -1,0 +1,19 @@
+PC-4354 H3. Uniform d-wave pair order ceiling.
+
+The code is distributed under Apache-2.0. Original text and original data are
+offered under CC BY 4.0. External materials retain their own attribution and terms.
+
+OpenRSI-Physics / OpenRSI Foundation, hubbard-2d-lean, Apache-2.0
+https://github.com/OpenRSI-Foundation/hubbard-2d-lean/tree/a1992a2d6795ab26172d34e8d69c8484cf523824
+submission/Endpoints.lean is an adapted extraction from H03-pair-ceiling/Solution.lean.
+It keeps the arithmetic definitions and final data chunks, restricts the lookup
+to those chunks, and adds six endpoint tests and two scalar comparisons.
+The source files used by local_lean.py are downloaded separately. See REPRODUCE.md
+for its selected excerpts and compatibility edits. The H3 Gram data used by the
+Python verifier and the published H13 energy theorem are from the same project.
+
+The trial comparison, strip format and integer tensor conventions follow
+Jiewen Wang's H3 and H13 submissions, Physics Commons #5902 and #5660.
+https://github.com/wjw12/hubbard-2d-certificates/tree/e58b8c471eb6e72095ffb4347e4a41e1d5254143
+The archive contains no third-party strip file. See submission/wang/TRIAL.md
+for the tensor definition, the separate pinned data download and references.

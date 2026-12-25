@@ -1,0 +1,9 @@
+W c d p q r | C210-C300 | floor of central lower bound 9 4 1 -1 2 1 36 132
+W c d p q r | C210-C300 | floor of central lower bound 18 4 1 -1 4 2 288 2256
+W c d p q r | C210-C300 | floor of central lower bound 18 13 1 -3 4 2 288 2256
+W c d p q r | C210-C300 | floor of central lower bound 27 4 1 -1 6 3 3060 22390
+W c d p q r | C210-C300 | floor of central lower bound 27 22 1 -5 6 3 3060 22390
+W c d p q r | C210-C300 | floor of central lower bound 9 3 3 -1 2 1 2088 22390
+W c d p q r | C210-C300 | floor of central lower bound 36 4 1 -1 8 4 36216 579956
+W c d p q r | C210-C300 | floor of central lower bound 36 13 1 -3 8 4 18504 579956
+W c d p q r | C210-C300 | floor of central lower bound 36 31 1 -7 8 4 36216 579956

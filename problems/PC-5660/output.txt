@@ -1,0 +1,8 @@
+exact controlled-phase fusion amplitudes 3600
+N 11 interval defect in turns 3/6050 cyclic defect 3/6050
+N 32 interval defect in turns 1/2000 cyclic defect 1/2000
+N 71 interval defect in turns 63/126025 cyclic defect 63/126025
+L 101 minimum worst phase in turns 2/101
+L 256 minimum worst phase in turns 1/64
+L 997 minimum worst phase in turns 18/997
+L 4096 minimum worst phase in turns 5/256

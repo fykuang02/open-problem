@@ -1,0 +1,5 @@
+periodization discrepancy 1.27e-11
+Fourier radius 16 minimum rescaled core 0.4794922
+Fourier radius 23 minimum rescaled core 0.4928084
+Fourier radius 64 minimum rescaled core 0.479187
+Recurrence j=20000, sqrt(j)*v = 0.508214

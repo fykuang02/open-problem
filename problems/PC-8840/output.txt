@@ -1,0 +1,5 @@
+frequency basis triangular determinant 2
+b16 coefficients, low first [2, 0, -64, 0, 336, 0, -672, 0, 660, 0, -352, 0, 104, 0, -16, 0, 1]
+five low factors producing 15,16 [(3, 3, 3, 3, 3)] []
+Gram minimum eigenvalue 0.196432266
+forcing coefficient magnitude 0.0001282047984

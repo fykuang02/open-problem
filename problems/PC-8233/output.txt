@@ -1,0 +1,11 @@
+t  2  numerical rank  1  function bound    1  entropy -0.000000
+t  4  numerical rank  3  function bound    3  entropy 0.884008
+t 10  numerical rank  6  function bound   10  entropy 1.767461
+t 11  numerical rank  9  function bound   10  entropy 1.941191
+t 12  numerical rank  9  function bound   10  entropy 2.070953
+t 15  numerical rank 27  function bound   30  entropy 2.713636
+t 21  numerical rank 35  function bound   35  entropy 2.886935
+t 22  numerical rank 35  function bound   35  entropy 2.932466
+t 23  numerical rank 35  function bound   35  entropy 2.982310
+t 33  numerical rank 48  function bound   84  entropy 3.269836
+t 90  numerical rank 48  function bound  969  entropy 3.267684

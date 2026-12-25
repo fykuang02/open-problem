@@ -1,0 +1,6 @@
+Endpoint block checks: 2328
+Generator maximum <= 1 + 1e-12 and all finite-tilt bounds passed.
+Improved width coefficient below 0.4676.
+Coefficient rounded to eight places: 0.46753573
+Open width 3 agrees through kick 3 and differs on the next kick.
+Open width 5 agrees through kick 5 and differs on the next kick.

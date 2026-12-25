@@ -1,0 +1,6 @@
+prediction width / sqrt(t) = 0.52229945, slope = 0.5
+t=200 width/sqrt(t)=0.54003269 slope=0.54084040
+t=800 width/sqrt(t)=0.53114960 slope=0.52352334
+t=3200 width/sqrt(t)=0.52672414 slope=0.49152973
+t=12800 width/sqrt(t)=0.52451212 slope=0.50485651
+t=51200 width/sqrt(t)=0.52340569 slope=0.50259942

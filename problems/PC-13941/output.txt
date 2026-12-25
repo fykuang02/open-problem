@@ -1,0 +1,3 @@
+vacancy+bond failure below 500^-7
+dual circuit union below 0.0000013648
+all 32 occupancy patterns passed the exact sign-connectivity check

@@ -1,0 +1,10 @@
+first 15 modes zero, center spacings 3.340019 to 4.753290
+low band mesh minimum 0.93402479 peak prefix norm squared 2.29124236
+slab transmission at pi 0.35999999999999993
+k-pi -0.100 transmission 0.0945527592
+k-pi -0.020 transmission 0.389465307
+k-pi -0.010 transmission 0.542205774
+k-pi +0.000 transmission 1
+k-pi +0.010 transmission 0.999925274
+k-pi +0.020 transmission 0.159240077
+k-pi +0.100 transmission 3.11221044e-12

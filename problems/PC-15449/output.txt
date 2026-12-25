@@ -1,0 +1,3 @@
+all subfamily checks, sizes 2..12 52813
+separated contour masses [1, 2, 4, 4]
+union bound at beta=20 4.517814e-16

@@ -1,0 +1,4 @@
+m=3, lambda=0.71, ring/cut range 0.74275541 1.27370428
+cut overlap 0.91454765, grid Chernoff upper bound 0.99378943
+projected-environment pressure gap at t=1/2 0.07061278
+Full density vs transfer, cut, and local gap checks passed.

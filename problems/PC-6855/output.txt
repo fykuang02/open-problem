@@ -1,0 +1,7 @@
+epsilon 0.200 scaled defect 0.8226043
+epsilon 0.100 scaled defect 0.8189347
+epsilon 0.050 scaled defect 0.8180127
+epsilon 0.025 scaled defect 0.8177819
+n 3 commutator defect 0.0
+n 10 commutator defect 0.0
+n 200 commutator defect 0.0

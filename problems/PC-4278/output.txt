@@ -1,0 +1,4 @@
+spin intertwining and all separated correlations L=3..14 verified
+L 6 p 1 all particle counts and rotation characters agree within 1e-9
+L 6 p 2 all particle counts and rotation characters agree within 1e-9
+L 8 p 3 all particle counts and rotation characters agree within 1e-9

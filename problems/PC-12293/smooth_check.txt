@@ -1,0 +1,19 @@
+k=2, separation=22, pairs=2, width=79
+  radius  0: sum of absolute mixed pattern counts = 0
+  radius  1: sum of absolute mixed pattern counts = 0
+  radius  2: sum of absolute mixed pattern counts = 0
+  radius 11: sum of absolute mixed pattern counts = 364
+  independent                exact gap sign = +0, ratio - 1 = 0
+  nearest                    exact gap sign = +1, ratio - 1 = 1.90167099880E-20
+  both diagonals             exact gap sign = +1, ratio - 1 = 2.34431318156E-20
+  anisotropic + plaquettes   exact gap sign = +1, ratio - 1 = 1.48130573217E-17
+k=3, separation=28, pairs=1, width=36
+  radius  0: sum of absolute mixed pattern counts = 0
+  radius  1: sum of absolute mixed pattern counts = 0
+  radius  2: sum of absolute mixed pattern counts = 0
+  radius  3: sum of absolute mixed pattern counts = 0
+  radius 14: sum of absolute mixed pattern counts = 230
+  independent                exact gap sign = +0, ratio - 1 = 0
+  nearest                    exact gap sign = +1, ratio - 1 = 1.72011121924E-25
+  both diagonals             exact gap sign = +1, ratio - 1 = 9.57124903122E-26
+  anisotropic + plaquettes   exact gap sign = +1, ratio - 1 = 4.21550553042E-22

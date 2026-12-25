@@ -1,0 +1,8 @@
+entangling False identity insertion 0.5 time 0.0 space 0.0
+entangling True identity insertion 0.5 time 0.5 space 0.5
+internal wires 2 identity submatrix size 2
+internal wires 3 identity submatrix size 4
+internal wires 4 identity submatrix size 8
+internal wires 5 identity submatrix size 16
+internal wires 6 identity submatrix size 32
+internal wires 7 identity submatrix size 64

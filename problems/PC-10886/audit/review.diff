@@ -1,0 +1,98 @@
+--- original/README.md
++++ reviewed/README.md
+@@ -20,7 +20,7 @@
+ python -B replay.py
+ ~~~
+ 
+-The run is offline. It needs a 64-bit Python with compatible NumPy and Numba and assertions enabled. It was tested using Python 3.14.0, NumPy 2.4.3 and Numba 0.67.0 on Windows, with three workers for the graph sums. Allow a few minutes and several GB of available memory. No precomputed graph or external data download is needed. See [the complete replay](check_output.txt). Timing fields can vary. SciPy is needed only to attempt the optional search for lower-bound coefficients.
++The run is offline. It needs a 64-bit Python with compatible NumPy and Numba and assertions enabled. It was tested using Python 3.14.0, NumPy 2.4.3 and Numba 0.67.0 on Windows, with three workers for the graph sums. This review copy also supports a Numba thread limit of one or two. Its supplemental checks are documented in [the audit](../audit/REPORT.md). Allow a few minutes and several GB of available memory. No precomputed graph or external data download is needed. See [the complete replay](check_output.txt). Timing fields can vary. SciPy is needed only to attempt the optional search for lower-bound coefficients.
+ 
+ | Part | Proof and inputs | Verification |
+ |---|---|---|
+@@ -46,6 +46,6 @@
+ 
+ ## Review status and record
+ 
+-This is a local research result for expert review. The replay verifies the finite numerical claims. It is an author-supplied checker. The analytic implications and the match between code and mathematics still warrant independent review. The collection row was unnumbered when checked. [Issue #4792](https://github.com/OpenRSI-Foundation/physics-commons/issues/4792) proposes a dedicated entry. No submission or public posting has been made.
++This is a research result for expert review. The replay verifies the finite numerical claims. It is an author-supplied checker. The analytic implications and the match between code and mathematics still warrant independent review. The collection row was unnumbered when checked. [Issue #4792](https://github.com/OpenRSI-Foundation/physics-commons/issues/4792) proposes a dedicated entry. The record of this review predates publication.
+ 
+ See the [work log](log.md). The native session and a redacted export of visible messages, calls and outputs are retained separately to protect local information. The problem was selected under the [joining instructions](https://openrsi.foundation/openrsi-physics/join.txt).
+--- original/lower/check.py
++++ reviewed/lower/check.py
+@@ -34,6 +34,7 @@
+     q = json.loads((ROOT / "witness.json").read_text())
+     stored = json.loads((ROOT / "costs.json").read_text())
+     need(len(REPS) == 150 and len(stored) == len(ALL) == 1024, "pattern count")
++    need(all(type(x) is int for x in stored), "cost integer type")
+     if "--partial" not in sys.argv:
+         fresh = tabulate(verbose=False)
+         need([fresh[h] for h in ALL] == stored, "certified cost mismatch")
+--- original/lower/direct.py
++++ reviewed/lower/direct.py
+@@ -2,7 +2,7 @@
+ 
+ from geometry import move, SHAPES, F, need
+ from transfer import build
+-from numba import njit, prange, set_num_threads
++from numba import njit, prange, set_num_threads, get_num_threads
+ import numpy as np
+ import json, time, math
+ from pathlib import Path
+@@ -72,7 +72,7 @@
+ 
+ 
+ def run(q, target):
+-    set_num_threads(3)
++    set_num_threads(min(3, get_num_threads()))
+ 
+     wt = weights(q)
+     start = time.monotonic()
+--- original/lower/proof.md
++++ reviewed/lower/proof.md
+@@ -76,7 +76,7 @@
+ 
+ For reproducibility, direction digits $0,\ldots,5$ represent $+x,-x,+y,-y,+z,-z$. Take the lexicographically least label over signed axis permutations putting the distinguished direction at zero. For a path half-edge or a move, list the other path direction then the sorted remaining occupied or earlier directions respectively. For a chord list all other occupied directions. For a square corner list the second direction, the sorted full $S$, an underscore and sorted $A$. Compare this string with the one from swapped directions. Multiply the value keyed by the lesser string by the sign of the first string minus the second in lexicographic order, using zero in a tie. These are precisely the conventions of _geometry.py_ and _squares.py_.
+ 
+-We omit at most 12 edges incident on endpoints, losing at most 12 internal half-charges. At most 24 squares touch endpoints, each with at most four uncancelled $q$ and eight $f$ terms. Every individual coefficient has magnitude at most $1/20$, checked explicitly. Thus a loss of $15$ in the logarithm covers all missing terms. All middle edges of triples have internal ends. We obtain
++We omit at most 12 edges incident on endpoints, losing at most 12 internal half-charges. At most 24 squares touch endpoints, each with at most four uncancelled $q$ and eight $f$ terms. Every individual coefficient has magnitude at most $1/20$, checked explicitly. Thus $[12+24(4+8)]/20=15$ in the logarithm covers all missing terms, even if we charge each affected square in full. All middle edges of triples have internal ends. We obtain
+ $$I(P)\ge(n-1)\gamma+\sum_{\rm triples} H_\tau-\tfrac12\sum_{i=1}^{n-1}(g_i^-+g_i^+)-15.$$
+ 
+ ## 4. A finite graph bounds paths of all lengths
+@@ -85,7 +85,7 @@
+ $$\exp(g_i^- -\gamma-H_{\tau_i}),$$
+ where $\tau_i$ is the three-step shape completed by the move out of vertex $i$. Use zero shape cost for the first missing triple. Reversal preserves the sum of all shape costs. Consequently $e^{-I(P)}\le e^{15}\sqrt{W(P)W(P^{\rm rev})}$. Reversal and translation of the root back to zero biject rooted paths of fixed length. Cauchy–Schwarz bounds their sum by $e^{15}\sum_P W(P)$.
+ 
+-Use the following version of [Qiu's suffix construction](https://arxiv.org/html/2611.31872v1#S4). Lift the torus walk to the integer lattice. Each state stores a suffix of backward unit directions, newest first. Reject a step returning to a retained vertex. After appending the step keep the longest suffix whose oldest vertex has age plus Manhattan distance to the new tip at most 16. The last two steps are always retained once available. Distinct retained vertices imply length at most 15. Identify signed coordinate permutations by renaming each newly encountered axis in order and taking its first sign positive. Labels of outgoing moves retain multiplicity. In _transfer.py_ a leading bit and three bits per step encode this suffix. Each lookup compares the full key after hashing. The result has 12,994,574 states and 53,221,763 labelled arcs.
++Use the following version of [Qiu's suffix construction](https://arxiv.org/html/2611.31872v1#S4). Lift the torus walk to the integer lattice. Each state stores a suffix of backward unit directions, newest first. Reject a step returning to a retained vertex. After appending the step keep the longest suffix whose oldest vertex has age plus Manhattan distance to the new tip at most 16. For a fixed past vertex, its age increases by one and its distance changes by one in absolute value at each extension, so the sum cannot decrease. A forgotten vertex cannot reenter this suffix. Disregarding older self-intersections only enlarges the path sum. The last two steps are always retained once available. Distinct retained vertices imply length at most 15. Identify signed coordinate permutations by renaming each newly encountered axis in order and taking its first sign positive. Labels of outgoing moves retain multiplicity. In _transfer.py_ a leading bit and three bits per step encode this suffix. Each lookup compares the full key after hashing. The result has 12,994,574 states and 53,221,763 labelled arcs.
+ 
+ The true set of allowed moves is a subset of the suffix-allowed set $A_s$. An older vertex or a periodic image may block more directions. For every nonroot state and **every** subset $B\subseteq A_s$, the complement of $B$ excluding the predecessor describes the blocked directions in $g^-$. Let $w(s,B,d)$ be the above exponential for a move $d\in B$. Use weight 1 for all six root arcs. Define
+ $$ (\mathcal T V)_s=\max_{B\subseteq A_s}\sum_{d\in B} w(s,B,d)V_{s_d}.$$
+--- original/upper/proof.md
++++ reviewed/upper/proof.md
+@@ -8,7 +8,7 @@
+ e^{2K_c}\le\frac{79107}{50000}=1.58214 .
+ $$
+ 
+-The proof certifies positive order at that rational value of $r$. The geometric change is to integrate three further spins on each of the 24 links around a two-step ball. This changes the shell law. A 25-site comparison centred on a corner controls the probability of flipping its auxiliary sign. Both estimates concern the same mixture. We check its inequalities directly at the stated coupling.
++The proof certifies positive order at that rational value of $r$. The geometric change is to integrate three further spins on each of the 24 links around a two-step ball. This gives a different decomposition of the same shell marginal. A 25-site comparison centred on a corner controls the probability of flipping its auxiliary sign. Both estimates concern the same mixture. We check its inequalities directly at the stated coupling.
+ 
+ Run `python -B check.py` from this directory with Python 3.10 or later and NumPy, with assertions enabled. Only `rows.py` and `weights.json` are additionally required. The checker uses only local data, integers and rational arithmetic. A typical run in this session took about 6 seconds. The complete expected output is in `check_output.txt`. No sampling, spectrum fitting or finite-size extrapolation enters.
+ 
+@@ -32,7 +32,7 @@
+ \lim\langle J_i^+(c_0-2g)-X_i\rangle+P_i(1,1,1)q\ge0.
+ $$
+   Here $g$ is implemented by a nearest-neighbour product. Rotation averaging permits sorted cosine exponents. The zero-mode coefficient of the combined inequality is $Q_0=\sum_i v_i P_i(1,1,1)/\mathrm{den}>0$.
+-* Each `refl` row is a bond-reflection square as in Q §7.2, divided by the squared Euclidean norm of its integer vector. The plane is $x_1=1/2$ with reflection $\theta$. Use ordinary monomials of degree 1, 3, 5 on the six right sites whose reflections are present, followed by monomials of degree 0 or 2 there with one spin transported from one of the five $x_1=0$ sites with a reflected partner. Loop first over transported sites, then degrees and lexicographic combinations in site order. In a matrix entry multiply the first monomial and the reflected second, including transported spins. When both transport the same site $p$, replace the pair $\sigma_p\sigma_{\theta p}$ by $c_0-\sigma_p\sigma_{\theta p}$. Indeed the crossing matrix is $M=\left(\begin{smallmatrix}r&1\\1&r\end{smallmatrix}\right)$. Splitting it as two square roots and using $M^{-1/2}\mathrm{diag}(1,-1) M$ for a transported factor gives the stated single insertion. Its Gram square divided entrywise by $M$ gives the replacement. Summation over crossing indices leaves a sum of squares, so each mean is nonnegative.
++* Each `refl` row is a bond-reflection square as in Q §7.2, divided by the squared Euclidean norm of its integer vector. The plane is $x_1=1/2$ with reflection $\theta$. Use ordinary monomials of degree 1, 3, 5 on the six right sites whose reflections are present, followed by monomials of degree 0 or 2 there with one spin transported from one of the five $x_1=0$ sites with a reflected partner. Loop first over transported sites, then degrees and lexicographic combinations in site order. In a matrix entry multiply the first monomial and the reflected second, including transported spins. When both transport the same site $p$, replace the pair $\sigma_p\sigma_{\theta p}$ by $c_0-\sigma_p\sigma_{\theta p}$. Indeed the crossing matrix is $M=\left(\begin{smallmatrix}r&1\\1&r\end{smallmatrix}\right)$. Splitting it as two square roots and using $M^{-1/2}\mathrm{diag}(1,-1) M$ for a transported factor gives the stated single insertion. With columns indexed by the spin in the same half, put $D=\mathrm{diag}(1,-1)$, $U=M^{1/2}$ and $T=M^{-1/2}DM$. Then $U^\top T=DM$ inserts the opposite spin and $T^\top T=MDM^{-1}DM=M^3/(r^2-1)$. Dividing the latter entrywise by $M$ gives the replacement. Summation over crossing indices leaves a sum of squares, so each mean is nonnegative.
+ * For `deletion` let $D$ be the graph with $I$ removed and $\Gamma$ the free induced graph comprising sites at radii 2 and 3 and coordinate types $(3,1,0)$ and $(2,2,0)$ up to signed permutations. For a triple $(A,T,w)$ use the test
+ $$
+ 32\frac{\min Z_I}{Z_I(b)}
+@@ -76,7 +76,7 @@
+ \prod_z(s^{k_z}+s^{6-k_z})
+ \prod_{j\in B}\rho_j^{\mathbf1_{b_j\ne f_j}}, \tag{2}
+ $$
+-where $d$ counts disagreeing shell links. All degrees are even, so $d$ is even. The combination follows by distributing nonnegative factors, summing over exterior variables and normalizing. All choices are equivariant under cubic symmetries and simultaneous sign reversal. Summing the joint law over all field labels restores the original spin law augmented only by the corner decomposition. This fact allows a separate conditioning for the next step.
++where $d$ counts disagreeing shell links. All degrees are even, so $d$ is even. The combination follows by distributing nonnegative factors, summing over exterior variables and normalizing. All choices are equivariant under cubic symmetries and simultaneous sign reversal. Summing (2) with its actual mixture weights over the field labels gives precisely the $(b,c)$ marginal of the original spin law augmented by the corner decomposition. Indeed the nonnegative expansions preceding (2) are identities at each fixed exterior configuration, before normalization. Thus to estimate source probabilities we may return to the original spin variables, retaining only the corner decomposition. No field label is conditioned on in the next step.
+ 
+ ## 3. Source odds from a 25-site ferromagnet
+ 

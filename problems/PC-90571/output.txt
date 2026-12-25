@@ -1,0 +1,2 @@
+Full-matrix moment comparisons 40
+Kernel checks passed. Long fraction 3/5, bounds 27/50 27/55

@@ -1,0 +1,739 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=navy,urlcolor=teal,citecolor=teal]{hyperref}
+\definecolor{navy}{RGB}{19,47,75}
+\definecolor{teal}{RGB}{0,100,98}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal} PHYSICS COMMONS \quad PC-4354 \quad / \quad H6}
+\fancyhead[R]{\small\sffamily\color{navy}2D Hubbard model}
+\fancyfoot[L]{\small\sffamily\color{navy}Research draft \quad / \quad 23 December 2026}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dg}{\mathrm{d}\Gamma}
+\newcommand{\av}{\operatorname{av}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\sect}[1]{\par\medskip{\color{navy}\large\bfseries #1}\par}
+\newcommand{\lead}[1]{\textbf{\color{teal}#1}}
+\newcommand{\ord}{O(1)}
+\linespread{1.08}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{navy}\LARGE A uniform decay bound for d-wave pairs\\[3pt] on square Hubbard tori\par}
+\medskip
+\lead{Result.} At $U=8$, the equal-time d-wave correlation is bounded by
+$C(1+r)^{-1/4}$ at every $T\ge151\pi/1600\simeq0.29649$. This reaches the first temperature target of
+\href{https://openrsi.foundation/openrsi-physics/hubbard-2d/\#H6}{Physics Commons block H6}.
+At $T=0.25$ the strongest bound still falls short. Section 11 shows why simply refining the same nine-observable estimate cannot close this gap.
+The argument gives a bound on a correlation, without identifying a transition temperature.
+
+\sect{1 \quad Statement and scope}
+On $\Lambda=(\Z/L\Z)^2$ with even $L\ge4$, put $t=k_B=1$ and take each undirected
+edge once. For the positive coordinate vectors $e_1,e_2$ define
+\[
+ B_{ij}=\sum_\sigma(c_{i\sigma}^\dagger c_{j\sigma}+c_{j\sigma}^\dagger c_{i\sigma}),
+ \qquad K=\sum_{i\in\Lambda,\,\mu=1,2} B_{i,i+e_\mu},\qquad
+ D=\sum_i n_{i\uparrow} n_{i\downarrow},\qquad H=-K+UD .
+\]
+Let $n_{i\sigma}=c^\dagger_{i\sigma}c_{i\sigma}$ with spin $\sigma\in\{\uparrow,\downarrow\}$. Write $\langle\cdot\rangle$ for the normalized Gibbs trace at
+$\beta=1/T$ on the sector with fixed $N$, or fixed $(N_\uparrow,N_\downarrow)$.
+In particular $N=7L^2/8$ is covered whenever integral. Take $r$ to be the Euclidean
+distance of closest periodic images and set
+\[
+ \Delta_i=\frac{1}{4\sqrt2}\sum_{e=\pm e_1,\pm e_2}\eta_e
+ (c_{i\uparrow}c_{i+e,\downarrow}-c_{i\downarrow}c_{i+e,\uparrow}),
+ \qquad \eta_{\pm e_1}=1,\quad\eta_{\pm e_2}=-1 .
+\]
+
+\lead{Theorem.} With $T_*=\min(T,7/20)$ there is a finite constant $C$, independent
+of $L$, the particle counts, $i,j$ and $T>0$, for which
+\begin{equation}
+ |\langle\Delta_i^\dagger\Delta_j\rangle|
+ \le C(1+r)^{-4T_*/(\pi\kappa)},\qquad
+ \kappa=\begin{cases}
+  16/\pi^2 & \text{valid for all real $U$},\\
+  8/5      & \text{for $U=8$, Section 6},\\
+  151/100 & \text{for $U=8$, Sections 7--10}.
+ \end{cases}
+\end{equation}
+The first proof uses only analysis. The second uses four spatial orbitals. The third uses six orbitals and a spectral moment inequality. Each bounds the full equal-time correlation. This says nothing about a positive lower bound
+or the zero-temperature ground state.
+
+\medskip
+\begin{center}
+\begin{tabular}{lccc}
+\hline
+\strut Bound & Threshold from (1) & Exponent at $0.35$ & At $0.25$\\
+\hline
+\strut All $U$ & $1/\pi$ & $7\pi/80$ & $\pi/16$\\
+\strut $U=8$, four orbitals & $\pi/10$ & $7/(8\pi)$ & $5/(8\pi)$\\
+\strut $U=8$, six orbitals & $151\pi/1600$ & $140/(151\pi)$ & $100/(151\pi)$\\
+\hline
+\end{tabular}
+\end{center}
+\lead{Idea.} A logarithmic change of gauge gives different weights to horizontal and
+vertical hopping. The radial part admits a fermionic spectral bound. The remaining
+angular part has zero circular mean. We control its exponential moment by a heat
+equation estimate after averaging the location of the gauge. This avoids any
+assumption of rotational symmetry in a perturbed Gibbs state.
+
+\newpage
+\sect{2 \quad Two logarithmic profiles}
+We may take $r\ge64$, since $\|\Delta_i\|\le\sqrt2$. Use centers $x,y$ at distance $r$,
+$a=8$, $R=r/4$ and, in closest-image coordinates,
+\[
+ \ell(z)=\left[\log\frac{R}{\max(a,|z|)}\right]_+,\qquad
+ q=\frac{2T_*}{\pi\kappa},\qquad
+ \phi_i=q(\ell(i-y)-\ell(i-x)).
+\]
+The balls are separated by more than one edge, and $R<L/4$. The similarity
+$S=\exp(\sum_i\phi_i(n_{i\uparrow}+n_{i\downarrow}))$ preserves the trace sector.
+The pair product preserves both spin counts. The field is constant on each pair support, so
+$S\Delta_x^\dagger\Delta_y S^{-1}=(R/a)^{-4q}\Delta_x^\dagger\Delta_y$.
+The Hermitian part of $SHS^{-1}$ is $H-V$, where
+\[
+ V=\sum_{i,\mu}(\cosh(\phi_{i+e_\mu}-\phi_i)-1)B_{i,i+e_\mu}.
+\]
+For Hermitian $A$ and skew-Hermitian $J$, the product formula and Schatten
+H\"older inequality give
+$\|\exp(A+J)\|_1\le\lim_{m\to\infty}\|\exp(A/m)\|_m^m=\Tr\exp A$,
+since every $\exp(J/m)$ is unitary. Thus with $Z(F)=\Tr\exp(-\beta F)$,
+\begin{equation}
+ |\langle\Delta_x^\dagger\Delta_y\rangle|
+ \le 2(R/a)^{-4q}\, Z(H-V)/Z(H).
+\end{equation}
+This is the complex rotation step of Koma and Tasaki, with the trace estimate
+in the spirit of Benassi, Fr\"ohlich and Ueltschi. We retain the perturbed trace.
+
+\lead{Radial and angular weights.} Put $w_{\rm ann}(z)=\one_{\{a<|z|<R\}}/|z|^2$ and
+$k(z)=w_{\rm ann}(z)(z_1^2-z_2^2)/|z|^2$, both zero off the annulus. Set
+\[
+ w_i=\sum_{p=x,y}w_{\rm ann}(i-p),\quad
+ K_w=\sum_{i,\mu}w_i B_{i,i+e_\mu},\quad
+ A_p=\sum_i k(i-p)(B_{i,i+e_1}-B_{i,i+e_2}),\quad A=A_x+A_y .
+\]
+With $\delta=q^2/4$ we have
+\begin{equation}
+ V=\delta(K_w+A)+E,\qquad \|E\|\le C_0 q^2.
+\end{equation}
+Indeed at $z=i-p$ more than one step from both cutoff circles in the annulus,
+the coefficient is $q^2 z_\mu^2/(2|z|^4)+O(q^2|z|^{-3})$, by Taylor expansion
+of $\ell$ and $\cosh$, using $q<1$. This gives exactly $\delta(w_{\rm ann}\pm k)$ to
+leading order. Each cutoff shell of radius $b$ has $O(b)$ sites with coefficients
+$O(q^2/b^2)$. Summing the errors and using $\|B_{ij}\|\le2$ proves (3).
+
+Unit-cell comparison with the plane integral of $|z|^{-2}$, with the same
+summable gradient error and cutoff shells, gives
+\begin{equation}
+ \sum_i w_i=4\pi\log(R/a)+\ord,\quad
+ \sum_i w_i^2+\sum_{i,\mu}|w_{i+e_\mu}-w_i|=\ord.
+\end{equation}
+All bounded errors here and below are uniform in the volume and separation.
+Both $q$ and $\beta q^2$ are bounded uniformly over the temperatures in (1).
+
+\newpage
+\sect{3 \quad The angular term has bounded trace cost}
+We show that $Z(H-\delta A)/Z(H)$ is bounded uniformly. The needed scalar
+estimate on the periodic lattice, proved in Section 4, is
+\begin{equation}
+ \frac1{L^2}\sum_{p\in\Lambda}
+ \exp\left(\lambda\left|\sum_i k(i-p)f_i\right|\right)\le C_{\lambda_0}
+ \quad\text{if}\quad |f_i|\le1,\quad 0\le\lambda\le\lambda_0<1/\pi .
+\end{equation}
+The field $f$ can be any fixed real array, with no probabilistic assumption.
+
+\lead{Reduction to (5).} Partition bonds into four matchings, by direction
+and parity of the starting coordinate along that direction. This uses even $L$.
+Write $A_{p,m}$ for the part of $A_p$ on matching $m$. Convexity of
+$X\mapsto\Tr\exp X$ on Hermitian matrices gives
+\[
+ \frac{Z(H-\delta A)}{Z(H)}
+ \le \frac18\sum_{p=x,y}\sum_{m=1}^4
+ \frac{\Tr\exp(-\beta H+8\beta\delta A_{p,m})}{Z(H)}
+ \le \frac18\sum_{p=x,y}\sum_{m=1}^4
+ \langle \exp(8\beta\delta A_{p,m})\rangle .
+\]
+The last step is Golden--Thompson. Within a matching all bond operators
+commute, since they have disjoint supports and even fermion parity. In a
+simultaneous eigenbasis each eigenvalue of $A_{p,m}$ is $2\sum_i k(i-p)f_i$.
+At each matching start $f_i$ is the signed bond eigenvalue divided by two,
+and it vanishes elsewhere. The sign is positive for direction 1 and negative for
+direction 2. The Gibbs weights are the diagonal entries of $\exp(-\beta H)/Z(H)$
+in that fixed basis. They are probabilities independent of $p$.
+
+Translate both centers by the same vector, keeping the matchings fixed.
+The left side is unchanged by translation invariance of $H$ and the trace sector.
+Average the right side over all translations. Each center ranges over the whole
+lattice, so (5) applies to each basis vector with
+\[
+ \lambda=16\beta\delta=4\beta q^2
+ \le \frac{16(7/20)}{\pi^2(151/100)^2}=\frac{56000}{22801\pi^2}<\frac1\pi .
+\]
+Consequently
+\begin{equation}
+ \log Z(H-\delta A)-\log Z(H)\le \ord .
+\end{equation}
+It is essential here that the exponential moment is averaged after passing
+to fixed commuting families. A pointwise absolute sum of the kernel would
+grow like $\log R$.
+
+\sect{How this closes the proof}
+Sections 5--10 will show
+$\log Z(H-\delta A-\delta K_w)-\log Z(H-\delta A)
+\le \beta\delta\kappa\sum_i w_i+\ord$.
+By (3), the trace logarithm changes by at most $\beta\|E\|$ when the error
+is restored, by eigenvalue monotonicity. Combining (2), (4) and (6) yields
+\[
+ |\langle\Delta_x^\dagger\Delta_y\rangle|
+ \le C_1(R/a)^{-4q+\pi\beta\kappa q^2},\qquad
+ 4q-\pi\beta\kappa q^2\ \ge\ 4T_*/(\pi\kappa).
+\]
+Since $R/a=r/32$, this proves (1) once the two estimates are established.
+
+\newpage
+\sect{4 \quad An exponential moment from the heat equation}
+Work on the continuum torus of side $L$ with probability measure
+$\dd m=L^{-2}\dd z$. Denote the Laplacian by $\mathcal L$, put
+$P_t=\exp(t\mathcal L/2)$ and $D_2=\partial_1^2-\partial_2^2$. Consider
+\[
+ \mathcal T f=\int_{a^2/4}^{R^2/4} D_2 P_{2t} f\,\dd t .
+\]
+For real $|f|\le1$ and any smooth positive $g$ of mean one, set $F=P_t f$,
+$G=P_t g$. Self-adjointness and integration by parts bound
+$|\int g\,\mathcal T f\,\dd m|$ by the time integral over this window of
+$\int|\nabla F||\nabla G|\,\dd m$.
+
+For $\rho>1$, define
+\[
+ u(v)=\rho\log\frac{\rho}{\rho-|v|}-|v|,\qquad
+ \mathcal B(v,h)=\rho h\log h+h u(v).
+\]
+On $[-1,1]$, $u$ is $C^2$ with $u'=v/(\rho-|v|)$ and
+$\sqrt{\rho u''}=1+|u'|$. The heat equation gives
+\begin{align*}
+ -\frac{\dd}{\dd t}\int\mathcal B(F,G)\,\dd m
+ &=\frac12\int\left(G u''(F)|\nabla F|^2
+ +2u'(F)\nabla F\cdot\nabla G+\frac{\rho}{G}|\nabla G|^2\right)\dd m\\
+ &\ge \int|\nabla F||\nabla G|\,\dd m .
+\end{align*}
+This follows by the arithmetic-geometric mean inequality. The integral of
+$\mathcal B$ is nonnegative by Jensen and $u\ge0$. Integrate from zero to the
+upper endpoint, using heat continuity in $L^1$ at zero for bounded $f$. We get
+$|\int g\mathcal T f\,\dd m|\le \rho\int g\log g\,\dd m + u(1)$.
+Set $Z_\pm=\int\exp(\pm\mathcal T f/\rho)\,\dd m$ and $g=\exp(\pm\mathcal T f/\rho)/Z_\pm$.
+This is smooth as the time window starts above zero. Cancellation gives
+$\log Z_\pm\le u(1)/\rho$, hence
+\begin{equation}
+ \int\exp(|\mathcal T f|/\rho)\,\dd m\le 2\exp(u(1)/\rho).
+\end{equation}
+
+\lead{Kernel normalization.} With ordinary Lebesgue convolution, the plane
+kernel of $\pi\mathcal T$ is
+\[
+ \pi\int_{a^2/4}^{R^2/4}D_2
+ \frac{\ee^{-|z|^2/(4t)}}{4\pi t}\,\dd t
+ = \frac{z_1^2-z_2^2}{|z|^4}
+ \left[Q(|z|^2/R^2)-Q(|z|^2/a^2)\right],\qquad Q(s)=(1+s)\ee^{-s}.
+\]
+This follows by substituting $s=|z|^2/(4t)$. Replacing each $Q(s)$ by
+$\one_{\{s<1\}}$ costs bounded $L^1(\dd z)$ norm since
+$\int_0^\infty |Q(s)-\one_{\{s<1\}}|\dd s/s<\infty$. Periodization preserves
+this upper bound. Thus the continuum annular convolution differs from
+$\pi\mathcal T f$ by a uniformly bounded function.
+
+\lead{Sampling.} Extend $f_i$ over centered unit cells. Using compatible periodic lifts for a point in the cell
+of $p$, replacing each displacement by $i-p$ changes it by at most $\sqrt2$.
+Away from the two cutoff shells the kernel error is $O(|i-p|^{-3})$ by
+differentiation. Each shell has $O(b)$ cells of size $O(b^{-2})$ in kernel
+value for $b=a,R$. Hence the discrepancy is uniformly bounded. Integrating
+over each cell and using (7) with $\rho=1/(\pi\lambda_0)>1$ proves (5) for
+$\lambda_0>0$. The zero case is immediate.
+
+\newpage
+\sect{5 \quad The radial term and a bound for every interaction strength}
+Let $h$ denote the one-spin adjacency matrix, so $\dg(h)=K$, with $\dg$
+including both spins. Write $W=\operatorname{diag}(w_i)$, $S_w=\sum_i w_i$.
+For a fixed real polynomial $p$ define
+\[
+ F_w(p)=\dg\left(\frac{Wp(h)+p(h)W}{2}\right),\qquad
+ I(p)=2\int_{[-\pi,\pi]^2}[p(2\cos u+2\cos v)]_+
+ \,\frac{\dd u\,\dd v}{(2\pi)^2}.
+\]
+The following are operator estimates, where a scalar upper bound multiplies the identity.
+\begin{equation}
+ K_w=F_w(s\mapsto s)+\ord,\qquad
+ F_w(p)\le I(p) S_w+\ord .
+\end{equation}
+For the first equality, symmetrizing the edge weight costs bounded norm by
+(4). For the second, replace the matrix inside $\dg$ by $\sqrt W p(h)\sqrt W$.
+Each change is bounded entrywise by
+$|p(h)_{ij}|\,|w_i-w_j|/2$ since $(\sqrt{w_i}-\sqrt{w_j})^2\le |w_i-w_j|$.
+The entries have fixed range, so their absolute sum is bounded by (4) and
+telescoping over paths of bounded length. This bounds the operator-norm error
+also after second quantization, as each fermion monomial has norm at most one.
+
+Now replace $p(h)$ by its positive spectral part. The resulting one-spin matrix
+is positive and each mode can be occupied at most once per spin, hence
+\[
+ \dg(\sqrt W p(h)\sqrt W)
+ \le 2\tr(W[p(h)]_+)\,\one
+ = (I(p)+O(L^{-1}))S_w\,\one .
+\]
+Indeed $[p(h)]_+$ has constant diagonal given by a Fourier grid
+average. The integrand is Lipschitz, giving the displayed Riemann sum error,
+and $S_w/L$ is bounded.
+
+For $p_1(s)=s$ and $p_3(s)=s(16-s^2)$ we have
+\begin{equation}
+ I(p_1)=16/\pi^2,\qquad I(p_3)=1280/(9\pi^2).
+\end{equation}
+Both polynomials have the sign of $s$ in the band interior. By symmetry the
+integrals are averages of $|s|$ and $16|s|-|s|^3$. For independent uniform
+angles $u',v'$, the pair $(u'+v',u'-v')$ modulo $2\pi$ has uniform product
+measure by surjectivity of the torus homomorphism. Thus $s$ has the law of
+$4\cos u'\cos v'$. Use $\av|\cos u'|=2/\pi$ and $\av|\cos u'|^3=4/(3\pi)$.
+
+\lead{Interpolation.} For $0\le b\le1$, let $H_b=H-\delta(A+bK_w)$ and write
+$\langle\cdot\rangle_b$ for its Gibbs trace. By cyclicity,
+\begin{equation}
+ \log Z(H_1)-\log Z(H_0)=\beta\delta\int_0^1\langle K_w\rangle_b\,\dd b .
+\end{equation}
+Equations (8)--(9) bound the integrand by $(16/\pi^2)S_w+\ord$ for all $U$.
+This completes the first proof. Next we use the interaction to lower the
+coefficient to $8/5$ at $U=8$.
+
+\newpage
+\sect{6 \quad Four orbitals at repulsion eight}
+Throughout this section $U=8$. We already reduced to $r\ge64$, so all local
+shells below fit without periodic coincidences. At site $i$ with chosen neighbor
+$j$, suppress the spin label and define
+\[
+ a=c_i,\quad x=c_j,\quad y=\frac1{\sqrt3}\sum_{l\sim i,\ l\ne j}c_l,
+ \quad d=\frac{((h^2-4I)c)_i}{\sqrt{20}},\qquad
+ v=\frac{x+\sqrt3 y}{2}=\frac{(hc)_i}{2}.
+\]
+The letters $a,x,y,d$ now label four orthonormal modes. The second shell
+in $d$ has four axial amplitudes 1 and four diagonal amplitudes 2 before
+normalization. Write
+$m(u)=n_u-1/2$, $Q_u=1-2n_u$, $n_u=u^\dagger u$,
+$J_\sigma=v_\sigma^\dagger a_\sigma-a_\sigma^\dagger v_\sigma$, and
+$B(u,z)=u^\dagger z+z^\dagger u$. Put
+\begin{align*}
+ K_i&=\sum_\sigma B(a_\sigma,v_\sigma),&
+ G_i&=\sum_\sigma B(v_\sigma,d_\sigma),\\
+ P_{ij}&=2\sum_\sigma B(a_\sigma,x_\sigma)Q_{a_{\bar\sigma}}Q_{x_{\bar\sigma}},&
+ P_i&=\tfrac14\sum_{j\sim i}P_{ij}.
+\end{align*}
+\vspace{-9pt}
+\[
+ L_i=\sum_\sigma\left[8(n_{a_\sigma}-n_{v_\sigma})+\sqrt{20}\,
+ B(a_\sigma,d_\sigma)\right]m(a_{\bar\sigma}) +8J_\uparrow J_\downarrow .
+\]
+Here $\bar\sigma$ is the opposite spin. The local matrix inequality checked
+on the next page is
+\begin{equation}
+ M_{ij}=\tfrac25 K_i+\tfrac{9}{200}\sqrt{20}\,G_i
+       -\tfrac{3}{200}L_i+\tfrac{3}{50}P_{ij}
+ \ \le\ \tfrac{19}{20}\one.
+\end{equation}
+
+\lead{Identities.} Define $C_i=-2\sum_\sigma J_\sigma m(a_{\bar\sigma})$.
+The canonical anticommutators give
+$[K,n_{a_\sigma}]=2J_\sigma$ and
+$[K,J_\sigma]=4(n_{a_\sigma}-n_{v_\sigma})+\sqrt{20}\,B(a_\sigma,d_\sigma)/2$,
+since $hv=2a+\sqrt{20}\,d/2$ in one-particle notation. By the product rule
+$[-K,C_i]=L_i$, since each spin contributes $4J_\sigma J_{\bar\sigma}$. Summing over edges gives $\sum_i C_i=[D,K]$.
+In fact, for $j\sim i$ and $R_{ij\sigma}=c_{i\sigma}^\dagger c_{j\sigma}$,
+\[
+ [D,R_{ij\sigma}]=(n_{i\bar\sigma}-n_{j\bar\sigma})R_{ij\sigma},\qquad
+ (n_{i\bar\sigma}-n_{j\bar\sigma})^2
+   =\tfrac12(1-Q_{a_{\bar\sigma}}Q_{x_{\bar\sigma}}).
+\]
+In $C_i$ each oriented difference $R_{ij\sigma}-R_{ji\sigma}$ has coefficient
+$m(a_{\bar\sigma})$. Since $m(a_{\bar\sigma})(n_{i\bar\sigma}-n_{j\bar\sigma})
+=(1-Q_{a_{\bar\sigma}}Q_{x_{\bar\sigma}})/4$,
+\[
+ [D,C_i]=(K_i-P_i)/2,\qquad [H,C_i]=L_i+4(K_i-P_i).
+\]
+Also $\sum_i K_i=K$ and
+$\sqrt{20}\sum_iG_i=\dg(h^3-4h)$ by multiplying the one-particle matrices.
+Hence with $\overline M_i=\tfrac14\sum_{j\sim i}M_{ij}$,
+\begin{equation}
+ \sum_i\overline M_i=K-\tfrac9{200}\dg(p_3(h))
+                    -\tfrac3{200}[H,[D,K]].
+\end{equation}
+
+\newpage
+\sect{Weighted identity and exact verification}
+For $C_w=\sum_i w_i C_i$ the weighted version of (12) reads
+\begin{equation}
+ \sum_i w_i\overline M_i=K_w-\tfrac9{200} F_w(p_3)
+                 -\tfrac3{200}[H,C_w]+\ord,
+\end{equation}
+with bounded operator-norm error. To check localization, $\sum_i w_iK_i$
+symmetrizes each bond. In the $G_i$ sum the one-particle expression with the
+factor $\sqrt{20}$ becomes
+$(hW(h^2-4I)+(h^2-4I)Wh)/2$.
+Commuting $W$ through a fixed number of hops costs bounded absolute entry
+sum by (4). The local identity for $[H,C_i]$ on the previous page
+remains exact after multiplication by $w_i$. No endpoint approximation is
+required for the interaction. These are all the replacements in (13).
+
+Cyclicity gives $\langle[H_b,C_w]\rangle_b=0$ and hence
+\[
+ |\langle[H,C_w]\rangle_b|
+ \le \delta\,\|[A+bK_w,C_w]\|\le C_2\delta\sum_i w_i^2 .
+\]
+Indeed the hopping coefficients have magnitude at most $2w_i$, and the
+commutator has only boundedly many overlapping terms per site. Use
+$2w_iw_j\le w_i^2+w_j^2$. Taking expectations in (13), then using (8),
+(9) and (11), gives
+\[
+ \langle K_w\rangle_b\le
+ \left(\frac{19}{20}+\frac{9}{200}\frac{1280}{9\pi^2}\right)S_w+\ord
+ \le \frac85 S_w+\ord,
+\]
+since $\pi^2>128/13$. Inserting this in (10) proves the second bound in (1).
+
+\lead{Certificate for (11).} Run \texttt{python -B verify\_star.py} with Python
+3.10 or later. The script uses integers throughout. Order the occupation bits
+as $(a,x,y,d)$ for up spin and then for down spin. For
+$S_0=(\sqrt3)^{N_y}(\sqrt{20})^{N_d}$, with both spins counted, form
+\[
+ S_0^{-1}(380I-400M_{ij})S_0 .
+\]
+Under this similarity $2v,2v^\dagger$ become $x+3y,x^\dagger+y^\dagger$,
+and $\sqrt{20}d,\sqrt{20}d^\dagger$ become $20d,d^\dagger$. The resulting
+integer matrix splits into 25 spin-count blocks of size at most 36.
+Fraction-free elimination checks all 256 leading principal determinants across
+the blocks, with exact divisions and strictly positive pivots. Diagonal similarity
+preserves these determinants. Sylvester's criterion on the original Hermitian
+blocks proves (11). Other orbitals are spectators because the operator is even
+and uses only these modes.
+
+\lead{Independent check.} The file \texttt{audit.py} builds the same Hermitian matrix
+from one-spin exterior powers and tensor products. It compares all $65\,536$
+entries after accounting for $S_0$, using the exact basis
+$1,\sqrt3,\sqrt5,\sqrt{15}$. These checks concern the local inequality only.
+The full proof requires mathematical review.
+
+\newpage
+\sect{7 \quad A finite-volume spectral moment bound}
+We now improve the radial estimate at $U=8$. We use the local notation of
+Section 6, retaining all four neighbors as separate orbitals. We need only
+the definitions and the commutator identities of that section, independent of
+the four-orbital inequality. Throughout Sections 7--9 write $\simeq$ for equality
+up to an additive $\ord$ uniform in $b,L,r,T$. For any fixed local observable $O$
+centered at the origin set
+\[
+ \Omega(O)=\sum_i w_i\langle\tau_i O\rangle_b,\qquad
+ E=\sum_{|j|=1}\tau_j,\qquad
+ \mathcal D=[H-4N,\,\cdot\,],\quad X=(\mathcal D-E)/4,\quad Y=\mathcal D X-4I .
+\]
+Here $\tau$ translates operators and $N$ denotes the total number operator.
+Use the arithmetic mean over the two spin choices wherever an unpaired spin
+index $s$ occurs. In particular $\Omega(1)=S_w$.
+The maps $\mathcal D$ and $E$ commute. For fixed local $O$ and fixed $j$,
+$\Omega(\tau_j O)\simeq\Omega(O)$ by (4), and $\Omega(\mathcal D O)\simeq0$.
+For the latter, the projected Gibbs density commutes with $H_b-4N$. Replacing
+$H_b$ by $H$ in the commutator costs at most a constant times
+$\sum_i w_i\sum_{|j-i|\le c}w_j=\ord$ for a fixed support radius $c$.
+Consequently $E,\mathcal D$ are symmetric up to bounded errors for both forms
+\[
+ (A,B)_+=\Omega(A^\dagger B),\qquad (A,B)_-=\Omega(B A^\dagger).
+\]
+For real polynomials in $e,x$, let $I_\pm(f)=\operatorname{Re}(a,f(E,X)a)_\pm$,
+where $a=c_{0s}$. Put $\mu=I_++I_-$ and $\nu=I_+-I_-$.
+
+\lead{Positivity lemma.} If a fixed polynomial $f$ is nonnegative for
+$-4\le e\le4$ and all real $x$, then $I_\pm(f)\ge -C_f$.
+
+\emph{Proof.} Use all torus momenta $p$, $e_p=2\cos p_1+2\cos p_2$,
+$A_p=\sum_i\sqrt{w_i}\ee^{-ip\cdot i}c_{is}$, and
+$\mathcal D_b=[H_b-4N,\,\cdot\,]$. Here $A_p$ denotes a Fourier field only in this proof.
+Using the two forms with $\langle\cdot\rangle_b$ in place of $\Omega$,
+\[
+ L^{-2}\sum_p (A_p, f(e_p,(\mathcal D_b-e_p)/4)A_p)_{\pm,b}\ge0 .
+\]
+Indeed on the full Fock space the matrix units in a common eigenbasis of
+$H_b-4N$ and the projected density are orthogonal with nonnegative weights
+in both forms. The frequencies are real energy differences. More explicitly the two sums weight
+$|(A_p)_{mn}|^2$ by the density eigenvalues $\rho_n$ and $\rho_m$,
+respectively, and evaluate $f$ at $e_p,(\epsilon_m-\epsilon_n-e_p)/4$
+for the eigenenergies of $H_b-4N$. The fields may change particle number.
+
+Expand into terms $e_p^m\mathcal D_b^n$. Fourier averaging gives $(h^m)_{ij}$,
+supported within $m$ steps. Replacing $\sqrt{w_iw_j}$ by $w_i$ costs bounded
+error by $|\sqrt{w_iw_j}-w_i|\le |w_i-w_j|$ and (4). The fixed commutator
+powers have bounded support and norm. Replacing $\mathcal D_b^n c_{js}$
+by $\mathcal D^n c_{js}$ costs $\ord$ after summation, since each changed term
+contains a perturbed bond within $n+1$ steps of $j$. In fact,
+$\|(\mathcal D_b^n-\mathcal D^n)c_{js}\|\le C_n\delta
+\sum_{|z-j|\le n+1} w_z$ by telescoping and locality, so (4) controls the
+sum of products $w_iw_z$. The remaining sum is
+$I_\pm(f)$ upon taking real parts.
+
+\newpage
+\sect{8 \quad Local identities for the moments}
+Write $y=4x^2+ex-4$, the symbol of $Y$, and $\mathcal A(p)$ for the
+uniform band average of $p(2\cos u+2\cos v)$ as in (8), without a positive
+part or spin factor. Denote $B_{js}=B(a_s,c_{js})$, $Q_{js}=1-2n_{js}$,
+$t$ the spin opposite to $s$, $W_s=\sum_{j\sim0}B_{js}=2B(a_s,v_s)$.
+At the origin, abbreviate $K_0,P_0,L_0,G_0$ as in Section 6, and define
+\begin{align*}
+ Q&=Q_{0\uparrow}Q_{0\downarrow},\qquad
+ D_Q=Q-\tfrac14\sum_{j\sim0}Q_{j\uparrow}Q_{j\downarrow},\qquad B_0=4K_0^2,\\
+ R_0&=\tfrac14\sum_{j\sim0}\left[\tfrac12\sum_s Q_{0s}Q_{js}
+                  -2B_{j\uparrow}B_{j\downarrow}\right],\\
+ M_0&=-4Q+\tfrac{\sqrt{20}}2\sum_s B(a_s,d_s)Q_{0t},\qquad
+ S_0=4K_0+\sqrt{20}\,G_0 .
+\end{align*}
+From (4) and Section 6, $\Omega(D_Q)\simeq0$,
+$\Omega(K_0)\simeq\langle K_w\rangle_b$ and
+$\Omega(L_0)\simeq-4\Omega(K_0-P_0)$.
+For any fixed polynomial $p$ and any odd polynomial $g$,
+\begin{align}
+ \mu(p(e))&\simeq S_w\mathcal A(p),\quad \mu(g(e)x)\simeq0,\quad
+ \mu(p(e)(x^2-1))\simeq0,\nonumber\\
+ \mu(g(e)xy)&\simeq \mathcal A(eg)\Omega(R_0),\qquad
+ \mu(y^2)\simeq4S_w+2\Omega(B_0),\\
+ \nu(e,ex^2,x,e^2x,e^3,xy)&\simeq
+ \Omega(K_0,P_0,-Q,M_0,S_0,3K_0). \label{signed}
+\end{align}
+The last line is componentwise.
+
+\lead{Calculation.} With $U_s=2v_s$ and $F_t=4J_t$ one has
+$Xa_s=Q_{0t}a_s$ and $Ya_s=F_t a_s+Q_{0t}U_s$ by direct commutation.
+Also $Q_{0t}F_t=-F_t Q_{0t}=2W_t$ and $-F_t^2=4W_t^2$.
+The bare and dressed fields $a_s,Xa_s$ separately have canonical
+anticommutators with their translates. Their mixed anticommutator has only a
+diagonal term, which an odd polynomial misses. This proves the first line.
+Here $(p(h))_{00}=\mathcal A(p)$ once $L$ exceeds the degree, and the finitely
+many smaller sizes are absorbed into the bounded error.
+
+For the $xy$ identities move $X$ to the first slot. For $j\ne0$,
+$\{(Xa_s)^\dagger,\tau_j Ya_s\}$ vanishes except at neighbors, where it equals
+$Q_{0t}Q_{jt}-4a_s^\dagger c_{js}B_{jt}$. This uses $[Q_{0t},\tau_j F_t]=-4B_{jt}$ on such bonds. Take the Hermitian part.
+Each neighbor has coefficient $(g(h))_{0j}=\mathcal A(eg)/4$ for large $L$.
+At the same site the difference of the two products is
+$2W_t+2a_s^\dagger U_s$. Finally
+$\{(Ya_s)^\dagger,Ya_s\}=4-F_t^2+4W_s W_t$.
+Spin averaging yields (14) and the last entry of (15).
+
+\newpage
+\lead{Remaining signed moments.} For $\nu(e)$ the product difference is
+$2a_s^\dagger U_s$, whose spin-averaged Hermitian part gives $K_0$. For
+$\nu(ex^2)$ use the same calculation with the dressed fields $Xa_s$ at
+both ends. Each bond then gains $Q_{0t}Q_{jt}$, giving $P_0$.
+The on-site difference for $\nu(x)$ is $-Q$. For $\nu(e^2x)$ move $X$
+to the first slot and use $E^2a_s=4a_s+\sqrt{20}d_s$. The difference is
+$-4Q+2\sqrt{20}\,a_s^\dagger d_s Q_{0t}$ before taking real parts.
+For $\nu(e^3)$ pair $Ea_s$ with $E^2a_s$. The difference is
+$16v_s^\dagger a_s+4\sqrt{20}\,v_s^\dagger d_s$. This proves (15).
+
+\sect{9 \quad Combining the two certificates}
+Use the vector of local operators
+$\mathcal O=(K_0,P_0,Q,R_0,B_0,D_Q,M_0,S_0,L_0)$.
+The nine coefficients $z=(k,p,q_0,r_0,b_0,d_0,m,s,\ell)$, the scalar $t_0$,
+and the local upper bound $\lambda$ are respectively the arrays or integers
+\texttt{Z}, \texttt{TAU}, \texttt{BOUND} in \texttt{verify\_envelope.py}, divided by
+$10^8$. In particular $\lambda=0.6127$. The first certificate is
+\begin{equation}
+ z\cdot\mathcal O <\lambda\one .
+\end{equation}
+Here $s,m$ in the coefficient list are scalars. Define
+\begin{align*}
+ F(e,x)&=(1-k+4\ell-3t_0)e-(p+4\ell)ex^2+q_0 x-m e^2x-s e^3+t_0 xy,\\
+ G(e,x)&=U(e)+V(e)x+W(e)(x^2-1)+H_*(e)xy+\tfrac12 b_0 y^2 .
+\end{align*}
+Section 10 specifies $U,V,W,H_*$, with $V,H_*$ odd and $\mathcal A(eH_*)=r_0$.
+The second certificate is
+\begin{equation}
+ G(e,x)\ \ge\ |F(e,x)|\qquad (-4\le e\le4,\ x\in\R).
+\end{equation}
+Apply Section 7 to $I_+(G-F)$ and $I_-(G+F)$, so
+$\nu(F)\le\mu(G)+\ord$. By (14)--(15) and the two vanishing combinations
+in Section 8,
+\begin{align*}
+ \nu(F)&\simeq\Omega(K_0-z\cdot\mathcal O+r_0R_0+b_0 B_0),\\
+ \mu(G)&\simeq(\mathcal A(U)+2b_0)S_w+\Omega(r_0R_0+b_0 B_0).
+\end{align*}
+The last two observables cancel. Positivity of $\Omega$ and (16) yield
+\[
+ \langle K_w\rangle_b\le(\lambda+2b_0+\mathcal A(U)) S_w+\ord,\qquad
+ \lambda+2b_0+\mathcal A(U)=
+ \frac{158288955408243}{104857600000000}<\frac{151}{100}.
+\]
+Inserting this in (10) proves the strongest row of (1). The shift by $4N$ is algebraic.
+The argument uses only the canonical trace and its stationarity.
+
+\newpage
+\sect{10 \quad Verifying (16) and (17)}
+Both scripts use only the Python standard library. The inputs are fixed rational
+numbers. The searches used to choose them play no role in the proof.
+
+\lead{Six-orbital inequality.} Run \texttt{python -B verify\_six.py}.
+Use the center, its four neighbors and the normalized second shell $d$
+per spin. Only these modes occur in (16). All factors in each spin are even,
+so ordinary tensor products apply. On a one-spin mask the sign for a ladder
+operator is minus one raised to the number of occupied earlier modes.
+With $S=(\sqrt{20})^{N_d}$, a positive diagonal matrix, the program builds
+\[
+ 8\cdot10^8 S(\lambda\one-z\cdot\mathcal O)S .
+\]
+First form the similarity with $S^{-1}$ on the left, as in Section 6, then
+multiply the rows by $S^2$. All entries are integers. The script checks
+symmetry and every one of the $7^2$ spin-count blocks, totaling $4096$ states.
+
+For each block, scale by $10^{10}$. For a positive current pivot $p$ with column
+$v$ below it and trailing block $A$ of size $n$, replace the trailing block by
+\[
+ A'_{ij}=A_{ij}-\lfloor v_i v_j/p\rfloor-n\delta_{ij}.
+\]
+The true Schur complement minus $A'$ is $nI$ minus a symmetric matrix
+with entries in $[0,1)$. This is positive definite for $n>0$ by strict diagonal
+dominance. All pivots tested positive, proving (16) by backward induction.
+
+\lead{Frequency inequality.} Run \texttt{python -B verify\_envelope.py}.
+For $u=e/4$ the arrays \texttt{U}, \texttt{W} multiply the successive even
+Chebyshev polynomials $T_{2j}(u)$, and \texttt{V}, \texttt{H} the successive odd
+ones $T_{2j+1}(u)$, starting at $j=0$. Divide by $10^8$. If $H_{\rm raw}$
+is the fourth polynomial, set
+\[
+ H_*=H_{\rm raw}+(r_0-\mathcal A(eH_{\rm raw}))u .
+\]
+Indeed $\mathcal A(eu)=1$. The even moments
+$\mathcal A(u^{2j})=\binom{2j}{j}^2/16^j$ follow from the cosine product in
+Section 5 by expanding the cosines into exponentials. The odd moments vanish.
+
+Since $G$ is even and $F$ odd under simultaneous reversal, it suffices to
+check $G-F\ge0$. Map $u=2t-1$ and $x=\pm v$ or $\pm1/v$ for
+$0\le t,v\le1$, multiplying the reciprocal cases by $v^4$. For each polynomial
+on the unit square, convert to the tensor Bernstein basis. In degree $n$
+the coefficient of index $i$ for the monomial $t^j$ is
+$\binom{i}{j}/\binom{n}{j}$, zero when $i<j$. The basis is nonnegative.
+Subdivide at midpoints by de Casteljau averaging until all coefficients are
+nonnegative on each box. The script clears denominators and tracks a common
+positive factor per box. The four checks close on 136 boxes in total.
+
+\newpage
+\sect{11 \quad A limitation of these nine observables}
+Here is a separate test of whether refining the coefficients in Section 9 could
+reach the second H6 target. Normalize the identities by $S_w$ and discard
+terms vanishing as $S_w\to\infty$. Consider the following relaxation alone.
+
+\begin{itemize}
+ \item Let $(K,P,Q,R,B,D_Q,M,S,L')$ denote the expectations of $\mathcal O$ in
+ any six-orbital density matrix. Impose $D_Q=0$ and $L'=-4(K-P)$.
+ \item Require (14)--(15) as exact equalities, with $S_w=1$ and the corresponding
+ local expectations. Require $\mu\pm\nu$ to be positive measures on
+ $[-4,4]\times\R$. No additional consistency with the lattice is imposed.
+\end{itemize}
+
+\lead{Claim.} These constraints allow $K=27/20>4/\pi$. Thus they cannot by
+themselves give the kinetic bound needed at $T=1/4$ in this proof.
+This is a statement about the strength of a relaxation. It supplies no physical
+counterexample to H6.
+
+\lead{Certificate.} Run \texttt{python -B obstruction\_verify.py}.
+The data file lists six integer vectors $v$ and their spin blocks. Use the normalized vectors $S_{\rm diag}v/\|S_{\rm diag}v\|$ with the
+scaling $S_{\rm diag}$ of Section 10. Two mixture weights are specified. Four
+linear equations fix the others by normalization, $K=27/20$, $D_Q=0$ and
+$L'=-4(K-P)$. The program verifies these equalities and positivity of every weight.
+
+For each $u=e/4$ use the band law of Section 10 as base measure. Prescribe
+conditional moments of orders zero through four in $x$ by
+\[
+ (\mu_0,\ldots,\mu_4)=(1,0,1,(R-1)u,h(u)),\qquad
+ (\nu_0,\ldots,\nu_4)=(f_0(u),\ldots,f_4(u)).
+\]
+The program fixes selected rational coefficients of the supplied polynomials of
+degree at most five by exact elimination. Writing brackets for band average,
+the equalities checked are
+\begin{align*}
+ 4[uf_0]&=K,&64[u^3f_0]&=S,&4[uf_2]&=P,&[f_1]&=-Q,\\
+ 16[u^2 f_1]&=M,&4[f_3+uf_2-f_1]&=3K,&8[h]+4R-12&=B .
+\end{align*}
+These give (14)--(15) since the conditional $xy$ moment for $\mu$ is $4Ru$.
+
+For each sign the Hankel matrix $(\mu_{i+j}\pm\nu_{i+j})_{i,j=0}^2$ is positive
+definite on the band. Its six Bernstein coefficient matrices on each of twelve
+equal intervals are positive definite by exact leading-minor tests. To see
+representability, use the matrix as the inner product on $1,x,x^2$. Set
+$T1=x$, $Tx=x^2$. This partially defined map is symmetric by the Hankel
+property. Complete it to a symmetric operator by setting its last diagonal
+entry to zero in the ordered orthonormal basis from Gram--Schmidt.
+Its spectral measure at $1$ realizes all five moments. The construction is
+measurable in $u$ since the matrices vary continuously and are strictly
+positive on a compact interval. Integrating gives the required two measures.
+
+\newpage
+\sect{12 \quad What remains at the lower target}
+For $T=1/4$ the certified exponent is $100/(151\pi)\simeq0.21080$. There is a
+specific sufficient condition for reaching $1/4$ by this argument. With
+$q=1/8$ held fixed, it would suffice to prove
+\[
+ \int_0^1\langle K_w\rangle_b\,\dd b
+ \ \le\ \frac4\pi\, S_w+\ord
+ \qquad(1/4\le T\le151\pi/1600)
+\]
+uniformly for the profiles and interpolating Hamiltonians above at the
+specified filling. Indeed $4\beta q^2\le1/4<1/\pi$ still permits (5), and
+$4q-\pi\beta(4/\pi)q^2\ge1/4$. This is a sufficient condition only.
+The proof above reaches $\kappa\simeq1.50956$, whereas
+$4/\pi\simeq1.27324$ would suffice.
+
+\lead{Why the fixed density alone does not give that improvement.}
+Even at density $7/8$, the leading coefficient $16/\pi^2$ in the
+state-independent inequality (8) for $K_w$ is sharp along a subsequence.
+Take $L$ a large multiple of four and choose $r=\lfloor\sqrt L\rfloor$ along an
+axis. Embed a periodic square of even side $4r$ as a set of sites in the big
+torus, with both centers and all weighted edges in its interior away from
+the artificial seam. On those sites use the Slater determinant occupying
+every strictly positive adjacency mode of this small periodic square for
+each spin. The number of sites used is $O(L)$, so the exterior can be filled
+in a site basis to attain $N_\uparrow=N_\downarrow=7L^2/16$ exactly.
+
+The occupied projector on the small torus is translation and rotation
+invariant. Its expected sum of outgoing horizontal and vertical hoppings
+per site is $16/\pi^2+O(1/r)$ by the very same Fourier sum in (8). In the
+embedded state all weighted edges retain those expectations, so
+$\langle K_w\rangle=(16/\pi^2)S_w+\ord$ as $S_w\to\infty$.
+No artificial seam bond is required by the physical Hamiltonian. This trial
+state tests a bound over all states. It makes no assertion about the thermal
+ensemble. Sections 6--9 gain information from stationarity in that ensemble.
+
+\sect{Sources and scope of review}
+\small
+\textbf{Physics Commons.}
+\href{https://openrsi.foundation/openrsi-physics/hubbard-2d/\#H6}{2D Hubbard collection, block H6}
+and \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-004354/}{problem PC-4354}.
+The finite-temperature block is separate from the ground-state question.
+
+\textbf{T. Koma and H. Tasaki.}
+\href{https://arxiv.org/abs/cond-mat/9709068}{Decay of Superconducting and Magnetic Correlations in One- and Two-Dimensional Hubbard Models}
+(1992), especially (17)--(20) and notes [9]--[10].
+The complex rotation and its extension to fixed pair supports are prior work.
+In their nearest-neighbor formula the displayed pair exponent is at most
+$T/(2\pi)$, since $\cosh v-1\ge v^2/2$ gives
+$f(\beta)\le\max_{s\ge0}(2s-\beta s^2)=T$ and their $\alpha=1/(2\pi)$.
+This compares proof estimates only.
+
+\textbf{C. Benassi, J. Fr\"ohlich and D. Ueltschi.}
+\href{https://arxiv.org/abs/1612.02478}{Decay of Correlations in 2D Quantum Systems with Continuous Symmetry},
+Section 6, for the product formula and trace H\"older approach.
+
+\textbf{G. Su and M. Suzuki.}
+\href{https://arxiv.org/abs/cond-mat/9801243}{Does the Hubbard Model Show d-Wave Superconductivity?}
+(1998), for the context of absence of positive-temperature d-wave long-range
+order. That result is not needed for the estimates here.
+
+\end{document}

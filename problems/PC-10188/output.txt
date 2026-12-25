@@ -1,0 +1,25 @@
+N=4 J=-1 beta=0.15 chi_end=0.259366082 signed_overlap=0.094829052
+N=4 J=-1 beta=1 chi_end=0.309978090 signed_overlap=0.097041889
+N=4 J=-1 beta=3 chi_end=0.394738213 signed_overlap=0.087806832
+N=4 J=+1 beta=0.15 chi_end=0.240633589 signed_overlap=0.092496274
+N=4 J=+1 beta=1 chi_end=0.189408695 signed_overlap=0.084436228
+N=4 J=+1 beta=3 chi_end=0.087030422 signed_overlap=0.082197364
+N=5 J=-1 beta=0.15 chi_end=0.259366539 signed_overlap=0.101799665
+N=5 J=-1 beta=1 chi_end=0.310491058 signed_overlap=0.108415015
+N=5 J=-1 beta=3 chi_end=0.404699759 signed_overlap=0.105380056
+N=5 J=+1 beta=0.15 chi_end=0.240634119 signed_overlap=0.098060169
+N=5 J=+1 beta=1 chi_end=0.190662984 signed_overlap=0.086050012
+N=5 J=+1 beta=3 chi_end=0.132597503 signed_overlap=0.064178362
+N=6 J=-1 beta=0.15 chi_end=0.259366555 signed_overlap=0.106446925
+N=6 J=-1 beta=1 chi_end=0.310603564 signed_overlap=0.116171190
+N=6 J=-1 beta=3 chi_end=0.409419748 signed_overlap=0.119439271
+N=6 J=+1 beta=0.15 chi_end=0.240634099 signed_overlap=0.101769659
+N=6 J=+1 beta=1 chi_end=0.190346066 signed_overlap=0.087715770
+N=6 J=+1 beta=3 chi_end=0.105597132 signed_overlap=0.071304563
+N=7 J=-1 beta=0.15 chi_end=0.259366556 signed_overlap=0.109766404
+N=7 J=-1 beta=1 chi_end=0.310628242 signed_overlap=0.121750315
+N=7 J=-1 beta=3 chi_end=0.411656241 signed_overlap=0.130607365
+N=7 J=+1 beta=0.15 chi_end=0.240634100 signed_overlap=0.104419286
+N=7 J=+1 beta=1 chi_end=0.190426118 signed_overlap=0.088749659
+N=7 J=+1 beta=3 chi_end=0.121354908 signed_overlap=0.064364650
+open-chain algebra and thermal tests pass

@@ -1,0 +1,5 @@
+D(2) truncated 0.766702807  variance coefficient 0.247006621  resolvent coefficient 0.109451959
+L 2 resolvent 0.0354164923  V(1/s) 0.1286183869  bound 0.4427061535
+L 3 resolvent 0.0353946032  V(1/s) 0.1295588181  bound 0.4424325403
+L 4 resolvent 0.0354011922  V(1/s) 0.1295328262  bound 0.4425149023
+six-site Fourier check at t=4.3  B(0) 0.95023048  one-bond variance 0.35166310

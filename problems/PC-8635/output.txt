@@ -1,0 +1,4 @@
+t 0.28 weighted currents 0.266032968 convolution 0.266032968
+t 1.35 weighted currents 1.014017651 convolution 1.014017651
+t 3.90 weighted currents 0.333338420 convolution 0.333338420
+Anticommutator resolvent inequalities verified.

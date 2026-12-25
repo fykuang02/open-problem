@@ -1,0 +1,7 @@
+6-site periodic CAR, particle-hole, U4, L10-L11 and L14-L15 passed
+chi = 1/8, current norm squared per site = 1/4, pair variance = 1/32
+unnormalized Q3 times total spin overlap per site = U/8 at U = -3, 0, 2
+5-site open Yangian with endpoint term and two cutoffs passed
+3-site interior window W2 with exterior bonds passed
+5-site open cubic derivative U9-U13 with coincidences passed
+Exact checks passed = 436

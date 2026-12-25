@@ -1,0 +1,5 @@
+gamma 1/10 all depth-two tests through five sources passed
+gamma 1/2 all depth-two tests through five sources passed
+gamma 59/100 all depth-two tests through five sources passed
+interface geometry checked on 6050 assignments
+alternating endpoint packing checked through distance 79

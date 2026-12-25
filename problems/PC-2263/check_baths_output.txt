@@ -1,0 +1,16 @@
+N=2   A0=16  C0=0
+  Gamma=0.25  j=0.05555555556  2/j=36.0000000000  variational=36.0000000000  abs_error=0.00e+00
+  Gamma=   1  j=0.08333333333  2/j=24.0000000000  variational=24.0000000000  abs_error=1.07e-14
+  Gamma=   4  j=0.03030303030  2/j=66.0000000000  variational=66.0000000000  abs_error=1.42e-14
+N=3   A0=32  C0=0  Ainf=16  Cinf=2
+  Gamma=0.25  j=0.05172413793  2/j=38.6666666667  variational=38.6666666667  abs_error=0.00e+00
+  Gamma=   1  j=0.07758620690  2/j=25.7777777778  variational=25.7777777778  abs_error=1.78e-14
+  Gamma=   4  j=0.03007694101  2/j=66.4961240310  variational=66.4961240310  abs_error=2.84e-14
+N=4   A0=48  C0=0  Ainf=16  Cinf=8
+  Gamma=0.25  j=0.04861642027  2/j=41.1383641376  variational=41.1383641376  abs_error=1.42e-14
+  Gamma=   1  j=0.06893133388  2/j=29.0143812334  variational=29.0143812334  abs_error=2.13e-14
+  Gamma=   4  j=0.02945243796  2/j=67.9060932993  variational=67.9060932993  abs_error=8.53e-14
+N=5   A0=64  C0=0  Ainf=16  Cinf=16
+  Gamma=0.25  j=0.04618990113  2/j=43.2995081404  variational=43.2995081404  abs_error=1.42e-14
+  Gamma=   1  j=0.06247571262  2/j=32.0124399741  variational=32.0124399741  abs_error=4.26e-14
+  Gamma=   4  j=0.02871429386  2/j=69.6517215441  variational=69.6517215441  abs_error=1.42e-13

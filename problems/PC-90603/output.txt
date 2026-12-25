@@ -1,0 +1,16 @@
+c=1 N=7: 128 ordered-support words, reachability and parity bounds passed
+c=1 N=4 rates=(0.23,0.63) states=16 J=0.17597407 random-pair=0.18563994 swap-defect=0.00268672
+c=1 N=4 rates=(0.47,0.47) states=16 J=0.24151262 random-pair=0.24717087 swap-defect=0.00063440
+c=1 N=4 rates=(1,1) states=16 J=0.33333333 random-pair=0.27777778 swap-defect=0.07695284
+c=2 N=7: 576 ordered-support words, reachability and parity bounds passed
+c=2 N=4 rates=(0.23,0.63) states=48 J=0.21261285 random-pair=0.21270231 swap-defect=0.07742768
+c=2 N=4 rates=(0.47,0.47) states=48 J=0.30626455 random-pair=0.27851692 swap-defect=0.21203570
+c=2 N=4 rates=(1,1) states=48 J=0.42369371 random-pair=0.33500491 swap-defect=0.49037066
+c=3 N=7: 1696 ordered-support words, reachability and parity bounds passed
+c=3 N=4 rates=(0.23,0.63) states=104 J=0.22510435 random-pair=0.22047852 swap-defect=0.10591941
+c=3 N=4 rates=(0.47,0.47) states=104 J=0.35112470 random-pair=0.30344483 swap-defect=0.35525533
+c=3 N=4 rates=(1,1) states=104 J=0.49622049 random-pair=0.37266358 swap-defect=0.78479877
+c=4 N=7: 4048 ordered-support words, reachability and parity bounds passed
+c=4 N=4 rates=(0.23,0.63) states=192 J=0.22875275 random-pair=0.22268773 swap-defect=0.11522469
+c=4 N=4 rates=(0.47,0.47) states=192 J=0.38215380 random-pair=0.31931466 swap-defect=0.45700348
+c=4 N=4 rates=(1,1) states=192 J=0.55339924 random-pair=0.39663353 swap-defect=1.01411081

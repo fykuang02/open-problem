@@ -1,0 +1,6 @@
+5 slow at d/2 0.513086, fast 0.086423
+12 slow at d/2 0.501218, fast 0.002479
+24 slow at d/2 0.500051, fast 0.000006
+48 slow at d/2 0.500000, fast 0.000000
+96 slow at d/2 0.500000, fast 0.000000
+Projection, defect, span-growth and time-integral tests passed.

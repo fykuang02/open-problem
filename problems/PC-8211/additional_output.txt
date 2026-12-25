@@ -1,0 +1,8 @@
+28 time integrals, maximum relative deviation 4.44e-16
+24 Fourier tails bounded
+Clamping and Lipschitz tests passed
+u=0.02  log[1/p_u(1/2)]=4.519780  u*log=0.090396
+u=0.01  log[1/p_u(1/2)]=10.423206  u*log=0.104232
+u=0.005  log[1/p_u(1/2)]=22.576633  u*log=0.112883
+u=0.0025  log[1/p_u(1/2)]=47.230059  u*log=0.118075
+u=0.001  log[1/p_u(1/2)]=121.771914  u*log=0.121772

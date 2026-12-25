@@ -1,0 +1,6 @@
+q 1/2 nonempty exterior events 55
+one-hole probabilities 17/41 831/2378 17/41
+both end sites vacant 201/1189
+q 2/3 nonempty exterior events 55
+one-hole probabilities 2623/4466 1159/2233 2623/4466
+both end sites vacant 139/406

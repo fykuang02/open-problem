@@ -1,0 +1,4 @@
+n=3 RMS=0.0082989193 normalized second moment=0.93206997
+n=5 RMS=0.00046640945 normalized second moment=0.93429333
+n=7 RMS=2.2542147e-05 normalized second moment=0.92645893
+n=9 RMS=1.0404588e-06 normalized second moment=0.93780490

@@ -1,0 +1,18 @@
+m 6.00 n 12.00  spacing 0.99717926  plateau -1.03473227
+K   2 dilute excess 0.51594772
+K   8 dilute excess 0.13424221
+K  32 dilute excess 0.033572278
+K 128 dilute excess 0.0083930821
+K 512 dilute excess 0.0020982705
+m 1.65 n 2.30  spacing 0.53123901  plateau -6.13624660
+K   2 dilute excess 1.9186242
+K   8 dilute excess 2.4068296
+K  32 dilute excess 1.6809109
+K 128 dilute excess 0.90843816
+K 512 dilute excess 0.43355326
+m 2.00 n 3.50  spacing 0.77704929  plateau -2.72427758
+K   2 dilute excess 1.0478278
+K   8 dilute excess 0.81644845
+K  32 dilute excess 0.3677099
+K 128 dilute excess 0.13366899
+K 512 dilute excess 0.043877137

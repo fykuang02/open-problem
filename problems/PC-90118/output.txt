@@ -1,0 +1,8 @@
+Leading minors positive: 1155
+Fugacity endpoints: 2150993203/2147483648 1075496603/1073741824
+Variational energy density strictly below -111/10.
+Asymptotic lower bound: 10/111
+L = 20 lower bound rounded down to 6 places: 33838 / 1000000
+L = 41 lower bound rounded down to 6 places: 53389 / 1000000
+L = 80 lower bound rounded down to 6 places: 73717 / 1000000
+L = 101 lower bound rounded down to 6 places: 74567 / 1000000

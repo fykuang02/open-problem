@@ -1,0 +1,25 @@
+4 1 mean input weight 1 uncentered ratio 0.595038
+4 2 mean input weight 1 uncentered ratio 0.580819
+4 5 mean input weight 1 uncentered ratio 0.449637
+bounded support check passed for ring 4
+6 1 mean input weight 3/2 uncentered ratio 0.570328
+6 2 mean input weight 3/2 uncentered ratio 0.528673
+6 5 mean input weight 3/2 uncentered ratio 0.50887
+bounded support check passed for ring 6
+8 1 mean input weight 2 uncentered ratio 0.553979
+8 2 mean input weight 2 uncentered ratio 0.494797
+8 5 mean input weight 2 uncentered ratio 0.431944
+bounded support check passed for ring 8
+dyad check 4 1 0.19 1.0 2.97829753
+dyad check 4 1 0.39 0.92 2.21733532
+dyad check 4 1 0.73 0.66 1.31709157
+dyad check 4 1 0.31 0.4 1.16640659
+dyad check 4 4 0.19 1.0 2.22526245
+dyad check 4 4 0.39 0.92 1.60959573
+dyad check 4 4 0.73 0.66 1.0172929
+dyad check 4 4 0.31 0.4 1.00031162
+dyad check 6 2 0.19 1.0 4.19632159
+dyad check 6 2 0.39 0.92 2.12637993
+dyad check 6 2 0.73 0.66 1.19695365
+dyad check 6 2 0.31 0.4 1.02179755
+deletion ratio bound 0.863098947965425

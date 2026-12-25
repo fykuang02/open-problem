@@ -1,0 +1,12 @@
+q 2 local kappa 0.86744574
+t 1 gap 0.26494784 lower 0.03071
+t 2 gap 0.20176628 lower 0.02151
+t 3 gap 0.20176628 lower 0.0005298
+q 3 local kappa 0.35042288
+t 1 gap 0.08267741 lower 0.002068
+t 2 gap 0.08267741 lower 0.002068
+t 3 gap 0.08267741 lower 0.002068
+q 4 local kappa 0.22821498
+t 1 gap 0.02135143 lower 0.0003896
+t 2 gap 0.02135143 lower 0.0003896
+t 3 direct channel and word witnesses checked

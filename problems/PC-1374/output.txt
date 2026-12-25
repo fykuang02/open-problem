@@ -1,0 +1,12 @@
+pairs 3 all separated permutations checked 1
+pairs 4 all separated permutations checked 8
+pairs 5 all separated permutations checked 54
+transpose side 3 size 1 copies 9 largest dimension 19683
+transpose side 3 size 2 copies 9 largest dimension 38443359375
+transpose side 3 size 4 copies 9 largest dimension 4558916353692287109375
+transpose side 4 size 1 copies 16 largest dimension 43046721
+transpose side 4 size 2 copies 16 largest dimension 6568408355712890625
+transpose side 4 size 4 copies 16 largest dimension 319626579315078487616775634918212890625
+transpose side 8 size 1 copies 64 largest dimension 3433683820292512484657849089281
+transpose side 8 size 2 copies 64 largest dimension 1861403728794734215467410604755702820123364205073812627233564853668212890625
+transpose side 8 size 4 copies 64 largest dimension 10436900611138725869172867285320967420499386398293333045633692797639857278619179096472846825397665828940838712011497657616843071082257665693759918212890625

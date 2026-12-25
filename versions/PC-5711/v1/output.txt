@@ -1,0 +1,2 @@
+photon levels 4 cusp coefficients [0.031066, 1.7031174]
+photon levels 6 cusp coefficients [0.031071, 1.7027835]

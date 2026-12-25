@@ -1,0 +1,6 @@
+parity bias 0.60 lower bound and exact error 0.200000
+parity bias -0.60 lower bound and exact error 0.800000
+two-pair error 0.000000
+two-pair error 0.750000
+two-pair error 1.000000
+adjoint identities and two-control recursion passed

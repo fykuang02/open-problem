@@ -1,0 +1,147 @@
+$ python -I -B bootstrap.py
+
+Verified all 12 Wang v5 inputs by SHA-256.
+
+$ python -I -B anchor.py
+
+Standard error (block progress)
+  block 1/50 sos 225 operators, 43907 moments t=33s
+  block 2/50 sos 139 operators, 43909 moments t=36s
+  block 3/50 sos 212 operators, 43909 moments t=41s
+  block 4/50 sos 150 operators, 43909 moments t=43s
+  block 5/50 sos 362 operators, 43909 moments t=58s
+  block 6/50 sos 225 operators, 44003 moments t=82s
+  block 7/50 sos 139 operators, 44003 moments t=85s
+  block 8/50 sos 212 operators, 44003 moments t=92s
+  block 9/50 sos 150 operators, 44003 moments t=95s
+  block 10/50 sos 362 operators, 44003 moments t=108s
+  block 11/50 sos 25 operators, 44172 moments t=109s
+  block 12/50 sos 9 operators, 44172 moments t=109s
+  block 13/50 sos 21 operators, 44172 moments t=109s
+  block 14/50 sos 11 operators, 44172 moments t=109s
+  block 15/50 sos 32 operators, 44172 moments t=109s
+  block 16/50 sos 24 operators, 44231 moments t=109s
+  block 17/50 sos 9 operators, 44231 moments t=109s
+  block 18/50 sos 21 operators, 44231 moments t=109s
+  block 19/50 sos 11 operators, 44231 moments t=109s
+  block 20/50 sos 32 operators, 44231 moments t=109s
+  block 21/50 sos 16 operators, 44263 moments t=109s
+  block 22/50 sos 4 operators, 44263 moments t=109s
+  block 23/50 sos 13 operators, 44263 moments t=109s
+  block 24/50 sos 6 operators, 44263 moments t=109s
+  block 25/50 sos 18 operators, 44263 moments t=109s
+  block 26/50 sos 12 operators, 44279 moments t=109s
+  block 27/50 sos 5 operators, 44279 moments t=109s
+  block 28/50 sos 12 operators, 44279 moments t=109s
+  block 29/50 sos 5 operators, 44279 moments t=109s
+  block 30/50 sos 18 operators, 44279 moments t=109s
+  block 31/50 sos 16 operators, 44279 moments t=109s
+  block 32/50 sos 4 operators, 44279 moments t=109s
+  block 33/50 sos 13 operators, 44279 moments t=109s
+  block 34/50 sos 6 operators, 44279 moments t=109s
+  block 35/50 sos 18 operators, 44279 moments t=109s
+  block 36/50 sos 12 operators, 44279 moments t=109s
+  block 37/50 sos 5 operators, 44279 moments t=109s
+  block 38/50 sos 12 operators, 44279 moments t=109s
+  block 39/50 sos 5 operators, 44279 moments t=109s
+  block 40/50 sos 18 operators, 44279 moments t=109s
+  block 41/50 eeb 38 operators, 49994 moments t=113s
+  block 42/50 eeb 8 operators, 49994 moments t=113s
+  block 43/50 eeb 34 operators, 50014 moments t=114s
+  block 44/50 eeb 10 operators, 50014 moments t=115s
+  block 45/50 eeb 44 operators, 50014 moments t=116s
+  block 46/50 eeb 38 operators, 50015 moments t=119s
+  block 47/50 eeb 8 operators, 50015 moments t=119s
+  block 48/50 eeb 34 operators, 50015 moments t=121s
+  block 49/50 eeb 10 operators, 50015 moments t=121s
+  block 50/50 eeb 44 operators, 50015 moments t=122s
+  block 1/46 sos 118 operators, 14273 moments t=327s
+  block 2/46 sos 59 operators, 14276 moments t=328s
+  block 3/46 sos 105 operators, 14276 moments t=329s
+  block 4/46 sos 70 operators, 14276 moments t=329s
+  block 5/46 sos 175 operators, 14276 moments t=332s
+  block 6/46 sos 118 operators, 14363 moments t=339s
+  block 7/46 sos 59 operators, 14363 moments t=339s
+  block 8/46 sos 105 operators, 14363 moments t=340s
+  block 9/46 sos 70 operators, 14363 moments t=341s
+  block 10/46 sos 175 operators, 14363 moments t=344s
+  block 11/46 sos 25 operators, 14532 moments t=344s
+  block 12/46 sos 9 operators, 14532 moments t=344s
+  block 13/46 sos 21 operators, 14532 moments t=344s
+  block 14/46 sos 11 operators, 14532 moments t=344s
+  block 15/46 sos 32 operators, 14532 moments t=345s
+  block 16/46 sos 24 operators, 14591 moments t=345s
+  block 17/46 sos 9 operators, 14591 moments t=345s
+  block 18/46 sos 21 operators, 14591 moments t=345s
+  block 19/46 sos 11 operators, 14591 moments t=345s
+  block 20/46 sos 32 operators, 14591 moments t=345s
+  block 21/46 sos 14 operators, 14615 moments t=345s
+  block 22/46 sos 4 operators, 14615 moments t=345s
+  block 23/46 sos 11 operators, 14615 moments t=345s
+  block 24/46 sos 6 operators, 14615 moments t=345s
+  block 25/46 sos 16 operators, 14615 moments t=345s
+  block 26/46 sos 10 operators, 14627 moments t=345s
+  block 27/46 sos 5 operators, 14627 moments t=345s
+  block 28/46 sos 10 operators, 14627 moments t=345s
+  block 29/46 sos 5 operators, 14627 moments t=345s
+  block 30/46 sos 16 operators, 14627 moments t=345s
+  block 31/46 sos 14 operators, 14627 moments t=345s
+  block 32/46 sos 4 operators, 14627 moments t=345s
+  block 33/46 sos 11 operators, 14627 moments t=345s
+  block 34/46 sos 6 operators, 14627 moments t=345s
+  block 35/46 sos 16 operators, 14627 moments t=345s
+  block 36/46 sos 10 operators, 14627 moments t=345s
+  block 37/46 sos 5 operators, 14627 moments t=345s
+  block 38/46 sos 10 operators, 14627 moments t=345s
+  block 39/46 sos 5 operators, 14627 moments t=345s
+  block 40/46 sos 16 operators, 14627 moments t=345s
+  block 41/46 eeb 10 operators, 14654 moments t=345s
+  block 42/46 eeb 8 operators, 14654 moments t=345s
+  block 43/46 eeb 8 operators, 14654 moments t=345s
+  block 44/46 eeb 10 operators, 14654 moments t=345s
+  block 45/46 eeb 8 operators, 14654 moments t=345s
+  block 46/46 eeb 8 operators, 14654 moments t=345s
+
+Standard output
+a 50 54892 built
+k_0.25_0.319_-1_0.25.npz -1 k0,kl,kh 10549686683683596578097/295147905179352825856 5946534069657260221998597877/4951760157141521099596496896 6093945714033076855201834997/4951760157141521099596496896 cut 0.249495013
+k_0.25_0.319_-1_0.25.npz 1/4 k0,kl,kh 42254168384515775574409/1180591620717411303424 6178980613020884925519809819/4951760157141521099596496896 6191047468872697634742671465/4951760157141521099596496896 cut 0.249822675
+k_0.25_0.319_0.25_0.75.npz 1/4 k0,kl,kh 38431744414191066799005/1180591620717411303424 769098495489268793741540525/618970019642690137449562112 3074007717210368947395816427/2475880078570760549798248448 cut 0.249764499
+k_0.25_0.319_0.25_0.75.npz 3/4 k0,kl,kh 38438745232968846709163/1180591620717411303424 3091079889376067559318255235/2475880078570760549798248448 6176129992938472374159222889/4951760157141521099596496896 cut 0.24981001
+k_0.25_0.319_0.75_1.25.npz 3/4 k0,kl,kh 19762702453433852459701/590295810358705651712 3093194209719701366681091163/2475880078570760549798248448 192536146608206337220976595/154742504910672534362390528 cut 0.249821597
+k_0.25_0.319_0.75_1.25.npz 5/4 k0,kl,kh 19758795800749597324123/590295810358705651712 6153614636622130567365689295/4951760157141521099596496896 766158137025503436413853795/618970019642690137449562112 cut 0.249772209
+k_0.25_0.319_1.25_1.75.npz 5/4 k0,kl,kh 35588048004260249084961/1180591620717411303424 6191056325917880144904428861/4951760157141521099596496896 3075756419758326632102198203/2475880078570760549798248448 cut 0.24980968
+k_0.25_0.319_1.25_1.75.npz 7/4 k0,kl,kh 35568624066987608119295/1180591620717411303424 6109601972569665285509427415/4951760157141521099596496896 3038656330369776470520940981/2475880078570760549798248448 cut 0.24967336
+k_0.25_0.319_1.75_2.25.npz 7/4 k0,kl,kh 36491122825339551647177/1180591620717411303424 191426828743635032261233913/154742504910672534362390528 1521099535872542906224749903/1237940039285380274899124224 cut 0.24970777
+k_0.25_0.319_1.75_2.25.npz 9/4 k0,kl,kh 36468268858877559059651/1180591620717411303424 3014905088401050782608800069/2475880078570760549798248448 6002421011604934085652971451/4951760157141521099596496896 cut 0.249551394
+k_0.25_0.319_2.25_3.npz 9/4 k0,kl,kh 20998943561764137501493/590295810358705651712 2974810410660768123295300825/2475880078570760549798248448 2950646413656570418958220403/2475880078570760549798248448 cut 0.249496966
+k_0.25_0.319_2.25_3.npz 3 k0,kl,kh 5246232438775452186359/147573952589676412928 2916045978259028090071524251/2475880078570760549798248448 2910049644351400880431911759/2475880078570760549798248448 cut 0.249330501
+k_0.25_0.319_3_4.npz 3 k0,kl,kh 4947215447930172685847/147573952589676412928 728403953487746228233521683/618970019642690137449562112 2895148493871106431044694605/2475880078570760549798248448 cut 0.249282873
+k_0.25_0.319_3_4.npz 4 k0,kl,kh 2475616635995142299783/73786976294838206464 2981035341794870154496982831/2475880078570760549798248448 2992840689688263212675892851/2475880078570760549798248448 cut 0.24948536
+b 46 15476 built
+k_0.25_0.319_-99_-1.npz -1 k0,kl,kh 1097436039815059640677/147573952589676412928 3073022633469703679429953503/2475880078570760549798248448 1534069090593523511584356431/1237940039285380274899124224 cut 0.248926984
+angular 10436090317/1638400000
+All finite base and extra rows computed.
+
+$ python -I -B -S verify_fast.py
+
+PASS  8 chemical-potential cells, 15 endpoints, 45 strict radial inequalities
+T0 = 24983/100000  lambda = 2001/2000  exponent >= 2001/8000
+T = 24983/100000  max radial < 1271324327 / 10^9   slack > 413543 / 10^9
+T = 1/4  max radial < 1250273869 / 10^9   slack > 22329372 / 10^9
+T = 319/1000  max radial < 1250272080 / 10^9   slack > 373569655 / 10^9
+Angular norm sum < 6369685 / 10^6
+Largest affine cutoff for lambda=1 is below 249822675 / 10^9
+PASS  Machin bounds, angular inequality, high-temperature exponent
+
+$ python -I -B -S review/verify_angular.py
+
+Row sums for (P, M) in order 11,12,21,22 [(12, 224), (8, 208), (8, 208), (12, 224)]
+Angular norm sum <= 3299/512
+PASS  both angular margins with retained fraction >= (99/100)^2
+
+$ python -I -B -S spin_limit/verify_saturation.py
+
+density <= 1/100000000000000 rate < 5828325 /10^6, occupation < 35718 /10^6, decay exponent > 385339 /10^6
+density <= 1/1000000000000000000 rate < 8328325 /10^6, occupation < 21441 /10^6, decay exponent > 431170 /10^6
+Both decay bounds exceed 3/8.

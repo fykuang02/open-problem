@@ -1,0 +1,10 @@
+odd time 1 dimensions [2, 0]
+odd time 3 dimensions [4, 0, 2]
+odd time 5 dimensions [8, 0, 6, 6]
+odd time 7 dimensions [18, 2, 18, 18, 18]
+odd time 9 dimensions [46, 14, 56, 56, 58, 56]
+odd time 11 dimensions [126, 62, 186, 186, 186, 186, 186]
+odd time 13 dimensions [380, 252, 630, 630, 630, 630, 630, 630]
+odd time 15 dimensions [1224, 968, 2182, 2182, 2188, 2182, 2184, 2188, 2182]
+shared spin-half signs + - + and duality checked at both length parities
+two peripheral modes, signed mixed trace at lengths 200 and 201 checked

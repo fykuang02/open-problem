@@ -1,0 +1,144 @@
+PASS SHA-256 manifest
+Running certificate/replay.py
+Running lower/check.py
+PASS. Recomputed 150 classes / 1024 patterns, range 3121578677 12522180615
+local counts, minimum slacks [6400, 6400, 15, 2430] [38, 40, 8, 156]
+rejected altered gamma
+rejected altered q00
+rejected altered hS
+states, transitions 12994574 53221763 elapsed 10.66
+iter 35 slack 4685277000 min/max v 1 158925636 ceil scaled ratio 4685269942
+PASS. rate <= 4685277/1000000 strict gap 1721/25427000000 , exp(2 K_c) > 15427/10000
+Running upper/green.py
+29 floor(10^25 J) = 809691925523207260477025 upper numerator at 10^18 = 80969192552320727
+32 floor(10^25 J) = 68603776291243116903128 upper numerator at 10^18 = 6860377629124312
+33 floor(10^25 J) = 66730888213068268216317 upper numerator at 10^18 = 6673088821306827
+35 floor(10^25 J) = 240274971601694803814602 upper numerator at 10^18 = 24027497160169481
+69 floor(10^25 J) = 839851414510468467901589 upper numerator at 10^18 = 83985141451046847
+PASS. All five rational enclosures checked independently.
+Running upper/check.py
+Shell orbits: 3236 monomials after grouping: 483
+Ceil(1e15 times residual error budget): 28287
+floor(1e9 source odds lower bound) = 78616624
+Q = 69557405743047146274327818123/70164788638405222951000000000 and residual approximation error < 1e-9
+class   0, cap 23783713/1000000000000, largest signed numerator upper integer -262435
+class   1, cap -142050869/4000000000000, largest signed numerator upper integer -43126
+class   3, cap -5353/1200000000, largest signed numerator upper integer -55003
+class   6, cap -66477517/3000000000000, largest signed numerator upper integer -44962
+class   7, cap -359193/2000000000000, largest signed numerator upper integer -52601
+class  15, cap     -1/5000000, largest signed numerator upper integer -74275
+class  22, cap -115087/12800000000, largest signed numerator upper integer -47400
+class  23, cap -3539/2000000000, largest signed numerator upper integer -78242
+class  24, cap     -1/5000000, largest signed numerator upper integer -106538
+class  25, cap -638403/8000000000000, largest signed numerator upper integer -53053
+class  27, cap     -1/5000000, largest signed numerator upper integer -61579
+class  30, cap -78769/24000000000, largest signed numerator upper integer -47220
+class  60, cap     -1/5000000, largest signed numerator upper integer -46880
+class 105, cap -2031/80000000, largest signed numerator upper integer -42131
+PASS, field tests = 3670016
+PASS. For r = 79107/50000 , q >= (2e-7 - 1e-9)/Q > 9e-8.
+PASS. 1.54270 < exp(2 K_c) <= 1.58214
+PASS. 0.2167670640 < K_c < 0.2293891806
+Center 0.2230781223, absolute error < 0.0063110583
+Relative width reduction vs #4746 is between 1.676% and 1.677%.
+PASS. All local numerical checks completed. See proof files for analytic inputs.
+Elapsed seconds 117.0
+Running audit/controls.py
+PASS constants, geometric margin, outward logarithms, relative narrowing 1.67655% to 1.67656%
+Shell orbits: 3236 monomials after grouping: 483
+Ceil(1e15 times residual error budget): 28287
+floor(1e9 source odds lower bound) = 78616624
+PASS rejected overstated source odds
+PASS rejected unavailable single flip
+PASS rejected negative multiplier
+class   0, cap     -1/5000000, largest signed numerator upper integer 196883852
+PASS rejected empty shifts
+PASS ordered endpoint and negative controls
+Elapsed seconds 119.2
+Running audit/disordered/count.py
+age, states, arcs
+0 1 6
+1 1 5
+2 2 10
+3 6 29
+4 22 107
+5 92 440
+6 402 1932
+7 1832 8727
+8 8453 40382
+9 36359 171927
+10 135508 636239
+11 431024 1985603
+12 1144417 5210178
+13 2513637 11054912
+14 4156426 18024660
+15 4566392 16086606
+total 12994574 53221763
+Elapsed seconds 120.9
+Running audit/disordered/walk.py
+local minima [38, 40, 8, 156]
+exp ceilings 400 986361666 997698948
+labelled transitions 6 25 113
+all subset maxima agreed 6 proper subset wins 19
+labelled transitions 8 237 1015
+all subset maxima agreed 8 proper subset wins 186
+labelled transitions 10 3084 12903
+all subset maxima agreed 10 proper subset wins 2551
+labelled transitions 12 46562 192576
+all subset maxima agreed 12 proper subset wins 38266
+Elapsed seconds 126.0
+Running audit/disordered/contract.py
+geometry 206 452
+exact uncompressed contractions passed 0 5
+exact uncompressed contractions passed 1 5
+exact uncompressed contractions passed 137 5
+exact uncompressed contractions passed 287 5
+exact uncompressed contractions passed 288 5
+Elapsed seconds 207.8
+Running audit/all_arcs.py
+All exponential ceilings agree, highest 1000000000
+Graph regenerated 10.84
+Integer candidate regenerated 1 158925636 28.88
+arcs, nonempty masks, proper subset wins, smallest slack index, smallest slack, worst ceil rate, longest suffix (53221763, 245487281, 7294, 301900, 4685277000, 4685269942, 15)
+PASS independent all-arc, all-mask verification 39.34
+Elapsed seconds 247.7
+Running audit/green/walk_check.py
+29 floor(10^48 J) = 80969192552320726047702509298157565577848160546
+32 floor(10^48 J) = 6860377629124311690312854932006762458403776023
+33 floor(10^48 J) = 6673088821306826821631748185033224919928254187
+35 floor(10^48 J) = 24027497160169480381460283336256884187212582231
+69 floor(10^48 J) = 83985141451046846790158904186213121163494104819
+Q = 69557405743047146274327818123/70164788638405222951000000000
+Discrete Green equations checked 7
+PASS. Distinct displacements 11 monomials 11
+Elapsed seconds 250.8
+Running audit/ordered/compare.py
+PASS transfer Gram matrix and 576 star environment counts
+Q = 69557405743047146274327818123/70164788638405222951000000000
+Exact residuals: 3236 shell representatives.
+Shell orbits: 3236 monomials after grouping: 483
+Ceil(1e15 times residual error budget): 28287
+Ceil(max residual deviation x 1e15) = 522
+PASS 3 deletion sums, all shell indices and residual errors
+Elapsed seconds 259.1
+Running audit/ordered/audit.py
+Source odds floor at 1e9 = 78616624
+Q = 69557405743047146274327818123/70164788638405222951000000000
+Exact residuals: 3236 shell representatives.
+source 0 max upper integer at 2^40 = -263319
+source 1 max upper integer at 2^40 = -43988
+source 3 max upper integer at 2^40 = -55864
+source 6 max upper integer at 2^40 = -45822
+source 7 max upper integer at 2^40 = -53467
+source 15 max upper integer at 2^40 = -75144
+source 22 max upper integer at 2^40 = -48267
+source 23 max upper integer at 2^40 = -79111
+source 24 max upper integer at 2^40 = -107409
+source 25 max upper integer at 2^40 = -53921
+source 27 max upper integer at 2^40 = -62444
+source 30 max upper integer at 2^40 = -48087
+source 60 max upper integer at 2^40 = -47745
+source 105 max upper integer at 2^40 = -42997
+PASS arbitrary precision fields: 3670016
+Elapsed seconds 294.6
+PASS numerical replay and supplemental checks

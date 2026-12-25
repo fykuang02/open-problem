@@ -1,0 +1,3 @@
+Binary words tested: 510
+Exact rational transfer rows, pair determinants and diagonal Green formula passed.
+Signed odd reflection on periodic symmetric bonds passed.

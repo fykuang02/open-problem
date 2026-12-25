@@ -1,0 +1,3 @@
+Survivors after the prior count bounds [(0, 2, 3, 3, 2), (0, 2, 4, 2, 2), (1, 2, 3, 2, 2), (2, 2, 3, 2, 1)]
+Polarization, recoupling, triplet transitions and Pauli span checks passed.
+Full-swap ladder and conjugated extra central exchange checked.

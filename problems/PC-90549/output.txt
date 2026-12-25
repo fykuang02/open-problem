@@ -1,0 +1,4 @@
+tau 0.04, rows 12, least Gram eigenvalue 1.516167, error norm 0.002318
+tau 0.08, rows 64, least Gram eigenvalue 1.423573, error norm 0.012635
+tau 0.12, rows 110, least Gram eigenvalue 1.379043, error norm 0.019930
+mixed time-order identities 45

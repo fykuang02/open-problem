@@ -1,0 +1,8 @@
+s=2 N=3 components=44 zero=20 one-pair blocks=4
+s=2 N=4 components=150 zero=42 one-pair blocks=12
+s=2 N=5 components=484 zero=76 one-pair blocks=16
+s=2 N=6 components=1672 zero=158 one-pair blocks=74
+s=2 N=7 components=5524 zero=284 one-pair blocks=96
+s=3 N=3 components=168 zero=60 one-pair blocks=6
+s=3 N=4 components=914 zero=182 one-pair blocks=30
+s=3 N=5 components=4870 zero=514 one-pair blocks=58

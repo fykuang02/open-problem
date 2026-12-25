@@ -1,0 +1,10 @@
+Initial kurtosis 11235/10658
+Quadratic coefficient 6193/85264
+Trial Wiener norm <= 1.137370431427583123
+Continuum residual <= 3.8497E-14
+Stencil coefficient <= 0.335517969234952992
+Field truncation error <= 6.54687E-13
+Field mesh error <= 8.0922E-14
+Kurtosis approximation 1.058851187461266
+Kurtosis absolute error before decimal rounding <= 7.237203E-11
+Outward enclosure 1.0588511873 1.0588511876

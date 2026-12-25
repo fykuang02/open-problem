@@ -1,0 +1,5 @@
+40 two-layer truncation and shell tests passed
+v=0.6, u=0.70, half threshold=0.052734375
+v=0.6, u=0.80, half threshold=0.125000000
+v=0.6, u=0.90, half threshold=0.236235197
+v=0.6, u=0.95, half threshold=0.325061251

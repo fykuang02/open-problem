@@ -1,0 +1,28 @@
+V1, V3, V4, V11 and free P1    maximum error 1.288e-14
+P6, P9, P10 and P1 contact    maximum error 1.147e-16
+P1 velocity and time integral vs A1 front formula
+  a=1.00 p=        0.39  integral  0.0096623297+0.0000000000i  error 1.740e-17
+  a=1.00 p=        2.17  integral  0.0075595435+0.0000000000i  error 4.859e-17
+  a=1.24 p=       -4.37  integral  0.0041583537-0.0000000000i  error 1.457e-16
+  a=0.83 p=(1.71+0.43j)  integral  0.0534655779-0.0019060169i  error 7.150e-17
+P2 positive even-moment loss vs A2 signed front measure
+  n= 2  loss  0.1350949115  error 1.860e-15
+  n= 4  loss  0.6484555753  error 7.661e-15
+  n= 6  loss  2.7790953228  error 1.688e-14
+  n= 8  loss  11.5280991166  error 1.013e-13
+  n=10  loss  47.1604054772  error 4.903e-13
+  n=12  loss  191.5438007072  error 2.103e-12
+Open chain displaced-cut variance vs Bessel sum    maximum error 3.109e-15
+Free variances per unit time and the no-passing tracer scale
+       t     one species   spin or eta (T5)   count / rho^2
+       1      0.3181769016      0.1590884508       1.2727076063
+       4      0.3179351003      0.1589675501       1.2717404011
+      16      0.3182003232      0.1591001616       1.2728012930
+      64      0.3183123094      0.1591561547       1.2732492378
+     256      0.3183097830      0.1591548915       1.2732391319
+    1024      0.3183098880      0.1591549440       1.2732395519
+  limits      0.3183098862      0.1591549431       1.2732395447
+The last column rescales the free count variance at rho=1/2.
+It tests the predicted tracer variance rate, twice the heat coefficient.
+It is not a finite-time equality with a tagged particle variance.
+All numerical checks passed.

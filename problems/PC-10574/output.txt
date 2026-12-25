@@ -1,0 +1,4 @@
+L 3 grid and m=1 passed, weights 0.33333 0.33333 0.33333 m=2 error 1.04720
+L 4 grid and m=1 passed, weights 0.25000 0.25000 0.25000 0.25000 m=2 error 0.78540
+L 5 grid and m=1 passed, weights 0.20000 0.20000 0.20000 0.20000 0.20000 m=2 error 0.62832
+L 6 grid and m=1 passed, weights 0.16667 0.16667 0.16667 0.16667 0.16667 0.16667 m=2 error 0.52360

@@ -1,0 +1,6 @@
+rate 1/4 center L=3 30391/95149 recursive 133/425
+bulk comparison 0.3500000000 recursion 0.3685492036
+rate 1 center L=3 1547/2378 recursive 71/112
+bulk comparison 0.6339745962 recursion 0.6605120116
+rate 4 center L=3 22119544/24977701 recursive 1076/1225
+bulk comparison 0.8758169323 recursion 0.8853104390

@@ -1,0 +1,4 @@
+L=4 rank=2 largest atom=0.9982194 filter(midpoint)=0.9999447
+L=6 rank=2 largest atom=0.9963780 filter(midpoint)=0.9998220
+L=8 rank=3 largest atom=0.9976692 filter(midpoint)=0.9999573
+Finite checks only.

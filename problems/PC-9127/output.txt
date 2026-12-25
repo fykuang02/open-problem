@@ -1,0 +1,7 @@
+ordinary and crossed unitarity checked
+cells 2 period derivative and periodic bilocal checked
+cells 3 period derivative and periodic bilocal checked
+width 1 right-moving projected transfer killed by power 2
+width 3 right-moving projected transfer killed by power 4
+width 5 right-moving projected transfer killed by power 8
+width 7 right-moving projected transfer killed by power 8

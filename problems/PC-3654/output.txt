@@ -1,0 +1,3 @@
+Qubit rectangle 8 7 irreducible five-point supports 42
+No distinct-point returns of orders two, three or four
+Unique relative digits verified for p=2,3,5,7

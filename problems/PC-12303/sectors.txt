@@ -1,0 +1,6 @@
+L x M        total   zero flux  AP signed  max A
+4 x 4        272        198        256     8
+4 x 6       3108       2706       2916    12
+6 x 4       3108       1762       2916    12
+6 x 6      90176      64620      80000    18
+All zero-flux signs positive. All run polynomials agree.

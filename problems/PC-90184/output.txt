@@ -1,0 +1,3 @@
+anchor equilibrium at rate ratio 3 passed
+16 paths passed (signed loads, geometric weights, endpoint, confinement)
+three semigroup and rounding tests passed

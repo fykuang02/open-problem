@@ -1,0 +1,4 @@
+L 8 base 0.0140367 record derivatives 0.0062034 0.0070183 0.0070183
+L 12 base 0.0143611 record derivatives 0.0061214 0.0071805 0.0071805
+L 16 base 0.0144780 record derivatives 0.0060655 0.007239 0.007239
+Uniform constants and tail comparison passed

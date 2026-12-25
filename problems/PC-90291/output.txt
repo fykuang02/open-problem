@@ -1,0 +1,6 @@
+lower bound on the limiting amplitude 7312843246403569/18014398509481984
+4 16 patterns correct
+6 64 patterns correct
+8 256 patterns correct
+10 1024 patterns correct
+12 4096 patterns correct

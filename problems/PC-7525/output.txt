@@ -1,0 +1,7 @@
+N 16 max ratio 0.30310965
+N 32 max ratio 0.30541192
+N 64 max ratio 0.30713251
+N 128 max ratio 0.30845369
+modes 2 all overlaps correct True
+modes 3 all overlaps correct True
+PASS

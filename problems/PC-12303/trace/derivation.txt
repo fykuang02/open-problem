@@ -1,0 +1,1259 @@
+PC-12303 | Selected calls and results from events.jsonl
+
+Read README.md for scope, redactions and the event index. This reading copy uses the same event numbers. Inputs, including drafts, are shown as recorded in the redacted file. Some calls contain earlier versions of the argument.
+
+===========================================================================
+
+Event 1 | 2026-12-21T20:52:42.095Z | aux3 | functions.exec
+
+--- Input ---
+
+store("match1",String.raw`# Fixed-order comparison on two cylinders
+
+All estimates in this file are for one **fixed** integer $n\ge1$. We keep formal power series through degree $n$. Constants and the powers of logarithms may depend on $n$. There is no convergence claim for the matching series as $n$ tends to infinity.
+
+## 1. Conventions and statement
+
+Use the skew matrix $K$ given by
+$$
+ K(x,x+e_1)=1,\qquad K(x,x+e_2)=i,\qquad
+ K(p)=2i(\sin p_1+i\sin p_2).
+$$
+Write $S_0=\frac12\psi K\psi$ with the plus sign in the exponential. The covariance for $\widehat\psi(p)\widehat\psi(-p)$, with momentum conservation understood, is $G(p)=-1/K(p)$. Inverse Fourier transforms use $e^{ipx}$. On an infinite cylinder of even circumference $B$ give the fermion the antiperiodic horizontal momenta $(2j+1)\pi/B$ and integrate the vertical momentum on the circle. The measures are $B^{-1}\sum$ and $dp_2/(2\pi)$, respectively. All lattice momenta are modulo $2\pi$. For an interaction $U$ with zero constant term in the formal parameter, let $P_B(U)$ denote the per-site connected expansion of
+$$
+ \log\langle e^U\rangle_{0,B}.
+$$
+Concretely use connected Wick contractions, remove the overall momentum delta, and sum or integrate the independent loop momenta. This is also the limit per site of the coefficients with an additional periodic direction as its length tends to infinity through even integers. At fixed $B$ the transverse antiperiodic gap makes these Riemann sums regular. Write $\mathcal D_L P(U)=P_L(U)-P_{2L}(U)$, using **the same** coefficients and length parameters in $U$ for both cylinders.
+
+For $o=1,2$ put $E_o(x)=K(x,x+e_o)\psi_x\psi_{x+e_o}$, using the lifted field for bonds at a seam. The interaction of interest is
+$$
+ V(\lambda)=\sum_{r=1}^n(e^\lambda-1)^r
+     \sum_{o=1}^2\sum_x \prod_{j=0}^r E_o(x+je_{3-o})
+       \pmod{\lambda^{n+1}}.                                      \tag{M1}
+$$
+Indeed, mark any subset of the parallel pairs present in a covering, with a factor $e^\lambda-1$ per mark. Two distinct marked squares sharing a vertex must share its matching edge. Thus a component under vertex contact is a run of consecutive squares with $r+1$ forced parallel edges. At fixed order and for $B>4n+4$ there is no cyclic run. The even Grassmann products commute and kill overlapping runs. The exponential of the sum of run weights inserts each disjoint collection once, while $e^{S_0}$ supplies the remaining matching edges. This is an identity with the signs of the chosen fermion kernel. The argument here only uses this interaction at fixed order.
+
+Index the four zeros of $K$ by $\pi a$, $a\in\{00,11,01,10\}$. Take a real radial $C^\infty$ function $\chi$ equal to one near zero and supported in $|p|<\pi/8$. With the above Fourier convention define
+$$
+ \psi_a(x)=\int e^{ipx}\chi(p)\widehat\psi(\pi a+p)\,dp/(2\pi)^2,
+ \qquad
+ J_+=\psi_{00}\psi_{11},\qquad J_-=\psi_{01}\psi_{10}.
+$$
+Here and below the horizontal integral becomes the appropriate sum on a cylinder. Take another real radial $C^\infty$ function $\phi$, supported in $|q|<1$ with $\phi(0)=1$. Let $W_R$ have Fourier transform $\phi(Rq)$ in the fundamental square, extended periodically. Use **periodic** horizontal momenta for this kernel. Our reference is
+$$
+ V_R=\sum_{x,y}W_R(x-y)J_+(x)J_-(y).                             \tag{M2}
+$$
+
+**Comparison lemma.** Fix $0<\epsilon<1$ and set $R=L^{1-\epsilon}$. There exist formal polynomials $c(\lambda),g(\lambda)$ of degree at most $n$ without constant terms, common to both cylinders, with coefficients bounded in absolute value by $C(1+\log L)^C$, such that for $1\le m\le n$
+$$
+ [\lambda^m]\left(\mathcal D_L P(V(\lambda))-
+        \mathcal D_L P(c(\lambda)S_0+g(\lambda)V_R)\right)
+            =O(L^{-2-\epsilon/8}).                              \tag{M3}
+$$
+The polynomials may depend on $L,n,\epsilon$. A scalar change of Grassmann variables in finite volume gives, coefficient by coefficient,
+$$
+ P_B(cS_0+gV_R)=\tfrac12\log(1+c)+P_B\left(\frac{g}{(1+c)^2}V_R\right).
+                                                                    \tag{M4}
+$$
+The scalar disappears under $\mathcal D_L$. Thus bounds on the coefficients of the reference suffice even if the matching parameters are complex and depend on the circumference.
+
+## 2. Plane symmetries and the two local coordinates
+
+Perform all adjustments of coefficients on the infinite plane with an infrared cutoff. The action is invariant under translations, the quarter turn $T(x_1,x_2)=(-x_2,x_1)$ and the reflection $F_j$ reversing the $j$th coordinate, the last two acting on fields by
+$$
+ \psi_x\longmapsto e^{i\pi/4}\psi_{Tx},\qquad
+ \psi_x\longmapsto(-1)^{x_j}\psi_{F_jx}.                          \tag{M5}
+$$
+In particular a marked bond term goes to the corresponding bond term, including the reordering sign if the direction is reversed. These transformations preserve (M1). Under translation by $u$, the slow field $\psi_a$ acquires $(-1)^{a\cdot u}$ as well as the translation. Thus both currents have the same sign character. The rotation exchanges $01,10$ and fixes $00,11$, multiplying every field by $e^{i\pi/4}$. A reflection flips bit $j$ of every label, interchanging the two currents up to signs with product $+1$. Radiality and evenness of $W_R$ give invariance of (M2). The high and low covariances used below preserve these symmetries, so the effective actions inherit them.
+
+Use antisymmetric momentum kernels of the effective interaction with a prefactor $1/p!$ for $p$ fields and the full translation delta removed. In any fixed order $m$ there are at most $4m$ fields. In sufficiently small corner neighborhoods the labels must sum to zero modulo two and the small momenta sum to zero. In the quadratic kernel the two corners are identical. In the ordering $(-k,k)$ the kernel is odd in the small momentum at each corner. Its constant therefore vanishes. Reflections change the sign of the coefficient of $k_j$ when bit $j$ is flipped and preserve the other coefficient. At $00$ the quarter turn gives $W_2(-Tk,Tk)=iW_2(-k,k)$. Thus the linear Taylor polynomial at every corner is one scalar multiple of the corresponding Taylor polynomial of $K$. Call this scalar the quadratic coordinate. By antisymmetry a quartic kernel evaluated at zero small momenta can be nonzero only if all four labels differ. Call its value in the order $00,11,01,10$ the quartic coordinate. These are the only two local coordinates used below. For $S_0$ the quadratic coordinate is one. For $V_R$ the quartic coordinate is one by the normalization of $\chi,\phi$.
+
+## 3. Exact shell steps at fixed order
+
+Choose a radial smooth $\eta$, equal to one on $|k|\le1/2$ and zero for $|k|\ge1$, and set
+$$
+ C_h(k)=\sum_a\eta((k-\pi a)/h),\qquad G_{>h}=(1-C_h)G .
+$$
+Use periodic copies and start at $h_0>0$ so small that $4n h_0<1$. Scales are $h_0, h_0/2,\ldots$. The effective interaction including its vacuum term is the formal logarithm of the Wick average of $\exp U(\psi+\xi)$ with $\xi$ of covariance $G_{>h}$. This defines each plane kernel by absolutely finite integrals of smooth functions. Going from $2h$ to $h$ uses just the covariance $(C_{2h}-C_h)G$. This identity follows by splitting every contraction into its two possible covariances, or by successive Gaussian integration. A vacuum term passes through unchanged and never enters a connected graph with another vertex.
+
+For $p\ge2$ write $W_{p,h}^{(m)}$ for the order $m$ kernel. Use the seminorms
+$$
+ N_{p,j,h}(W)= h^{p/2-2+j}\sup|\partial^j W|,\qquad
+            j=0,1,2,\qquad N_{p,h}=\max_{0\le j\le2} N_{p,j,h}.
+                                                                    \tag{M6}
+$$
+Take all partial derivatives of the stated total order on the conservation plane with the last momentum eliminated. Take the supremum over corner choices and small momenta of length at most $h$ for every leg, including the last. Under a change of independent external variables only fixed constants occur. For direct restriction of a kernel to a smaller domain keep the same variables and ordering.
+
+We record the shell estimate in detail. With $v$ vertices having leg counts $p_i$, $I$ internal lines and $p=\sum_i p_i-2I$ external legs, a connected contraction has $I-v+1$ free momenta. One can choose the non-tree lines as independent, eliminating along any spanning tree. Each free momentum is restricted by its propagator to a set of area $O(h^2)$, every propagator is $O(h^{-1})$, and each derivative on a line costs $O(h^{-1})$ extra, with unchanged support bound. All arguments of old kernels are within $2h$ of their corners. By the product rule and (M6) the undifferentiated dimensional factor is
+$$
+ h^{2(I-v+1)} h^{-I} \prod_i h^{2-p_i/2}=h^{2-p/2}.
+$$
+A derivative of total order $j$ costs at most $C h^{-j}$. Consequently each resulting seminorm is bounded by $C_n\prod_i N_{p_i,2h}(W_i)$. The number of such contractions per step at the orders in question is bounded in terms of $n$. Differences of contractions are bounded by replacing one factor by the corresponding difference and summing the resulting product bounds.
+
+At order $m$ the output with $p$ legs equals the direct restriction of $W_{p,2h}^{(m)}$ plus an increment. The increment uses only
+
+* several vertices, each of strictly smaller order, or
+* a single vertex of order $m$ with strictly more than $p$ legs.
+
+For direct restriction the factor in each seminorm is at most $2^{-(p/2-2+j)}$. It is at most $1/2$ for $p\ge6$, for $p=4$ and $j\ge1$, and for $p=2$ and $j=2$. For the other seminorms it suffices to bound the local coordinates. In fact Taylor's formula along the segment to zero small momenta controls $N_{4,0,h}$ by the quartic coordinate and $N_{4,1,h}$, and controls $N_{2,0,h},N_{2,1,h}$ by the quadratic coordinate and $N_{2,2,h}$. The coordinates have restriction factor one.
+
+It follows that if all starting seminorms are at most polynomial in $1+\log L$, the same holds after $O(\log L)$ steps. To see this, induct on $m$ and within that order descend in $p$. The increment is polynomially bounded by the preceding estimates. The contracting seminorms sum a geometric series and each local coordinate costs at most an additional factor $O(1+\log L)$. In particular this applies to (M1) starting at $h_0$, since only fixed-range vertices and a smooth high propagator occur there.
+`)
+
+
+--- Output at 2026-12-21T20:52:42.149Z ---
+
+
+
+===========================================================================
+
+Event 2 | 2026-12-21T20:53:35.642Z | aux3 | functions.exec
+
+--- Input ---
+
+store("match2",String.raw`
+## 4. Starting bounds for the smeared reference
+
+Take $h_R$ in the dyadic sequence with $(2R)^{-1}<h_R\le R^{-1}$. We need the starting bound for $cS_0+gV_R$ at $h_R$, assuming its coefficients are at most polynomial in $1+\log L$. This does require a check because the range of the reference grows. Use the original connected contractions with covariance $G_{>h_R}$, before any shell expansion.
+
+First consider a term containing $s\ge1$ vertices $V_R$. Split each into two currents joined by a transfer line of momentum $q$ and weight $\phi(Rq)$. The transfer is between the **small** momenta, since the sum of the two corner labels in either current is $11$. It is restricted to $|q|\le1/R$. The two fields in a current have distinct corners. Each propagator connects equal corner labels whenever both endpoints are so localized.
+
+For counting, suppress two-leg kinetic insertions. Along a contracted edge each extra kinetic insertion with a propagator gives a bounded factor $K G_{>h_R}=-(1-C_{h_R})$ up to sign. The same bound applies on a leg ending in an external field through such insertions. Each derivative of these factors costs at most $C R$. With the transfer lines temporarily removed the currents now form $p/2$ open chains and $b$ closed loops, with an isolated current having two external legs counted as a chain of length one. A one-current loop vanishes by disjoint corner supports. The graph on the $d=p/2+b$ components joined by the $s$ transfers is connected. Momentum conservation on each component is a signed incidence constraint on the transfers, with the external small momenta as inhomogeneous terms. Hence there are $s-d+1$ free transfers, by solving on a spanning tree. There is additionally one free fermion momentum for every closed loop. These changes of integration variables have unit Jacobian in absolute value. Equivalently one routes the momentum along each chain or loop, solves the transfer constraints, and leaves one starting momentum for each loop. The same counting holds modulo $2\pi$ since the tree equations have coefficients $\pm1$ on the eliminated variables.
+
+A chain of $r$ currents costs at most $C_n R^{r-1}$. A loop of $r\ge2$ currents costs at most $C_n R^{r-2}(1+\log R)$ after integrating its fermion momentum. Indeed each line is bounded by $C/(h_R+\operatorname{dist}(k,\pi\{0,1\}^2))$. Apply Holder's inequality with $r$ equal exponents to the translates or reflections of this function. The integral of its $r$th power is bounded by $C_n R^{r-2}(1+\log R)$. The same proof works after differentiating by external momenta, with a cost $C_n R$ per derivative on any factor, including the constrained transfer weights. The cutoff on the free transfers gives area $O(R^{-2})$ per transfer. Since there are $2s$ current vertices, the resulting power before derivatives is
+$$
+ R^{2s-p/2-2b} R^{-2(s-d+1)}=R^{p/2-2}.                         \tag{M7}
+$$
+If there are only kinetic insertions, the sole connected term with external legs is a chain with $p=2$. Its kernel is $K$ times bounded factors of the type above, so it is $O(h_R)$ on the external set, with derivatives costing $O(1/h_R)$ per order relative to that bound. We conclude that (M6) at $h_R$ has the required polynomial logarithmic bound for the reference as well. No estimate here requires an infrared limit for a massless plane vacuum integral.
+
+## 5. Matching by adjusting the bare coefficients
+
+Set $\delta=\epsilon/(16(n+1))$ and take a dyadic $h_*$ with
+$$
+ \tfrac12 L^{-1+\delta}<h_*\le L^{-1+\delta}.
+$$
+For large $L$ we have $h_*<h_R$. Choose the coefficients of $g,c$ successively in increasing order $m$. After the lower orders are set, temporarily put $g_m=c_m=0$, where subscripts denote Taylor coefficients. The two coordinates of both models at $h_*$ are polynomially bounded in $1+\log L$ by Sections 3 and 4. Changing the coefficient of order $m$ adds just the high-mode Wick average of the new bare vertex at that order, since another vertex would raise the order. A change $g_m V_R$ adds $g_m$ to the quartic coordinate and no quadratic term, since no two of its four corner labels agree. A change $c_m S_0$ adds $c_m$ to the quadratic coordinate and no quartic term. This determines polynomially bounded coefficients making both coordinates identical at $h_*$. The procedure leaves all lower orders unchanged.
+
+Write $\Delta W$ for the difference of the two plane effective kernels. We claim at every dyadic $h_*\le h\le h_R$ that
+$$
+ N_{p,h}(\Delta W_{p,h}^{(m)})
+    \le C(1+\log L)^C(Rh)^{1/2},\qquad p\ge2,\quad m\le n.        \tag{M8}
+$$
+Again induct on $m$ and, at that order, descend in $p$. By Section 3 the difference of increments in a step from $2h$ to $h$ obeys (M8) from the previously controlled kernels. In a product use (M8) for the one difference and the polynomial logarithmic bounds for the rest. At $h_R$ the bound itself holds by those logarithmic bounds and $Rh_R>1/2$. For the contracting seminorms iterate forward from $h_R$. The resulting geometric series converges since $2^{1/2}/2<1$. For the quartic and quadratic coordinates sum the differences of increments **backward** from their matched values at $h_*$. Their increments obey the same bound because their dimensions in (M6) are zero. The sum over $h_*\le t\le h$ of $(Rt)^{1/2}$ is at most $C(Rh)^{1/2}$. Taylor's formula now gives the remaining seminorms, proving (M8).
+
+This two-sided argument allows the coefficients at the starting scale to differ by logarithmic factors. In particular it does not assume that a quartic coupling has a limiting value along a trajectory.
+
+## 6. Recovering the finite-size terms
+
+We explain why the plane matching suffices despite the absence of quarter-turn symmetry on a long cylinder. On either cylinder split $G=G_{>h_*}+C_{h_*}G$. Expand the high part first. For the effective kernels at $h_*$, including the vacuum per site, replacing the high contractions by the plane contractions at the same external momenta costs $O(L^{-A})$ for any fixed $A$. Here are details of this replacement.
+
+Go back to the fixed-order diagrams in the bare vertices. After solving momentum conservation on a spanning tree of each connected diagram, independent loop momenta on the cylinder have the antiperiodic horizontal grid. Every dependent line has the correct grid since the valence at every vertex is even. All vertex factors are smooth periodic functions of their arguments, with derivatives of order $j$ bounded by $C_{n,j}(1+\log L)^C(1+R)^j$. In particular the projection onto corners and the transfer weight in (M2) use the restrictions of the same periodic functions as on the plane. The full delta at that vertex is ordinary momentum conservation since the four corner shifts sum to zero modulo $2\pi$. Each high propagator has derivative bounds $C_j h_*^{-1-j}$. These give integrand bounds after $j$ derivatives in a free horizontal momentum of
+$$
+ C_{n,j}(1+\log L)^C h_*^{-2n-j},
+$$
+since $R h_*\le1$ and the number of internal lines is at most $2n$. Replace grids by integrals one at a time. The Fourier series bound on the error for one grid, by integrating by parts $j\ge2$ times, is at most
+$$
+ C_{n,j}(1+\log L)^C h_*^{-2n}(B h_*)^{-j}.
+$$
+It is uniform in all other momenta, including external ones. Since $B=L$ or $2L$ and $B h_*\ge L^\delta/2$, $j$ can be chosen to give the claimed arbitrary power. Diagrams without loops require no replacement.
+
+The resulting high vacuum term of each model is independent of $B$ and cancels in $\mathcal D_L$. All remaining connected vacuum diagrams use low propagators and vertices with at least two legs. Replacing the vertices by the plane ones costs an arbitrarily small inverse power even after these contractions, since there are at most $2n$ lines of size at most $CL$ on either antiperiodic grid. We can therefore use (M8) for the difference of their values.
+
+In a low vacuum contraction with $v$ vertices and $I\le2n$ lines, each of the $I-v+1$ independent momenta has measure $O(h_*^2)$ on the support of its line. Indeed the horizontal grid has $O(B h_*)$ points there. Each line costs $CL$ since the grid misses both horizontal zeros by at least $\pi/B$. With $\sum p_i=2I$, the product of the vertex dimensions in (M6) is $h_*^{2v-I}$. Use (M8) on one vertex of a telescoped difference of products. The sum of differences at order $m$ is bounded by
+$$
+ C(1+\log L)^C h_*^2 (L h_*)^{2n}(R h_*)^{1/2}
+ \le C'(1+\log L)^C L^{-2-\epsilon/2+(2n+5/2)\delta}.          \tag{M9}
+$$
+This is $O(L^{-2-\epsilon/8})$ with the chosen $\delta$. Applying this estimate to both circumferences gives (M3).
+
+The proof uses only finite-order power counting, symmetry and smooth Fourier estimates. A separate uniform analyticity argument is needed to deduce a statement at fixed nonzero coupling.
+`)
+const full=(load("match1")+load("match2")).trimEnd();text({words:full.split(/\s+/).length, nonAscii:full.match(/[^\x00-\x7f]/g)});text(await tools.apply_patch("*** Begin Patch\n*** Add File: pc12303/materials/matching.md\n"+full.split('\n').map(x=>'+'+x).join('\n')+"\n*** End Patch"))
+
+
+--- Output at 2026-12-21T20:53:36.167Z ---
+
+{"words":2822,"nonAscii":null}
+{}
+
+===========================================================================
+
+Event 17 | 2026-12-21T20:56:12.582Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("currents.md",String.raw`# The finite-order coefficients of the current model
+
+Use all conventions and the smooth cutoffs of [the comparison lemma](matching.md). Fix the highest order §n§, take §0<\epsilon<\min(1/3,1/(2n))§ and let §R=L^{1-\epsilon}§. We prove that for §1\le j\le n§
+§§
+     [t^j]\,\mathcal D_L P(tV_R)=O_n(L^{-2-\eta_n})
+                                                               \tag{J1}
+§§
+for some §\eta_n>0§. The same §R§ must be used on both sides. We compare two finite circumferences directly. In particular we never bound an individual massless high-order loop in the plane by its absolute integral near coincident momenta.
+
+## The current cumulants
+
+Take §B=L§ or §2L§ and use the measure
+§§
+ \int_B F(k)=\frac1B\sum_{k_1\in(2\mathbb Z+1)\pi/B}
+                    \int_\mathbb R F(k_1,k_2)\frac{dk_2}{2\pi}.
+§§
+The short momentum charts can be extended by zero outside their supports. Each current has two legs of the same chirality §s=\pm1§. The two covariances for that chirality are opposite, so multiplying one of the Majoranas by §i§ makes them equal up to a common convention for the overall sign. Ignoring fixed phases, their common covariance is
+§§
+ G_s(k)=\frac{w(k)}{2i(\sin k_1+i s\sin k_2)},\qquad w=\chi^2 .
+§§
+Here §\chi§ occurs on both legs. All the rephasings contribute only constant factors independent of §B§. The shifts by §\pi§ preserve the transverse grid because §B§ is even. The four species are independent Gaussians.
+
+Expand the logarithm into connected diagrams with §j§ interaction edges, each joining a plus current to a minus current with Fourier multiplier §\phi(Rq)§ and **periodic** transfer §q_1\in 2\pi\mathbb Z/B§. A vertex is a connected cumulant of currents of one chirality. This organization follows by partitioning the current insertions into cumulants separately for each sign. Taking the logarithm retains precisely the partitions connected by the interaction edges. Only even valences occur, by changing the sign of one Majorana. Each vertex of degree §m§ is, apart from a constant, the sum over all oriented cyclic orders of the §m§ labeled transfers of the integral of the §m§ propagators around that cycle. Indeed, for two equal Majoranas §u,v§, put §\zeta=(u+i v)/\sqrt2§ and §\bar\zeta=(u-i v)/\sqrt2§. Then §\bar\zeta\zeta=iuv§. Wick's determinant for the bilinears gives single cycles in the cumulant and the same permutation sign §(-1)^{m-1}§ for every cycle. This argument symmetrizes the legs even when some momenta coincide.
+
+Each transfer is of size at most §R^{-1}§. Partial sums have size at most §n/R§, so for large §L§ momentum conservation lifts from the torus to ordinary conservation in these charts. If the graph has §v§ vertices, a spanning tree leaves §h=j-v+1§ independent edge transfers. Solving for the tree momenta introduces no Jacobian or multiplicity. Each free transfer has measure bounded by §C_n R^{-2}§ since §B/R\to\infty§. The overall translation factor has been divided out in the pressure. All vertices have even degree at least two, so there is no bridge. A transfer being exactly zero thus defines a null set in the continuous longitudinal variables.
+
+## Two-point loops
+
+Put §d_s(k)=k_1+i s k_2§, §D_s(k)=2i d_s(k)§ and §g_s=w/D_s§. Write §C_s(q)=\int_B G_s(k)G_s(k+q)§. We claim
+§§
+ C_s(q)=\frac{1}{16\pi}\frac{d_{-s}(q)}{d_s(q)}
+                    +O(|q|+B^{-1}),\qquad 0<|q|\le n/R.        \tag{J2}
+§§
+The displayed sign uses the product in the definition of §C_s§, before the fixed Wick and field phases.
+
+For the linearized product use
+§§
+ D_s(q)\int_B g_s(k)g_s(k+q)
+ =\int_B \frac{w(k)}{D_s(k)}\big(w(k+q)-w(k-q)\big).
+§§
+This is partial fractions followed by an allowed grid shift. The integrand on the right is supported on a fixed nonsingular annulus. The error in replacing the sum by the plane integral is §O_N(|q|B^{-N})§ for every §N§ by Poisson summation and differentiation in §k_1§. Expand the difference as §2q\cdot\nabla w(k)+O(|q|^3)§. In polar coordinates §\int_0^\infty w w'\,dr=-1/2§ and §\int_0^{2\pi}(q\cdot e_\theta)e^{-i s\theta}\,d\theta=\pi d_{-s}(q)§, with §e_\theta=(\cos\theta,\sin\theta)§. Dividing by §D_s(q)§ gives the claimed leading term.
+
+The compactly supported function §\Delta_s=G_s-g_s§ is §O(|k|)§ and Lipschitz, by the cubic sine remainder. Write the difference of the two products after integration as
+§§
+ \int_B \big(G_s(k)\Delta_s(k+q)+g_s(k)\Delta_s(k-q)\big).
+§§
+Its variation from zero transfer is §O(|q|)§ by uniform integrability of the simple pole. At zero transfer the integrand §G_s^2-g_s^2§ is bounded with gradient §O(1/|k|)§ near zero. The midpoint quadrature error is §O(B^{-1})§ by integrating the absolute horizontal derivative over the plane. Its plane integral vanishes, since a quarter turn reverses the sign of the squared propagators. This proves (J2). The pole estimates used here follow by decomposing into dyadic shells of radii §r\gtrsim B^{-1}§ of measure at most §C r^2§, using the antiperiodic gap.
+
+## Higher loops
+
+For §m\ge4§ the sum of linearized cycles **without** the cutoff is exactly zero on this cylinder. Write §F(k)=1/D_s(k)§. Fix one transfer §q§ and an order of the other §m-1§ transfers with partial sums §P_1,\ldots,P_{m-1}=-q§. Insert §q§ in each of the §m-1§ gaps. Define
+§§
+ H_j(k)=\prod_{a\le j} F(k+P_a)\prod_{a>j} F(k+P_a+q),
+ \qquad 0\le j\le m-1
+§§
+where the indices run from §1§ to §m-1§. The integrand for insertion after §j§ is §H_j(k)F(k+P_j+q)§. Multiplication by §D_s(q)§ turns this into §H_j(k)-H_{j-1}(k)§. Summation leaves the difference of translates §H_{m-1}(k)-H_{m-1}(k+q)§, with equal integrals. These are absolutely integrable at infinity since §m-1>2§ and the transverse antiperiodic grid avoids all poles. Summing over cyclic orders of the other transfers proves the cancellation for §q\ne0§. Continuity at fixed §B§ also allows zero transfer by varying longitudinal components while preserving total momentum.
+
+Restoring §w§ changes each integral by at most §C_m§. The difference is supported away from the poles and integrable at infinity. Replacing §g_s§ by §G_s§ one factor at a time leaves one bounded §\Delta_s§ and §m-1§ factors each bounded in §L^{m-1}(\int_B)§ by §C_m B^{1-2/(m-1)}§ by the same shell estimate. Hölder therefore bounds the full symmetrized vertex by
+§§
+ C_m B^{m-3}.                                                   \tag{J3}
+§§
+
+## Sum over graphs
+
+If there are §H\ge1§ vertices of degree at least four, then §\sum_{m_i\ge4}(m_i-3)=2h-2-H§. Equations (J2) and (J3) bound each such graph by
+§§
+ C_n R^{-2h}L^{2h-2-H}=C_n L^{-2+2\epsilon h-H}.
+§§
+This has a strict gain over §L^{-2}§ since §h\le n§.
+
+Otherwise the connected graph is an alternating cycle, including the double-edge case, and all transfers equal §\pm q§. There are equally many vertices of both chiralities. The ratios in (J2) multiply to one. Replacing all vertices by their leading terms costs §O_n(R^{-3}+R^{-2}L^{-1})§ after transfer integration. The remaining sum is a constant independent of the circumference times the periodic sum-integral of §\phi(Rq)^j§. The discrepancy from the same plane integral is §O_{n,N}(R^{-2}(R/B)^N)§ for every §N§, by Poisson summation. This proves (J1). All constants can depend on the fixed order.
+
+By [the comparison lemma](matching.md), the kinetic coefficient can be removed by scaling the Gaussian, leaving §t=g/(1+c)^2§ and a pressure independent of circumference from the scaling itself. Coefficients of this substitution through degree §n§ grow at most as a power of §\log L§. Thus for every fixed §n\ge1§ and some §\eta'_n>0§
+§§
+       [\lambda^n]\,\mathcal D_L P(V(\lambda))
+                            = O_n(L^{-2-\eta'_n}).
+                                                               \tag{J4}
+§§
+Uniform holomorphy will be needed separately to pass from (J4) to fixed coupling.`)
+
+
+--- Output at 2026-12-21T20:56:13.120Z ---
+
+{}
+
+===========================================================================
+
+Event 39 | 2026-12-21T20:58:01.005Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("uniform.md",String.raw`# A uniform disk for the finite-size pressure difference
+
+Here we prove the analytic estimate used to pass from fixed orders to fixed coupling. We use the **infinite-plane** renormalization theorem of Giuliani, Mastropietro and Toninelli for the isotropic plaquette model, abbreviated GMT. The construction is related to the finite-volume estimates in [their later paper, Appendices B and C](https://arxiv.org/pdf/1904.07526#page=69). We give the comparison argument because we need an elongated torus, both even circumference classes and no subtraction of low modes. Constants are independent of the aspect ratio.
+
+Use the doubly antiperiodic signed torus of [flux.md](flux.md), with even lengths §M\ge L§. Define §F_{L,M}§ as the log signed partition function divided by the number of sites, **after** taking the ratio to the signed partition function at zero coupling. Use the germ equal to zero at the origin. We prove that there exist §u>0§ and a common analytic function §F_*§ such that for all sufficiently large §L§, these germs extend to §|\lambda|<u§ and
+§§
+      |F_{L,M}(\lambda)-F_*(\lambda)|\le C|\lambda| L^{-2}.
+                                                               \tag{U1}
+§§
+
+## 1. The infinite-plane input
+
+We specify exactly which estimates of [GMT, Height fluctuations in interacting dimers, Section 6](https://arxiv.org/pdf/1406.7710#page=46) are used. Take zero mass, zero sources and use their real-space four-species representation, with the oscillating node factors included in the kernels. In their scale notation §h§ decreases by one, and we write §r=2^{-h}§. The low field in the potential is §\sqrt{Z_h}\psi^{(\le h)}§. Use dimensionless field
+§§
+             q_h=\sqrt{r Z_h}\psi^{(\le h)} .
+§§
+For an even potential §U§ with scalar removed and antisymmetrized coefficients §U_p§ (the monomial sum has no additional factorial), set
+§§
+  N_r(U)=r^2\sum_{p\ge2} A^p |U_p|_1 .
+§§
+Here §|\,\cdot\,|_1§ sums absolute coefficients over species and positions per unit volume, equivalently fixing the first position. Translation phases of modulus one and seam signs are allowed. Use §N_r^{[s]}§ for the same sum with an extra factor §(\operatorname{diam}(x_1,\ldots,x_p)/r)^s§. The positive integer §s§ will be chosen later. The field weight §A§ is a fixed large number.
+
+For sufficiently small complex §\lambda§ the following hold on the plane.
+
+* The coefficient §z_h§ of the absorbed kinetic term is analytic and §|z_h|\le C|\lambda|§ uniformly in scale. There is no generated mass. The ratios satisfy §Z_{h-1}/Z_h=1+z_h§. These are [Claim 1, (6.37)–(6.46), Remark 13 and Proposition 10 with the paragraph following it](https://arxiv.org/pdf/1406.7710#page=52). In particular one does not need to assume convergence of the wave function factor to a nonzero constant.
+* Write §U_h§ for the plane potential of (6.5) in the §q_h§ variables. Apply a smooth momentum cutoff §P_h§ to each external field, equal to one on the support of the low cutoff §\chi_h§ and supported in a ball of radius §C/r§ inside each species chart. Write §W_h=U_h(P_h q_h)§ for this representative. For any fixed §A§, shrinking the coupling disk if necessary,
+§§
+                         N_r(W_h)\le C_A|\lambda|.              \tag{U2}
+§§
+Only finitely many initial scales need separate treatment. For later scales take a dilation of a fixed cutoff whose plateau also contains the support of §P_{h-1}§. This is possible by choosing the outer to inner radius ratio strictly between one and two.
+
+Here is the deduction of (U2) from [GMT Proposition 8, (6.68)–(6.71), Corollary 1 and Proposition 10](https://arxiv.org/pdf/1406.7710#page=61). Use no special endpoints. The dimensional bound for §p§ fields carrying a total of §q§ discrete differences is §r^{-2+p/2+q}§ in the per-site absolute sum, times the convergent tree factors. The degrees of difference on individual external fields are bounded in the Taylor remainder representation. Smoothing a field with §l§ differences has convolution norm at most §C_l r^{-l}§ by the smooth cutoff and the difference multipliers, in the slow species coordinates. Field rescaling supplies §r^{-p/2}§. Constants to the power §p§, including §A^p§ and species sums, are harmless in that tree sum. In detail, an ordinary endpoint with §p_i\ge4§ fields contributes a power §p_i/2-1\ge p_i/4§ of the small parameter, including a running quartic counted with power one. The total external degree is at most §\sum_i p_i§. Thus the extra factors are absorbed by replacing the small parameter in the majorant by a fixed multiple. Use the same summation of scale gaps and field choices as after (6.70). The linear bound follows by vanishing at zero on a slightly larger disk. This deduction needs **no** spatial weight in (6.68).
+
+The representative uses the algebraic extension of the effective potential in (6.5), (6.51) to external variables before restricting their momenta. In applying those identities at sufficiently low scales we need them only on momenta of size §C/r§. In particular, nonconserving combinations of two or four node momenta discarded in identifying local terms still vanish there, since a nonzero node mismatch is at least §\pi§. All Taylor subtractions and additions in (6.8)–(6.12) are identities on the extended fields. The localized quartic is put back in the exponential. The only term moved to the Gaussian is the localized kinetic term. Thus the next smoothed potential is obtained by the ordinary shell integral with this term removed and with the next smooth cutoff on its external variables. The preceding cutoff can be omitted since it is one on both the shell and the next external support. This observation also applies to a fixed number of successive shells.
+
+## 2. A block of shells
+
+We give details to derive spatial moment bounds and to handle finite-volume errors without running a new finite-volume beta function. At each step, **also on the torus**, absorb exactly the plane quadratic term. Its coefficient being prescribed makes this an algebraic change of measure for any potential if the same term is subtracted from that potential. In the §q_h§ coordinates the substitution in the remaining potential is
+§§
+ q_h=\xi_h+\alpha_h q_{h-1},\qquad
+ \alpha_h=\sqrt{Z_h/(2 Z_{h-1})},\qquad |\alpha_h|\le a_0<1 .
+§§
+By [GMT (6.43)–(6.45)](https://arxiv.org/pdf/1406.7710#page=53) the covariance of §\xi_h§ is the massless sine propagator on the shell multiplied by §r(\chi_h-\chi_{h-1})/(1+z_h\chi_h)§, with the constant species matrices of (6.4). In particular its position kernel is bounded by §C_N(1+|x|/r)^{-N}§ for every §N§ and has a Gram representation with vectors of norm bounded by a constant. These follow by rescaling and integration by parts, and by splitting the Fourier multiplier into square roots of its absolute value and phase. The same bounds on the absolute sum divided by §r^2§ and on Gram vectors hold for the sampled torus while §r\le C L§. Use the image sum with signs for the former and count the grid points in the support for the latter. Everything here is analytic on a smaller disk, with Gram factorizations used only for estimates.
+
+Group §d§ steps, where §d§ is fixed so large that
+§§
+       a_0^d\sup_h\|P_h\|_{\ell^1\to\ell^1}<1/2,
+       \qquad D=2^d .
+§§
+Use an external cutoff only at the end of the group. Consecutive integrals are a single Gaussian expectation over the independent shells. Indeed, at the start substitute
+§§
+ q_h=\xi_h+\alpha_h\xi_{h-1}+\cdots+
+          (\alpha_h\cdots\alpha_{h-d+1})P_{h-d}q_{h-d}.
+§§
+Include each subtracted quadratic at its own step as an additional vertex depending on the corresponding suffix of this sum, with the coefficients starting at that step. This equality follows by exponentiating the intervening logarithms and integrating successively. It includes all scalar increments from the interaction, excluding only the separate Gaussian normalizers. Each quadratic may be smoothed at its own scale because of the supports. Its input norm and any fixed spatial moment norm, in units of §r§, are §O_{d,s,A}(|\lambda|)§. Indeed its multiplier is a constant times §r_i z_i \sin k_\ell§ in the variables at radius §r_i§, with smooth cutoffs at momentum §O(1/r_i)§. All radii in the group are comparable up to §D§. These auxiliary vertices have degree two and can therefore absorb any bounded loss in the external field factor.
+
+Let §T_r(U)§ be the nonscalar output and §b_r(U)§ the scalar per site of this group. These symbols include the prescribed kinetic subtractions and omit the Gaussian normalizers. We have, in either geometry, for §N_r(U),N_r(U')§ sufficiently small,
+§§
+ \begin{aligned}
+ N_{Dr}(T_r(U))+r^2|b_r(U)|&\le K(N_r(U)+|\lambda|),\\
+ N_{Dr}(T_r(U)-T_r(U'))+r^2|b_r(U)-b_r(U')|
+                                      &\le K N_r(U-U').
+ \end{aligned}                                                  \tag{U3}
+§§
+The constants can be fixed independently of all subsequent choices of spatial moment order. We explain the absolute majorant.
+
+Apply [GMT Lemma 3, formula (6.59)](https://arxiv.org/pdf/1406.7710#page=59) to the cumulant on §v§ vertices. Choose a tree of propagators joining them. Every other contracted leg costs a constant §C_d§ by the Gram inequality on the interpolated Pfaffian, since the interpolation factors are scalar products of unit vectors. A tree edge costs §C_d r^2§ in the relative position sum. Each input kernel costs its norm divided by §r^2§, leaving §r^{-2}§ overall. The normalization of the nonscalar output adds only §D^2§ after this cancellation. For a vertex of degree §p§ incident to §l§ tree edges, choose the tree legs and sum the other field choices. After dividing by §A^p§ the cost is bounded by
+§§
+ (p)_l(C_d/A)^l (1/2+C_d/A)^{p-l}\le C^{l+1}l!,
+§§
+where §(p)_l=p!/(p-l)!§. Choose §A§ large after §d§. The strict slack also absorbs a fixed power of §p§. Finite species or shell sums on contracted fields are included in §C_d§. For auxiliary quadratic vertices use a fixed extra constant. Summing §\prod l_i!§ over labeled trees costs at most §v!C^v§ by the Prüfer formula, since for fixed degrees the count is §(v-2)!/\prod (l_i-1)!§. The single vertex case uses the Gaussian moment directly. Division by §v!§ gives a geometric majorant and distinguishing a changed input proves the second bound. Antisymmetrization does not increase absolute sums.
+
+## 3. Spatial moments of the plane representatives
+
+For every sufficiently large **fixed** integer §s§ we may further shrink the disk so that
+§§
+                        N_r^{[s]}(W_h)\le C_s|\lambda|          \tag{U4}
+§§
+through all grouped scales. Here is a proof using (U2) and the same absolute sums. In a tree term bound the output diameter by the sum of the input diameters, tree edge lengths and twice the maximum displacement from the final smoothing. Write this bound as §X+Y§ where §X§ is the sum of the §v§ input diameters. Use
+§§
+ (X+Y)^s\le 2 X^s+C_sY^s,\qquad
+ X^s\le v^{s-1}\sum_i\operatorname{diam}_i^s .
+§§
+All §Y§ moments in units of §Dr§ are summable by the smooth shell and final kernels. A maximum over external legs costs at most one sum over those legs. The resulting polynomial factors in degrees and number of vertices are absorbed by the slack in (U3) and the geometric series. Auxiliary vertex moments are already bounded. For the term with only one input vertex and no auxiliary vertex, the coefficient on its input moment is at most §2 K_0 D^{-s}§ with §K_0§ independent of §s§, by the unweighted majorant. In terms with at least two vertices the coefficient is bounded by §C_s|\lambda|§ since one other small vertex remains by (U2). Hence
+§§
+ N_{Dr}^{[s]}(W_{h-d})\le
+  (2 K_0 D^{-s}+C_s|\lambda|)\,N_r^{[s]}(W_h)+C_s|\lambda|.
+§§
+Take §s§ large and the disk small to make the multiplier less than §1/2§. The representatives in this recurrence are precisely those of Section 1 by the plateau support property. The initial moment estimate follows from the exponentially summable runs in (M1) and finitely many smooth integrations, detailed below. This proves (U4).`)
+
+
+--- Output at 2026-12-21T20:58:01.540Z ---
+
+{}
+
+===========================================================================
+
+Event 47 | 2026-12-21T20:58:53.612Z | main | functions.exec
+
+--- Input ---
+
+await eval(load('append'))("pc12303/materials/uniform.md",String.raw`
+## 4. Periodization of one group
+
+For an even plane kernel let §\Pi§ denote signed periodization. Fix one leg in a fundamental cell, sum all lifts of the other positions with the antiperiodic signs for their displacements by periods, and extend covariantly. Equivalently sample its reduced Fourier kernel at the torus momenta. The rule is independent of the distinguished leg, as moving all legs by a period gives sign one. All node factors have period dividing two. We have §N_r(\Pi U)\le N_r(U)§. For a scalar density §\Pi§ is the identity. Subscripts §T,\infty§ on the maps distinguish finite and infinite geometry.
+
+As long as §r\le C L§, with any fixed §C§, the absolute majorant gives
+§§
+ \begin{aligned}
+ &N_{Dr}\big(T_{r,T}(\Pi W_h)-\Pi T_{r,\infty}(W_h)\big)\\
+ &\qquad + r^2|b_{r,T}(\Pi W_h)-b_{r,\infty}(W_h)|
+                         \le C_s|\lambda|(r/L)^s .              \tag{U5}
+ \end{aligned}
+§§
+Here and below group membership includes every prescribed kinetic subtraction. Their smoothed kernels are also periodizations.
+
+For clarity, in each tree summand lift one vertex and then recursively lift a child along its tree line. A vertex includes the lifts in its input kernel, so after choosing the lift of the entering leg all other legs have their own plane positions. Each signed tree line unfolds by the image sum of the corresponding shell. Summing an attachment point in a cell and its image index is exactly summing its lifted position in the plane. External convolution lines unfold the same way with their terminal positions reduced to the torus. Changes of a leg's lift insert a sign on its field. These signs cancel in pairs for a contracted leg with the corresponding transformation of its covariance, leaving just the periodization signs on the external variables. Equivalently, changing all lifts at a vertex costs no sign by even degree. One global position remains per unit volume. This also works for a scalar diagram by fixing any one root position. The two expressions thus have identical tree factors and input sums. In the remaining Pfaffian the torus entries are signed periodized covariances evaluated at the **lifted** positions and the plane entries are the ordinary covariances.
+
+If the sum of input diameters and tree lengths exceeds §L/4§, keep the moment of order §s§ of that sum and pay §(4/L)^s§. Section 3 and (U4) give the claimed bound with no restriction on the number of external legs. Otherwise every pair of lifted residual positions is within §L/4§. The image correction in any one covariance is §O_s((r/L)^s)§ since the periods are at least §L§ and the smooth kernels admit arbitrary polynomial decay. Interpolate linearly between the two Pfaffian matrices. The derivative is a sum of single entry differences times Pfaffian minors up to signs. The interpolant has uniformly bounded Gram vectors by the direct sum construction with square roots of the interpolation coefficients, including the tree interpolation vectors. Apply the same Gram bound to its minors. The quadratic cost in the number of legs is absorbed in the strict field slack and the geometric sum of Section 2. This proves (U5). No decay assertion on a finite-volume remainder is required.
+
+## 5. Initial scales and Gaussian normalizations
+
+The bare potential on the plane is the convergent version of the run expansion (M1) in [matching.md](matching.md). On either cycle a nonwrapping run of §m§ marked plaquettes with §m+1§ forced edges has coefficient §(e^\lambda-1)^m§. This includes a path using every edge in that stack with one unmarked link. A full cycle of §m§ marks has only §m§ forced edges and is included once per cycle. At a seam each forced edge has its signed Kasteleyn weight. Expanding the exponential gives the exact signed matching sum, since distinct connected components have disjoint vertices. The periodized plane series agrees except for terms of length at least §L-1§. Repetition of a Grassmann generator forces zero. At length §m§ the sum per site with any fixed field weight, any fixed polynomial diameter moment and the species decomposition is bounded by §C^m |e^\lambda-1|^m§ with an adjusted constant. Thus in the initial norm the discrepancy is bounded by §C_s|\lambda|L^{-s}§ for every fixed §s§, decreasing the disk if needed.
+
+One can start the grouped steps at any sufficiently negative fixed §h_0§. The initial high covariance cutting out the four node neighborhoods is smooth, as are the finitely many shells before §h_0§, and has the same bounds in units of lattice spacing with possibly large fixed constants. To be precise, split the original translation-invariant Fourier covariance into four shifted low charts and their smooth complement as in GMT, using the zero-mass species change of (2.22). All the shifts preserve the finite antiperiodic grid. The initial integrations through §h_0§ use only finitely many such matrices and the prescribed plane kinetic subtractions. The same tree estimate applies with a **larger input field weight** at the microscopic level to absorb their fixed external leg norms and the final smoothing. The bare geometric bound just given holds for every such fixed weight on a sufficiently small disk. The moment argument for finitely many steps needs no contraction. Unfolding their trees therefore gives (U5) with §r=1§ up to fixed constants and an initial nonscalar error §O_s(|\lambda|L^{-s})§. These integrations may be made before projecting to the small external support at §h_0§. At intermediate steps no external modes outside the actual shell and final support are then needed. Constant phases and the change of Gaussian coordinates cancel in normalization at zero coupling.
+
+The scalar from absorbing each quadratic term must be counted separately. By (6.38) at zero mass the Gaussian normalizer contributes the trace per site of §\tfrac12\log(1+z_h\chi_h)§ over the species momenta in the Majorana convention. This follows as well by taking the Pfaffian ratio, whose square is the determinant ratio. The logarithm is its analytic branch at zero. The use of the full sine kinetic symbol is important here. The integrand is a smooth bump with rescaled derivatives bounded by §C_s|\lambda|§. By Fourier summation its torus density differs from the plane density by
+§§
+                C_s|\lambda|r^{-2}(r/L)^s
+§§
+in absolute value through §r\le C L§. Each plane density by itself is bounded by §C|\lambda|r^{-2}§. There is no omission of special modes or compensating logarithm in this computation.
+
+## 6. Iteration
+
+Use the grouped map on the torus with input §W_h^T§, starting from Section 5. Let §e_r=N_r(W_h^T-\Pi W_h)§. By (U3) and (U5),
+§§
+                  e_{Dr}\le K e_r+C_s|\lambda|(r/L)^s .         \tag{U6}
+§§
+Choose §s>2§ large enough for (U4) and §D^s>2K§, in that order of constants. Iteration gives §e_r\le C_s'|\lambda|(r/L)^s§ through the first grouped scale whose low support contains no antiperiodic mode. Such a scale can be chosen with §cL\le r\le C L§ because the distance from a horizontal node is at least §\pi/L§ and the chart radius is a fixed multiple of §1/r§. A harmless number of empty shells may be included. Take the coupling disk small enough that the bound and (U2) keep every input inside the small ball for (U3). This closes the induction uniformly for §M\ge L§. The terminal interaction evaluated with zero remaining covariance makes no further scalar contribution.
+
+Let §F_*§ be the sum of the plane scalar increments, including the Gaussian terms. It is analytic by absolute locally uniform convergence since each group costs §O(|\lambda|r^{-2})§. The plane tail from the stopping radius is §O(|\lambda|L^{-2})§. By (U3), (U5), (U6) and the Gaussian estimate, the preceding scalar differences sum to at most
+§§
+             C_s|\lambda|\sum_{r\le C L} r^{-2}(r/L)^s
+                                      \le C_s'|\lambda|L^{-2}
+§§
+over the geometric scales, including the initial error. All the logarithms obtained from truncated expectations agree with their finite-volume germs by Taylor expansion. Their analytic continuations on the common disk exponentiate to the required signed ratio by the identity theorem. This proves (U1). In particular the bound concerns the physical lattice model's **signed** generating function. The identification of the resulting infinite-length pressure with the positive free-end pressure is a separate step in [flux.md](flux.md).`.replaceAll('§','$'))
+await eval(load('night'))("Get-Date -Format o; Get-Content -Encoding UTF8 pc12303\\materials\\flux.md -Tail 23")
+
+
+--- Output at 2026-12-21T20:58:55.550Z ---
+
+{}
+2026-12-22T04:58:55.4841496+08:00
+Move the **phase** seam, keeping the original minus signs fixed. Use the forward factor $e^{i\phi}$ for an upward crossing starting at black and $e^{-i\phi}$ for one starting at white. The signed count on any horizontal cut is identical for each matching, by the alternating flux relation from Section 1. Thus the required-edge sum and the partition function do not change. Choose the new phase seam at vertical distance at least $c_n M$ from all required endpoints, possible for sufficiently large $M$ since there are at most $4n$ endpoints. The moved skew matrix has the same singular value lower bound. In fact the corresponding full matrix is unitarily conjugate to $\mathscr K_\phi$ by a diagonal phase on rows, and the black-to-white blocks have the same singular values.
+
+The entries of $K_0^{-1}$ decay exponentially in the periodic vertical distance at fixed $L$, uniformly in $M$. For each horizontal momentum the function $1/K(p_1,t)$ extends analytically and boundedly to a strip about real $t$, because $|\sin p_1|\ge\sin(\pi/L)$. Its Fourier coefficients decay exponentially by contour shift. The discrete antiperiodic sum periodizes these coefficients with signs, preserving this bound. Write $K'$ for the skew matrix with moved phase. In
+$$
+ (K')^{-1}-K_0^{-1}=K_0^{-1}(K_0-K')(K')^{-1}
+$$
+the middle factor is supported only at the chosen seam. Therefore the inverse entries on the required sites change by at most $C_{L,n}e^{-c_{L,n}M}$. Edge factors there are unchanged. The fixed-size Pfaffian has the same error bound, proving (F4).
+
+By (F2) the bounds (F4) apply to the difference between the normalized zero-flux trace and $R_0$. At any fixed order the logarithm of a unit-constant series uses only finitely many products of these coefficients. Their differences remain exponentially small up to a polynomial in $M$. Section 1 therefore gives
+$$
+ [\lambda^n](f_L(\lambda)-f_L(0))
+ =\lim_{\substack{M\to\infty\\M\ {\rm even}}}
+    [\lambda^n]F_{L,M}(\lambda).                                  \tag{F5}
+$$
+For $L>4n+4$ the right side also equals the infinite-cylinder connected coefficient with [the run interaction (M1)](matching.md). At this order wrapping runs are absent, and the gapped vertical momentum sums converge by ordinary Riemann approximation. Formula (F5) itself does not require this restriction on $L$.
+
+## 5. Consequence for analytic bounds
+
+Suppose on a common disk about zero the germs (F1) extend holomorphically and satisfy
+$$
+ |F_{L,M}(\lambda)-\Delta(\lambda)|\le C/L^2
+$$
+for even $M\ge L$ and all sufficiently large even $L$, with $\Delta$ holomorphic and constants locally uniform on the disk. At fixed $L$ this gives a normal family as $M\to\infty$. All subsequential limits agree by (F5) and the identity theorem. The resulting holomorphic function agrees with $f_L(\lambda)-f_L(0)$ near zero and hence on the real diameter by real analyticity from Section 1. The bound passes to this limit. In particular $f_\infty(\lambda)=f_\infty(0)+\Delta(\lambda)$ for real $\lambda$ there, and $L^2(f_L-f_\infty)$ has a locally bounded holomorphic extension by (F3). This implication requires neither a uniform gap for the interacting transfer matrices nor a nonvanishing result for a signed sum of the four spin structures.
+
+===========================================================================
+
+Event 48 | 2026-12-21T20:59:31.665Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("edit"))("uniform.md",[['Indeed its multiplier is a constant times','Indeed, after including the norm factor §r_i^2§, its multiplier is a constant times'],['at the end of the group. Consecutive','at the end of the group. Consecutive'].map((s,i)=>i===1?s.replace('Consecutive','The consecutive'):s)])
+await eval(load("file"))("solution.md",String.raw`# The periodic finite-width coefficient for interacting square dimers
+
+[Physics Commons PC-12303](https://openrsi.foundation/openrsi-physics/commons/p/PC-012303/)
+
+## Theorem
+
+Give each nearest-neighbor perfect matching of the §L\times M§ square lattice the weight §\exp(\lambda A)§ where §A§ counts plaquettes occupied by two parallel dimers. We use unit lattice spacing, even horizontal circumference §L§, periodic horizontal edges, and free ends in the vertical direction. Let §f_L§ be the §M\to\infty§ limit of the log partition function per lattice site, and §f_\infty§ its bulk limit. For some §u>0§ and all real §|\lambda|<u§,
+§§
+      f_L(\lambda)=f_\infty(\lambda)+\frac{\pi}{6L^2}
+                                             +o(L^{-2}).
+                                                               \tag{1}
+§§
+The remainder is locally uniform in this interval, also after any fixed number of derivatives in §\lambda§. Thus the leading correction to the pressure has the proposed value in particular for sufficiently weak positive alignment. Both classes of even circumference are included.
+
+## Proof
+
+The argument separates analyticity, which requires uniformity in the perturbation order, from the computation of the coefficient, which need only be done at each fixed order. The former uses the plane theorem of [Giuliani, Mastropietro and Toninelli, Section 6](https://arxiv.org/pdf/1406.7710#page=46), with the exact inputs in [uniform.md](uniform.md). The latter uses two cylinders sharing the same reference parameters. We do not identify a continuum stress tensor or assume the conformal free energy prediction.
+
+1. [Flux projection and transfer](flux.md) proves existence and real analyticity of each physical §f_L§. The doubly antiperiodic signed partition functions have the correct infinite-height Taylor coefficients by (F5). The zero-coupling pressure obeys §f_L(0)=f_\infty(0)+\pi/(6L^2)+O(L^{-4})§ by (F3).
+2. [Comparison with the infinite-plane flow](uniform.md) gives (U1) for the signed interaction pressure on every even torus of height at least its circumference. By Section 5 of [flux.md](flux.md) and (F5), the physical difference §F_L=f_L(\lambda)-f_L(0)§ extends holomorphically to a disk independent of §L§ for all large even §L§, and
+§§
+             |F_L(\lambda)-F_*(\lambda)|\le C|\lambda|L^{-2}.
+                                                               \tag{2}
+§§
+In particular §f_\infty(\lambda)=f_\infty(0)+F_*(\lambda)§ on the real interval.
+3. [Finite-order matching](matching.md) compares the interaction correction on circumferences §L,2L§, to any fixed Taylor order, with a model coupling two chiral currents. Its interaction range §R=L^{1-\epsilon}§ is chosen afresh for each order. A kinetic term and the current coupling suffice for the comparison by the lattice symmetries. [Current loops](currents.md) evaluates the relevant reference difference. The symmetrized higher linear loops vanish already on the antiperiodic cylinder. For the two-point loops the angular factors cancel in each connected cycle. Smooth summation then removes the apparent correction of order §L^{-2}§. Including the sine dispersion errors, (J4) and (F5) give, for every **fixed** §n\ge1§,
+§§
+       |[\lambda^n](F_L-F_{2L})|\le C_n L^{-2-\eta'_n},
+                       \qquad \eta'_n>0 .                       \tag{3}
+§§
+It suffices that §L§ be large depending on §n§.
+
+By (2) the holomorphic functions §L^2(F_L-F_{2L})§ are locally uniformly bounded. By (3) every Taylor coefficient tends to zero, including the constant, so the functions tend to zero locally uniformly. For example use Cauchy's estimate on any slightly larger concentric disk to bound the Taylor tails uniformly. Now telescope
+§§
+ L^2(F_L-F_*)=\sum_{j\ge0}4^{-j}(2^jL)^2
+                                      (F_{2^jL}-F_{2^{j+1}L}).
+§§
+The sum tends to zero locally uniformly by (2) and dominated convergence. Cauchy's formula gives the same assertion for the derivatives. Adding back (F3) proves (1).
+
+In particular the order-dependent comparison does not require a common analytic radius for the family of auxiliary current interactions or convergence of its matching series. The common disk is proved for the original model.`)
+await eval(load("file"))("log.md",`# Work log for PC-12303
+
+22 December 2026, UTC+8. Work overlapped with the rectangle problem on the same research run.
+
+- 04:38–04:44. Identified the finite-width question and checked the posted statement and prior submissions. The free ends require an identification of the physical pressure. The sign of a single arbitrary torus Pfaffian would not suffice.
+- 04:45–04:51. A parallel investigation developed a way of treating arbitrary fixed orders by comparison to a pair of currents with smooth transfer cutoff at an intermediate scale. The same reference is required on the two cylinders. Selected the four-node convention and identified the need for a separate uniform analyticity argument.
+- 04:51–04:55. Checked the cancellation for higher current loops, the two-point multiplier and its sine correction, and the absence of a zero mode with horizontal antiperiodicity. A separate review located the isotropic plane inputs in Section 6 of the 2014 preprint by Giuliani, Mastropietro and Toninelli. The flux projection and finite-order matching were drafted in parallel.
+- 04:55–04:59. Wrote the current comparison and the proof of a single analytic disk from plane bounds. To avoid requiring an unstated weighted estimate, grouped a fixed number of shells and propagated diameter moments using strict contraction of the rescaled external fields. Compared finite and infinite shell integrals by unfolding a spanning tree. Prepared a diagnostic using Wick probabilities and independent integer transfer matrices, and checked the kinetic normalization in the field norm.`)
+await eval(load('night'))("Get-Date -Format o")
+
+
+--- Output at 2026-12-21T20:59:34.153Z ---
+
+{}
+{}
+{}
+2026-12-22T04:59:34.1117906+08:00
+
+===========================================================================
+
+Event 61 | 2026-12-21T21:02:04.765Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("edit"))("uniform.md",[['Take zero mass, zero sources and use their real-space four-species representation, with the oscillating node factors included in the kernels.',String.raw`Take zero mass, zero sources and use their real-space four-species representation, with the oscillating node factors included in the kernels. Their Gaussian exponent in [(2.5)–(2.11)](https://arxiv.org/pdf/1406.7710#page=12) has the opposite sign. Set §\psi_{\rm GMT}=i\psi§ before the species decomposition. Then the exponent and every forced bond agree with [the run convention (M1)](matching.md), and the constant Jacobian cancels in normalized ratios. This phase change preserves the absolute kernel bounds and the relative kinetic coefficient.`],['The initial high covariance cutting out the four node neighborhoods is smooth, as are the finitely many shells before §h_0§, and has the same bounds in units of lattice spacing with possibly large fixed constants. To be precise, split the original translation-invariant Fourier covariance into four shifted low charts and their smooth complement as in GMT, using the zero-mass species change of (2.22).',String.raw`Use the four smooth shifted charts forming a partition of unity and the species change of [GMT (2.20)–(2.22)](https://arxiv.org/pdf/1406.7710#page=15). The finitely many high shells down to §h_0§ are smooth and have the same bounds in units of lattice spacing with possibly large fixed constants.`]])
+await eval(load('edit'))("matching.md",[['using the lifted field for bonds at a seam.', 'using the lifted field for bonds at a seam. In this notation the coefficient is the bulk one and only the field supplies the seam sign.'],["Apply Holder's","Apply Hölder's"],['The same counting holds modulo',String.raw`In particular, upon orienting a closed loop, each outgoing momentum equals the previous one shifted by a signed transfer. Closing the loop constrains only the sum of shifts and leaves its starting momentum free. The same counting holds modulo`],['Every dependent line has the correct grid since the valence at every vertex is even.',String.raw`Every dependent line has the correct grid. Cutting its tree edge, count the external legs on one side plus the non-tree lines crossing the cut. This number is odd since all original valences are even and exactly one tree edge crosses. Thus the solved momentum is a signed sum of an odd number of antiperiodic momenta.`]])
+await eval(load('edit'))("currents.md",[['The integrand for insertion after §j§',String.raw`For §1\le j\le m-1§ the integrand for insertion after §j§`]])
+
+
+--- Output at 2026-12-21T21:02:08.329Z ---
+
+{}
+{}
+{}
+
+===========================================================================
+
+Event 65 | 2026-12-21T21:03:25.919Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("edit"))("uniform.md",[['The uniform analytic flow near zero gives', 'Here we use the uniform analyticity in the scale stated explicitly [after GMT Proposition 10 on p. 66](https://arxiv.org/pdf/1406.7710#page=66), with the dimensional bounds of Proposition 8 and Corollary 1. This input on a common small disk gives'],['This deduction needs **no** spatial weight in (6.68).',String.raw`One can alternatively insert the fixed exponential field weight after the unweighted estimate. In the order-§m§ Taylor coefficient, §p\le4m§ by the run expansion and Gaussian integration. The same remains true on absorbing quadratic terms since they cost at least one order. Cauchy's estimate on a slightly larger disk thus absorbs §A^p§ after shrinking the radius. This deduction needs **no** spatial weight in (6.68).`]])
+await eval(load('edit'))("flux.md",[['A nonempty balanced mask has successive occupied sites of opposite parity','A nonempty balanced mask has at least one pair of successive occupied sites of opposite parity']])
+
+
+--- Output at 2026-12-21T21:03:28.248Z ---
+
+{}
+{}
+
+===========================================================================
+
+Event 66 | 2026-12-21T21:03:56.751Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("file"))("sectors.py",String.raw`"""Exhaustive integer checks of (F2), the AP signs and the run expansion.
+
+Python 3.10 or newer. Each perfect matching is generated once. The
+polynomial variable z marks a flippable plaquette selected in expanding
+(1+z)^A. Keep every coefficient. Exponents of i are stored modulo four.
+"""
+
+from collections import Counter
+from functools import lru_cache
+from math import comb
+
+if not __debug__:
+    raise RuntimeError("Enable assertions.")
+
+
+def convolve(x, y):
+    out = [0] * (len(x) + len(y) - 1)
+    for i, a in enumerate(x):
+        for j, b in enumerate(y):
+            out[i + j] += a * b
+    return tuple(out)
+
+
+@lru_cache(None)
+def stack(n, occupied):
+    # Each bit is a present dimer. Consecutive occupied bits, including
+    # the closing pair, support a selected run. Enumerate non-overlapping
+    # intervals of length r+1 for r marks, plus the all-marks cycle.
+    intervals = []
+    full = (1 << n) - 1
+    for i in range(n):
+        mask = 1 << i
+        for r in range(1, n):
+            mask |= 1 << ((i + r) % n)
+            if mask & ~occupied:
+                break
+            intervals.append((mask, r))
+    counts = Counter()
+
+    def choose(start, free, marks):
+        counts[marks] += 1
+        for j in range(start, len(intervals)):
+            mask, degree = intervals[j]
+            if not mask & ~free:
+                choose(j + 1, free ^ mask, marks + degree)
+
+    choose(0, occupied, 0)
+    if occupied == full:
+        counts[n] += 1
+    return tuple(counts[k] for k in range(max(counts) + 1))
+
+
+def check(L, M):
+    N = L * M
+    neighbors = [[] for _ in range(N)]
+    faces = []
+    for y in range(M):
+        for x in range(L):
+            p = L * y + x
+            right = L * y + (x + 1) % L
+            up = L * ((y + 1) % M) + x
+            # horizontal stack x, vertical stack L+y
+            for q, i, bit, phase, flux in (
+                (right, x, 1 << y, 2 * (x == L - 1), 0),
+                (up, L + y, 1 << x, 1 + 2 * (y == M - 1),
+                 (2 * (x % 2) - 1) * (y == M - 1))
+            ):
+                a, b = sorted((p, q))
+                neighbors[a].append((b, i, bit, phase + 2 * (p > q), flux))
+            diag = L * ((y + 1) % M) + (x + 1) % L
+            faces.append((p, right, up, diag))
+
+    records = Counter()
+    projected = Counter()
+    partners = [-1] * N
+    stacks = [0] * (L + M)
+
+    def visit(free, phase, flux):
+        if free:
+            low = free & -free
+            i = low.bit_length() - 1
+            free ^= low
+            for j, index, bit, ph, winding in neighbors[i]:
+                flag = 1 << j
+                if not free & flag:
+                    continue
+                skip = (free & (flag - 1)).bit_count()
+                stacks[index] ^= bit
+                partners[i], partners[j] = j, i
+                visit(free ^ flag, phase + ph + 2 * skip, flux + winding)
+                stacks[index] ^= bit
+            return
+        assert phase % 2 == 0
+        sign = 1 if phase % 4 == 0 else -1
+        if flux == 0:
+            assert sign == 1
+        A = sum((partners[a] == b and partners[c] == d) or
+                (partners[a] == c and partners[b] == d) for a, b, c, d in faces)
+        records[flux, A] += 1
+        projected[flux, A] += sign
+        poly = (1,)
+        for i, mask in enumerate(stacks):
+            factor = stack(M if i < L else L, mask)
+            if len(factor) > 1:
+                poly = convolve(poly, factor)
+        assert poly == tuple(comb(A, r) for r in range(A + 1))
+
+    visit((1 << N) - 1, 0, 0)
+    assert all(v == projected[f, a] for (f, a), v in records.items() if f == 0)
+    zero = sum(v for (f, a), v in records.items() if f == 0)
+    print(f"{L} x {M}   {sum(records.values()):8d}   {zero:8d}   "
+          f"{sum(projected.values()):8d}   {max(a for f, a in records):3d}")
+
+
+if __name__ == "__main__":
+    print("L x M        total   zero flux  AP signed  max A")
+    for shape in ((4, 4), (4, 6), (6, 4), (6, 6)):
+        check(*shape)
+    print("All zero-flux signs positive. All run polynomials agree.")`)
+await eval(load("night"))("Set-Location -LiteralPath .\\pc12303\\materials; Get-Date -Format o; $out=python -I -B sectors.py; if ($LASTEXITCODE -ne 0) {throw 'sector'}; $out | Set-Content -Encoding ascii sectors.txt; $out; Get-Date -Format o")
+
+
+--- Output at 2026-12-21T21:03:59.398Z ---
+
+{}
+2026-12-22T05:03:57.9190069+08:00
+L x M        total   zero flux  AP signed  max A
+4 x 4        272        198        256     8
+4 x 6       3108       2706       2916    12
+6 x 4       3108       1762       2916    12
+6 x 6      90176      64620      80000    18
+All zero-flux signs positive. All run polynomials agree.
+2026-12-22T05:03:59.3622704+08:00
+
+===========================================================================
+
+Event 83 | 2026-12-21T22:37:55.480Z | aux1 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Add File: pc12303/audit_2.md
++# Independent audit of PC-12303
++
++Internal note, 22 December 2026. The materials under review have not been edited. I checked the statement against the local founding list and read the relevant passages in [Giuliani, Mastropietro and Toninelli, arXiv:1406.7710](https://arxiv.org/pdf/1406.7710), abbreviated GMT. The argument below still uses the published plane estimates. I did not independently reprove the reference-model theorem from which GMT derive the real running-coupling bounds.
++
++## Findings
++
++I found no counterexample to the finite-volume sign, free-boundary transfer, grouped shell or fixed-order comparison arguments. The main point worth reinforcing is the common complex disk in [uniform.md, Section 1](materials/uniform.md). The wording after GMT Proposition 10 supports its use, but (6.66) and the estimates for the wave-function ratios are written with real exponents. Uniform analytic radius together with bounds only on a real interval would not by itself imply a uniform bound on a complex disk. Below is a route that needs only the **real** conclusion (6.78) about the actual flow and the absolute tree estimates with their short-memory property. It also explains how to control the spatial derivative defining the kinetic coefficient when using this route.
++
++Two small wording points in [uniform.md](materials/uniform.md) merit attention.
++
++* At the definition of $N_r$ and (U3), equivalence between a per-site norm and fixing an arbitrary leg presumes simultaneous translation covariance in absolute value, including the node characters and the torus signs. This is true here. If (U3) is intended for unrestricted inhomogeneous inputs, one should instead take the supremum of the rooted sums over all root positions. A kernel concentrated at a single location can have arbitrarily small per-site norm yet have large diagrams at that location. No such kernel is used in this proof.
++* At the paragraph below (U2), distinguish the unrestricted algebraic variables of GMT (6.51) from their low-support physical representatives. GMT use a support restriction to pass from (6.17) to (6.19). For $h\le-1$ the possible off-diagonal species in that quadratic local term vanish on the actual support, and they also vanish on every sufficiently deep enlarged support of radius $C2^h$. The local quartic already vanishes for repeated species by antisymmetry. At $h=0$ there is no quadratic local term. These observations justify the extension for the finite starting steps followed by sufficiently deep grouped steps. One can take the first enlarged support deep enough to be contained in all the preceding actual low supports.
++
++## Further checks
++
++1. In [flux.md, Sections 1–2](materials/flux.md) the mask graph proof uses the directed *line graph* of the reversible mask graph. The self-loop at the empty mask makes the line graph primitive. On the seam an upward black starting site has even row-plus-column parity and therefore the stated phase $e^{i\phi(-1)^{j+1}}$ on the original last row. Moving the phase seam to a row of different parity must flip the exponent there. Section 4 uses this rule correctly. The contractible-cycle and annulus arguments pair the interior vertices by the reference matching. The odd family of essential cycles at zero winding really reduces to the horizontal class. There is no need to assume a finite aspect ratio for this step.
++2. In Sections 3–4 of that file, the full twisted matrix has a uniform fixed-width singular-value lower bound even though the twisted skew matrix is not diagonalized by its plane waves. Passing to the two color blocks is essential here and was done. The sign of the free Pfaffian follows from absence of roots, positivity of the determinant and the positive phase average. The normalized flux integral is thus a mixture with positive weights at zero. The fixed order estimates permit the logarithm of this mixture, without interchanging an average and a logarithm. The proof covers both even residue classes of the circumference and needs only even heights for the auxiliary trace, whereas the physical free-end pressure uses all heights.
++3. In [matching.md (M1)](materials/matching.md) and [uniform.md, Section 5](materials/uniform.md), compatible marked plaquettes sharing a corner share the same matching edge. A component of a mark set therefore runs in one direction. A run of $L-1$ links on a stack of length $L$ has one distinguished unmarked link. The fully cyclic run has none and must occur once. This agrees with the stated torus prescription. Seam signs on a forced edge belong either to the lifted field or to the edge coefficient, counted once. The phase $\psi_{\rm GMT}=i\psi$ sends the minus in each forced factor of GMT (2.11) to a plus, consistently with the covariance $-K^{-1}$. Independent species at overlapping high momentum cutoffs amount to Gaussian addition (2.14), not a bijective change of the number of variables. No volume-dependent Jacobian survives the normalized expectations.
++4. In [uniform.md, Section 2](materials/uniform.md), the normalized shell covariance follows from (6.43)–(6.45) by multiplying by $rZ_h$ and using $Z_{h-1}/Z_h=1+z_h$. The resulting factor is $r(\chi_h-\chi_{h-1})/(1+z_h\chi_h)$. The kinetic vertex in the field norm has multiplier proportional to $r_i z_i\sin k_\ell$, with the $r_i^2$ norm factor included. For the grouped Gaussian calculation, the factor $D^2$ is fixed before selecting the spatial power, and the field weight $A$ is fixed after $d$. An injection of $l$ incident tree lines into $p$ legs costs $(p)_l$, while remaining external choices form a binomial sum. The sum of $\prod l_i!$ over labeled trees is bounded by $v!C^v$ by the Prüfer count. No extra factorial is needed for ordering the output kernel since averaging signed permutations does not increase the absolute sum. The finite Gram estimate survives the direct sum of the independent shells, interpolation matrices and Pfaffian minors.
++5. Sections 3–4 of that file preserve the count after periodization. Keep the input coefficients written as sums of all lifts even when some configurations have coincident indices after reduction. Antisymmetry and linearity permit this representation. Root the tree at a single position and unfold only the tree lines. Every residual line then sees the periodized covariance at its two lifted endpoints. Changing representatives at one whole vertex produces trivial sign by even degree and even lattice periods. The large-diameter event uses only input diameters and tree lines. Terminal smoothing does not have to be short for this comparison. It only costs moments in the separate spatial induction. For nonzero-image bounds in two dimensions take a kernel decay power strictly greater than $s+2$. The finite number of terminal scales with $r$ comparable to $L$ only changes fixed constants.
++6. In [matching.md, Sections 2–6](materials/matching.md), the reflection and quarter turn preserve every term including reversed edges. At small external momenta the only nonzero zero-momentum quartic has all four labels different. The only relevant quadratic Taylor data are the two linked first derivatives. In the current model, transfers join even products with the common corner character $11$, so they use the periodic horizontal grid. The suppressed kinetic insertions give bounded factors and do not change the independent transfer count. In (M9) the dimensions of the product of kernels are $h_*^{2v-I}$ and the loop measure gives $h_*^{2(I-v+1)}$, hence the displayed exponent. The high-mode replacement estimate uses the fact that each dependent fermion momentum is an odd sum on the antiperiodic grid. It does not require quarter-turn symmetry on the physical cylinder.
++7. In [currents.md](materials/currents.md), the orientation sum for an even cumulant follows from the determinant expansion after the two rephasings. The higher-loop telescoping has $m-1$ insertion positions. The two end integrals are translates under a periodic transfer, with absolute convergence at infinity for $m\ge4$ and no horizontal poles. In (J2) the linearized partial fractions and the angular integral give $+1/(16\pi)$ in the stated product convention. At zero transfer the nonlinear correction has an integrable first derivative and zero plane average by the quarter turn. The transferred momenta are nonzero almost everywhere since a connected graph with every vertex of even degree has no bridges. The resulting alternating cycles have equal numbers of each chirality. I found no extra zero-mode term.
++
++## Optional derivation of complex boundedness from real (6.78)
++
++This section explains how to avoid depending on a strong reading of “analytic in $\lambda$, uniformly in $h$” after [GMT Proposition 10, p. 66](https://arxiv.org/pdf/1406.7710#page=66). The external inputs here are the absolute estimates of [Proposition 8, Corollary 1, Remark 16 and the paragraph opening Section 6.3](https://arxiv.org/pdf/1406.7710#page=61) on small running histories, and the conclusion (6.78) for the physical real solution. The argument below is a supplement to Sections 1–3 of uniform.md.
++
++Use $s=\lambda_0=-32(e^\lambda-1)$ as the microscopic parameter. Prescribe a history $g_0=s,g_{-1},\ldots,g_h$ of quartic coefficients with $|g_j|\le e$ for a sufficiently small number $e>0$. In the tree expansion replace only the running local quartics by this history. Generate all kinetic coefficients by their actual localization rule, starting from $z_0=0$. In a step $j$ write $\tilde g_j$ for the local quartic the kernels would prescribe, including the rescaling in (6.49). Subtract the kinetic term and add the quartic correction $(g_j-\tilde g_j)F_\lambda$ in the variables of (6.46). This realizes the prescribed-history expansion because the local term in (6.51) is then exactly $g_j F_\lambda$, and the remainder is unchanged. The quartic adjustment has degree four, local support, and dimension zero. Define the incremental map
++$$
++ b_h(g_h,\ldots,g_0)=\tilde g_{h-1}-g_h.
++$$
++For the physical flow these maps generate $g_{h-1}=g_h+b_h$.
++
++### Short memory after generating the kinetic coefficients
++
++Use $N_j$ to denote the unweighted norm of the smoothed kernels at $r_j=2^{-j}$, and $D_j$ for their order-$s_0$ moment norm, with fixed large $s_0$ as in (U4). The following facts follow from the same tree estimates as (U2) and (U4).
++
++* For prescribed small $z$ and $g$ histories in the tree formulas, the unweighted bound is $N_j\le C e$. A contribution depending on entries $g_k$ or $z_k$ for $k>j$ has a branch reaching scale $k$ up to a fixed shift. Indeed the ratios in (6.63) and (6.45) use only the local $z$ of the corresponding scale, and each running quartic belongs to its endpoint. At zero mass there are no additional ratios carrying a long dependence. By Remark 16 its sum is bounded by $Ce\,2^{-\sigma(k-j)}$ for some numerical $\sigma>0$. One may apply Cauchy in each independent entry on a fixed slightly larger polydisk. For the $z$ entries use a fixed small radius independent of $e$, choosing it by (6.66) with a fixed small majorant. Every nonconstant vertex tree has at least one ordinary endpoint, so vanishing with the quartic history is uniform there. For two histories the unweighted norm of the difference consequently obeys
++$$
++ N_j^\Delta\le C\sum_{k>j}2^{-\sigma(k-j)}
++                   \big(|\Delta g_k|+e|\Delta z_k|\big).
++$$
++At the first microscopic step the $s$ dependence may be counted with the corresponding fixed shift. Dependence at the high endpoint on $\lambda=\log(1-s/32)$ is holomorphic. This use of independent entries in the tree formula is needed only for the unweighted estimate.
++* The quartic localization costs $C N_j$ before the rescaling. The kinetic localization costs at most $\varepsilon D_j+C_\varepsilon N_j$ for every $\varepsilon>0$. Indeed (6.17) uses one Fourier derivative and the cutoff is constant in a neighborhood of zero. In the normalized variables this gives a factor bounded by the diameter divided by $r_j$. Use $x\le\varepsilon' x^{s_0}+C_{\varepsilon'}$. The same estimates hold for differences, with an extra $Ce|\Delta z_j|$ in the rescaled quartic. In particular one need not infer a position moment directly from (6.68).
++* Along histories for which the kinetic coefficients are actually generated, repeat the grouped estimate of (U4) with the additional prescribed quartic correction at each step. For a fixed group of $d$ steps beginning at $j$, this gives
++$$
++ D_{j-d}\le \kappa D_j+C\Big(e+\sum_{j-d<i\le j}|z_i|\Big).
++$$
++Here $\kappa$ can be taken smaller than $1/4$ by choosing $s_0$ large and the smallness thresholds sufficiently small. Indeed only the single-input term with no local vertices carries a moment coefficient independent of the smallness threshold, and that coefficient is $O(2^{-ds_0})$. The extra quartic is smoothed at its own scale with a bound by $C(|g_i|+N_i)$ for any fixed moment, using degree four directly. The first finitely many scales have bounds with a fixed larger constant. Apply this recurrence starting at every residue class of $j$ modulo $d$. Taking maxima over a finite history and using the preceding interpolation estimate on $|z_i|$ with sufficiently small $\varepsilon$ gives $\sup D_i+\sup|z_i|\le C e$. The bootstrap is legitimate up to a putative first failure of smallness since the input to the failed scale uses only the previously controlled kinetic coefficients. This also proves analyticity on a common polydisk for finite generated histories, by the finite-step formulas and the uniform absolute estimates.
++* Now subtract two such grouped expansions, using $D_i,N_i,|z_i|=O(e)$. Exactly one changed factor is used. On a changed input the coefficient of its highest moment is bounded by the same $\kappa$, after decreasing the disk. On all unchanged inputs their moments are already bounded. A changed local subtraction contributes $C(|\Delta z_i|+|\Delta g_i|+N_i^\Delta)$. Changes of rescaling and of shell propagators contribute at most $C|\Delta z_i|$, by differentiating the finite group of analytic Fourier multipliers and the single external-leg factors. A differentiated Gram minor costs a fixed polynomial in the degree, absorbed by field slack. This gives
++$$
++ D_{j-d}^\Delta\le \kappa D_j^\Delta+
++    C\sum_{j-d<i\le j}
++      (N_i^\Delta+|\Delta z_i|+|\Delta g_i|).
++$$
++Fix a bottom index $h-1$ and take maxima weighted by $2^{-\sigma'(i-h)}$ over $h-1\le i\le0$, with $0<\sigma'<\sigma$ and $\kappa 2^{\sigma'd}<1/2$. Write $\|\cdot\|_w$ for these maxima, omitting the last index $h-1$ on the prescribed $g$. The first bullet gives $\|N^\Delta\|_w\le C(\|\Delta g\|_w+e\|\Delta z\|_w)$. The moment inequality absorbs its first term on taking maxima. Use $\|\Delta z\|_w\le\varepsilon\|D^\Delta\|_w+C_\varepsilon\|N^\Delta\|_w$, taking $\varepsilon$ small first and $e$ small second. The resulting estimate is
++$$
++ \|D^\Delta\|_w+\|\Delta z\|_w+\|N^\Delta\|_w\le C\|\Delta g\|_w.
++$$
++These bounds imply $|\partial_{g_k} b_h|\le C 2^{-\sigma'(k-h)}$ on a fixed small disk. The constant and linear parts of $b_h$ vanish identically. At first order no single higher-valence bare term can enter, since the first-order interaction is quartic. The single quartic with no contractions survives only in its own local value $g_h$, because localization annihilates the already subtracted remainder. A generated kinetic normalization can affect this value only from the next order on. Applying the scalar Schwarz bound to the derivative on rays in the polydisk now yields
++$$
++ |\partial_{g_k} b_h|\le C e\,2^{-\sigma'(k-h)}
++ \quad\text{on }\max_k|g_k|\le e ,
++$$
++where the larger analytic radius used for this step is fixed, independently of $e$.
++
++### From real exponential convergence to complex exponential convergence
++
++For the real physical trajectory write $g_h(s)$ for its quartic coefficient. Equation (6.78) implies
++$$
++ |g_k(s)-g_h(s)|\le C |s|^2 2^{\theta k}\quad(k\ge h),
++ \qquad |g_h(s)-s|\le C|s|^2 .
++$$
++By continuity the image of a fixed small real interval under $s\mapsto g_h(s)$ contains a smaller real interval independent of $h$. Each point $g$ in that interval can be obtained with $|s|\le2|g|$. Compare $b_h(g,\ldots,g)$ to the true increment at that $s$. By the derivative bound above and (6.78), for $0<\omega<\min(\theta,\sigma')$,
++$$
++ \left|b_h(g,\ldots,g)/g^2\right|\le C 2^{\omega h}
++$$
++on a common real interval, with the removable value understood at zero. On a fixed small complex disk the same quotient is holomorphic and uniformly bounded by its double zero and the small-history estimates. On a smaller concentric disk it is bounded by $C2^{\omega' h}$ for a positive $\omega'$. Indeed apply the subharmonic maximum principle to the logarithm of its modulus separately in the upper and lower half-disks whose diameter lies on the real interval. On a fixed smaller concentric half-disk the harmonic measure of the diameter is bounded below by a positive constant.
++
++Finally run the complex physical recursion by induction. Suppose all previously generated increments satisfy $|b_j|\le K|s|^2 2^{\nu j}$, with $0<\nu<\min(\sigma',\omega')$. Then $|g_k-g_h|\le C K |s|^2 2^{\nu k}$ for $k\ge h$, and $\max |g_k|\le2|s|$ on a small disk. Comparing at the frozen value $g_h$ as before bounds the next increment by
++$$
++ C|s|^2 2^{\omega'h}+C K |s|^3 2^{\nu h}.
++$$
++Choose $K$ large first and $|s|$ small next to close the induction. This gives $\sup_h(|g_h|+|z_h|)\le C|s|$ on the needed complex disk and justifies the unweighted and moment estimates in the physical flow. This supplementary route uses the real trajectory statement of Proposition 10 together with the upstream analytic small-history tree expansion, without assuming that a real-axis trajectory estimate alone implies a holomorphic normal family.
+*** End Patch`))
+
+
+--- Output at 2026-12-21T22:37:55.996Z ---
+
+{}
+
+===========================================================================
+
+Event 84 | 2026-12-21T22:38:16.616Z | aux3 | functions.exec
+
+--- Input ---
+
+store('a31',String.raw`# A complex plane flow from the real running coupling
+
+This is an alternative proof of the plane input of [uniform.md](materials/uniform.md). It keeps the physical shell steps unchanged. The grouped maps below are used to estimate the response to a prescribed sequence of local quartic coefficients. In particular, the proof needs no complex interpretation of the wave function ratio inequalities in the literature.
+
+We use just the following nonperturbative result of Giuliani, Mastropietro and Toninelli (GMT), [Height fluctuations in interacting dimers, Proposition 10, (6.77) and (6.78)](https://arxiv.org/pdf/1406.7710#page=65). For the zero-mass, zero-source plane recursion of (6.37)-(6.53), at sufficiently small **positive real** bare $\lambda$, its real rescaled quartic coefficient satisfies
+$$
+  |\lambda_h^{\rm ph}(\lambda)-\lambda_{-\infty}(\lambda)|
+       \le C\lambda^2 2^{\theta h},\qquad h\le0,\qquad \theta>0.
+ \tag{B1}
+$$
+The limit is continuous, and by [(6.50)](https://arxiv.org/pdf/1406.7710#page=53) and (B1) it is $-32\lambda+O(\lambda^2)$. The text immediately before Proposition 10 identifies the mass-independent flow down to arbitrary negative $h$. We use no bound on complex running couplings from (B1). We also use the algebraic truncated-expectation formula [GMT Lemma 3, (6.59)](https://arxiv.org/pdf/1406.7710#page=59).
+
+We prove that on a common complex disk centered at zero,
+$$
+    |z_h|+|\lambda_h|+N_r(W_h)\le C_A|\lambda|,\qquad r=2^{-h},
+ \tag{B2}
+$$
+with holomorphic quantities and any prescribed sufficiently large fixed field weight $A$, on shrinking the disk. The proof also gives two spatial moments in the same norm. Higher integer moments and the torus comparison can then be deduced as in Sections 3-6 of [uniform.md](materials/uniform.md).
+
+## 1. Local coordinates and a prescribed sequence
+
+Use the same Gaussian cutoffs as GMT [(2.20)-(2.24), (2.34)-(2.36), (C.2)-(C.3)](https://arxiv.org/pdf/1406.7710#page=15). The low radial cutoff is dilated in the chart at zero and extended periodically after dilation. We work from a sufficiently negative fixed $h_0$ onward. Use a smooth radial external projection multiplier $P_h$ with plateau containing both the support of $\chi_h$ and that of $P_{h-1}$. It can have the form of a fixed compact bump at radius $O(1/r)$. It is only a smoothing operator, with no idempotence required. Write $W_h$ for the nonscalar potential in $q_h=\sqrt{r Z_h}\psi^{(\le h)}$ with $P_h$ applied to every external leg.
+
+For clarity take the slow fields before the constant species rephasings in GMT. In the notation of [matching.md](materials/matching.md), with $\psi_{\rm GMT}=i\psi$, the four slow fields in GMT order in (2.22) are
+$$
+        (i\psi_{00},-\psi_{10},\psi_{11},i\psi_{01}).
+$$
+Their ordered product is $\psi_{00}\psi_{11}\psi_{01}\psi_{10}$. In the present variables the massless species are independent and the covariance of a single normalized shell, after absorption of the kinetic term, is
+$$
+   \widehat C_{a,h}(k)=
+      r\,\frac{\chi_h(k)-\chi_{h-1}(k)}{1+z_h\chi_h(k)}
+               \frac{-1}{K(\pi a+k)},\qquad
+   K(k)=2i(\sin k_1+i\sin k_2).
+ \tag{B3}
+$$
+The Fourier convention is that of [matching.md](materials/matching.md). The phase factors and the reversed Fourier convention in GMT account for the different appearance of their (6.4). Formula (B3) follows either from their (6.38)-(6.45) or by the quadratic change of covariance.
+
+We use translation covariance including the momentum characters $(-1)^{a\cdot x}$ and the complex-linear symmetries (M5) of [matching.md](materials/matching.md). The square symmetry of the first charts and the later radial cutoffs preserve these symmetries. A quadratic kernel at small momentum has only equal labels and is odd. Its first derivative is a scalar multiple of that of the corresponding kinetic symbol by (M5). A quartic kernel at zero small momenta has only the one alternating tensor on four different labels. For two or four external legs the sum of the labels must vanish modulo two on our external supports. Indeed the mismatch otherwise has size at least $\pi$. We choose $h_0$ sufficiently negative for this statement to hold throughout.
+
+Let $H_r$ be the kinetic form with symbol $K(\pi a+k)/r$ in the convention with the prefactor $1/2$, and $Q_r$ the on-site quartic monomial in order $00,11,01,10$, summed over sites and divided by $r^2$. Define the linear coordinates $z(W)$ and $l(W)$ so the quadratic Taylor polynomial through first degree agrees with that of $z(W)H_r$ and the quartic constant agrees with that of $l(W)Q_r$. These definitions use the full sine in the localized form. Equivalently the linear momentum polynomial is extended by replacing $k_i$ by $\sin k_i$. Use $P_h$ on the legs of $H_r,Q_r$ whenever taking norms or using them in a potential. This does not affect the coordinates or the values on the required shell and subsequent supports. Put
+$$
+   \mathcal R_r W=W-z(W)H_r-l(W)Q_r,\qquad
+   \Lambda_r(W)=\frac{l(W)}{(1+z(W))^2}.
+$$
+The powers of $r$ follow from the dimensionless fields. In particular, $z(W)$ is precisely the relative change in the kinetic coefficient. Locally the covariance before absorption is $-r\chi_h/K$ and the added quadratic has matrix $z K/r$, producing the divisor $1+z\chi_h$. The coordinates agree with [GMT (6.10)-(6.11), (6.19)-(6.22), (6.38)-(6.40), (6.49)](https://arxiv.org/pdf/1406.7710#page=49).
+
+Index the steps by $t=h_0-h\ge0$. Write $W_t$ for the smoothed potential at step $t$ in this indexing. At each step temporarily prescribe an arbitrary small complex number $w_t$ and use the normalized Gaussian integration
+$$
+  W_{t+1}=\left[
+  \log\mathbb E_{\xi_h}
+   \exp\left\{
+    (\mathcal R_r W_t+(1+z_t)^2 w_t Q_r)
+     \big(\xi_h+\alpha_t P_{h-1}q_{h-1}\big)
+   \right\}\right]_{\rm nonscalar},
+ \quad
+ z_t=z(W_t),\qquad \alpha_t=[2(1+z_t)]^{-1/2}.
+ \tag{B4}
+$$
+The covariance is (B3) with $z_h=z_t$, and the square root is the branch at zero. When $w_t=\Lambda_r(W_t)$, only the kinetic term was subtracted in (B4). This is exactly the physical recursion. In particular no change of the quartic normalization in (B1) is required.
+
+We need this agreement only on actual momenta and in neighborhoods of zero for the local coefficients. Intermediate smoothings are one on the next shell and the next external support. Thus they do not enter a later integration and cannot affect the extracted Taylor coefficients. In comparing to GMT an extension to unsupported momenta is unnecessary. At any fixed number of steps all the identities can first be read as Taylor identities of kernels. The absolute bounds below provide their analytic meaning. The finitely many initial steps to $h_0$ use the bare run expansion (M1) with no truncation, four species and the ordinary physical kinetic changes. The initial $W_0$ is analytic with norm $O(|\lambda|)$ for any fixed field weight and two spatial moments. This follows from the exponential run bound and the finite integrations detailed in the next section, taking successively larger input weights if needed. At these first steps $z=0$ at the bare scale and subsequent quadratic projections need only a neighborhood of zero. The initial quartic projection need not be used until $h_0$.
+
+## 2. Analytic estimates on a fixed block
+
+Use homogeneous norms
+$$
+ M_{r,A,p}(W)=
+   r^2 A^p
+    \sum_{\text{labels and relative positions}}
+      |W_p|\,\big(1+(\operatorname{diam}/r)^2\big),
+ \qquad M_{r,A}(W)=\sum_{p\ge2}M_{r,A,p}(W).
+$$
+As in (U2), fix the first position and use antisymmetrized coefficients without an extra factorial in the monomial sum. Equivalently use the absolute sum per unit volume. We work in the corresponding Banach spaces with the indicated symmetries. The coordinate evaluations are bounded linear functionals uniformly in $r$. In fact the derivative in the quadratic coordinate costs at most the first moment, multiplied by $r$ for the normalization of $H_r$. The constant in the quartic coordinate costs $r^2$ times the absolute sum. Both are bounded by $C_A M_{r,A}$. Also $H_r,Q_r$ after smoothing have uniformly bounded norm. For $H_r$ the factor $1/r$ is accompanied by the discrete derivative of a smooth kernel of range $r$, of absolute sum $O(1/r)$ including the scaled second moment. For $Q_r$ the factor is $1/r^2$ already.
+
+For a fixed integer $d$ write $D=2^d$. Choose $a_0<1$ valid for $|\alpha_t|$ in a fixed small neighborhood of zero. Take $d$ sufficiently large that
+$$
+    a_0^d\sup_h\|P_h\|_{\ell^1\to\ell^1}<1/2 .
+$$
+We may further increase $d$ below. There is a fixed $A_0(d)$ such that for every fixed $A\ge A_0(d)$ a block of $d$ trial steps gives a uniformly bounded analytic map on a small ball of $(W_t,w_t,\ldots,w_{t+d-1})$ into the space with norm $M_{Dr,A}$. Here the input norm on $W_t$ is $M_{r,A}$. All intermediate coordinates are uniformly bounded analytic functions on this ball. Radii and bounds may depend on $d,A$ but are independent of $r$.
+
+Here are details addressing the possible loss of external field weight at intermediate steps. For a partial block of length $e\le d$, first regard $z_i,l_i$ as independent small numbers at its steps. Substitute the sum of the independent shell fields with their successive $\alpha$ factors and one final external term
+$$
+     (\alpha_t\cdots\alpha_{t+e-1})P_{h-e}q_{h-e}
+$$
+in the initial $W_t$. Include at each step a vertex
+$$
+       -z_i H_{r_i}+((1+z_i)^2 w_i-l_i)Q_{r_i},
+       \qquad r_i=2^{i-t}r ,
+$$
+evaluated on the corresponding suffix of the substitution. Take one connected Gaussian logarithm. This identity for nonscalar outputs follows by exponentiating the intermediate logarithms. Their dropped constants have no effect. The plateau condition removes all intervening smoothings except any cutoffs inserted on the displayed local vertices themselves.
+
+For completeness, in the cumulant with $v$ vertices use the tree formula (6.59). The finitely many shell covariances (B3) have bounds $C_{d,N}(1+|x|/r)^{-N}$, by a smooth Fourier cutoff away from the poles and rescaled integration by parts. Their absolute sums with scaled second moments are $O_d(r^2)$, and Gram vectors have norms $O_d(1)$ by factoring the Fourier multiplier into absolute square roots and phases. The same estimates hold for the covariances of the suffix fields by the direct sum construction. Thus each tree line costs $C_d r^2$ and each remaining contracted leg at most $C_d$ by the interpolated Gram inequality. The $v$ input sums supply $r^{-2v}$ up to constants, leaving $r^{-2}$ before output normalization. For the second moment, the output diameter is bounded by the sum of all input diameters, tree lengths and twice the maximum final smoothing displacement. Its square costs polynomial factors in $v$ and the leg counts, and the second moment at just one term of this sum. 
+
+For a full block the external line factor from the substitution is at most $1/2$ in absolute convolution norm. For a partial block it is bounded by $C_d$. For a vertex of degree $p$ with $j$ prescribed incident tree lines the cost after dividing out the input field weight is at most
+$$
+  (p)_j(C_d/A)^j(\omega+C_d/A)^{p-j},\qquad
+   \omega\le1/2\quad\text{for the full block}.
+$$
+For intermediate coordinate computations use output field weight one instead, so $\omega\le C_d/A$ for partial blocks. For fixed large enough $A$ there is strict slack. The displayed expression is bounded by $C^{j+1}j!$ even with a fixed extra polynomial in $p$, by summing the binomial series. If one smoothing displacement carries the second moment, one external line can have the larger constant $C_d$ and one extra choice of leg is counted. This has the same bound. Auxiliary vertices have degree at most four, hence absorb the change of field weight at fixed cost. The Prüfer degree count bounds the sum of $\prod_i j_i!$ over labeled trees by $C^v v!$. The case $v=1$ uses the Gaussian moment directly. The cumulant factor $1/v!$ gives a convergent geometric majorant for small inputs. Polynomial factors in $v$ are harmless. These estimates apply to complex parameters, since Gram factorizations are used solely for bounds on the analytic contractions.
+
+Starting with $z_t,l_t$ evaluated on $W_t$, determine the next two coordinates from the partial-block estimates and proceed for the fixed number of steps. The evaluations require only output field weight one and the moments just proved. Each map vanishes at zero. Shrinking the ball a fixed number of times gives the assertion for the full block and all intermediate coordinate readings. This argument does not iterate maps losing field weight over a number of steps growing with $r$. For any prescribed intermediate weight one can instead start with a larger fixed weight at the block boundaries.
+
+Uniformly bounded analytic maps on these balls have uniformly bounded first and second derivatives on smaller balls by Cauchy estimates along complex lines and polarization.
+`)
+
+
+--- Output at 2026-12-21T22:38:16.653Z ---
+
+
+
+===========================================================================
+
+Event 87 | 2026-12-21T22:39:07.791Z | main | functions.exec
+
+--- Input ---
+
+store('p','pc12303/materials/')
+await eval(load("edit"))("uniform.md",[
+["We use the **infinite-plane** renormalization theorem of Giuliani, Mastropietro and Toninelli for the isotropic plaquette model, abbreviated GMT.", "We use the **real positive coupling** conclusion (6.78) for the infinite plane from Giuliani, Mastropietro and Toninelli on the isotropic plaquette model, abbreviated GMT. We prove the complex estimates needed here in [the plane argument](plane.md)."],
+["equivalently fixing the first position. Translation phases of modulus one and seam signs are allowed.", "equivalently fixing the first position. All maps below act on kernels covariant under simultaneous translations in absolute value, including the species characters and the torus seam signs. This restriction is used whenever one roots a kernel at an attachment leg."],
+[/For sufficiently small complex \$\\lambda\$ the following hold on the plane\.[\s\S]*?(?=## 2\. A block)/,String.raw`Here are the two plane bounds we will use for sufficiently small complex §\lambda§.
+
+* There is no mass at zero source and massless initial point. The coefficient §z_h§ of the absorbed kinetic term is analytic and §|z_h|\le C|\lambda|§ uniformly in scale. In the normalization of [GMT Claim 1, (6.37)–(6.46), Remark 13](https://arxiv.org/pdf/1406.7710#page=52), the ratios satisfy §Z_{h-1}/Z_h=1+z_h§. We never need convergence of the wave function factor to a nonzero constant.
+* Write §U_h§ for the plane potential of (6.5) in the §q_h§ variables. Apply a smooth momentum cutoff §P_h§ to each external field, equal to one on the support of the low cutoff §\chi_h§ and supported in a ball of radius §C/r§ inside each species chart. Write §W_h=U_h(P_h q_h)§ for this representative. For any sufficiently large fixed §A§, shrinking the coupling disk if necessary,
+§§
+                         N_r(W_h)\le C_A|\lambda|.              \tag{U2}
+§§
+At all sufficiently low scales take a dilation of a fixed smooth cutoff whose plateau also contains the support of §P_{h-1}§. This is possible by taking its outer to inner radius ratio strictly between one and two and the inner radius large enough in rescaled coordinates. Choose it invariant under the coordinate symmetries.
+
+[The proof of these two bounds](plane.md) uses the unweighted group estimate and its fixed-moment version from Sections 2 and 3 below, as well as the fixed number of initial steps described in Section 5. For that use the kinetic coefficients and local quartic adjustments are temporarily treated as small prescribed parameters. The group estimates themselves are single-group statements. In particular their proof uses only the indicated small inputs and no bound on an infinite trajectory. We use neither a complex interpretation of the real exponents in GMT (6.66) nor an inference from the radius of analyticity alone to boundedness on a common disk.
+
+The representative is chosen before restricting external variables to the actual low support. In applying the recursion at sufficiently low scales we need it only at momenta of size §C/r§. The node characters are those of GMT (2.22). A combination of two or four labels with nonzero total node shift cannot conserve momentum on this enlarged support, since a nonzero mismatch is at least §\pi§. The local quadratic in GMT (6.17) therefore reduces to the diagonal species terms of (6.19), and the local quartic has only the four distinct species. The subtractions and additions are exact on the enlarged support, with the localized quartic put back in the exponential. The only term moved to the Gaussian in the actual recursion is the localized kinetic term. The next smoothed potential is thus obtained by the ordinary shell integral with this term removed and with the next cutoff on its external variables. The preceding cutoff can be omitted since it is one on both the shell and the next external support. For the fixed initial steps retain the actual supports until a sufficiently low scale. Its enlarged support may be chosen inside all the preceding actual supports by adjusting the starting cutoff, or by integrating those finitely many steps together before smoothing. At scale zero the input has no quadratic term. At the other initial steps, the diagonal identity for the quadratic holds on the actual supports by GMT Claim 1. This gives the same smoothed representative when the enlarged support is reached.
+
+`],
+["For auxiliary quadratic vertices use a fixed extra constant.", String.raw`For auxiliary quadratic vertices use a fixed extra constant. If one also adds a prescribed local quartic correction at a step, smooth it at that step for the same support reason. It has bounded degree and norm at its own radius bounded by a constant times its dimensionless coefficient. Its coefficient is included among the small input sizes in (U3), and the proof is identical.`],
+["Auxiliary vertex moments are already bounded.",String.raw`Auxiliary vertex moments are already bounded. In particular, for a single group and a fixed moment such as §s=2§, the same tree majorant, allowing each input its moment plus its unweighted norm, proves uniform boundedness and analyticity of the map on a small ball in the sum norm. The factor polynomial in §v§ is harmless and one can use the unweighted estimate on all but the one marked input. No moment contraction is asserted in that single-group bound.`]
+])
+
+
+--- Output at 2026-12-21T22:39:08.974Z ---
+
+{}
+
+===========================================================================
+
+Event 89 | 2026-12-21T22:39:20.345Z | main | functions.exec
+
+--- Input ---
+
+await eval(load("edit"))("uniform.md",[[/For the fixed initial steps retain the actual supports[\s\S]*?(?=\n\n## 2\.)/,String.raw`For the finitely many initial steps one can simply define the extension by the explicit algebraic prescription of subtracting the diagonal sine term and integrating the shell with external variables left free, with no external smoothing until the starting deep scale. This agrees with the physical recursion on its supports. Indeed at the first step the input has no quadratic term, and at the other initial steps the quadratic identity holds on the actual supports by GMT Claim 1. The covariance of the next shell and that of the remaining low field are supported within the current low support. Thus no off-support value can change the physical orbit or the coordinates extracted at zero, where the cutoffs have a plateau.`]])
+await eval(load("night"))("Get-Date -Format o; Get-ChildItem pc12303 -Name; Get-Content -Encoding UTF8 pc12303/audit_3.md -TotalCount 12 -ErrorAction SilentlyContinue")
+
+
+--- Output at 2026-12-21T22:39:22.166Z ---
+
+{}
+2026-12-22T06:39:22.1049102+08:00
+archive_0505
+materials
+trace
+audit_2.md
+issue.md
+PC-12303-v1.zip
+review.md
+start.md
+
+===========================================================================
+
+Event 99 | 2026-12-21T22:43:27.578Z | main | functions.exec
+
+--- Input ---
+
+await eval(load('file'))("plane.md",String.raw`# From real running couplings to a complex disk
+
+This supplies the two plane bounds in [the uniform estimate, Section 1](uniform.md). We use the shell matrices, symmetries and normalization in [Giuliani, Mastropietro and Toninelli (GMT), Section 6](https://arxiv.org/pdf/1406.7710#page=46), at zero mass and without sources. The only infinite-trajectory estimate we take as an input is their [Proposition 10, (6.77)–(6.78)](https://arxiv.org/pdf/1406.7710#page=65) restricted to small **positive real** bare coupling §\lambda§. Namely, the actual running quartic §\lambda_h§ in (6.49) is real there and
+§§
+ |\lambda_h-\lambda_{-\infty}(\lambda)|
+       \le C\lambda^2 2^{\theta h},\qquad \theta>0.
+ \tag{P1}
+§§
+We use the infinite-plane, massless recursion as described just before that proposition. At the initial scale §\lambda_0=-32(e^\lambda-1)§ by GMT (6.50). Consequently the continuous function §\lambda_{-\infty}(\lambda)=-32\lambda+O(\lambda^2)§ covers a one-sided interval ending at zero. No bound on a wave function exponent at complex coupling is used.
+
+The proof has two steps. Prescribing the quartic separately at each scale makes the remaining recursion contract after a fixed number of steps. The effect of older inputs on the increment of the quartic then decays exponentially. For constant prescribed input the increment is exponentially small on a real segment by (P1), and we transfer this estimate into a small complex disk by interpolation.
+
+## 1. The plane recursion with prescribed quartic
+
+Take all the finitely many initial steps through a sufficiently negative fixed §h_0§ as in Sections 1 and 5 of the uniform estimate. Here and below scalar terms are removed from the potential. At these initial steps the kinetic coefficient is always the actual one. The finite construction is analytic with all the fixed weight and moment bounds we need. Indeed the one-step kinetic coordinate is a bounded linear functional in the norm with a first position moment, the finite shell tree bound permits a fixed loss of field weight, and the bare interaction is small for any fixed weight on a sufficiently small disk. This inductive construction never requires control over a growing number of steps.
+
+Number the remaining scales by §i=0,1,\ldots§, with §h=h_0-i§, §r=2^{-h}§. In the dimensionless field §q_h§ write
+§§
+ \|W\|_{r,A}=N_r(W)+N_r^{[2]}(W).
+§§
+We use the translation and square symmetries of the microscopic model, expressed in the four species. One can use the square-symmetric cutoffs of [GMT, Appendix C](https://arxiv.org/pdf/1406.7710#page=85). In particular the two kinetic and quartic coordinates below are sufficient. The symmetry check in [the comparison proof, Section 2](matching.md) is unchanged by constant rephasings and relabeling of the four species. It also applies to prescribed complex coefficients since the transformations needed for the linear and constant Taylor terms are complex linear. The trial subtractions and additions have these symmetries. In the convention of the uniform estimate, the local terms of §W§ are
+§§
+ z(W)K_r,\qquad l(W)J_r .
+§§
+Here §K_r§ denotes the sine kinetic term in GMT (6.19)–(6.21) at §z_h=1§ and zero mass, with the factor §r^{-1}§ from writing it in §q_h§. The local quartic §J_r§ is §r^{-2}\sum_x q_{x,1}q_{x,2}q_{x,3}q_{x,4}§ in GMT order and phases. The quadratic coordinate is fixed by the first derivative at the origin, the quartic by the value at the origin. They are uniformly bounded linear functionals in §\|\cdot\|_{r,A}§. For example the derivative of the reduced two-field kernel costs one displacement, hence at most §Cr^{-1}\|W\|_{r,A}§, and its kinetic multiplier has slope of order §r^{-1}§. The local terms themselves have uniformly bounded norms after inserting the current smooth cutoffs. For §K_r§ this uses the sine difference on a smoothed leg, which costs §O(r^{-1})§ also with the rescaled second moment.
+
+For a prescribed sequence §b_i§ of complex numbers, remove **both** local terms, absorb §z(W)K_r§ into the Gaussian, and insert
+§§
+                   (1+z(W))^2 b_i J_r
+§§
+in the remaining interaction before the change to the next scale. Integrate the shell as in Section 2 of the uniform estimate and smooth the external legs at the next scale. Denote the sequence by §W_i§, starting with the actual potential at §h_0§. If
+§§
+ b_i=B(W_i):=\frac{l(W_i)}{(1+z(W_i))^2}
+§§
+at every step, the inserted quartic equals the removed one and we have precisely the actual recursion by [GMT (6.46)–(6.51)](https://arxiv.org/pdf/1406.7710#page=53). Prescribing §b_i§ does not prescribe the kinetic coefficient. It is always computed on the incoming potential.
+
+## 2. Contraction over a fixed number of steps
+
+Write §D=2^d§. For fixed sufficiently large §d§ and then sufficiently large §A§, the map over §d§ steps is analytic and uniformly bounded near zero in the norm §\|\cdot\|_{r,A}§ to §\|\cdot\|_{Dr,A}§. The bound is uniform in the starting scale. To see this, first obtain the intermediate coordinates by at most §d§ individual integrations, reducing the field weight at each step by a fixed factor to cover smoothing, contractions and the second moment. One can take §A§ large enough to keep all the intermediate weights above a fixed threshold. The single-step bounds follow directly from the tree estimate (U3) with that extra weight loss and its single-group second moment estimate. The coordinates and the adjustment coefficients are thus analytic and small. Now use exactly these scalar parameters in the grouped integration of (U3), including the quartic adjustments. This has no field weight loss from the input to the final output, because the final smoothing costs only one cutoff norm and the scale factors on an uncontracted input field multiply. Its moment of order two is bounded by the same estimate in Section 3 there. The grouped integral is the composition by the plateau condition. The argument works for arbitrary inputs in a small ball of the symmetric kernel space on the current low species charts. Equivalently, allow all such position kernels and retain only evaluations at the shell and external momenta in the recursion.
+
+We show that the derivative of this map in the input potential at zero, with zero prescribed history, has norm strictly below one. The derivative has only a single input vertex. Variations of the covariance and field rescaling acting on the zero interaction cannot contribute to the nonscalar output. Wick contractions can only decrease field degree. The subtractions preserve degree, and there is no quartic reinsertion at zero prescribed input. Thus the linear map is triangular in the degree.
+
+The diagonal blocks preserve all legs. There are no contractions on such a block. With §p§ legs the field rescaling and norm factors give §D^{2-p/2}§, and the final smoothing in the rescaled second moment costs at most §C^p§, independent of §d§. Indeed each smoothing kernel has bounded absolute sum and bounded second moment in units of §Dr§. In estimating the diameter one may use the old diameter plus twice the maximum of the leg displacements. Its square costs at most a constant times the sum of the corresponding squares. For §p\ge6§ this gives a uniformly small bound by taking §d§ large.
+
+For §p=4,2§ the first step removes the constant or linear coordinate, respectively. The same-degree uncontracted part then has zero coordinate throughout, because rescaling multiplies the symbol by a constant and the smooth cutoffs equal one near zero. Only the initial subtraction and final smoothing remain on this block. Relative to §D^{2-p/2}§ the gains are §C/D§ for four fields and §C/D^2§ for two. Here are the position estimates ensuring they hold with the second moment and no higher input moment.
+
+Anchor one leg at zero, let §a§ be the maximum length of the other displacements and put §R=Dr§ just in this paragraph. With all final legs smoothed, the product of the shifted kernels has relative absolute sum with weight §1+(\operatorname{diam}/R)^2§ at most §C(1+a^2/R^2)§. This follows by summing also the common center relative to the anchored output leg, giving independent convolution sums. For §a\le R§ a derivative with respect to a continuous displacement costs §C/R§ per order up to two, by smooth Fourier inversion at scale §R^{-1}§, with the same weighted estimate uniformly along the straight shift. At degree four subtract the value with all displacements zero. The difference costs §Ca/R§ in this range. At degree two the constant part vanishes by antisymmetry, and the linear subtraction uses the centered unit difference in place of the derivative. The discrepancy of this difference from the continuous derivative is at most §C/R^3§ by the third derivative estimate. Thus the cost is §C(a^2/R^2+a/R^3)§. The displacements are integral, so this is at most §C'a^2/R^2§. These Taylor operations are made on the species sums after symmetrizing the kernel, exactly the value and sine-linear multipliers of Section 1. Combinations with mismatched total node labels have zero output on these small supports. For §a>R§ use the separate bounds on the shifted product, the unshifted product and the linear subtraction. Their sum is at most §C a^2/R^2§ in either degree. Integration against the input norm with weight §1+(a/r)^2§ now gives the stated gains.
+
+Choose §d§ so the diagonal bound is below §1/8§. With this §d§ fix an admissible starting field weight §A_0§. The derivative, independently of the choice of norm, is bounded at §A_0§ by the analytic map estimate. The part strictly decreasing degree has norm at most §C_{A_0}(A_0/A)^2§ at any §A>A_0§. Indeed for input of degree §p§ each output of degree §p'\le p-2§ picks up the relative factor §(A_0/A)^{p-p'}§, and the norm sums over degrees. Choose §A§ large so the derivative has norm below §1/4§. Uniform Cauchy estimates on the analytic maps allow a smaller fixed ball and history disk on which the input Lipschitz constant is at most §1/2§.
+
+## 3. Dependence of the increment on the past
+
+Small enough §|\lambda|,\sup_i|b_i|§ keep all grouped outputs inside this ball. Indeed the initial norm is §O(|\lambda|)§, and the image of zero under a group costs at most §C\sup|b_i|§ by analyticity. Intermediate outputs are uniformly small at the reduced weights. In particular the functions
+§§
+              H_i(\lambda,b_0,\ldots,b_i)=B(W_{i+1})-b_i
+§§
+are holomorphic and uniformly bounded on a fixed polydisk. Their partial derivatives there, on a slightly smaller disk, satisfy for some §0<\rho<1§
+§§
+ |\partial_\lambda H_i|\le C\rho^i,\qquad
+ |\partial_{b_j}H_i|\le C\rho^{i-j},\quad 0\le j\le i .
+ \tag{P2}
+§§
+An input change at a given coordinate is bounded at its own group by Cauchy, contracted by §1/2§ for every intervening complete group, and multiplied by a bounded constant for the final incomplete group. This proves (P2), for example with §\rho=2^{-1/d}§.
+
+The constant and linear terms of §H_i§ vanish. The first variation of the initial action has degree at most four by (M1). This remains true at every step to first order since all products of two interaction vertices are of higher order. Thus at that order the next local quartic is exactly the prescribed one, with field rescaling compensated by the new §r^2§ in its coordinate. The first variation of the kinetic denominator in §B§ multiplies a quartic vanishing at zero. In particular on a polydisk of small radius §e§ both bounds in (P2) gain an extra factor §C e§. Apply the one-variable Schwarz estimate to each partial derivative along a radial complex line starting at zero, on the original fixed smaller polydisk.
+
+## 4. Constant histories and interpolation
+
+Let §h_i(w)=H_i(0,w,\ldots,w)§, using lowercase §h_i§ for a function here. On the real physical orbit write §w=\lambda_{-\infty}(\lambda)§ and §b_j=\lambda_{h_0-j}§. They are all within the above small disk for sufficiently small positive §\lambda§ by (P1). The orbit is indeed the prescribed recursion by Section 1 and uniqueness at each finite step. Since §H_i=b_{i+1}-b_i§ there, (P1) and (P2) imply
+§§
+      |h_i(w)|\le C \rho_1^i
+§§
+for some §\rho_1<1§ on a whole fixed real interval immediately to the left of zero. This follows by summing §C\rho^{i-j}2^{-\theta j}§, enlarging the larger of the two geometric ratios slightly. The bare coordinate contributes §C\rho^i§.
+
+For completeness choose §r_0>0§ small enough that §[-2r_0,-r_0]§ lies in that interval and §|w|\le10r_0§ is in the common disk of boundedness. Interpolate on §m+1§ equally spaced real nodes in the segment. On §|w|\le r_0§ the absolute basis sum is at most
+§§
+ \sum_{k=0}^m\frac{(3m)^m}{k!(m-k)!}\le (6e_{\rm nat})^m,
+ \qquad e_{\rm nat}=\exp(1).
+§§
+The analytic interpolation remainder, by Cauchy's formula on §|w|=10r_0§ with the nodal polynomial, is at most §C(3/8)^{m+1}§. In fact the distance from each node to that contour is at least §8r_0§ and its distance to the evaluation point is at most §3r_0§. Take §m=\lfloor c i\rfloor§ for small fixed §c>0§, absorbing bounded initial indices into the constant. It follows that §|h_i(w)|\le C\rho_2^i§ on this disk, §\rho_2<1§. Since the first two Taylor terms vanish, the bound on a smaller disk is §C |w|^2\rho_2^i§.
+
+## 5. Closing the complex recursion
+
+Use the actual values §b_i=B(W_i)§ and let §\Delta_i=|b_{i+1}-b_i|§. Initially §b_0=O(|\lambda|)§. As long as the previous history through §i§ and §\lambda§ are in the disk of radius §e§, comparison with the constant history §b_i§ gives
+§§
+ \Delta_i\le C e^2 \rho_3^i+
+     C e \sum_{k<i}\rho^{i-k}\Delta_k,
+ \qquad \rho_3=\max(\rho,\rho_2)<1.
+§§
+Indeed use (P2) with the extra factor, §|b_j-b_i|\le\sum_{k=j}^{i-1}\Delta_k§, and sum the geometric tails. Choose §\rho_3<\sigma<1§ and then §e§ so small that §Ce\sum_{l\ge1}(\rho/\sigma)^l\le1/2§. Induction gives §\Delta_i\le C'e^2\sigma^i§. Take §|\lambda|§ at most a sufficiently small constant times §e§ so the initial value and this summable total keep the entire history in the disk. All finite steps are analytic by construction.
+
+This proves uniform smallness of the actual potentials at the grouped scales, and of their kinetic coordinates at every scale. To obtain any prescribed field weight also at the intermediate scales start the groups at a larger weight to absorb the fixed finite loss. Uniform bounds on a common disk, vanishing at zero, give bounds proportional to §|\lambda|§ on a smaller disk by Schwarz. These are precisely the plane bounds in [the uniform estimate](uniform.md).`)
+
+
+--- Output at 2026-12-21T22:43:28.105Z ---
+
+{}
+
+===========================================================================
+
+Event 103 | 2026-12-21T22:45:27.985Z | aux3 | functions.exec
+
+--- Input ---
+
+store('a32',String.raw`## 3. Strict contraction in the potential with prescribed quartics
+
+Consider the derivative of the full block in $W_t$ at $W_t=0$, $w_i=0$. A variation of the Gaussian covariance on the constant integrand contributes zero because the Gaussian expectation is normalized. A variation of $\alpha_i$ acts on the zero potential. Hence the linear map at each step is just
+$$
+        U\longmapsto
+    \left[\mathbb E_{\xi_h}^{\,0}(\mathcal R_r U)
+         (\xi_h+2^{-1/2}P_{h-1}q_{h-1})\right]_{\rm nonscalar}.
+$$
+It never increases the number of fields. In the part from degree $p$ back to degree $p$ no contractions occur. For $p=2,4$, after the first subtraction the relevant Taylor coefficients vanish. Restriction, scaling and the next external smoothing keep them zero. Consequently the diagonal block in degree $p$ of the full derivative is precisely
+$$
+           D^{-p/2}(\mathcal R_r U)_p(P_{h-d}q_{h-d}).
+ \tag{B5}
+$$
+For $p\ge6$, $\mathcal R_r$ is the identity in that degree. The ratio of output to input homogeneous norms for (B5) is at most
+$$
+                D^{2-p/2} C^p .
+$$
+Here and below the constants in the diagonal estimates are independent of $d,A$. For this bound use the scaled second moments of the smoothings, with the maximum over external legs bounded by a sum over the legs. Thus the supremum over $p\ge6$ is $O(D^{-1})$ for large $D$.
+
+We give the low-degree estimates since pointwise Taylor bounds alone would not establish a contraction in the absolute position sums. Write $b=Dr$ and $P$ for the final convolution kernel. For $j=0,1,2$, a product $\nabla^j$ of $j$ nearest-neighbor differences satisfies
+$$
+       \sum_y(1+|y|^2/b^2)|\nabla^j P(y)|\le C b^{-j}
+$$
+by smooth Fourier scaling. The same holds for $P$ convolved with its reflection. In degree four, fix the first input site at zero. For an input tuple of diameter $a$, subtract the term with all four sites moved to zero before smoothing. After summing over the input this is exactly the quartic projection subtraction, by antisymmetry and the definition of $l$. The initial $P_h$ on the subtracted local form has no effect after the final smoothing. In the output absolute sum with scaled second moment the difference of the products of four smoothing kernels costs
+$$
+                  C(a/b+a^2/b^2).
+$$
+Indeed, for $a\le b$ telescope one nearest-neighbor displacement at a time using the first difference bound, all shifts being at most $O(b)$. For $a>b$ use the separate norms and the diameter triangle inequality. One can sum all four final positions with the input anchor fixed, which bounds the per-volume output norm by translation covariance. The ratio of the normalization factors $b^2/r^2$ cancels $D^{-2}$ in (B5). Thus the total cost is at most $C D^{-1}M_{r,A,4}(U)$.
+
+In degree two write $f(x)$ for one relative kernel with equal labels. It has zero sum by oddness. The local subtraction replaces it by the centered first-difference kernel
+$$
+    \sum_{j=1}^2\left(\sum_x x_j f(x)\right)
+              (\delta_{e_j}-\delta_{-e_j})/2 .
+$$
+This is the sine localization in $z(U)H_r$ by the quadratic symmetry. Let $P_2$ be the convolution of $P$ with its reflection and $\tau_x$ the shift by $x$. The weighted absolute sum, with weight $1+|y|^2/b^2$, of
+$$
+   \tau_x P_2-P_2-\sum_j x_j(\tau_{e_j}P_2-\tau_{-e_j}P_2)/2
+$$
+is at most $C |x|^2/b^2$. For $0<|x|\le b$ telescope along a shortest lattice path. Each unit difference differs from the centered difference at the origin, with the appropriate sign, by at most $C(1+|x|)/b^2$ in the weighted norm, by the second differences and shifts of size $O(b)$. For $|x|>b$ bound the three terms directly. Thus after summing against $|f(x)|$ the gain before the scaling factors is $D^{-2}$, and the normalization in (B5) costs $D$. The degree-two output is bounded by $C D^{-1} M_{r,A,2}(U)$.
+
+Choose $d$ large enough for all diagonal blocks to have norm at most $1/8$. Fix a sufficient $A_0$ from Section 2 for this $d$. The full derivative for weight $A_0$ has norm at most some finite $C_0$. For a homogeneous input of degree $p$, every strictly lower output degree $p'$ is at most $p-2$. Passing from $A_0$ to $A>A_0$ therefore bounds the entire strictly lower part by $C_0(A_0/A)^2$ in the new norm, first on a homogeneous input and then by summation. The derivative on finite-degree kernels is the same operator for all these choices of weight. Choose $A$ to make this last bound at most $1/8$. By the uniform second derivative bound, on a sufficiently small ball the block has Lipschitz constant at most $1/2$ in the input potential, uniformly for all prescribed quartics in a fixed small polydisk.
+`)
+store('a_add',String.raw`async (prev,next)=>{let tail=load(prev).trimEnd().split('\n').at(-1);text(await tools.apply_patch('*** Begin Patch\n*** Update File: pc12303/audit_3.md\n@@\n '+tail+'\n+\n'+load(next).trimEnd().split('\n').map(x=>'+'+x).join('\n')+'\n*** End Patch'))}`)
+await eval(load('a_add'))('a31','a32')
+
+
+--- Output at 2026-12-21T22:45:28.488Z ---
+
+{}
+
+===========================================================================
+
+Event 107 | 2026-12-21T22:46:11.860Z | aux3 | functions.exec
+
+--- Input ---
+
+store('a33',String.raw`## 4. Dependence on the prescribed coefficients
+
+Starting at $h_0$ prescribe $w_0,\ldots,w_t$ and start with the true initial potential $W_0(\lambda)$. Let $r_i=2^{i-h_0}$. Define the analytic functions
+$$
+    B_t(\lambda,w_0,\ldots,w_t)
+       =\Lambda_{r_{t+1}}(W_{t+1})-w_t .
+$$
+On one fixed polydisk, with all entries of modulus at most $a_*>0$, the trial recursion remains in the analytic neighborhoods for all $t$. Indeed the full block maps zero input potential to a potential of norm at most $C\max_i |w_i|$ and contracts the potential by $1/2$. The initial norm is $O(|\lambda|)$. All intermediate coordinates have the bounds of Section 2. In particular on a slightly smaller fixed polydisk one has for some $0<\rho<1$
+$$
+   |\partial_\lambda B_t|\le C\rho^t,\qquad
+   |\partial_{w_i}B_t|\le C\rho^{t-i}\quad(0\le i\le t).
+ \tag{B6}
+$$
+Each complete intervening block gives the factor $1/2$ by differentiation. The block containing the changed parameter and a terminal partial block cost fixed constants. The direct term $-w_t$ obeys the same bound. One can take $\rho=2^{-1/d}$ with an adjusted constant.
+
+In fact for entries of modulus at most $a\le a_*/4$, with $a_*$ shrunk if needed,
+$$
+           |\partial_{w_i}B_t|\le Ca\rho^{t-i}.                  \tag{B7}
+$$
+To see this, at the origin the linear response to $w_i$ is the insertion of $Q_{r_i}$. It has four different species so has no self-contraction. The substitution of the external fields gives precisely $Q_{r_{i+1}}$ with final smoothing since $2^{-2}r_i^{-2}=r_{i+1}^{-2}$. Thus it contributes one to the immediate next coordinate, canceled by $-w_i$ in $B_i$. Its entire response in later steps vanishes since the next $\mathcal R_{r_{i+1}}$ removes it. Consequently every $\partial_{w_i}B_t$ vanishes at the origin. Apply the one-variable Schwarz bound on the line scaling all arguments simultaneously, with (B6) as the uniform bound. This proves (B7) with no factor growing with the number of variables.
+
+## 5. Exponential decay for constant prescribed coefficients
+
+Define $b_t(w)=B_t(0,w,\ldots,w)$. These are uniformly bounded and analytic on a common disk. At a small positive real physical $\lambda$ the sequence
+$$
+   w_i^{\rm ph}=\lambda_{h_0-i}^{\rm ph}(\lambda),\qquad
+   w_\infty=\lambda_{-\infty}(\lambda)
+$$
+lies inside the trial polydisk by (B1). Substituting it into (B4) gives exactly the physical trajectory. This identification holds step by step since the previous physical coordinate was put back, the kinetic part was absorbed as in GMT, and the external cutoffs leave the physical evaluations unchanged. Thus
+$$
+     B_t(\lambda,w_0^{\rm ph},\ldots,w_t^{\rm ph})
+           =w_{t+1}^{\rm ph}-w_t^{\rm ph}.
+$$
+Writing $\sigma=2^{-\theta}$, (B1) and (B6) imply
+$$
+  |b_t(w_\infty)|
+     \le C\left(\lambda^2\sigma^t+|\lambda|\rho^t
+            +\lambda^2\sum_{i=0}^{t}\rho^{t-i}\sigma^i\right)
+     \le C \rho_0^t
+$$
+for any fixed $\max(\rho,\sigma)<\rho_0<1$. By continuity and the nonzero linear coefficient in $w_\infty(\lambda)$ this bounds $b_t$ on a fixed real interval $[-2r_*, -r_*]$, with $r_*>0$ small enough that $|w|\le 10r_*$ lies inside the uniform analytic disk.
+
+The real bound implies exponential decay on the complex disk $|w|\le r_*$. Indeed, interpolate at $m+1$ equally spaced points $x_j$ of the real interval. On the target disk the sum of the absolute Lagrange weights is at most
+$$
+    \sum_{j=0}^m \frac{(3m)^m}{j!(m-j)!}\le(6e)^m .
+$$
+The Cauchy integral for the interpolation remainder on $|\zeta|=10r_*$ bounds it by $C(3/8)^{m+1}$ because $|w-x_j|/|\zeta-x_j|\le3/8$. Taking $m=\lfloor c t\rfloor$ for sufficiently small fixed $c>0$ and treating bounded $t$ separately gives $|b_t|\le C\rho_1^t$ for some $\rho_0<\rho_1<1$. Since $b_t(0)=b'_t(0)=0$ by Section 4, Schwarz gives
+$$
+                 |b_t(w)|\le C|w|^2\rho_1^t
+                   \qquad (|w|\le r_*).
+ \tag{B8}
+$$
+This use of interpolation is only for one analytic function at a time on the original trial disk. No repeated loss of radius occurs.
+
+## 6. Closing the complex recursion
+
+For complex $\lambda$ take $w_0=\Lambda_{r_0}(W_0(\lambda))$ and set
+$$
+   \Delta_t=w_{t+1}-w_t=B_t(\lambda,w_0,\ldots,w_t).
+$$
+As long as $|\lambda|,|w_0|,\ldots,|w_t|\le a$ for a small fixed $a\le\min(a_*/4,r_*)$, compare first with bare parameter zero and then with all entries equal to $w_t$. Equations (B6)-(B8) give
+$$
+ \begin{aligned}
+  |\Delta_t|&\le C|\lambda|\rho^t+C|w_t|^2\rho_1^t
+                  +Ca\sum_{i=0}^{t-1}\rho^{t-i}|w_i-w_t|\\
+             &\le C|\lambda|\rho^t+C|w_t|^2\rho_1^t
+                  +C'a\sum_{k=0}^{t-1}\rho^{t-k}|\Delta_k|.
+ \end{aligned}                                                     \tag{B9}
+$$
+The second line sums a geometric series after writing each difference as a sum of increments. Choose $\rho_1<\rho_2<1$ and put $D_t=\max_{0\le k\le t}\rho_2^{-k}|\Delta_k|$. For $j\le t$ one has
+$$
+     |w_j|^2\le a|w_j|
+          \le a\big(C|\lambda|+D_t/(1-\rho_2)\big).
+$$
+Apply (B9) for each $j\le t$ and divide by $\rho_2^j$. The convolution costs only $\sum_{\ell\ge1}(\rho/\rho_2)^\ell$. Thus $D_t\le C|\lambda|+C'aD_t$, with constants independent of $t$ and of sufficiently small $a$. Take $a$ small enough to absorb the last term. Then $|w_{t+1}|\le C''|\lambda|$ uniformly. A final reduction of the bare disk closes the induction.
+
+We have now obtained the physical recursion on a common complex disk. The grouped contraction with these inputs bounds the potentials at block boundaries by $C_A|\lambda|$, and the intermediate coordinates obey the same linear bound. If desired, use a larger fixed field weight at block boundaries so the partial-block estimates also give the prescribed weight at every intermediate step. This proves (B2) with two moments. In particular $Z_{h-1}/Z_h=1+z_h$ stays uniformly close to one, with no requirement of a uniform bound on either $Z_h$ or its reciprocal.
+
+The trial procedure is used only in the plane. On the elongated torus the real-space comparison can now absorb precisely the plane kinetic terms and use the original quartic at each step, as in (U3)-(U6).
+`)
+await eval(load('a_add'))('a32','a33')
+
+
+--- Output at 2026-12-21T22:46:12.373Z ---
+
+{}
+
+===========================================================================
+
+Event 110 | 2026-12-21T22:46:55.816Z | aux1 | functions.exec
+
+--- Input ---
+
+text(await tools.apply_patch(String.raw`*** Begin Patch
+*** Update File: pc12303/audit_2.md
+@@
+ Internal note, 22 December 2026. The materials under review have not been edited. I checked the statement against the local founding list and read the relevant passages in [Giuliani, Mastropietro and Toninelli, arXiv:1406.7710](https://arxiv.org/pdf/1406.7710), abbreviated GMT. The argument below still uses the published plane estimates. I did not independently reprove the reference-model theorem from which GMT derive the real running-coupling bounds.
+ 
++## Second reading after the revision
++
++The revised [plane argument](materials/plane.md) and [uniform estimate](materials/uniform.md) resolve the main concern in the first reading below. I also checked the independent variant in [audit_3.md](audit_3.md). The fixed-block contraction works with the two spatial moments. The diagonal blocks have size $O(D^{-1})$ uniformly in the field weight by the degree-four and degree-two Taylor subtractions. The strictly degree-lowering part is bounded at one fixed weight and acquires two inverse powers of the larger weight. The choices of $d$, then of the weight, then of the analytic neighborhoods are compatible. Both the continuous derivative proof of the centered-difference error and the telescoping proof in audit_3.md are valid. The order-one variation in the bare parameter has degree at most four, so the incremental map also has vanishing bare derivative at the origin. The Lagrange interpolation argument with nodes on the one-sided real segment gives a uniform exponential gain. The alternative derivation at the end of this note is unnecessary for the revision.
++
++For the field convention, take the auxiliary independent Gaussian species $\xi_a$ with covariance $-\chi_h(k)/K(\pi a+k)$ in unscaled free variables. The species in GMT order are then $(i\xi_{00},-\xi_{10},\xi_{11},i\xi_{01})$ after the change of lattice field. Their product is $\xi_{00}\xi_{11}\xi_{01}\xi_{10}$. With this definition the absorbed quadratic exponent in the $\xi$ convention has symbol $+zK/r$ in dimensionless variables, and its effect is division by $1+z\chi_h$. These species come from Gaussian addition and are distinct from the filtered fields with covariance $-\chi^2/K$ in the fixed-order current model. It is helpful to make this distinction explicit. I found no substantive defect in the revised argument.
++
+ ## Findings
+*** End Patch`))
+
+
+--- Output at 2026-12-21T22:46:56.324Z ---
+
+{}
+
+===========================================================================
+
+Event 117 | 2026-12-21T22:49:14.720Z | main | functions.exec
+
+Packaging omitted.
+
+--- Input ---
+
+await eval(load('edit'))('plane.md',[
+['The only infinite-trajectory estimate', 'Equation numbers for GMT refer to arXiv:1406.7710v4. The only infinite-trajectory estimate'],
+['In the convention of the uniform estimate, the local terms',String.raw`For clarity denote the four independent Gaussian summands before the species phases by §\varphi_a§, indexed by the nodes in (M5). Here independence comes from splitting the covariance in GMT (2.20). A summand carries one low cutoff in its covariance, distinct from the two factors on a filtered current line in [the current comparison](currents.md). With §\psi_{\rm GMT}=i\psi§, the tuple in GMT (2.22) is §(i\varphi_{00},-\varphi_{10},\varphi_{11},i\varphi_{01})§. Its ordered product is §\varphi_{00}\varphi_{11}\varphi_{01}\varphi_{10}§. In the convention of the uniform estimate, the local terms`],
+['at §z_h=1§ and zero mass, with the factor', 'at §z_h=1§ and zero mass, transformed along with the Gaussian under the same field and Fourier conventions, with the factor'],
+['after symmetrizing the kernel','after antisymmetrizing the Grassmann kernel and imposing the lattice symmetries']])
+await eval(load("append"))("pc12303/materials/log.md",`
+- 06:34–06:39. Reopened the analytic argument for a critical review. The scale-uniform analyticity language on p. 66 of GMT left room for ambiguity concerning absolute bounds on complex parameters. The real ratio estimates alone would not justify all the complex bounds. Rechecked the formulas for the field normalization, quartic coordinate, massless limit and real convergence. Repeated the all-state submission check.
+- 06:39–06:49. Developed and cross-checked a second version using only the real positive running-coupling convergence estimate (6.78) as the infinite-trajectory input. Proved a contraction over a fixed number of steps for prescribed quartic histories, then used interpolation from a real segment. Checked the position moments of the two diagonal blocks, species phases, linear response of the increment and support restrictions. Replayed both finite tests. The recorded outputs were unchanged.`)
+
+--- Output at 2026-12-21T22:49:17.828Z ---
+
+{}
+{}

@@ -1,0 +1,6 @@
+Table labels / distinct words / maximal length: 90 41 8
+Raw order means [0, 0], analyzed means [1, 0].
+delta 0.0001 gate / state / effect vector 0.0020046 0.0010481 0.0010020
+delta 0.001 gate / state / effect vector 0.0204715 0.0106311 0.0102082
+delta 0.005 gate / state / effect vector 0.1132442 0.0568626 0.0558707
+Noisy gate-set checks passed: 90

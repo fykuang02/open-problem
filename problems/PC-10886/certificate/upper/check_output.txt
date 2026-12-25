@@ -1,0 +1,20 @@
+Shell orbits: 3236 monomials after grouping: 483
+Ceil(1e15 times residual error budget): 28287
+floor(1e9 source odds lower bound) = 78616624
+Q = 69557405743047146274327818123/70164788638405222951000000000 and residual approximation error < 1e-9
+class   0, cap 23783713/1000000000000, largest signed numerator upper integer -262435
+class   1, cap -142050869/4000000000000, largest signed numerator upper integer -43126
+class   3, cap -5353/1200000000, largest signed numerator upper integer -55003
+class   6, cap -66477517/3000000000000, largest signed numerator upper integer -44962
+class   7, cap -359193/2000000000000, largest signed numerator upper integer -52601
+class  15, cap     -1/5000000, largest signed numerator upper integer -74275
+class  22, cap -115087/12800000000, largest signed numerator upper integer -47400
+class  23, cap -3539/2000000000, largest signed numerator upper integer -78242
+class  24, cap     -1/5000000, largest signed numerator upper integer -106538
+class  25, cap -638403/8000000000000, largest signed numerator upper integer -53053
+class  27, cap     -1/5000000, largest signed numerator upper integer -61579
+class  30, cap -78769/24000000000, largest signed numerator upper integer -47220
+class  60, cap     -1/5000000, largest signed numerator upper integer -46880
+class 105, cap -2031/80000000, largest signed numerator upper integer -42131
+PASS, field tests = 3670016
+PASS. For r = 79107/50000 , q >= (2e-7 - 1e-9)/Q > 9e-8.

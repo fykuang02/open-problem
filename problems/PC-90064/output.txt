@@ -1,0 +1,4 @@
+m 2 word rank 7 required states 8
+m 3 word rank 11 required states 15
+m 5 word rank 19 required states 35
+m 9 word rank 35 required states 99

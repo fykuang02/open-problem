@@ -1,0 +1,10 @@
+modes  64 steps  128 kurtosis 1.0588511807
+modes  64 steps  256 kurtosis 1.0588511858
+modes  64 steps  512 kurtosis 1.0588511870
+modes  64 steps 1024 kurtosis 1.0588511874
+two-finest Richardson 1.0588511875
+modes 128 steps  128 kurtosis 1.0588511807
+modes 128 steps  256 kurtosis 1.0588511858
+modes 128 steps  512 kurtosis 1.0588511870
+modes 128 steps 1024 kurtosis 1.0588511874
+two-finest Richardson 1.0588511875

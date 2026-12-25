@@ -1,0 +1,6 @@
+L 4 multiplicity 4 hopping 1.00000000 width 4.00000000
+L 5 multiplicity 5 hopping 0.86783209 width 3.32249756
+L 6 multiplicity 6 hopping 0.86783209 width 4.00000000
+L 7 multiplicity 7 hopping 0.86783209 width 3.62259965
+L 8 multiplicity 8 hopping 0.86783209 width 4.00000000
+Finite compression only.

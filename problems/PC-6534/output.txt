@@ -1,0 +1,7 @@
+2 annealed cost per site 0.05038460
+3 annealed cost per site 0.05290705
+4 annealed cost per site 0.05416184
+5 annealed cost per site 0.05491550
+6 annealed cost per site 0.05541783
+shell-block overlap 13.017433499
+PASS. Finite identities only.

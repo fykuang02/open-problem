@@ -1,0 +1,16 @@
+M=2 base normalization OK
+M 3 connected vertices 3 exact Gram row sum 12
+M 4 connected vertices 6 exact Gram row sum 18
+M 5 connected vertices 10 exact Gram row sum 24
+M 6 connected vertices 15 exact Gram row sum 30
+M 7 connected vertices 21 exact Gram row sum 36
+M 8 connected vertices 28 exact Gram row sum 42
+M 9 connected vertices 36 exact Gram row sum 48
+M 10 connected vertices 45 exact Gram row sum 54
+M 11 connected vertices 55 exact Gram row sum 60
+M 12 connected vertices 66 exact Gram row sum 66
+M 13 connected vertices 78 exact Gram row sum 72
+degree 12 max scaled mixed error 1.60880e-02
+degree 24 max scaled mixed error 6.68470e-04
+degree 48 max scaled mixed error 1.43002e-06
+degree 72 max scaled mixed error 3.11187e-09

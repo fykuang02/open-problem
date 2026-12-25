@@ -1,0 +1,7 @@
+c=1 cases=15 max curve error <2e-9, missing probability <6.12e-08, max coherence shift 0.4072
+c=3 cases=15 max curve error <2e-9, missing probability <2.18e-07, max coherence shift 0.3344
+c=8 cases=15 max curve error <2e-9, missing probability <6.79e-07, max coherence shift 0.3372
+N 3 Fock calibration OK
+N 4 Fock calibration OK
+N 7 Fock calibration OK
+N 11 Fock calibration OK

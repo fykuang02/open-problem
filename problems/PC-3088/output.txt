@@ -1,0 +1,13 @@
+1 support terms 20 b squared 41.2307692
+2 support terms 138 b squared 606.2319173
+3 support terms 802 b squared 480.9133541
+4 support terms 4624 b squared 685.6450326
+5 support terms 25204 b squared 734.6863022
+6 support terms 140562 b squared 762.8755301
+7 support terms 760174 b squared 921.4113156
+8 support terms 4129948 b squared 1085.8809496
+t 1/20 A lower floor, upper ceil x1e6 2371 2374 sharp M2 lower floor x1e6 138901
+t 1/10 A lower floor, upper ceil x1e6 8781 8999 sharp M2 lower floor x1e6 312630
+t 1/5 A lower floor, upper ceil x1e6 28059 34325 sharp M2 lower floor x1e6 135782
+t 1/2 A lower floor, upper ceil x1e6 73733 209402 sharp M2 lower floor x1e6 0
+t 1 A lower floor, upper ceil x1e6 96141 834099 sharp M2 lower floor x1e6 0

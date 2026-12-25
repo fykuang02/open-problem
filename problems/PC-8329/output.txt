@@ -1,0 +1,2 @@
+exponent 0.4 columns 16111 five visits and inverse-area identity passed
+exponent 0.55 columns 355305 five visits and inverse-area identity passed

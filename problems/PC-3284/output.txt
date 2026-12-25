@@ -1,0 +1,4 @@
+start offsets -0.0395883 -0.0120689 0.0189471 0.019306 -0.0113511 -0.0392294 0.0392294 0.0113511 -0.019306 -0.0189471 0.0120689 0.0395883
+slab 5 depth 0.1712336 ratio to smaller endpoint 0.8903283
+slab 6 depth 0.0088365 ratio to smaller endpoint 0.8884593
+high resonance, off-diagonal below 1e-11: True

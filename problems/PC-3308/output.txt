@@ -1,0 +1,5 @@
+L = 4 all four times, continuity, heights and cost PASS
+L = 6 all four times, continuity, heights and cost PASS
+L = 8 all four times, continuity, heights and cost PASS
+L = 10 all four times, continuity, heights and cost PASS
+All projected blocks through 12 spins PASS

@@ -1,0 +1,29 @@
+Python 3.14.0 NumPy 2.4.3 SciPy 1.17.1
+L=13 sign=+1 tau= 0.0 C=1.0000000000 dn/dtau=0.0000000000
+L=13 sign=+1 tau= 1.0 C=0.9970978392 dn/dtau=0.0025944506
+L=13 sign=+1 tau= 6.0 C=0.9451206372 dn/dtau=0.0074430232
+L=13 sign=+1 tau=15.0 C=0.7526303250 dn/dtau=0.0123391630
+L=13 sign=-1 tau= 0.0 C=1.0000000000 dn/dtau=0.0000000000
+L=13 sign=-1 tau= 1.0 C=0.9970978392 dn/dtau=0.0025944506
+L=13 sign=-1 tau= 6.0 C=0.9451206372 dn/dtau=0.0074430232
+L=13 sign=-1 tau=15.0 C=0.7526303250 dn/dtau=0.0123391630
+L=14 sign=+1 tau= 0.0 C=1.0000000000 dn/dtau=0.0000000000
+L=14 sign=+1 tau= 1.0 C=0.9978364372 dn/dtau=0.0019297780
+L=14 sign=+1 tau= 6.0 C=0.9593606978 dn/dtau=0.0053588830
+L=14 sign=+1 tau=15.0 C=0.8135483265 dn/dtau=0.0099707290
+L=14 sign=-1 tau= 0.0 C=1.0000000000 dn/dtau=0.0000000000
+L=14 sign=-1 tau= 1.0 C=0.9978364372 dn/dtau=0.0019297780
+L=14 sign=-1 tau= 6.0 C=0.9593606978 dn/dtau=0.0053588830
+L=14 sign=-1 tau=15.0 C=0.8135483265 dn/dtau=0.0099707290
+max error F_X = 5.551e-17
+max error F_Y = 1.110e-16
+max error contrast = 1.332e-15
+max error curvature = 3.469e-18
+max error derivative (3) = 3.695e-16
+max error energy (3) = 3.816e-16
+max error projector spectrum = 8.882e-16
+max error raising difference = 0.000e+00
+max error rotated generator = 8.899e-16
+max error translation = 8.964e-16
+q units = 1.0397135227, wavelength units = 0.0263362512
+PASS. Local consistency checks only. No official checker or asymptotic fit.

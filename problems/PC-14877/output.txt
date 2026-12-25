@@ -1,0 +1,4 @@
+volume 1000 rescaled transport 0.100000, upper bound 0.101000
+volume 27000 rescaled transport 0.033333, upper bound 0.033370
+volume 343000 rescaled transport 0.014286, upper bound 0.014289
+Dimer frozen-site identities passed.

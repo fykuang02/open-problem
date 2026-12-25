@@ -1,0 +1,11 @@
+Potts L 6 n 0 nonzero words 63
+Potts L 6 n 1 nonzero words 36
+Potts L 6 n 2 nonzero words 1
+Potts L 8 n 0 nonzero words 255
+Potts L 8 n 1 nonzero words 240
+Potts L 8 n 2 nonzero words 36
+rods L 13 n 1 states 13 divergence zero
+rods L 13 n 2 states 52 divergence zero
+rods L 13 n 3 states 65 divergence zero
+rods L 13 n 4 states 13 divergence zero
+one-rod slope 2

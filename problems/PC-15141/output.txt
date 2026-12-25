@@ -1,0 +1,5 @@
+M 12 log rank/M 0.8491182 tilt-corrected 1.0 1.039763 1.034136 max parity imbalance 0.185478
+M 32 log rank/M 1.0157431 tilt-corrected 1.0 1.012936 1.01309 max parity imbalance 0.001208
+M 64 log rank/M 1.0725946 tilt-corrected 1.0 1.006419 1.006494 max parity imbalance 0.0
+M 112 log rank/M 1.0987421 tilt-corrected 1.0 1.003656 1.003699 max parity imbalance 0.0
+minorant integral 0.425424005

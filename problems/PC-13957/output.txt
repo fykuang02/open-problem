@@ -1,0 +1,6 @@
+L and largest pair-pattern probability 4 0.9720885
+L and largest pair-pattern probability 5 0.9671421
+L and largest pair-pattern probability 6 0.9613578
+L and largest pair-pattern probability 7 0.9552830
+L and largest pair-pattern probability 8 0.9491321
+Leakage, odd and even pair laws, and local derivative passed.

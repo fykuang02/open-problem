@@ -1,0 +1,5 @@
+beta 1.0 all six separations and three kernel frequencies passed
+beta 3.0 all six separations and three kernel frequencies passed
+beta 8.0 all six separations and three kernel frequencies passed
+power 2 log-identity residual 0.000000
+power 4 log-identity residual 0.187500

@@ -1,0 +1,3 @@
+masks 16 disconnected 10
+connected numerator 534998753280 denominator 19790575795600
+all disconnected coefficients vanish

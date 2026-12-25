@@ -1,0 +1,6 @@
+orders 2 2 diagonal, cross, residual and homotopy checks passed
+orders 2 4 diagonal, cross, residual and homotopy checks passed
+orders 3 6 diagonal, cross, residual and homotopy checks passed
+orders 4 8 diagonal, cross, residual and homotopy checks passed
+orders 5 7 diagonal, cross, residual and homotopy checks passed
+orders 6 9 diagonal, cross, residual and homotopy checks passed

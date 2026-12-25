@@ -1,0 +1,2 @@
+Five-site inverse block reset, CMI recursion and Gibbs trace norm passed
+CMI 0.0001996229 upper 0.0020085351, total entropy cost 0.0040952521

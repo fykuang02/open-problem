@@ -1,0 +1,4 @@
+Walk memory 7, states 1832 growth < 239/50
+beta grid 460 484 /2000, guaranteed minimum 28747734362 / 1000000000000
+beta grid 484 888 /2000, guaranteed minimum 29168462761 / 1000000000000
+Relative margin 3/100 certified.

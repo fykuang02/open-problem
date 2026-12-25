@@ -1,0 +1,3 @@
+beta 0.3 eig(K) 0.1195143 3.4737988
+beta -0.09 eig(K) 0.0723173 5.9258018
+kernel, parity, inverse variables and both response solves passed

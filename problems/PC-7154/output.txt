@@ -1,0 +1,2 @@
+Regular dilations and crossed Jacobians: 707
+Reciprocal-occupation log bounds: 2704

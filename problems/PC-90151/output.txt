@@ -1,0 +1,2 @@
+minimum discrete residual in 256 trials 0.21318430
+piston contact signs verified

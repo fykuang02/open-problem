@@ -1,0 +1,8 @@
+period 3.89913550, limiting curvature 0.69127272
+n=1, direct curvature 0.00000000, formula 0.00000000
+n=2, direct curvature 0.51845454, formula 0.51845454
+n=3, direct curvature 0.61446464, formula 0.61446464
+n=5, direct curvature 0.66362181, formula 0.66362181
+n=12, direct curvature 0.68647222, formula 0.68647222
+n=30, direct curvature 0.69050464, formula 0.69050464
+gas tail above 2 0.05685382, uniform lower bound 0.00673795

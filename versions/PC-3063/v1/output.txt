@@ -1,0 +1,6 @@
+L=4 T=29 exceptional=9 reporter after sweep 2: 0.45000000
+L=6 T=67 exceptional=5 reporter after sweep 2: 0.63970588
+L=8 T=121 exceptional=9 reporter after sweep 2: 0.73360656
+L=12 T=277 exceptional=9 reporter after sweep 2: 0.82553957
+L=16 T=497 exceptional=9 reporter after sweep 2: 0.87048193
+Bell report and path checks passed

@@ -1,0 +1,7 @@
+dipolar line integral -(x - z)*(x + z)/(x**2 + z**2)**2
+uniform negative coefficient at least 1/1352
+x,z 1 0 quadrature -1.0000000000
+x,z 2 1 quadrature -0.1200000000
+x,z 12 4 quadrature -0.0050000000
+x,z 20 4 quadrature -0.0022189349
+cross weight identity and tail sign check passed

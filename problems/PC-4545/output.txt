@@ -1,0 +1,5 @@
+L observable log2[Q(W)/Q(2W)], W=10000, tail exponent
+4 end_info 4.00036939 4
+6 end_info 7.88210083 8
+3 population 4.0 4
+4 population 6.00000008 6

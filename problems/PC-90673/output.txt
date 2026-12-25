@@ -1,0 +1,2 @@
+Range 11 steps 105 matrix (1754624, 393728)
+Tracial upper bound < 99/500 certified in integers.

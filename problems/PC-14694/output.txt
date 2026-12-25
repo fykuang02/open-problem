@@ -1,0 +1,13 @@
+hE=0.01  integrated=4.43107923854e-05  relative error=2.33e-15
+hE=0.3  integrated=0.0394349053146  relative error=2.22e-16
+hE=1  integrated=0.392065403862  relative error=2.22e-16
+hE=3  integrated=1.58563858945  relative error=1.11e-16
+hE=9  integrated=1.77245384806  relative error=4.44e-16
+t/n=0.01  scaled tilt=0.9950166251  log growth per t=1.500416666
+t/n=1  scaled tilt=0.6321205588  log growth per t=1.541324855
+t/n=10  scaled tilt=0.09999546001  log growth per t=1.769736951
+t/n=100  scaled tilt=0.01  log growth per t=1.953948298
+h=0.1  relative bath mark error=0.00970956
+h=0.01  relative bath mark error=0.000949896
+h=0.001  relative bath mark error=9.47655e-05
+h=0.0001  relative bath mark error=9.47429e-06

@@ -1,0 +1,7 @@
+Upper certificates for integral B and integral (C+0.4 B), rounded
+1.0275894964  2.4644378935
+Lower certificates for filtered fraction and averaged norm, rounded
+0.1094677435  0.0030798257
+gy.txt SHA-256 1f116c752af320807ca3082e6a6305ce2a44d6acf73ef000806d3c36df7ca43e
+Lower bound for shape statistic assuming entry errors <= 1e-6, rounded
+0.8448306516
