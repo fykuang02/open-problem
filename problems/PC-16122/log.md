@@ -1,0 +1,5 @@
+# Work log for PC-16122
+
+- 2026-12-25T16:55:06+08:00 Read the updated Commons statement, PRX source link and rod-paper abstract. Targeted finite excluded length and velocity relaxation, and a current large deviation via the free-coordinate mapping.
+- 2026-12-25T16:59:35+08:00 Compared the point-particle mapping and rank statistics in arXiv:2610.03180, the Brownian integrated-current results of arXiv:2607.14073 and the backscattering model of arXiv:2604.21553. The separate endpoint limits are established literature. Targeted the crossover with a finite reversible velocity generator and quantitative onset at nonzero counting field. A fixed initial particle at the origin gives the wrong initial renewal convention, so retained both sectors of the straddling gap.
+- 2026-12-25T17:01:11+08:00 Ran python -I -B check.py on the two-sign model. The rescaled generating function at field 1 reached 0.18503684 at s=256 versus 0.18513368 in the Brownian limit. Used the no-jump component to control high Fourier arguments, including the atomic part, separately from the low-frequency eigenvalue expansion.

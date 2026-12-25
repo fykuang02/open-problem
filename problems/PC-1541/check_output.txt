@@ -1,0 +1,11 @@
+up-sets on 4 and 3 coordinates 168 20
+triples [] grid 729 max column entry 8192
+free (event pairs, distinct rows, minimum) (6615, 204, 0)
+one-bit pins 8 event pairs each 42 minimum 0
+triples [7] grid 2187 max column entry 12800
+free (event pairs, distinct rows, minimum) (6615, 346, 0)
+one-bit pins 8 event pairs each 42 minimum 0
+triples [7, 11] grid 6561 max column entry 9984
+free (event pairs, distinct rows, minimum) (6615, 574, 2048)
+one-bit pins 8 event pairs each 42 minimum 0
+FKG violation weights [10, 10, 2, 46]

@@ -1,0 +1,5 @@
+# Work log for PC-2560
+
+- 2026-12-25T16:55:05+08:00 Read the updated Commons statement and the forcing-paper abstract. Targeted a frequency-integrated lower bound from equilibrium spectral moments. The missing absolute-continuity step is a separate issue.
+- 2026-12-25T16:56:50+08:00 Checked eqs. (24) and (32) of arXiv:2507.11319, in particular free boundaries and the zero-flip convention. Searched for high-frequency moment/tail results for FPUT chains. The harmonic cut-off alone cannot establish a tail. Derived a uniform high-moment test using a single initial momentum and alternating site signs. Added a fixed-time convergence argument to avoid assuming determinacy from these moments.
+- 2026-12-25T16:58:07+08:00 Ran python -I -B check.py. Two- and three-site leading coefficients were −6, 1512, −2195424. At T=1 the moment lower bound excludes a cutoff of 50 by k=34. Used the second-order position comparison because the factorial from a naive first-order iteration is insufficient for arbitrary fixed times. Only the integrated response is claimed.

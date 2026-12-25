@@ -1,0 +1,5 @@
+# Work log for PC-11486
+
+- 2026-12-25T16:55:07+08:00 Read the Commons question, the listed perspective and review pages, and issue 7094. Dropped an overlapping placement approach. Investigating a kinetic penalty controlled by affinities along simple microscopic paths.
+- 2026-12-25T17:02:09+08:00 Read the pinned proof and counterexample supplement to issue 7094. Its equation (5) uses a record interval statistic. Switched to a microscopic simple-path affinity budget and holding-time variance floor. Resolved repeated hidden loops by grouping jump paths by the number of visits to each hidden site. Tested a two-layer ring with a three-way hub to check attainability outside the placement criterion.
+- 2026-12-25T17:04:22+08:00 Ran python -I -B check.py on six choices of the hub rate using the nine-state lifted Markov chain for the variance. Corrected the sign-correlation diagnostic to include same-label hub visits that reset a layer without changing the record. At δ=0.001 the bound is 0.690324630 versus physical entropy rate 0.692919582, above the 2j²/v benchmark 0.664475734.

@@ -1,0 +1,5 @@
+weighted signed covariance in finite example -1/200
+common translation coefficient density 1/200
+common translation coefficient kinetic 91/1600
+limiting center variances scaled by N 1/48 11/500 difference 7/6000
+two-preparation lower bound 1/16000

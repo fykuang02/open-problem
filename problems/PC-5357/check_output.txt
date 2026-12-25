@@ -1,0 +1,4 @@
+one-site Dirichlet form 3/4 exact squared drift norm 27/32
+defect bound with crude drift 9/76
+All three discrete second-difference estimates passed for M = 1,...,128.
+Constants verified. No power-law assumption or exponent fit.

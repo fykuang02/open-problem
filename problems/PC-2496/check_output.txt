@@ -1,0 +1,16 @@
+A = -2*g*(4*g**2 + 1)
+K0 = 4*g*(2*g - 1)*(2*g + 1)
+C = 0
+overlapping directed bonds incl. two spins: 28
+A -0.4718550688603
+K0 -0.6774288005568
+C 0
+sqrt coefficient -0.9350580374639
+constant in energy -0.6774288005568
+constant in U*plateau 0
+scaled gap 0.6774288005568
+Floquet time exponent 0.000430928907
+U 40 Fresnel endpoint scaled residual 0.99590
+U 400 Fresnel endpoint scaled residual 0.99996
+U 4000 Fresnel endpoint scaled residual 1.00000
+U 40000 Fresnel endpoint scaled residual 1.00000
