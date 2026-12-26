@@ -1,0 +1,2 @@
+two active triangles: conditional probabilities 0.2541201 0.2546916 0.2541201 0.2546916 bound 0.3925037
+3x3 torus, roots 2 distinct outputs 128 max tree depth 2

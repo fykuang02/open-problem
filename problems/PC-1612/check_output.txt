@@ -1,0 +1,2 @@
+dilution and simplex rounding: 100 tests with 23 states
+mesh, singular and rounding error exponents: OK

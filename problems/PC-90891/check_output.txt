@@ -1,0 +1,8 @@
+S3 local transfer and inverse: 1296 cases
+torus 2 updates and gauge tests 60
+box 2 updates and gauge tests 36
+torus 3 updates and gauge tests 120
+box 3 updates and gauge tests 96
+torus 5 updates and gauge tests 312
+box 5 updates and gauge tests 288
+split geometry and enlarged overlap checks passed

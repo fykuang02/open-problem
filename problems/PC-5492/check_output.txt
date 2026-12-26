@@ -1,0 +1,9 @@
+depth 0 variance 1 axial 0 diagonal 0
+depth 1 variance 9/16 axial 3/32 diagonal 1/64
+depth 2 variance 121/256 axial 55/512 diagonal 25/1024
+depth 3 variance 1849/4096 axial 903/8192 diagonal 441/16384
+depth 4 variance 29241/65536 axial 14535/131072 diagonal 7225/262144
+depth 5 variance 466489/1048576 axial 232903/2097152 diagonal 116281/4194304
+depth 6 variance 7458361/16777216 axial 3727815/33554432 diagonal 1863225/67108864
+depth 7 variance 119311929/268435456 axial 59650503/536870912 diagonal 29822521/1073741824
+Gaussian covariance fixed, integrated covariance 1

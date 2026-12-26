@@ -1,0 +1,3 @@
+field 1e-05 maximum ratio deviation 0.000214
+field 0.001 maximum ratio deviation 0.021405
+mixture, disconnected component and positivity checks passed

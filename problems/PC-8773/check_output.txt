@@ -1,0 +1,4 @@
+n=48 candidates=28 repeated paths=32 max comparable distance squared=2 antichain=24 strips=24
+n=96 candidates=32 repeated paths=0 max comparable distance squared=0 antichain=32 strips=32
+n=144 candidates=36 repeated paths=11 max comparable distance squared=8 antichain=32 strips=32
+finite tree decomposition passed

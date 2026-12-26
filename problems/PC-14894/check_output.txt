@@ -1,0 +1,4 @@
+11 Bernstein leaves [5, 6, 5, 6] min count 4 lower bound in millionths 736541
+13 Bernstein leaves [5, 6, 5, 6] min count 5 lower bound in millionths 753375
+strict Coulomb defect > 59/1000000
+fractional rows feasible through degree 10, sum < 1.48974

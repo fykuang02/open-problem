@@ -1,0 +1,11 @@
+retained mixed-pair fraction 0.7062355933
+delta b2 spherical 0.4993839771 full 0.7071067812
+fixed density change / (beta n^2 lambda^3) 0.2077228040
+coefficient in Pauli units 0.2083467419
+N 2 single-pair slope 0.103861402
+N 4 single-pair slope 0.155792103
+N 10 single-pair slope 0.186950524
+N 20 single-pair slope 0.197336664
+N 80 single-pair slope 0.205126269
+N 200 single-pair slope 0.206684190
+toy endpoint and covariance path -0.025745330 -0.025745330

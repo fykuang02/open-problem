@@ -1,0 +1,6 @@
+points (0, 1, 2) power 5 constant 0 0 outer harmonic 0 1/16
+points (-1, 1, 4) power 5 constant 0 0 outer harmonic 0 1/1500
+points (0, 1, 2, 3) power 6 constant 0 0 outer harmonic -1/36 0
+points (0, 2, 5, 9, 12) power 7 constant 0 0 outer harmonic 0 -1/113400
+points (0, 1, 2, 3, 4, 5) power 8 constant 0 0 outer harmonic 1/144 0
+exact cycle expansion and collected pair coefficients passed

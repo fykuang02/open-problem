@@ -1,0 +1,7 @@
+shifted-shell identity: exact, with a remote point
+independent product additivity: exact, including overlaps
+s = 1/4  density error power = -4/5  loss power = -1/5
+s = 3/4  density error power = -36/53  loss power = -9/53
+s = 1  density error power = -8/13  loss power = -2/13
+s = 3/2  density error power = -12/25  loss power = -3/25
+s = 5/2  density error power = -4/23  loss power = -1/23

@@ -1,0 +1,7 @@
+two-site beta   20 moment 0.74902755 filtered loss 0.00098597
+two-site beta  200 moment 0.73901549 filtered loss 0.00100452
+two-site beta 2000 moment 0.28090516 filtered loss 0.00111684
+cube one-spin D(0) ~ 0.142673 coefficient D(0)^2/8 ~ 0.0025444
+width 0.0100 loss/log slope 0.01526646
+width 0.0010 loss/log slope 0.01526665
+width 0.0001 loss/log slope 0.01526665

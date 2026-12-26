@@ -1,0 +1,5 @@
+torus inputs 512 stabilizable 271
+rho=0.7 maximum sampled influence / (derivative log(j+2)) 3.65347516
+rho=2.1 maximum sampled influence / (derivative log(j+2)) 7.31972741
+rho=3.6 maximum sampled influence / (derivative log(j+2)) 11.18446405
+threshold checks passed

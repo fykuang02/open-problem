@@ -1,0 +1,12 @@
+n=  1 capped moment=1.0293739 compensation OK
+n=  4 capped moment=1.0315640 compensation OK
+n= 16 capped moment=1.0314576 compensation OK
+n= 64 capped moment=1.0314303 compensation OK
+n=256 capped moment=1.0314235 compensation OK
+mesh= 7 colors=15 disjoint OK
+mesh=10 colors=15 disjoint OK
+mesh=17 colors=18 disjoint OK
+mesh=24 colors=9 disjoint OK
+volume exponent=0.4 H/N=6.3124e-08 H/n=0.0039829
+volume exponent=0.5 H/N=1e-06 H/n=1
+volume exponent=0.6 H/N=1.5849e-05 H/n=251.19

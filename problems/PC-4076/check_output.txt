@@ -1,0 +1,7 @@
+B 1.287313693  J -78.948545413  J^2/B 4841.766894501
+dimensionless prefactor 981.147105342
+fixed-momentum sound speed 3.49000000, derivative check passed
+eta 10  D/D* 1.223640755  excess bound 8.39667903  crossover error 2.14179664
+eta 100  D/D* 1.077299043  excess bound 0.576924139  crossover error 0.787990674
+eta 10000  D/D* 1.001548635  excess bound 0.00557726884  crossover error 0.0167240509
+eta 1e+07  D/D* 1.000001566  excess bound 5.57539675e-06  crossover error 1.6931884e-05

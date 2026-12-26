@@ -1,0 +1,5 @@
+common-power derivative and branch trace passed
+L 128 new error <= 0.348614, old sum >= 4.488359
+L 512 new error <= 0.196229, old sum >= 9.073262
+L 2048 new error <= 0.107968, old sum >= 19.095589
+L 8192 new error <= 0.058498, old sum >= 37.328818

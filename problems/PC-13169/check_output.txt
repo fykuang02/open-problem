@@ -1,0 +1,3 @@
+distinct nonempty cube cuts 127
+external bond assignments with checked rank 14129
+plaquette parity, default reconstruction and rank checks passed

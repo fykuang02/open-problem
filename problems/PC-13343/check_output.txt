@@ -1,0 +1,16 @@
+N 2 log(1/t) 25 upper increment 0.7055886
+N 3 log(1/t) 50 upper increment 0.6884916
+N 4 log(1/t) 75 upper increment 0.6827927
+N 8 log(1/t) 175 upper increment 0.6762796
+N 16 log(1/t) 375 upper increment 0.6736743
+N 32 log(1/t) 775 upper increment 0.6724978
+N=4, deficit divided by 12 pi/log(1/t), lower and upper bounds
+  100 0.6347245 1.2479690
+  300 0.8390466 1.0715731
+ 1000 0.9455830 1.0205094
+ 3000 0.9811782 1.0067500
+10000 0.9942781 1.0020161
+log(1/t)  1 I1/t 0.1659553 I2/(2t^2 L/pi) 0.0905693
+log(1/t)  4 I1/t 0.4652875 I2/(2t^2 L/pi) 0.5466026
+log(1/t) 12 I1/t 0.4999877 I2/(2t^2 L/pi) 0.8562958
+log(1/t) 32 I1/t 0.5000000 I2/(2t^2 L/pi) 0.9461180
