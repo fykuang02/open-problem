@@ -1,5 +1,7 @@
 # PC-90970 · Sharp order of the weak-damping power deficit
 
+> **Scope and prior work, 27 December 2026.** The [original proposal, #8670](https://github.com/OpenRSI-Foundation/physics-commons/issues/8670) already gives a [stronger weak-damping expansion](https://github.com/DelicateNorman/brownian-bath-switches/blob/96969b30a891ebdc1fe4be7c77ba64b80b9ebfe9/proof.pdf) with the same leading loss coefficient for both control classes. The argument below recovers the order of the deficit. It does not improve that expansion and is retained here as a study note. [#9481](https://github.com/OpenRSI-Foundation/physics-commons/issues/9481) treats high damping. The question of equality for every fixed positive damping remains open in those works.
+
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-090970/) · [Original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/8670)
 
 For all sufficiently small $\gamma>0$, for the **exact** covariance equations and bounds in the question, I obtain
@@ -7,7 +9,7 @@ $$
  c\gamma^{5/3}\le \gamma/4-P_*(\gamma)
  \le\gamma/4-P_2(\gamma)\le C\gamma^{5/3}. \tag{1}
 $$
-Thus even unrestricted temperature modulation cannot improve the order of the shortfall from $\gamma/4$. A single hot and a single cold interval achieve that order with period $\gamma^{-2/3}$. This leaves room for a gain in the coefficient and does not decide equality at fixed damping.
+Thus even unrestricted temperature modulation cannot improve the order of the shortfall from $\gamma/4$. A single hot and a single cold interval achieve that order with period $\gamma^{-2/3}$. This estimate alone does not determine the coefficient or decide equality at fixed damping.
 
 For context see [Movilla Miangolarra et al. on the low-friction model](https://arxiv.org/abs/2101.05396), [Chen and Quan](https://arxiv.org/abs/2310.19622) and [Chatterjee, Holubec and Marathe on constrained cycles](https://arxiv.org/abs/2501.19124). The estimate below uses the finite stiffness interval even in the bound over all measurable protocols.
 
