@@ -1,0 +1,16 @@
+python -I -B check_local.py
+PASS zero field: 60 precision derivatives, 22 two-sided identities, 70 tilts, 432 triples (408 unequal)
+PASS positive field: 60 precision derivatives, 22 two-sided identities, 70 tilts, 432 triples (408 unequal)
+PASS inhomogeneous graph: 15 precision derivatives
+PASS integrated matrix bounds and two negative controls
+
+python -I -B check_scales.py
+PASS 36 cross-ratio laws and 108 rescaling identities
+PASS 27 cube rows by two exact expansions
+PASS 120 thermal and 135 field scores with telescoping products
+PASS 155 small and 925 large entry error tests
+
+python -I -B audit_checks.py
+PASS symbolic distance gap, minimum, reciprocal Hessian and beta primitive
+PASS 12 direct inverse derivatives and 180 principal minors
+PASS 30 atomic derivative identities and the thermal integral

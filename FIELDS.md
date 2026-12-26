@@ -11,6 +11,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627](problems/PC-627/README.md) | A uniform 1/180 directional response bound for the anisotropic 3D Ising model | [#5389](https://github.com/OpenRSI-Foundation/physics-commons/issues/5389) |
 | [PC-627 fixed ratios](problems/PC-627/fixed-ratios/README.md) | Plane susceptibilities and finite tests for universality at distinct Ising coupling ratios | [#9147](https://github.com/OpenRSI-Foundation/physics-commons/issues/9147) |
 | [PC-627 layer comparison](problems/PC-627/layer-comparison/README.md) | Layer comparisons and a finite zero-field criterion for the critical isotherm | [#9194](https://github.com/OpenRSI-Foundation/physics-commons/issues/9194) |
+| [PC-627 critical comparison](problems/PC-627/critical-comparison/README.md) | Bounded comparisons at matched Ising levels and strict critical-temperature gaps | Prepared |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-1360](problems/PC-1360/README.md) | An initial-field curvature formula for window-induced Ising energy crossing shifts | [#7974](https://github.com/OpenRSI-Foundation/physics-commons/issues/7974) |
 | [PC-1527](problems/PC-1527/README.md) | Faster contraction tests for shared proposals in disks and spin glasses | Prepared |
