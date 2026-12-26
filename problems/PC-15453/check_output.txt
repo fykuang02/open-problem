@@ -1,0 +1,14 @@
+terminal squared bound 243/368
+endpoint maxima [1, 2, 3, 6, 16, 42, 108, 272, 794, 2110, 6000, 16092, 46602, 127134, 368676, 1015632, 2960218, 8228322, 24046626, 67305140]
+distance 2 paths-used 1 ratio 0.86047940
+distance 2 paths-used 2 ratio 0.80721554
+distance 3 paths-used 1 ratio 0.73032476
+distance 4 paths-used 1 ratio 0.40885551
+distance 5 paths-used 1 ratio 0.26933361
+distance 6 paths-used 1 ratio 0.16778679
+distance 7 paths-used 1 ratio 0.10448594
+distance 8 paths-used 1 ratio 0.06241969
+distance 9 paths-used 1 ratio 0.04212025
+distance 10 paths-used 1 ratio 0.02697560
+distance 11 paths-used 1 ratio 0.01903565
+all ratios < 87/100

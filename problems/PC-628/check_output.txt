@@ -1,0 +1,9 @@
+symbolic Hessian times radius squared: Matrix([[7/6, sqrt(6)/3], [sqrt(6)/3, 1/3]])
+determinant times radius to fourth: -5/18
+radius 0.54 quadrature h_II times radius squared 1.16666666662
+radius 0.6 quadrature h_II times radius squared 1.16666666663
+radius 0.64 quadrature h_II times radius squared 1.16666666664
+particles 2 minimum tested radius gap 0.00638999023 border OK
+particles 5 minimum tested radius gap 0.00157962853 border OK
+particles 12 minimum tested radius gap 0.000573060932 border OK
+particles 25 minimum tested radius gap 0.000262462403 border OK

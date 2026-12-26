@@ -1,0 +1,13 @@
+h 0 through 12
+dual charge 0 multiplicities 1 0 1 4 6 12 23 36 61 102 159 250 391
+dual charge 1 multiplicities 0 1 2 3 7 12 21 37 62 99 161 251 387
+dual charge 2 multiplicities 0 1 2 3 7 12 21 37 62 99 161 251 387
+neutral eigenvalues and orbit of noninvertible lines verified
+oscillator squared norms 2 2
+oscillator squared norms 6 6 2 2
+charge 0 through 3 min maximum discrepancy / 1000 751
+charge 0 through 4 min maximum discrepancy / 1000 756
+charge 1 through 2 min maximum discrepancy / 1000 921
+coset grade-six determinant 3*z**4*(2*z - 1)*(5*z + 22)**2*(7*z + 68)/4
+both fractional ground weights 1/9 and four S-transform checks passed
+periodic multiplicities per nonzero charge by 3*(Delta-2/9) 3 0 3 12 12 24 54

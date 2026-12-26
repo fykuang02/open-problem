@@ -1,0 +1,6 @@
+x 0.2  T 1.4  c^2 0.108757  G 0.100520
+x 1.0  T 1.0  c^2 0.780246  G 0.152190
+x 5.0  T 0.8  c^2 3.803725  G 0.154032
+quadratic defect variance per site 0.0130636800
+tangent defect variance per site 0.0000313561
+PASS

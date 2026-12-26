@@ -1,0 +1,6 @@
+# Work log · PC-3651
+
+- Read the clean dense perturbation problem, the works on the one-site and wider channels, and the comparison with dilute paths. Checked the public issue search for this question.
+- Followed a three-site moving window and factored it into a two-wire transfer. The product of transverse maps alone missed the term from both longitudinal inputs. For the first choice of rotations, a different eigenvalue about 0.982 dominated the intended one. Reversed the sign of the longitudinal projection on the left output, then checked the two-dimensional block analytically.
+- Chose a common Hermitian perturbation that activates both boundaries and changes the decay rate linearly. Used the Clifford endpoint to certify the absence of finite-width light-speed patterns in the algebraic test at the chosen transcendental parameter.
+- Ran `python -B -I -X utf8 check.py` and compared two through five layers of full Pauli evolution with the transfer. The measured logarithmic coefficients are 0.55144113 and −6.15204366. For the kinetic sequence the pole divided by the quadratic resummation changed from 0.85846 at 10000 layers to 0.96338 at 160000 layers. See [output](check_output.txt). The numerical values check the expansion, while the relative estimate uses the isolated pole.

@@ -1,0 +1,6 @@
+4x4 proper colorings 2970 bad fraction 0.56363636
+palette entropy 1.7086183 max residual covariance beyond neighbors 0.0
+walk forms 1.12045455 0.07727273 spin staggered fraction 0.53503788
+d 10000 side 5886 palette spectral loss bound 0.00944
+d 20000 side 34660494 palette spectral loss bound 5.449e-10
+d 40000 side 1201349883295906 palette spectral loss bound 9.072e-25

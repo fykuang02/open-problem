@@ -1,0 +1,13 @@
+L=4 F=0.012468140 C=0.015106652 agreement < 2e-11
+L=5 F=0.040677911 C=0.048144970 agreement < 2e-11
+beta= 6 scaled node=2.8283152 beta*rate=4.5397919 ratio=-0.6435962
+beta=10 scaled node=2.8284271 beta*rate=4.5396015 ratio=-0.6434560
+beta=20 scaled node=2.8284271 beta*rate=4.5396014 ratio=-0.6434559
+beta=40 scaled node=2.8284271 beta*rate=4.5396014 ratio=-0.6434559
+scaled limiting node 2.8284271, scaled rate at 3.4 4.5396014
+finite-ray test beta=5, u=0.7
+t=10 F=1.109536e-05 C/F=0.297235
+t=20 F=6.290125e-10 C/F=-0.222275
+t=30 F=3.635628e-14 C/F=-0.595674
+t=40 F=2.156041e-18 C/F=-0.740882
+predicted asymptotic I=0.962329 C/F=-0.740770

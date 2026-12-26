@@ -1,0 +1,4 @@
+single-flip parity: all 16 cases
+ancestor and surrounding bounds 0.000974789 0.017544296
+horizontal shift 0.148178457
+conditional row weights checked 512

@@ -1,0 +1,6 @@
+N 5 harmonic Abel slope per site 1.9710888
+F 5 zero-frequency monomials cancel
+R 15 zero-frequency monomials cancel
+N 8 harmonic Abel slope per site 4.9661801
+N 21 harmonic Abel slope per site 27.1568210
+PASS

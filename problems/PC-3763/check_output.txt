@@ -1,0 +1,6 @@
+active n=1 nonzero orbit=1
+active n=4 nonzero orbit=15
+active n=16 nonzero orbit=65535
+n=4 phase closure, splitting and all 255 Pauli tests passed at 1e-13
+n=16 range 2 graph witness Gram rank including identity = 184
+L=1..64 unique activity prefix, including right cuts at markers

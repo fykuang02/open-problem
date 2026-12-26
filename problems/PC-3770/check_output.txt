@@ -1,0 +1,8 @@
+k=3 N= 6 L= 6 |sector|=   22 entropy=5.22672 E/Var=0.3573604
+k=3 N= 8 L= 8 |sector|=  167 entropy=5.97236 E/Var=0.1663405
+k=3 N=10 L=10 |sector|= 1486 entropy=6.55910 E/Var=0.0748253
+k=4 N= 5 L= 9 |sector|=   59 entropy=5.06471 E/Var=0.3728348
+k=4 N= 7 L=13 |sector|= 1111 entropy=5.94832 E/Var=0.1170005
+k=5 N= 5 L=13 |sector|=  198 entropy=5.38307 E/Var=0.3052925
+k=6 N= 5 L=17 |sector|=  521 entropy=5.58488 E/Var=0.2581956
+k=3 partial sum through mass 40 0.2222222201 limit 2/9

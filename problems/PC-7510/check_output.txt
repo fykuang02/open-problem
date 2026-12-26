@@ -1,0 +1,9 @@
+j 1 threshold numerator 42 gain 0.0000005105
+j 10 threshold numerator 78 gain 0.0000288828
+j 25 threshold numerator 107 gain 0.0001045342
+j 50 threshold numerator 138 gain 0.0002063784
+j 75 threshold numerator 160 gain 0.0002553280
+j 100 threshold numerator 177 gain 0.0002709758
+j 110 threshold numerator 183 gain 0.0002728483
+exact checks passed, minimum multiplicative excess 0.00304927
+five-spin normalization identities passed

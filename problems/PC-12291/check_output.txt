@@ -1,0 +1,3 @@
+r 2 all heights through 64 upper half arcs 24672 max depth 15
+r 3 all heights through 48 upper half arcs 10511 max depth 14
+r 4 all heights through 40 upper half arcs 6043 max depth 13

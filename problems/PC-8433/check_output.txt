@@ -1,0 +1,7 @@
+gauge, energy, norm and corrected derivative checks 36
+maximum sampled relative correction 0.01751406
+epsilon 0.1 corrected central action drift/epsilon^2 0.78601262
+epsilon 0.05 corrected central action drift/epsilon^2 0.78601262
+epsilon 0.025 corrected central action drift/epsilon^2 0.78601262
+epsilon 0.0125 corrected central action drift/epsilon^2 0.78601262
+fully scaled, mixed, boundary and nested tensor identities passed

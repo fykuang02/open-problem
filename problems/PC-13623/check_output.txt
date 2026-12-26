@@ -1,0 +1,4 @@
+4x4 independent sets 743 lambda 1 maximizer sizes [8]
+4x4 independent sets 743 lambda 7 maximizer sizes [8]
+4x4 independent sets 743 lambda 1024 maximizer sizes [8]
+256x256 phase-preserving exchanges 32 mean squared difference 5.0

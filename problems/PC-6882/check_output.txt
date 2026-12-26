@@ -1,0 +1,14 @@
+critical optimizer 0.590230211  MCT 0.805165922
+T/Td 1.0000 early fraction >= 0.0000000 depth for z<1e-12 no crossing
+T/Td 1.0010 early fraction >= 0.0009990 depth for z<1e-12 136
+T/Td 1.0100 early fraction >= 0.0099010 depth for z<1e-12 45
+T/Td 1.0377 early fraction >= 0.0363303 depth for z<1e-12 24
+T/Td 1.1000 early fraction >= 0.0909091 depth for z<1e-12 16
+T/Td 1.5000 early fraction >= 0.3333333 depth for z<1e-12 8
+T/Td 1.01, t=4, fine c 0.844887 r 0.012982 step difference 0.004534
+T/Td 1.10, t=4, fine c 0.806302 r 0.024688 step difference 0.008198
+T/Td 2.00, t=4, fine c 0.592140 r 0.163316 step difference 0.025967
+Gram, pulse, split, depth and 10000 interpolation tests passed
+tau 1.0e-03 depth 151 scaled 4.7750393 limiting 4.8286290
+tau 1.0e-05 depth 1525 scaled 4.8224734 limiting 4.8286290
+tau 1.0e-07 depth 15268 scaled 4.8281655 limiting 4.8286290

@@ -1,0 +1,12 @@
+string twists: all 256 configurations passed
+regulated parity commutator n=6 0.5314011653
+principal-angle identity passed
+t 8 d^2 0.4443474257 T 0.4493023001 ratio 0.0978014858
+t 16 d^2 0.4443474257 T 0.4469258065 ratio 0.0996465601
+t 32 d^2 0.4443474257 T 0.4457215677 ratio 0.1005011875
+t 64 d^2 0.4443474257 T 0.4451066294 ratio 0.1007381685
+Airy 1-det at s=0 0.0961616501
+t 64 Bessel 1-det 0.0937717942
+t 512 Bessel 1-det 0.0955634199
+t 4096 Bessel 1-det 0.0960120493
+t 13824 Bessel 1-det 0.0960951574

@@ -1,0 +1,18 @@
+star 1 norm 1.0
+star 2 norm 1.41421356
+star 3 norm 2.0
+star 4 norm 2.44948974
+dimer product 1.020833333
+q 5 s 0.5 F2 1.0 scaled finite pressure 1.0772741
+q 5 s 1.0 F2 1.0 scaled finite pressure 1.2774094
+q 5 s 1.5 F2 1.3106602 scaled finite pressure 1.5449905
+q 7 s 0.5 F2 1.0 scaled finite pressure 1.0677144
+q 7 s 1.0 F2 1.0 scaled finite pressure 1.2502028
+q 7 s 1.5 F2 1.3106602 scaled finite pressure 1.5063592
+q 8 s 0.5 F2 1.0 scaled finite pressure 1.0638632
+q 8 s 1.0 F2 1.0 scaled finite pressure 1.2398063
+q 8 s 1.5 F2 1.3106602 scaled finite pressure 1.4927021
+ten adjacent-star bounds certified
+ladder upper bound 111/125
+plane per-site lower witness 1.06604813
+small cluster perimeter comparison through size 35

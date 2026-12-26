@@ -1,0 +1,3 @@
+upper bound for I 0.7270503881961666 lower bound for h 1.3754204883667407
+limiting ratio 12489/12500
+K6 connected boundary sets 1013 with internal branching 709

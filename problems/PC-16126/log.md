@@ -1,0 +1,6 @@
+# PC-16126 · Work log
+
+- Read the statement, accepted list and all-state issue results. Compared the GHD review with the trapped pulse propagator and the studies of preparation and finite-temperature damping.
+- Chose a stationary Gaussian one-particle kernel so both the oscillator rotation and the observation window can be retained exactly. A first-crossing criterion would count the pulse instant as agreement. Instead used the last exit through the quarter period and kept the later parity recurrences separate.
+- Summed each pair of bands at fixed index difference before taking the weak-trap limit. The first coefficient changes sign, so the example checks the last falling lobe and the entire remaining tail. At a quarter turn the off-diagonal kernel has a displaced ridge, giving a correlation test distinct from the one-point threshold.
+- Ran `python -B -I -X utf8 check.py`. With 1024 Hermite nodes the direct oscillator quadrature differed from the band formula by up to about 0.0000122. Refinement at 4096, 8192 and 16384 nodes gave discrepancies below 1e-10. The stored run uses 4096. Rational series bounds give the onset bracket, independently of quadrature. The normalized covariance computed from the convergent band sum was about -0.101356. See [output](check_output.txt).

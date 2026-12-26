@@ -1,0 +1,6 @@
+harmonic N= 2  response 0.17220029   bound 0.31875649
+harmonic N= 3  response 0.14201335   bound 0.31875649
+harmonic N= 5  response 0.13019313   bound 0.31875649
+harmonic N= 7  response 0.12929331   bound 0.31875649
+harmonic N=10  response 0.12922331   bound 0.31875649
+cosine spring N=3   exact differential recursion passed

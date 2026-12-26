@@ -1,0 +1,6 @@
+quadrature order 16 direct 0.1006003956 score 0.1006003956
+quadrature order 25 direct 0.1006003956 score 0.1006003956
+tail mass 0.1 sharp response 0.17549833
+tail mass 0.45 sharp response 0.39580488
+tail mass 0.82 sharp response 0.26240002
+smooth profile deficit 0.14278241

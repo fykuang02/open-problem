@@ -1,0 +1,5 @@
+# Work log · PC-6413
+
+- Checked the problem page, previous submissions and Sokal's Section 4. Compared the zero-free region of Peters and Regts with the spectral-radius requirement.
+- An absolute one-step difference estimate gives no room at the Dobrushin endpoint. A two-edge propagation then fails if the original mark's site is occupied at the wrong moment. Recorded the reverse events to force that obstruction independently of the starting background. Exponential weighting over an interval of length one avoids loss for small times. The norm sums over supports, so remote perturbation errors are charged to marks in the reverse process.
+- Ran `python -B -I -X utf8 check.py`. The first implementation of the subset iterator cleared one bit per step, skipping some subsets, and failed the identity check. Preserved the original mask. After correction 1836 mixed identities passed with error below 1e-12, and the forced event killed all 464 compatible backgrounds examined. See [output](check_output.txt).

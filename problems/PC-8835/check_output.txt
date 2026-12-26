@@ -1,0 +1,7 @@
+on-shell sums 510 worst absolute error 4.94e-11
+u 16 B,m,R enclosures [(3.6610197, 3.6611499), (1.8306836, 1.8307749), (2.4363506, 2.4365301)]
+u 180 B,m,R enclosures [(10.3091944, 10.3102269), (1.9543422, 1.95462), (5.6958078, 5.6970549)]
+window indicator lower bound 0.52358519
+alpha,beta 1.0 2.0 static rate slope 1.99743756
+alpha,beta -1.0 2.0 static rate slope 1.99743756
+alpha,beta 1.0 0.5 static rate slope 2.01657856

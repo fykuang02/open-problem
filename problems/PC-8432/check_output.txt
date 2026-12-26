@@ -1,0 +1,6 @@
+exact block coefficient tests, m=1..8 passed
+eigenvalue-combination gradient max error < 2e-8
+amplitude 0.2 mass excess/a^6 0.0456544 max action drift/a^6 0.0042086
+amplitude 0.1 mass excess/a^6 0.0456544 max action drift/a^6 0.0041887
+amplitude 0.05 mass excess/a^6 0.0456544 max action drift/a^6 0.0041837
+amplitude 0.025 mass excess/a^6 0.0456544 max action drift/a^6 0.0041825

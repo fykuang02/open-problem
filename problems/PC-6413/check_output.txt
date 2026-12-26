@@ -1,0 +1,3 @@
+cycle mixed tests 282 max neighbors 2 error < 1e-12 paths 60 compatible backgrounds all killed 84
+triangle-tail mixed tests 282 max neighbors 2 error < 1e-12 paths 42 compatible backgrounds all killed 60
+star mixed tests 1272 max neighbors 5 error < 1e-12 paths 320 compatible backgrounds all killed 320

@@ -1,0 +1,8 @@
+orders 1..17, largest scaled A bound 0.693340460
+rational reserve 0.011930098  entire tail bound 0.000152588
+clock product bounds 0.666666667 1.266368105
+three geometric transforms matched, exponential mixed profile rejected
+pure-cubic control L=4 lambda interval 0.843399164 1.009608062
+pure-cubic control L=8 lambda interval 0.990405303 1.000167985
+pure-cubic control L=16 lambda interval 0.999953436 1.000000056
+first-contact slope check at ceiling 0.51 passed

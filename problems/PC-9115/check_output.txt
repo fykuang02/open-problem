@@ -1,0 +1,7 @@
+sign transport checks passed for all nonnegative bins
+sign zero-sector integrated susceptibility and endpoint gap 0.3475185 0.3475185
+normal transport checks passed for all nonnegative bins
+normal zero-sector integrated susceptibility and endpoint gap 0.33465515 0.33465515
+3 all prefixes touch at most three layers per direction
+4 all prefixes touch at most three layers per direction
+7 all prefixes touch at most three layers per direction

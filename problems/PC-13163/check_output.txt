@@ -1,0 +1,5 @@
+exact reweightings 49152 ordered comparison u 12/85
+threshold variance 0.24346966 Boolean upper bound 0.92061593
+incoming mass formula checked on 4096 states
+perimeter endpoint patterns 128 cut injection comparisons 856
+slab double counts 19

@@ -1,0 +1,6 @@
+cost and two kernel entropies 2.0547176 0.2209116 0.2209116
+raw and refill means by block 0.4249863 0.493347 0.4249863 0.493347
+inverted and direct correlation -0.4071225 -0.4071225
+cost and two kernel entropies 2.0295848 0.3045275 0.2397579
+raw and refill means by block 0.3636497 0.4860603 0.3382641 0.3898681
+inverted and direct correlation -0.2484936 -0.2484936

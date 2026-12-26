@@ -1,0 +1,8 @@
+v=-0.37 R16,R32,R64,R128 = 0.17443854 0.15364377 0.14223228 0.13633160 R_infinity=0.13368110
+v=+0.00 R16,R32,R64,R128 = 0.17443854 0.18446155 0.18698166 0.18761259 R_infinity=0.18782297
+v=+0.37 R16,R32,R64,R128 = 0.17443854 0.15364377 0.14223228 0.13633160 R_infinity=0.13368110
+Wick vs two-particle sum passed at 1e-11 in all 12 rings
+Delta=-0.5 endpoint control <C> = -0.02533800
+Delta=-0.5 continuity, double commutator, spin helix and tilt derivative passed (Frobenius error below 1e-8)
+Delta=+0.5 endpoint control <C> = 0.02533800
+Delta=+0.5 continuity, double commutator, spin helix and tilt derivative passed (Frobenius error below 1e-8)

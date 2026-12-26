@@ -1,0 +1,16 @@
+N=6 J={1: 1.0} periodic 4 anti 2 excess=0.6887821
+N=6 J={1: 1.0, 2: 0.23} periodic 4 anti 2 excess=0.9426904
+N=6 J={1: -1.0} periodic 4 anti 2 excess=0.6887821
+N=8 J={1: 1.0} periodic 4 anti 1 excess=0.6411913
+N=8 J={1: 1.0, 2: 0.23} periodic 4 anti 1 excess=0.9913809
+N=8 J={1: -1.0} periodic 4 anti 1 excess=0.6411913
+N=10 J={1: 1.0} periodic 4 anti 2 excess=0.3539809
+N=10 J={1: 1.0, 2: 0.23} periodic 4 anti 2 excess=0.5180000
+N=10 J={1: -1.0} periodic 4 anti 2 excess=0.3539809
+N= 6 gap=2.6027205  m=0.9561318  |z|=0.0576153
+N= 8 gap=1.9811487  m=0.9210355  |z|=0.0000000
+N=10 gap=1.6100425  m=0.8935370  |z|=0.0175582
+N=12 gap=1.3553610  m=0.8721036  |z|=0.0000000
+N=14 gap=1.1715749  m=0.8548035  |z|=0.0078966
+N=16 gap=1.0323209  m=0.8405593  |z|=0.0000000
+N=18 gap=0.9234552  m=0.8285808  |z|=0.0042785

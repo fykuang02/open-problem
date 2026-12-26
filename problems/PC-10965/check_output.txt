@@ -1,0 +1,34 @@
+Pure detuning
+ 20 to  50 G at 0.400 vs 1.0000 Hz   ratio 29.7469   allowed [1.0000,6.2500]
+   central outside by 4.7595x   after 3 fit-error box 4.3707x
+ 50 to  80 G at 0.400 vs 0.6400 Hz   ratio 2.8787   allowed [1.0000,2.5600]
+   central outside by 1.1245x   after 3 fit-error box 1.0478x
+ 20 to  80 G at 0.400 vs 1.6000 Hz   ratio 125.5643   allowed [1.0000,16.0000]
+   central outside by 7.8478x   after 3 fit-error box 7.1972x
+ 80 to 100 G at 1.000 vs 1.2500 Hz   ratio 0.3018   allowed [1.0000,1.5625]
+   central outside by 3.3138x   after 3 fit-error box 3.0264x
+Direct field acceleration, up to fourth power
+ 20 to  50 G at 0.180 vs 0.0288 Hz   ratio 2.1519   allowed [0.0256,1.0000]
+   central outside by 2.1519x   after 3 fit-error box 2.0789x
+ 50 to  80 G at 0.180 vs 0.0703 Hz   ratio 1.2309   allowed [0.1526,1.0000]
+   central outside by 1.2309x   after 3 fit-error box 1.1873x
+Combined detuning, field-independent and direct terms
+ 80 to 100 G at 1.000 vs 0.8000 Hz   ratio 0.1616   allowed [0.4096,1.5625]
+   central outside by 2.5351x   after 3 fit-error box 2.3331x
+ 80 to 100 G at 2.000 vs 1.6000 Hz   ratio 0.1216   allowed [0.4096,1.5625]
+   central outside by 3.3685x   after 3 fit-error box 3.0615x
+ 20 to  80 G at 1.000 vs 0.2500 Hz   ratio 2.1792   allowed [0.0039,16.0000]
+B   integral 0.05-5 Hz   full positive half   PSD at MHz   quasi-static rate (/us)   echo/Ramsey
+ 20      27.6988       33.4028    4.657e-12         0.66762      2.29336e-07
+ 50     145.7212      167.0620    4.733e-11         1.49306      4.66003e-07
+ 80     274.3128      315.7371    1.308e-10         2.05258      6.81202e-07
+100      93.5327      108.7812    2.185e-11         1.20480      3.30391e-07
+Polarized product variance ratio 100/80 0.989126
+100/80 required b at 1, 2 Hz for a=0.64
+1.0 11.857671788388277
+2.0 43.20745252940732
+Noncommuting graph checks
+200 strict two-sided matrix tests passed
+No single field-dependent scalar variance multiplier fits both frequencies
+20 to 80 G: at 0.4 Hz require >= 7.197190, at 0.05 Hz require <= 6.124811
+80 to 100 G: at 0.1 Hz require >= 0.405003, at 2.0 Hz require <= 0.326634

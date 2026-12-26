@@ -1,0 +1,13 @@
+Radius 3
+  lower endpoint residual [-0.00183, -0.00062]
+  upper endpoint residual [0.00178, 0.00300]
+  period [2.57739, 2.61197]
+  y 0.60550 overlap squared [0.99878, 0.99879]
+  y 0.60850 overlap squared [0.99850, 0.99851]
+Radius 4
+  lower endpoint residual [-0.00333, -0.00082]
+  upper endpoint residual [0.00223, 0.00486]
+  period [2.16380, 2.27482]
+  y 0.51950 overlap squared [0.99841, 0.99842]
+  y 0.52450 overlap squared [0.99747, 0.99748]
+All interval inclusions and strict endpoint signs passed.

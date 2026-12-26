@@ -1,0 +1,14 @@
+light-ray radius 0.76159416   leading pair mode -0.96402758
+Clifford wire rule: all 16 Pauli pairs
+layers 2: full cone and transfer -0.00065583796
+layers 3: full cone and transfer -0.00003908474
+layers 4: full cone and transfer +0.00003789561
+layers 5: full cone and transfer -0.00003674610
+predicted slopes -0.53160446 -0.30408732
+epsilon 0.00100: (lambda-h)/epsilon -0.52581785  amplitude/epsilon^2 -0.29935811
+epsilon 0.00010: (lambda-h)/epsilon -0.53102602  amplitude/epsilon^2 -0.30361279
+epsilon 0.00001: (lambda-h)/epsilon -0.53154662  amplitude/epsilon^2 -0.30404132
+log coefficients 0.55144113 -6.15204366
+n=10000: exact pole / resummed 0.8584622
+n=40000: exact pole / resummed 0.9275917
+n=160000: exact pole / resummed 0.9633770

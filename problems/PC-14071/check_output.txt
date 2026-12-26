@@ -1,0 +1,9 @@
+40000 labeled collisions, sorted chart, momentum and threshold checks passed
+endpoint 0.04 contraction 0.00040011
+endpoint 0.11 contraction 0.00303111
+endpoint 0.2 contraction 0.01006705
+T 0.005 scaled trial 88.586111 resistance 2.508199 current 3.290058
+T 0.001 scaled trial 91.011231 resistance 2.506942 current 3.289876
+T 0.0002 scaled trial 92.669449 resistance 2.506691 current 3.289868
+T 4e-05 scaled trial 93.559336 resistance 2.506641 current 3.289868
+trial asymptote 94.350075

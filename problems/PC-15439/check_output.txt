@@ -1,0 +1,9 @@
+segment 5 particles 1 p 0.58 ordered unequal pairs 10
+segment 6 particles 2 p 0.53 ordered unequal pairs 90
+segment 8 particles 4 p 0.68 ordered unequal pairs 1694
+segment 9 particles 4 p 0.56 ordered unequal pairs 5166
+c 0.300 rho 0.250 distance 0.000000 cutoff 17.77777778
+c 1.000 rho 0.250 distance 0.000000 cutoff 3.00000000
+c 2.000 rho 0.125 distance 0.500000 cutoff 1.19782196
+c 7.000 rho 0.250 distance 0.428571 cutoff 0.29334415
+c 8.000 rho 0.500 distance 0.000000 cutoff 0.26562500

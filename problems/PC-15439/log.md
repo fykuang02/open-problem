@@ -1,0 +1,10 @@
+# Work log · PC-15439
+
+All times in this note refer to 26 December 2026 in UTC+8. The times of the drafts and local runs use the file records. The linked trace is a selection.
+
+- Started with the positive-density problem statement, checked the accepted list and GitHub and read Labbé and Lacoin's crossover argument and height construction. Their dilute logarithmic-density heuristic led to the question of where the exponential mean can still be distinguished from fluctuations when the initial height maximum is in the bulk.
+- The naive bound on the exponential-height jump rate in terms of squared height lost the density factor in the two tails. Used the difference of two neighboring squared heights after subtracting the minimal exponential. Summation by parts then put one derivative on the kernel. Combined this with the exponential tilt of each kernel factor to get a bound small enough to stop uniformly on a mesh.
+- The total expected height difference over the whole segment can still be too large. Localized it to an expanded fluctuation band and checked that first entry into its complement would be visible at a nearby deterministic observation. For coalescence, moved from the two extremal paths to the two comparisons with a stationary middle path so that stationary corners actually contribute to the jump bracket.
+- 09:07:53 wrote the proof draft. 09:08:37–09:08:38 ran the finite-chain and threshold checks. All finite-generator identities passed. A fixed whole-segment grid missed the precise boundary of the active band at c=7 and failed the optimization tolerance. Changed the grid to include both ends of the band.
+- 09:08:46–09:08:47 reran `python -B -I -X utf8 check.py`. The four finite cases cover 6960 unequal ordered pairs. Both threshold branches passed, including 0.29334415 at c=7 and density 0.25. [Output](check_output.txt). These tests do not replace the probabilistic estimates.
+- 09:09:48 clarified the two-sided normalization of the stopping scale, the kernel sup bound, independent clocks, and the reflected hole argument after independent proof checks. No claim about an optimal window or vanishing density.

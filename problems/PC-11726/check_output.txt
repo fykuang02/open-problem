@@ -1,0 +1,5 @@
+split terms passing all cuts and fold count 87480
+times 0201 cut 0: |insertion|=0.00872717 |split|=0.00000000 |derivative|=0.00872717
+times 013230 cut 1: |insertion|=0.03754667 |split|=0.02646685 |derivative|=0.02923709
+times 201010 cut 0: |insertion|=0.13817429 |split|=0.00386000 |derivative|=0.13674832
+two-site window resets with dual exterior for both interior gates

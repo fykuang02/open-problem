@@ -1,0 +1,6 @@
+# Work log · PC-7152
+
+- Checked the official problem package, accepted records, earlier issues, the kinetic review and driven wave-turbulence literature. Compared earlier phonon diffusion and FPUT short-time work in the local archive.
+- Picked the harmonic dispersion and a real finite-range vertex suppressing the exchange branch. A phase randomization alone would leave uncontrolled products of occupations. Unitary mixing in shrinking bands restores their conditional moments with known errors, keeping each band total unchanged.
+- The direct per-band estimate of the third-order remainder lost a factor equal to the number of bands. Expanded one order further and used a cross-tree phase pairing to bound the mean third coefficient uniformly. Controlled exceptional histories separately with a smooth large-amplitude cutoff and high moments of the band fluctuations.
+- Ran `python -B -I -X utf8 check.py`. Real-force and signed-monomial quadratures agreed at lengths 4, 5 and 6. At zero momentum the finite-flight collision approached -0.0008175992, with error about 0.000000201 at flight duration 512. [Local output](check_output.txt) records all finite checks. The convergence claim is analytic.

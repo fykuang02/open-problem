@@ -1,0 +1,6 @@
+independent local tilt checks 8
+rational differences n=1..19, both coefficient projections and third test passed
+scale 0.0625 single slope, independent, coincident, J2/J1 1.0 1.3333333 0.3047619 0.4
+scale 0.04 single slope, independent, coincident, J2/J1 1.0 1.3333333 0.3047619 0.4
+scale 0.025 single slope, independent, coincident, J2/J1 1.0 1.3333333 0.3047619 0.4
+inverse criterion recurrence on 71 two-spin laws to degree 11 passed

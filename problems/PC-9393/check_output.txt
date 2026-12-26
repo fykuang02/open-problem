@@ -1,0 +1,19 @@
+path 1 max moves 2
+path 2 max moves 4
+path 3 max moves 8
+path 4 max moves 12
+path 5 max moves 18
+path 6 max moves 24
+path 7 max moves 32
+path 8 max moves 40
+path 9 max moves 50
+path 10 max moves 60
+plaquette parity optimum 2.82842712
+plaquette hopping 0.4 incompatible diagonal probability 0.05817391
+plaquette hopping 0.1 incompatible diagonal probability 0.0031387
+plaquette hopping 0.02 incompatible diagonal probability 5.633e-05
+marker Fourier index 0 energy shift 0.0
+marker Fourier index 1 energy shift 0.38268343
+marker Fourier index 2 energy shift 1.30656296
+marker Fourier index 3 energy shift 2.2304425
+marker Fourier index 4 energy shift 2.61312593

@@ -1,0 +1,8 @@
+L 2 squared log cost per site 1.485228
+L 4 squared log cost per site 3.243114
+L 8 squared log cost per site 4.188711
+L 16 squared log cost per site 4.535456
+L 32 squared log cost per site 4.644909
+eight-site tree cumulant -12341241/1048576 magnitude lower bound 9034497/1048576
+fourth-order gauge projection = direct cumulant 200698/9891025
+gauge variance 1.726611071 projection square 0.000411721

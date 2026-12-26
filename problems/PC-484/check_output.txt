@@ -1,0 +1,36 @@
+n=2 band=1.1250000 optimal=1.1250000 t=1.00000 endpoints=4.5000000,1.1250000
+n=4 band=1.9675972 optimal=2.7781752 t=0.86356 endpoints=128.0800000,4.0000000
+n=3 band=2.6332140 optimal=2.8568847 t=1.00000 endpoints=12.1527523,2.8568847
+n=4 band=0.0974561 optimal=0.3921498 t=0.88118 endpoints=0.4986243,0.4143746
+n=5 band=0.6319023 optimal=1.1523239 t=0.30138 endpoints=1.1739133,1.9926051
+n=6 band=0.2664066 optimal=1.2081782 t=0.00000 endpoints=1.2081782,1.9419159
+ell=20 nm   total=39.67545   global conserved cap=6.64178
+  D=   2 nm   cap=  0.002794   A six decades <= 0.014221
+  D=  10 nm   cap=  0.068662   A six decades <= 0.070498
+  D=  20 nm   cap=  0.245156   A six decades <= 0.133210
+  D=  50 nm   cap=  1.128914   A six decades <= 0.285856
+  D= 100 nm   cap=  3.205183   A six decades <= 0.481663
+  D= 200 nm   cap=  6.641777   A six decades <= 0.693360
+  1 decades at unit amplitude requires D >= 79.7742 nm
+  2 decades at unit amplitude requires D >= 128.9694 nm
+  6 decades at unit amplitude excluded for all D
+ell=40 nm   total=37.37605   global conserved cap=4.34238
+  D=   2 nm   cap=  0.000738   A six decades <= 0.007311
+  D=  10 nm   cap=  0.019191   A six decades <= 0.037271
+  D=  20 nm   cap=  0.074147   A six decades <= 0.073260
+  D=  50 nm   cap=  0.389216   A six decades <= 0.167846
+  D= 100 nm   cap=  1.209625   A six decades <= 0.295898
+  D= 200 nm   cap=  3.408796   A six decades <= 0.496726
+  1 decades at unit amplitude requires D >= 152.7312 nm
+  2 decades at unit amplitude excluded for all D
+  6 decades at unit amplitude excluded for all D
+ell=80 nm   total=35.57504   global conserved cap=2.54137
+  D=   2 nm   cap=  0.000198   A six decades <= 0.003790
+  D=  10 nm   cap=  0.005200   A six decades <= 0.019401
+  D=  20 nm   cap=  0.020996   A six decades <= 0.038984
+  D=  50 nm   cap=  0.122984   A six decades <= 0.094350
+  D= 100 nm   cap=  0.421769   A six decades <= 0.174724
+  D= 200 nm   cap=  1.295891   A six decades <= 0.306267
+  1 decades at unit amplitude requires D >= 293.5149 nm
+  2 decades at unit amplitude excluded for all D
+  6 decades at unit amplitude excluded for all D
