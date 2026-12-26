@@ -1,0 +1,17 @@
+same loop AA 0.800112386 BB 0.500319882 difference 0.299792504
+two loops AA 0.299792504 BB 0.000000000 difference 0.299792504
+same loop AA 0.820933852 BB 0.497730881 difference 0.323202971
+two loops AA 0.090249193 BB 0.000000000 difference 0.090249193
+ratio 1.0 limiting coefficient 1.1315693
+  -log(rate) 8.0 coefficient 1.1315503 slope 0.7135793
+  -log(rate) 12.0 coefficient 1.1315692 slope 0.7142816
+  -log(rate) 16.0 coefficient 1.1315693 slope 0.7142857
+ratio 3.0 limiting coefficient 1.5745559
+  -log(rate) 8.0 coefficient 1.5744991 slope 0.7127758
+  -log(rate) 12.0 coefficient 1.5745556 slope 0.7142767
+  -log(rate) 16.0 coefficient 1.5745559 slope 0.7142857
+ratio 30.0 limiting coefficient 2.3019229
+  -log(rate) 8.0 coefficient 2.3013559 slope 0.7050966
+  -log(rate) 12.0 coefficient 2.3019195 slope 0.7142245
+  -log(rate) 16.0 coefficient 2.3019228 slope 0.7142854
+reflection determinant normalized by C(r)^2: -0.54892007

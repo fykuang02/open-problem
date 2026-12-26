@@ -1,0 +1,4 @@
+triple degree: spherical cubic/linear coefficient ratio {0: -1/4, 2: 1/2, 3: -5/2, 4: 5/4, 5: -7/4}
+N 5 flux 8 sector size 12 lowest energy interval 16/9 16/9
+Newton cycle coefficients and formal quotient identity passed
+N 6 flux 11 sector size 58 lowest energy interval 4556/2717 4556/2717

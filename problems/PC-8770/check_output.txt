@@ -1,0 +1,5 @@
+middle vertex 6 left, right, disjoint counts 144784 144784 71974
+middle vertex 7 left, right, disjoint counts 130400 130400 53356
+middle vertex 8 left, right, disjoint counts 130400 130400 53356
+open crossings 96898 out of 262144
+shell bounds, disjoint witnesses and recurrence checks passed

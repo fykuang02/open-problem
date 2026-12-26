@@ -1,0 +1,4 @@
+sectors 2 gap 0.12500000, mean transfer 0.27900482
+sectors 3 gap 0.01882947, mean transfer 0.42585956
+sectors 8 gap 0.00047844, mean transfer 0.44073123
+sectors 17 gap 0.00001810, mean transfer 0.46960111

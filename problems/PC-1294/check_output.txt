@@ -1,0 +1,16 @@
+M=m, n, background density, mean halo, best single, optimized count
+1 1.0e-04 0.0 0.9439388 0.9528600
+1 1.0e-07 0.0 0.9984925 0.9995342
+1 1.0e-07 1.0 1.3325441 1.3330829
+2 1.0e-04 0.0 1.9075644 1.9392034
+2 1.0e-07 0.0 1.9982248 1.9994366
+2 1.0e-07 1.0 2.2488509 2.2496345
+3 1.0e-04 0.0 2.8713272 2.9293176
+3 1.0e-07 0.0 2.9979575 2.9993502
+3 1.0e-07 1.0 3.1985217 3.1995336
+mass-ratio dependence on the same static inputs, n=2, density=1e-7, halo=1
+m/M 0.25 optimized count 2.7688847
+m/M 0.50 optimized count 2.5710705
+m/M 1.00 optimized count 2.2496345
+m/M 2.00 optimized count 1.7996491
+m/M 4.00 optimized count 1.2854159

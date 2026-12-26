@@ -1,0 +1,7 @@
+cells 2 mask-denominator pairs 2 sharp 2
+cells 4 mask-denominator pairs 18 sharp 14
+cells 6 mask-denominator pairs 100 sharp 32
+cells 8 mask-denominator pairs 490 sharp 62
+cells 10 mask-denominator pairs 2268 sharp 92
+cells 12 mask-denominator pairs 10164 sharp 144
+cells 14 mask-denominator pairs 44616 sharp 184
