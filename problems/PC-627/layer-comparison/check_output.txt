@@ -1,0 +1,7 @@
+PASS cell determinants, twisted quotient and two negative controls
+PASS 65536 spin pairs per model, five layer moments and 16 response eigenvalues
+PASS Walsh entries 4096
+PASS four-colour counts 975 connected 732
+growth inequalities verified
+PASS mixed covariance bounds 750 with repeated labels 570
+PASS integrated field corrections 75
