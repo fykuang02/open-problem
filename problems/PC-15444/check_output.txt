@@ -1,0 +1,8 @@
+dimension, limiting upper tie fraction 3 4/11
+dimension, limiting upper tie fraction 4 8/23
+dimension, limiting upper tie fraction 5 16/47
+dimension, limiting upper tie fraction 6 32/95
+dimension, limiting upper tie fraction 7 64/191
+dimension, limiting upper tie fraction 8 128/383
+Verified 150 sitewise entropy inequalities
+Checked closed classes in pinned test systems 367

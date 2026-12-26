@@ -1,0 +1,7 @@
+K and checked marked multiplicities 1 3583
+K and checked marked multiplicities 2 3583
+K and checked marked multiplicities 3 3583
+K and checked marked multiplicities 4 3583
+K and checked marked multiplicities 5 3583
+K and checked marked multiplicities 6 3583
+Projection through degree 7: mass, Gaussian, resampling 0.7651179 0.5424801 0.5878272

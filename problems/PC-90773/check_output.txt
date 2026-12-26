@@ -1,0 +1,3 @@
+N, ground E, single and paired excited singlet weights, pair total, integral bound 4 -12.0000000 0.0000000 0.4052571 0.4935510 0.1047619
+N, ground E, single and paired excited singlet weights, pair total, integral bound 6 -17.3928451 0.0450208 0.1356743 0.1714166 0.0501239
+N, ground E, single and paired excited singlet weights, pair total, integral bound 8 -22.9300424 0.1669866 0.1170391 0.1486934 0.0994387

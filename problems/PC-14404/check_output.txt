@@ -1,0 +1,3 @@
+L, particles, directed links, many-particle checks 12 10 240 100
+L, particles, directed links, many-particle checks 24 20 480 100
+L, particles, directed links, many-particle checks 36 30 720 100

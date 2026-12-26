@@ -1,0 +1,9 @@
+m u lambda 0.4300000 0.0100000 0.7598113
+m u lambda 0.1300000 -0.7000000 0.2248331
+m u lambda 0.6000000 0.2000000 0.4000000
+m u lambda 0.8600000 0.7200000 0.1400000
+m u lambda 0.3700000 0.1369000 0.8631000
+q, damped min partial transpose 4 -0.02357938
+q, damped min partial transpose 5 -0.01622777
+q, damped min partial transpose 6 -0.01164833
+q, damped min partial transpose 8 -0.00674211

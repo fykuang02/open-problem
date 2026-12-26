@@ -1,0 +1,3 @@
+lambda, hit, all visited 0.2 0.8790349 0.3439374
+lambda, hit, all visited 1.0 0.8252733 0.3607409
+lambda, hit, all visited 3.0 0.8890332 0.3539472

@@ -1,0 +1,5 @@
+dimension, min shell degree, center lower score 2 2 0.223257
+dimension, min shell degree, center lower score 3 3 0.402845
+All 256 weak shell fields: exact penalty 0.678
+1024 tori with early completion: changed sector, contrast, wall 71 68 68
+test score: integrated wall norm and jump norm squared 0.36338 0.63662

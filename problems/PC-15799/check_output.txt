@@ -1,0 +1,8 @@
+m, min positive defects, alternating sectors 6 2 2
+m, min positive defects, alternating sectors 10 2 2
+m, min positive defects, alternating sectors 14 2 2
+hexagon no exterior, order-six off-diagonal coefficient 0.246093750
+h, odd gap, gap/h^6, upper, max loss 0.035 9.33984e-10 0.508079 9.98209e-07 0.00063116
+h, odd gap, gap/h^6, upper, max loss 0.06 2.36821e-08 0.507591 2.76522e-05 0.00186239
+h, odd gap, gap/h^6, upper, max loss 0.09 2.6927e-07 0.506678 0.000353809 0.00420644
+h, odd gap, gap/h^6, upper, max loss 0.14 3.79743e-06 0.504338 0.00630923 0.0101661

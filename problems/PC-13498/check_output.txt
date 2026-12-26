@@ -1,0 +1,10 @@
+spins, multiplicity, magnetic gap 3 4 1.5
+spins, multiplicity, magnetic gap 4 2 1.0
+x, truncated run sum scaled, limit 0.1 1.6560374 1.6445249
+x, truncated run sum scaled, limit 1.0 1.610181 1.6100683
+x, truncated run sum scaled, limit 4.0 1.3018544 1.3018472
+x, truncated run sum scaled, limit 12.0 0.539687 0.5396862
+fixed n, T, rescaled log heat, limiting slope 0.13 0.01 -0.986892 -1.322883
+fixed n, T, rescaled log heat, limiting slope 0.13 0.001 -1.126404 -1.322883
+fixed n, T, rescaled log heat, limiting slope 0.13 0.0001 -1.232032 -1.322883
+A, thermal break test, total variance / between / influence 1.15104 0.00736097 3.54985e-05

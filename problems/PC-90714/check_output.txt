@@ -1,0 +1,6 @@
+time, agents in test ball 1 51
+time, agents in test ball 3 84
+time, agents in test ball 5 138
+slots and graphs with no isolated vertex 2 1
+slots and graphs with no isolated vertex 4 41
+slots and graphs with no isolated vertex 6 27449

@@ -1,0 +1,8 @@
+t=2, m and c, curvature coefficient 2.06250000 0.68750000 0.56250000 0.68750000 -3.62901745
+t, per-site K 1 1.00000000
+t, per-site K 2 2.06250000
+t, per-site K 3 1.93750000
+t, per-site K 4 2.01977539
+t, per-site K 5 1.98022461
+t, per-site K 6 2.00953674
+t, per-site K 7 1.99046326

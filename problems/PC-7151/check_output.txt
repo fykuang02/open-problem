@@ -1,0 +1,4 @@
+N total-wave-prob min-x max-anomalous 47 0.0580288 0.3330147 0.0008124
+N total-wave-prob min-x max-anomalous 64 0.0588515 0.3329581 0.0008123
+N total-wave-prob min-x max-anomalous 90 0.0596518 0.3330203 0.0008121
+inverse action mismatch 3.8042261
