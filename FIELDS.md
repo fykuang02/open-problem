@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Problem index](INDEX.md) · [Releases](VERSIONS.md)
 
-Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The six submissions for PC-4354 appear separately.
+Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The seven submissions for PC-4354 appear separately.
 
 ## Statistical physics
 
@@ -240,7 +240,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H6 v3](problems/PC-4354/H6/spin-window/README.md) | H6 pair decay for a positive spin-polarization window at T &gt;= 0.24983 | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
 | [PC-4354 H3](problems/PC-4354/H3/README.md) | H3 uniform d-wave pair amplitude A &lt; 0.230496 in every ground state | [#6760](https://github.com/OpenRSI-Foundation/physics-commons/issues/6760) |
 | [PC-4354 H16](problems/PC-4354/H16/README.md) | Adjacent charge-sector gaps at U/t ≥ 11.996 on large even square tori | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
-| [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | Prepared |
+| [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
 | [PC-4417](problems/PC-4417/README.md) | A momentum rule and a dimer response identity across the level-six arc | Prepared |
 | [PC-4542](problems/PC-4542/README.md) | Rare intervals obstruct readable conserved labels on every inverse-polynomial fraction | [#5874](https://github.com/OpenRSI-Foundation/physics-commons/issues/5874) |
