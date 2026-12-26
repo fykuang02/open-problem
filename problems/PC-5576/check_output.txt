@@ -1,0 +1,3 @@
+first-copy number weights [(0, '4096/140625'), (1, '26541152/213890625'), (2, '97384412/213890625'), (3, '47755781/213890625'), (4, '3997696/23765625')]
+density and ten pair identities exact, absolute exchange 7168/140625
+kinetic identity, integrated far-pair and direct-cost bounds exact

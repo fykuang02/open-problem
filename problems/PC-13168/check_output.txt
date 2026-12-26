@@ -1,0 +1,2 @@
+binary cuts tested 32768 maximum runs 8
+interior curvature tests 4851

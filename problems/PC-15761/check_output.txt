@@ -1,0 +1,8 @@
+limiting coefficient 3.000000
+L=  5 gamma=0.207727290 scaled=3.226706
+L= 16 gamma=0.031581923 scaled=2.916037
+L= 32 gamma=0.009754640 scaled=2.882144
+L= 64 gamma=0.002921890 scaled=2.877711
+L=128 gamma=0.000854232 scaled=2.884510
+L=256 gamma=0.000244949 scaled=2.894940
+L=512 gamma=0.000069149 scaled=2.905738

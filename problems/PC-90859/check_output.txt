@@ -1,0 +1,4 @@
+states, shell energy sum, Q2, Q3: 1128 42486 251527/212064 2776712311/1913665536
+normalization slack in millionths, rounded down 5284
+trial upper in millionths, rounded up 933349
+free lower at u >= 49/50 exceeds 0.936

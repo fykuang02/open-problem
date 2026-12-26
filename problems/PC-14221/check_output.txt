@@ -1,0 +1,14 @@
+certified margin > 0.00674
+target 22.8 ps requires width > 54.8510 micro-eV
+n  hbar/width(ps)  tau_floor(ps)  any_fraction  fast_fraction
+6      19.37         36.803       0.11073       0.31647
+7      20.57         39.083       0.12204       0.34073
+8      19.37         36.803       0.11073       0.31647
+9      18.81         35.739       0.10501       0.30375
+6S doublet 230 micro-eV: destructive phase 8.991 ps, weight 0.30083
+6S doublet 390 micro-eV: destructive phase 5.302 ps, weight 0.31003
+low bound and high cap in ps^-1; maximum unsaturated fractions
+0.017544 0.057018 exponent 0.44076 linear 0.22414 quadratic 0.01546
+0.011111 0.071429 exponent 0.69583 linear 0.44335 quadratic 0.03058
+n-star exponent floor if 5S reaches 90 percent: 6.30615
+predicted upper bound on 9S T2 at that exponent 3.3045 ps

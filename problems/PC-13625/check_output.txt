@@ -1,0 +1,11 @@
+c=1.0 pair=(0.56714329,0.56714329) gap over symmetric=-0.00000000
+c=1.0 measured pressure=0.16833097 trial=0.16634291
+c=2.0 pair=(0.42630275,0.42630275) gap over symmetric=-0.00000000
+c=2.0 measured pressure=0.27088249 trial=0.26289049
+c=3.0 pair=(0.13611988,0.66473976) gap over symmetric=0.00493705
+c=3.0 measured pressure=0.34874924 trial=0.33202340
+c=4.0 pair=(0.02797077,0.89414878) gap over symmetric=0.05977385
+c=4.0 measured pressure=0.41316850 trial=0.37320263
+c=6.0 pair=(0.00273282,0.98373677) gap over symmetric=0.18316769
+c=6.0 measured pressure=0.51859270 trial=0.46482236
+availability identities and pressure trial passed

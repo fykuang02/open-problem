@@ -1,0 +1,12 @@
+5 coherence identity OK
+15 coherence identity OK
+p 0.6 predicted scaled root 0.87421747
+N 32 scaled root 0.93694165  N times error 2.00717381
+N 64 scaled root 0.90468053  N times error 1.94963598
+N 128 scaled root 0.88922872  N times error 1.92144039
+N 256 scaled root 0.88166864  N times error 1.90750153
+p 0.75 predicted scaled root 2.82143937
+N 32 scaled root 3.47953689  N times error 21.05912063
+N 64 scaled root 3.09973670  N times error 17.81102888
+N 128 scaled root 2.95095740  N times error 16.57830735
+N 256 scaled root 2.88407592  N times error 16.03495576

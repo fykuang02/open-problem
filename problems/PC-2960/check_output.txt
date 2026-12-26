@@ -1,0 +1,7 @@
+vertex 32 face 48
+dimension 2 scaled coefficients 2 3
+dimension 5 scaled coefficients 2 3
+dimension 11 scaled coefficients 2 3
+dimension 25 scaled coefficients 2 3
+minimum separation 3/4
+interior overlap test passed
