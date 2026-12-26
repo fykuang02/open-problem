@@ -4,7 +4,7 @@
 
 Research notes, proofs and reproducible calculations by [Feng-Yuan Kuang](https://github.com/fykuang02) and the contributors credited in the individual [Physics Commons](https://openrsi.foundation/openrsi-physics/) submissions.
 
-This collection covers **554 problems** across ten fields, with **322 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
+This collection covers **554 problems** across ten fields, with **323 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
 
 ## Find a result
 
@@ -34,7 +34,7 @@ python -I -B -X utf8 check.py
 python -I -B -X utf8 check_short_time.py
 ```
 
-Compare the results with [output.txt](problems/PC-8211/output.txt) and [additional_output.txt](problems/PC-8211/additional_output.txt). The [Hubbard problem](problems/PC-4354/README.md) has five submissions with separate entry points.
+Compare the results with [output.txt](problems/PC-8211/output.txt) and [additional_output.txt](problems/PC-8211/additional_output.txt). The [Hubbard problem](problems/PC-4354/README.md) has six submissions with separate entry points.
 
 ## Sources and reuse
 
