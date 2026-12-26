@@ -1,3 +1,11 @@
+# PC-90953 · Entropy convergence of unregularized kinetic ABP
+
+**Proposed full proof.** The [completion](completion/theorem.md) uses the dissipation inequality and projected balances proved below. It removes the window condition (1) by controlling marginal entropy through a space-time tensor and conditional entropy through derivatives in the unbiased coordinates. Read the initial analysis below through the weak convergence of positions, then the [second part](completion/theorem.md). Neither part assumes existence of a solution for arbitrary initial data.
+
+[Additional checks](completion/check.py) · [Output](completion/check_output.txt) · [Work log](completion/log.md)
+
+---
+
 # PC-90953 · Spatial equilibration and a necessary blow-up for failure of entropy decay
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-090953/) · [Problem proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/8110)

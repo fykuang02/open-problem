@@ -1,0 +1,4 @@
+dimension 2 collective 1 fibre identity and negative control passed
+elliptic projection and determinant identities passed
+dimension 3 collective 2 fibre identity and negative control passed
+elliptic projection and determinant identities passed

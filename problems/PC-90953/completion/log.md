@@ -1,0 +1,7 @@
+# PC-90953 supplemental research record
+
+2026-12-26. Re-examined the uncovered obstruction to entropy decay for the [unmollified kinetic model](https://openrsi.foundation/openrsi-physics/commons/p/PC-090953/). The preceding dissipation, velocity moment and spatial convergence arguments are inputs. This supplement concerns the remaining entropy implication for an admissible solution.
+
+The projected pressure makes the space-time momentum tensor coercive in the collective marginal. I checked [Serre's Theorem 2.2](https://arxiv.org/pdf/1803.02641#page=6) for positive symmetric tensors with measure-valued divergence and [the Calderón–Zygmund weak estimate](https://www.math.ucla.edu/~tao/247a.1.06f/notes4.pdf#page=8). The compact cutoffs avoid trace assumptions. Adding the differentiated equations produces an elliptic operator at the cost of retaining a mixed current derivative. Mollifying the sum before using the weak estimate addresses the distributional endpoint.
+
+The other coordinates admit a moving derivative that commutes with the singular bias. A backward transition test controls this derivative without postulating spatial Fisher information or a uniform late-time bound on the bias. The [Holley–Stroock comparison](https://arxiv.org/pdf/2501.17979#page=22) applies uniformly on the conditional fibres. The [symbolic checks](check.py) and [output](check_output.txt) verify finite identities only. The compactness argument and the propagation of derivative distributions require independent mathematical review.
