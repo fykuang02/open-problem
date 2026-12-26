@@ -1,0 +1,10 @@
+u  12    relative variance 0.010571991   scaled 1.522367
+u  24    relative variance 0.003091440   scaled 1.780669
+u  48    relative variance 0.000839742   scaled 1.934766
+u  96    relative variance 0.000219133   scaled 2.019529
+u 192    relative variance 0.000055992   scaled 2.064073
+18 translated arguments, Bessel and sphere mixture matched
+u  40    scaled max residual 2.25849
+u  80    scaled max residual 2.31125
+u 160    scaled max residual 2.33716
+u 320    scaled max residual 2.34997

@@ -1,0 +1,5 @@
+local comparisons 28665
+labels 1 states 18 second moment at t=0.4 1.0000000
+labels 2 states 324 second moment at t=0.4 2.1101481
+labels 3 states 5832 second moment at t=0.4 3.3318268
+conditional cancellation verified for all row counts with total <= 3

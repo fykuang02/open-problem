@@ -1,0 +1,7 @@
+ring sectors 8 pair collision 0.225019738
+replicas 2 expected distinct sectors 1.77498026
+replicas 3 expected distinct sectors 2.38928549
+replicas 5 expected distinct sectors 3.29754327
+replicas 8 expected distinct sectors 4.19293831
+replicas 12 expected distinct sectors 4.95041876
+low-degree shell patterns checked 10660

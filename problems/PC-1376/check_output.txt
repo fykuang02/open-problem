@@ -1,0 +1,11 @@
+4 full q 16 -500/3
+log survival coefficient per even site 92/3
+4 full leak 4 -116/3
+4 restricted q 12 -96
+4 restricted leak 0 0
+6 full q 16 -500/3
+log survival coefficient per even site 92/3
+6 full leak 4 -116/3
+6 restricted q 12 -96
+6 restricted leak 0 0
+polymer ratio bound at chosen radius 0.22427513

@@ -1,0 +1,3 @@
+128 sector distances matched the edge recursion
+nearby sectors 18 clipping changes 66
+240 joint sign symmetries and Lipschitz comparisons passed

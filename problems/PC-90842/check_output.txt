@@ -1,0 +1,6 @@
+Both spins: frequency identity, residual weights, basis sum and thermal bound passed
+free eigenvalues -1.209874 -0.185413 1.395287
+window 0.17 negative triple 0.01557627 projected bound 0.02749245
+window 0.45 negative triple 0.01799601 projected bound 0.02978006
+window 0.90 negative triple 0.01799605 projected bound 0.03437727
+Filled-mode contraction and exchange sign passed

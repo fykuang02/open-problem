@@ -1,0 +1,8 @@
+degrees 3 3 monomial grid (80, 80) minimum 2359296 constant 1697461920
+  anchor x**3/256 + 3*x**2/16 + 195*x/128 + 23/8 roots left of -2: 3
+degrees 3 4 monomial grid (80, 855) minimum 37748736 constant 127861493760
+  anchor x**3/64 + 27*x**2/64 + 83*x/32 + 267/64 roots left of -2: 3
+degrees 3 5 monomial grid (80, 8856) minimum 603979776 constant 10056306484224
+  anchor 11*x**3/256 + 55*x**2/64 + 1133*x/256 + 407/64 roots left of -2: 3
+degrees 4 4 monomial grid (1666, 1666) minimum 1358954496000000 constant 1228416965222282035200
+  anchor x**4/1280 + x**3/16 + 303*x**2/320 + 35*x/8 + 3803/640 roots left of -2: 4

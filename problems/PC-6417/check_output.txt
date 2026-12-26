@@ -1,0 +1,8 @@
+Gaussian beta .33 to .35
+16 positive pivots, inflated mass 0.93890558
+Gaussian beta .35 to .36
+16 positive pivots, inflated mass 0.96739762
+Gaussian beta .36 to .366
+16 positive pivots, inflated mass 0.99676146
+Symmetric two-point, tanh(beta) up to 43/125
+16 positive pivots, inflated mass 0.97838410

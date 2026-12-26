@@ -1,0 +1,10 @@
+alpha=0 limiting shift -1/10 1/20 1/20 ground energy -3/20
+no-bath beta 4 max level error 0.06391226
+no-bath beta 16 max level error 0.02272529
+no-bath beta 64 max level error 0.00591502
+scaled shift 0.3828394 asymptotic 0.3831192
+no-bath beta 1024 max level error 0.00037387
+truncated bath beta 1 lower 0.1100919 observed 0.3302840
+truncated bath beta 4 lower 0.3963560 observed 1.1882510
+truncated bath beta 16 lower 0.6868403 observed 2.0430197
+frequency discretization L1 test passed

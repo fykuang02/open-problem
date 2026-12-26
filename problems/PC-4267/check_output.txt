@@ -1,0 +1,7 @@
+Upper rectangle certificate 0.7655079228
+Admissible slope from rounded cap 0.653159332
+charge exponent 0.25000 phase-only ceiling T/t 0.09571210
+charge exponent 0.06250 phase-only ceiling T/t 0.02392802
+Two-spin box norm per site 1.116573773
+Link rotation 0.3 |correlation| 0.025727046 bound 0.611899292
+Link rotation 0.7 |correlation| 0.025727046 bound 0.454937885

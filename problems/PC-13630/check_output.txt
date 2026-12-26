@@ -1,0 +1,4 @@
+gamma 2 direct Z 8.5695232 max scaled segment 0.3092217
+two-row slopes 5.79422 5.69386 5.66051 limit 5.64150
+gamma 3 direct Z 8.2913849 max scaled segment 0.3079702
+two-row slopes 2.44761 2.30859 2.26211 limit 2.23607

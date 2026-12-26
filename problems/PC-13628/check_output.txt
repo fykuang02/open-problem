@@ -1,0 +1,5 @@
+ordered ladder pairs 59049 with guaranteed savings 1449
+primal and dual agree for 101 budgets
+detours verified in dimension 3 through radius 3
+detours verified in dimension 4 through radius 3
+detours verified in dimension 5 through radius 3

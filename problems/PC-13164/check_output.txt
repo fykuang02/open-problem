@@ -1,0 +1,4 @@
+centers 96 largest pair cosine 209/210
+s 1/10000 E/s^3 160000/10001
+s 1/20000 E/s^3 320000/20001
+quartic comparison E/(2 Var) 96/125

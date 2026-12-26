@@ -1,0 +1,5 @@
+measurement energy cost 0.00000627 bound 0.00203589
+entropy change 0.76412830 feedback energy cost 1.31208772
+transport second moment 0.00219860
+axial 0.041600 diagonal 0.041600 generic dark
+axial 0.091400 diagonal 0.091400 generic dark

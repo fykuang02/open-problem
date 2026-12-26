@@ -1,0 +1,9 @@
+Trial grid -0.228537252 upper -0.228367603
+Uniform endpoint lower -0.226202505
+120 deg density [0.25, 0.50] lower 0.382203074
+120 deg density [0.50, 0.80] lower -0.150210772
+120 deg density [0.80, 0.90] lower -0.214922484
+120 deg density [0.90, 0.94] lower -0.225978076
+120 deg density [0.94, 2.00] lower -0.227612894
+Certified lower minus upper 0.000754709
+Endpoint mixtures excluded also for |t'/t - 0.6| <= 1/20000

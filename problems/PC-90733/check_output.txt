@@ -1,0 +1,7 @@
+Ring oriented hop 0.16023731 matching bound 0.00018985
+Density decomposition, nested commutator and endpoint transport passed
+distance 1 pair 0.171291231 one-spin mean 0.160237307
+distance 2 pair 0.040476340 one-spin mean 0.060955939
+distance 3 pair 0.008028562 one-spin mean 0.005880549
+distance 4 pair 0.004530811 one-spin mean -0.009624844
+Cut derivative 0.007472582 checked

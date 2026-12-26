@@ -1,0 +1,7 @@
+twice-shifted absolute row error bound 0.00610370
+cells 4 error 0.00243311 min-eigenvalue 0.4992819
+minimum row witness 0.1339894
+cells 8 error 0.00245369 min-eigenvalue 0.4992341
+minimum row witness 0.1339813
+cells 32 error 0.00246529 min-eigenvalue 0.4992139
+packing contrast bound above 0.03
