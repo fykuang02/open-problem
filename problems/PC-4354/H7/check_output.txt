@@ -1,0 +1,90 @@
+== check_local.py ==
+quadratic 244710400000 -6614451872 45917463 discriminant -1194949383856495616
+PASS Fock matrices 4 onsite 8 hopping 0
+PASS Fock matrices 16 onsite 0 hopping 1
+PASS Fock matrices 64 onsite 8 hopping 1
+== verify_gap8.py ==
+plaquette cuts, blocks, positive leading minors 9 225 2304
+1 -10 -3 margin floor x 10^12 1841307997727
+2 -3 1/2 margin floor x 10^12 860026472929
+3 1/2 9/4 margin floor x 10^12 383380206625
+4 9/4 25/8 margin floor x 10^12 161294641835
+5 25/8 57/16 margin floor x 10^12 63802715540
+6 57/16 121/32 margin floor x 10^12 23158949691
+7 121/32 249/64 margin floor x 10^12 10135037277
+8 249/64 505/128 margin floor x 10^12 4799357557
+9 505/128 1017/256 margin floor x 10^12 2434793330
+10 1017/256 4 margin floor x 10^12 102097306
+11 4 69/16 margin floor x 10^12 12420457008
+12 69/16 143/32 margin floor x 10^12 16463771
+13 143/32 577/128 margin floor x 10^12 392990617
+14 577/128 1159/256 margin floor x 10^12 429806990
+15 1159/256 291/64 margin floor x 10^12 277143090
+16 291/64 1169/256 margin floor x 10^12 189008230
+17 1169/256 587/128 margin floor x 10^12 160518814
+18 587/128 1179/256 margin floor x 10^12 189332943
+19 1179/256 37/8 margin floor x 10^12 250662432
+20 37/8 597/128 margin floor x 10^12 142977332
+21 597/128 301/64 margin floor x 10^12 499305693
+22 301/64 153/32 margin floor x 10^12 811080137
+23 153/32 79/16 margin floor x 10^12 1893486713
+24 79/16 21/4 margin floor x 10^12 4934458329
+25 21/4 13/2 margin floor x 10^12 15511542217
+26 13/2 9 margin floor x 10^12 82055310389
+27 9 14 margin floor x 10^12 597298933648
+minimum margin floor x 10^12 16463771
+PASS all intervals, D_q <= 499/100 even q <= 457/100 two-particle gap <= 457/50
+== cross_gap8.py ==
+site-major blocks, rational pivots 225 2304
+1 -10 -3 margin floor x 10^12 1841307997727
+2 -3 1/2 margin floor x 10^12 860026472929
+3 1/2 9/4 margin floor x 10^12 383380206625
+4 9/4 25/8 margin floor x 10^12 161294641835
+5 25/8 57/16 margin floor x 10^12 63802715540
+6 57/16 121/32 margin floor x 10^12 23158949691
+7 121/32 249/64 margin floor x 10^12 10135037277
+8 249/64 505/128 margin floor x 10^12 4799357557
+9 505/128 1017/256 margin floor x 10^12 2434793330
+10 1017/256 4 margin floor x 10^12 102097306
+11 4 69/16 margin floor x 10^12 12420457008
+12 69/16 143/32 margin floor x 10^12 16463771
+13 143/32 577/128 margin floor x 10^12 392990617
+14 577/128 1159/256 margin floor x 10^12 429806990
+15 1159/256 291/64 margin floor x 10^12 277143090
+16 291/64 1169/256 margin floor x 10^12 189008230
+17 1169/256 587/128 margin floor x 10^12 160518814
+18 587/128 1179/256 margin floor x 10^12 189332943
+19 1179/256 37/8 margin floor x 10^12 250662432
+20 37/8 597/128 margin floor x 10^12 142977332
+21 597/128 301/64 margin floor x 10^12 499305693
+22 301/64 153/32 margin floor x 10^12 811080137
+23 153/32 79/16 margin floor x 10^12 1893486713
+24 79/16 21/4 margin floor x 10^12 4934458329
+25 21/4 13/2 margin floor x 10^12 15511542217
+26 13/2 9 margin floor x 10^12 82055310389
+27 9 14 margin floor x 10^12 597298933648
+minimum margin floor x 10^12 16463771
+PASS independent ordinary-polynomial reconstruction
+== check_windows.py ==
+Fock dimension 64 window (0, 1, 3, 5) q=1.. 4
+commutators 1080 channel identities 288 crossing entries 768 nonzero outside replacements 64
+Fock dimension 128 window (0, 2, 3, 4, 6) q=1.. 5
+commutators 3038 channel identities 490 crossing entries 2560 nonzero outside replacements 100
+Pascal ratio pairs 32896
+direct interaction error / q <= U*(52*alpha + 16*q/m)
+PASS finite CAR, channel and scalar checks
+== check_shells.py ==
+PASS symbolic G1 with overlap
+PASS symbolic two annihilators
+PASS symbolic one creator
+PASS symbolic down-spin shell increment
+20 sum p_t^2/t upper bound 21205/288 < 81
+PASS A1 and A2 scalar comparisons
+PASS resonant terms
+PASS geometry, compression and final coefficient 2199023255552
+== check_stationary.py ==
+PASS stationary square, degree 2, sectors 0..8, mass and energy entries 1152
+== check_copies.py ==
+PASS degree-five CAR compression, Fock dimension 4096 projected columns 6144
+Intervals through 4: 10 above 4: 17
+PASS identical affine coefficients including constants and zeros: 1485
