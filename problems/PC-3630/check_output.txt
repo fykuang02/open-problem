@@ -1,0 +1,11 @@
+L 18 stripes 6 independent switches 648 vertices 3888 union: no opposite plaquette edges
+L 20 stripes 4 independent switches 200 vertices 1200 union: no opposite plaquette edges
+L 22 stripes 6 independent switches 484 vertices 2904 union: no opposite plaquette edges
+L 24 stripes 8 independent switches 1728 vertices 10368 union: no opposite plaquette edges
+L 26 stripes 6 independent switches 676 vertices 4056 union: no opposite plaquette edges
+L 28 stripes 8 independent switches 1568 vertices 9408 union: no opposite plaquette edges
+L 30 stripes 10 independent switches 3600 vertices 21600 union: no opposite plaquette edges
+L 32 stripes 8 independent switches 2048 vertices 12288 union: no opposite plaquette edges
+39 axial tests L=18,20,...,42 with W_x=-2L,1,2L: all cuts and switch unions verified
+layer L 4 states 417 components 48 sectors 15
+layer L 5 states 7623 components 99 sectors 21

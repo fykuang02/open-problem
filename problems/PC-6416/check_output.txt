@@ -1,0 +1,19 @@
+n=2, masks=7, colourings=18, matrix order=7
+  q=749999999/10^9, negative pivots=2, width=2
+  q=750000001/10^9, negative pivots=1, width=2
+  t_rel lies in (1500000000/250000001,500000000/83333333)
+n=4, masks=743, colourings=2970, matrix order=743
+  q=901542782/10^9, negative pivots=2, width=14
+  q=901542783/10^9, negative pivots=1, width=14
+  t_rel lies in (750000000/49228609,1500000000/98457217)
+  q=801/1000, negative pivots=2
+n=4, masks=743, colourings=2970, matrix order=54
+  steps=0, floor(10^8 * t_rel lower bound)=112003670
+  steps=10, floor(10^8 * t_rel lower bound)=1521752116
+  steps=30, floor(10^8 * t_rel lower bound)=1523504324
+  steps=60, floor(10^8 * t_rel lower bound)=1523504360
+n=6, masks=2406862, colourings=16448400, matrix order=19260
+  steps=0, floor(10^8 * t_rel lower bound)=111437370
+  steps=10, floor(10^8 * t_rel lower bound)=1717399026
+  steps=30, floor(10^8 * t_rel lower bound)=1721346569
+  steps=60, floor(10^8 * t_rel lower bound)=1721348146

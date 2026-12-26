@@ -1,0 +1,8 @@
+4096 Gram, signed columns, core bounds, geometric sum OK
+4225 Gram, signed columns, core bounds, geometric sum OK
+10000 Gram, signed columns, core bounds, geometric sum OK
+layer 1 words 5 exact renewal OK
+layer 2 words 30 exact renewal OK
+layer 3 words 180 exact renewal OK
+layer 4 words 1080 exact renewal OK
+layer 5 words 6480 exact renewal OK

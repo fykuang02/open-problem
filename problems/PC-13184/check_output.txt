@@ -1,0 +1,5 @@
+restricted 3x3 exact integral partition and second moment matched
+root-neighbor variance 66526240/111740193
+theta=0.5 prediction=-0.333333 coefficients -0.332270 -0.333067 -0.333267
+theta=1 prediction=-1.000000 coefficients -0.996103 -0.999023 -0.999756
+theta=2 prediction=-2.666667 coefficients -2.653450 -2.663352 -2.665837

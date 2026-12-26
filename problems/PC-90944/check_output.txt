@@ -1,0 +1,6 @@
+pair integral 1.45338635 order-ten coefficient 0.024636055
+three-pulse response identity on low columns passed
+raw and padded spectral minima -0.50000 0.00000
+d=1 beta=4 polynomial exponent 2.000000
+d=2 beta=7 polynomial exponent 2.000000
+d=3 beta=10 polynomial exponent 2.000000

@@ -1,0 +1,5 @@
+Chain bridges checked through radius 7, free Z on n+1 sites = 5*2^n+1 (n=1..7).
+Pressure-maximizing oriented states: 3. Translation orbits: 2.
+Nine-state model: all 81 visible two-site weights verified.
+Lift graph: 2 components, 32 vertices each, all translations checked.
+If the two components order: 3 translation orbits of sizes 1,1,2.

@@ -1,0 +1,15 @@
+dimer states 8192 space-group orbits 67
+('G', 1, 1) 189 min -15.1573708 deficit 0.087681 exact residual 82895591 below -15.0218318 4
+('G', 1, -1) 189 min -15.1858318 deficit 0.081717 exact residual 82322298 below -15.0218318 3
+('G', -1, 1) 173 min -15.0923811 deficit 0.108318 exact residual 74668603 below -15.0218318 2
+('G', -1, -1) 173 min -15.0765563 deficit 0.113672 exact residual 72762062 below -15.0218318 1
+('M', 1, 1) 177 min -15.0967878 deficit 0.105974 exact residual 44790523 below -15.0218318 2
+('M', 1, -1) 177 min -15.1231534 deficit 0.101914 exact residual 42697129 below -15.0218318 2
+('M', -1, 1) 161 min -15.0660378 deficit 0.114775 exact residual 39853700 below -15.0218318 1
+('M', -1, -1) 161 min -15.0597288 deficit 0.116552 exact residual 40913507 below -15.0218318 1
+('K', 0, 1) 355 min -15.1150705 deficit 0.099246 exact residual 269971860 below -15.0218318 4
+('K', 0, -1) 355 min -15.1115936 deficit 0.099246 exact residual 253513078 below -15.0218318 4
+('Q', 0, 1) 335 min -15.1198799 deficit 0.098981 exact residual 256029915 below -15.0218318 2
+('Q', 0, -1) 335 min -15.1538311 deficit 0.090801 exact residual 243603270 below -15.0218318 2
+bracketing levels 0.1621169 0.1682984
+ground state per site -0.42182866 count at gap .164 68 rank 183 gap 0.3330401

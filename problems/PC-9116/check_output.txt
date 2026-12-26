@@ -1,0 +1,11 @@
+2x3 ladder, T=0.9 t=3, gauge-sector X: 0.06504030 0.03523803 0.03523803 0.34800148
+mu=0.12087946 eps=0.031250 bias=-1.388e-17 sd=2.062e-04 levels=11 proof-budget=12854386688
+mu=0.06250000 eps=0.062500 bias=+0.000e+00 sd=2.221e-04 levels=10 proof-budget=4811948032
+mu=0.06250000 eps=0.062500 bias=+0.000e+00 sd=2.198e-04 levels=10 proof-budget=4811948032
+mu=0.06298828 eps=0.062500 bias=-4.859e-04 sd=2.269e-04 levels=10 proof-budget=4811948032
+mu=0.00390625 eps=0.003906 bias=+0.000e+00 sd=1.425e-05 levels=14 proof-budget=200360353792
+mu=0.00390625 eps=0.003906 bias=+0.000e+00 sd=1.407e-05 levels=14 proof-budget=200360353792
+mu=0.00393677 eps=0.003906 bias=-3.051e-05 sd=1.497e-05 levels=14 proof-budget=200360353792
+mu=0.00024414 eps=0.000244 bias=+0.000e+00 sd=8.920e-07 levels=18 proof-budget=6035508903936
+mu=0.00024414 eps=0.000244 bias=+0.000e+00 sd=8.825e-07 levels=18 proof-budget=6035508903936
+mu=0.00024605 eps=0.000244 bias=-1.907e-06 sd=9.385e-07 levels=18 proof-budget=6035508903936

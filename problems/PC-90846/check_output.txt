@@ -1,0 +1,8 @@
+sector 1 direct 0.32462587 exchange-total 0.29866803 sum 0.62329390
+sector 2 direct 0.18646805 exchange-total 0.08620649 sum 0.27267454
+sector 3 direct 0.13187377 exchange-total 0.06226835 sum 0.19414212
+sector 4 direct 0.11937719 exchange-total 0.04854493 sum 0.16792212
+dimensionless integral 0.666666667 prefactor 7.008243886
+right sum 100 0.655052838
+right sum 1000 0.665223892
+right sum 10000 0.666493812

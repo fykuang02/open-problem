@@ -1,0 +1,15 @@
+p=1 monomials=6 covariance pairs=64 divergence residual=0
+p=2 monomials=8 covariance pairs=64 divergence residual=0
+p=3 monomials=8 covariance pairs=64 divergence residual=0
+p=4 monomials=8 covariance pairs=64 divergence residual=0
+disjoint triple n=4: maximum covariance error 0.6250000, bound 1.2500000
+disjoint triple n=8: maximum covariance error 0.1964286, bound 0.6875000
+disjoint triple n=16: maximum covariance error 0.0834263, bound 0.3593750
+disjoint triple n=32: maximum covariance error 0.0388656, bound 0.1835938
+disjoint triple n=64: maximum covariance error 0.0187043, bound 0.0927734
+replicas=2 partition tests=2 single-law residual=0
+replicas=3 partition tests=5 single-law residual=0
+replicas=4 partition tests=15 single-law residual=0
+replicas=5 partition tests=52 single-law residual=0
+replicas=6 partition tests=203 single-law residual=0
+mixture residual for indicator R12=1 at b=2: 1/16

@@ -1,0 +1,5 @@
+exact blocks 28 normalized columns 40
+N 4 paths 36 translation and involution passed
+N 6 paths 200 translation and involution passed
+N 8 paths 1156 translation and involution passed
+N 10 paths 6728 translation and involution passed

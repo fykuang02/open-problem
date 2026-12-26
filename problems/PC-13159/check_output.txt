@@ -1,0 +1,12 @@
+L=4, states=272, components=17
+  frozen=12, maximum mean flippable density=10/33
+  all-state uniform flippable density=4/17
+  gamma=1, log(projected trace)/L=0.79272170
+  full trace relative errors: 1.912e-04 1.491e-05 1.490e-06
+  gamma=2, log(projected trace)/L=0.92973348
+  full trace relative errors: 9.707e-04 9.188e-05 9.187e-06
+L=6, states=90176, components=41
+  frozen=28, maximum mean flippable density=1493/5522
+  all-state uniform flippable density=336/1409
+  gamma=1, log(projected trace)/L=0.69694646
+  gamma=2, log(projected trace)/L=0.83229772

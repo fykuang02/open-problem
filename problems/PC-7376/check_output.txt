@@ -1,0 +1,12 @@
+L=1, n=1, lambda=1, directed swaps=0
+  R=1, empty=1/2, upper bound=1/2
+L=5, n=2, lambda=1/3, directed swaps=32
+  min swap ratio=29028/68333, lower bound=3/8
+  R=1, empty=391076649/664982204, upper bound=3/4
+  R=2, empty=66212325/332491102, upper bound=3/5
+  R=3, empty=16238826/166245551, upper bound=1/2
+L=5, n=3, lambda=2, directed swaps=56
+  min swap ratio=83519/422648, lower bound=1/6
+  R=1, empty=346104034306320115/1713905710908644187, upper bound=1/3
+  R=2, empty=23218829883899125/3427811421817288374, upper bound=1/5
+  R=3, empty=3227044992815/4588770310331042, upper bound=1/7

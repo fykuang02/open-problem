@@ -1,0 +1,4 @@
+K4,4 0 1 pairs 57600 sum_ss -9840 signed_transverse -4920 unsigned 4920
+K4,4 0 5 pairs 57600 sum_ss 960 signed_transverse 480 unsigned 1760
+torus 8 two-cut identities 131 through branch 92 chain tests 24
+torus 12 two-cut identities 700 through branch 244 chain tests 24

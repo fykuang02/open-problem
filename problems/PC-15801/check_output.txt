@@ -1,0 +1,8 @@
+edge environments 72 weighted incidences per wall 4
+triangle (0, 1, 2) sum at a=1 b=2 0.666666667
+triangle (0, 1, 3) sum at a=1 b=2 0.666666667
+triangle (0, 2, 3) sum at a=1 b=2 0.666666667
+triangle (1, 2, 3) sum at a=1 b=2 0.666666667
+rooted ring words 24 spectator patterns 64 charge 6
+variational wall cost per ring at most 27/4
+threshold bracket in D/|K| 4/27 2/3
