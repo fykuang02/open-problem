@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-26T14:09:16Z",
+  "ended": "2026-12-26T15:00:26Z",
+  "events": 48,
+  "events_with_time": 48,
+  "complete": false,
+  "omitted": [
+    "Selected public research events from the primary H20 session only. Excludes user messages, private content, other problems, setup, file management, parallel agent sessions and account operations.",
+    "Tool service metadata and some calls and outputs are omitted. The timestamped excerpts include exploratory estimates superseded by the final proof. Code fragments rely on session-local helpers. The standalone certificate and its independent checks are supplied separately."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "local call IDs": "sequential labels",
+    "tool wrappers": "only visible research content retained"
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "name": "H20-public-extract.jsonl",
+      "sha256": "8f12dd52baafc0333134a6dd795da77ebe72f7811f4186907eec7d150e483212",
+      "records": 48
+    }
+  ]
+}

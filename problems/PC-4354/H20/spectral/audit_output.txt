@@ -1,0 +1,50 @@
+All bounds use units of 1e-15, rounded outward.
+Grid 40 direct L 40 target 501/1000
+Trial upper -1607507483139634
+K star lower 331119301534760
+K star upper 331119301534762
+Mean lower 159846326722101
+Mean upper 159846800327962
+Negative maximum upper 409868488985
+Negative mass upper 1640032982323
+Variance upper 903947213974
+Covariance coefficient lower 164954199777546
+Bernstein 0 lower 16494342861774
+Bernstein 1 lower 17734894825050
+Bernstein 2 lower 15499863688289
+Bernstein 3 lower 9903590494435
+Bernstein 4 lower 125264713504
+PASS at claimed coefficient 164953/1000000 and margin floor 125264713502
+Grid 52 direct L 52 target 51/100
+Trial upper -1607374429879103
+K star lower 347632348498324
+K star upper 347632348498326
+Mean lower 167466878239411
+Mean upper 167467358044645
+Negative maximum upper 314414816068
+Negative mass upper 1278285070091
+Variance upper 967837833014
+Covariance coefficient lower 174029536923663
+Bernstein 0 lower 17937399605856
+Bernstein 1 lower 19300233573060
+Bernstein 2 lower 16889506723062
+Bernstein 3 lower 10829565372867
+Bernstein 4 lower 133881903929
+PASS at claimed coefficient 43507/250000 and margin floor 133881903928
+Grid 384 tail L 768 target 51/100
+Trial upper -1607716531101177
+K star lower 362834357098697
+K star upper 362834357098699
+Mean lower 175935800827233
+Mean upper 175936286905955
+Negative maximum upper 184043353534
+Negative mass upper 787532517117
+Variance upper 1031834212383
+Covariance coefficient lower 180998242669530
+Bernstein 0 lower 18586454647866
+Bernstein 1 lower 20114961767931
+Bernstein 2 lower 17688918130830
+Bernstein 3 lower 11431019007740
+Bernstein 4 lower 267603817831
+PASS at claimed coefficient 45249/250000 and margin floor 267603817829
+PASS all three arithmetic spot checks.

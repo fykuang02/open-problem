@@ -1,6 +1,6 @@
 # PC-4354 · Hubbard model
 
-The H3, H6 and H16 results address separate blocks of the [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004354/). Each directory retains its original verification files.
+The H3, H6, H16 and H20 results address separate blocks of the [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004354/). Each directory retains its original verification files.
 
 | Block | Result | Discussion |
 |---|---|---|
@@ -9,5 +9,6 @@ The H3, H6 and H16 results address separate blocks of the [problem](https://open
 | H6 · v2 | [Eight-site improvement](../../versions/PC-4354/H6/v2/eight/README.md) | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | H6 · v3 | [Positive spin-polarization window](H6/spin-window/README.md) | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
 | H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
+| H20 | [Minimum pseudospin up to U/t = 0.510 for L ≥ 52](H20/spectral/README.md) | Prepared |
 
-See [H3](H3), [H6](H6) and [H16](H16) for the complete working trees. For v3, run the instructions inside [spin-window](H6/spin-window).
+See [H3](H3), [H6](H6), [H16](H16) and [H20](H20) for the complete working trees. For v3, run the instructions inside [spin-window](H6/spin-window).
