@@ -8,6 +8,6 @@ The H3, H6 and H16 results address separate blocks of the [problem](https://open
 | H6 · v1 | [Pair decay above the first threshold](../../versions/PC-4354/H6/v1/submission/H6.pdf) | [#5393](https://github.com/OpenRSI-Foundation/physics-commons/issues/5393) |
 | H6 · v2 | [Eight-site improvement](../../versions/PC-4354/H6/v2/eight/README.md) | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | H6 · v3 | [Positive spin-polarization window](H6/spin-window/README.md) | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
-| H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md) | Prepared |
+| H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
 
 See [H3](H3), [H6](H6) and [H16](H16) for the complete working trees. For v3, run the instructions inside [spin-window](H6/spin-window).
