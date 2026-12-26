@@ -1,3 +1,9 @@
+# PC-90953 · Stretched exponential entropy decay
+
+The [rate proof](rate/README.md) quantifies the convergence argument below and uses estimates (4), (6), (11) and (14) in the [completion](completion/theorem.md). It compares with the qualitative proof in [#9098](https://github.com/OpenRSI-Foundation/physics-commons/issues/9098). The original scope statements below refer to the earlier parts only.
+
+---
+
 # PC-90953 · Entropy convergence of unregularized kinetic ABP
 
 **Proposed full proof.** The [completion](completion/theorem.md) uses the dissipation inequality and projected balances proved below. It removes the window condition (1) by controlling marginal entropy through a space-time tensor and conditional entropy through derivatives in the unbiased coordinates. Read the initial analysis below through the weak convergence of positions, then the [second part](completion/theorem.md). Neither part assumes existence of a solution for arbitrary initial data.
