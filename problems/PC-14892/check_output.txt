@@ -1,0 +1,4 @@
+horizontal lower in millionths 18506
+vertical lower in millionths 1581212
+tail below one millionth True
+shared frequencies, squared radii 1 and 5: 0 4

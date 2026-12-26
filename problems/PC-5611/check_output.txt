@@ -1,0 +1,4 @@
+dimension 20 partially overlapping labels 60
+common compression mass 9
+cyclic third order words checked 840
+full-rank normalization exponents checked

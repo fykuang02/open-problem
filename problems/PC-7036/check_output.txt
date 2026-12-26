@@ -1,0 +1,13 @@
+even n  2 crossing stars   44 preceding Bell exponent  128 gap  1
+even n  4 crossing stars   92 preceding Bell exponent  384 gap  2
+even n  6 crossing stars  136 preceding Bell exponent  640 gap  1
+even n  8 crossing stars  180 preceding Bell exponent  896 gap  3
+even n 12 crossing stars  272 preceding Bell exponent 1408 gap  2
+even n 16 crossing stars  364 preceding Bell exponent 1920 gap  4
+even n 24 crossing stars  544 preceding Bell exponent 2944 gap  3
+even n 32 crossing stars  724 preceding Bell exponent 3968 gap  5
+even n 48 crossing stars 1088 preceding Bell exponent 6016 gap  4
+ring 3 to 4 seam 1.5961349 upper bound 1.7748239
+ring 4 to 5 seam 1.5961349 upper bound 1.7748239
+ring 5 to 6 seam 1.5961349 upper bound 1.7748239
+ring 6 to 7 seam 1.5961349 upper bound 1.7748239

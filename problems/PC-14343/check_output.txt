@@ -1,0 +1,10 @@
+surviving masks 56 of 455
+inner plateau 0.60075188
+inner 0.1 survival 0.90692080
+inner 1.0 survival 0.62969050
+inner 4.0 survival 0.60076947
+inner 20.0 survival 0.60075188
+outer 0.1 survival 0.90003429
+outer 1.0 survival 0.36196441
+outer 4.0 survival 0.02131981
+outer 20.0 survival 0.00000003

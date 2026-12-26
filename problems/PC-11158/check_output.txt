@@ -1,0 +1,4 @@
+sites 3 good 3 min variance sum 0.208745 min escape 0.066847
+sites 4 good 4 min variance sum 0.0798344 min escape 0.0768899
+sites 5 good 5 min variance sum 0.0714928 min escape 0.00569911
+sites 6 good 6 min variance sum 0.0677076 min escape 0.000800149

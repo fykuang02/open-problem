@@ -1,0 +1,8 @@
+soft k 0.2000 E -0.35823924 trimer 0.707181 gamma 0.969749 probability ratios 0.970620 0.965987 0.965726
+soft k 0.0800 E -0.35450713 trimer 0.705434 gamma 0.969239 probability ratios 0.996360 0.999482 1.005875
+soft k 0.0300 E -0.35425949 trimer 0.705314 gamma 0.969203 probability ratios 1.000109 1.002496 1.006645
+soft k 0.0125 E -0.35424660 trimer 0.705308 gamma 0.969202 probability ratios 1.000274 1.001487 1.003546
+cap test pass
+radial cutoff 0.30 number ratio 0.9834353
+radial cutoff 0.10 number ratio 0.9981289
+radial cutoff 0.03 number ratio 0.9998313

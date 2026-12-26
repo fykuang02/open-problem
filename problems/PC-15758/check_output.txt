@@ -1,0 +1,4 @@
+s= 12 V=   144 tip window / prediction 1.03292
+s= 36 V=  1296 tip window / prediction 1.00802
+s=108 V= 11664 tip window / prediction 0.99748
+s=324 V=104976 tip window / prediction 0.99748

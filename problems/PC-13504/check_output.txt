@@ -1,0 +1,14 @@
+six frequency integrals verified
+R   Coulomb slope*2pi/log(R)^2   screened slope*pi/log(R)
+20 1.0959210 0.9604699
+100 1.0269565 0.9749941
+500 1.0055256 0.9813419
+2000 0.9981825 0.9847466
+neutral four-site cost 0.07590448 vs assigned long paths 3.93787847
+neutral four-site cost 0.07750300 vs assigned long paths 10.46041818
+p=1 anchored tree-matching sum 11.8545143 <= 21.2539116
+p=2 anchored tree-matching sum 14.3012545 <= 201.5016592
+p=3 anchored tree-matching sum 12.9423994 <= 2865.5608942
+block norm 0.0343096 <= 0.0865013
+flux 0.1 change 0.000000254 <= 0.000001863
+flux 0.5 change 0.000006212 <= 0.000046582

@@ -1,0 +1,9 @@
+L 4 steps 8 max changed 6
+L 6 steps 12 max changed 6
+L 8 steps 16 max changed 6
+L 12 steps 24 max changed 6
+width 1.0 compressed 0.000835 sum 0.167420
+width 2.0 compressed 0.127016 sum 1.872247
+width 3.0 compressed 1.508922 sum 3.721254
+width 5.0 compressed 1.996546 sum 6.296328
+width 10.0 compressed 2.000000 sum 6.772287

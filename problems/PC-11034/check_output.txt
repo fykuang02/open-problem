@@ -1,0 +1,6 @@
+shell normalizations and radial series through degree nine: 171 exact
+k 1.8  gamma normalization relative error < 1e-46
+k 0.2  gamma normalization relative error < 1e-46
+k 0.003  gamma normalization relative error < 1e-46
+envelope ratio 0.0279164, limit 0.0277778
+cusp L2 ratio under quartering the shift 0.5

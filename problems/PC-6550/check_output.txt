@@ -1,0 +1,9 @@
+500 exact-selection trimer tests passed
+eta 0.00 empirical errors marginal 0.000230 corrected 0.000198 closure 0.000198
+eta 0.15 empirical errors marginal 0.000430 corrected 0.000471 closure 0.008068
+eta 0.50 empirical errors marginal 0.000702 corrected 0.000661 closure 0.026087
+eta 1.00 empirical errors marginal 0.000376 corrected 0.000376 closure 0.053239
+N 300 N times collision-free crossing discrepancy 0.2578103
+N 3000 N times collision-free crossing discrepancy 0.2580333
+N 30000 N times collision-free crossing discrepancy 0.2580553
+N 300000 N times collision-free crossing discrepancy 0.2580575

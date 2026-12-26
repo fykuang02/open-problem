@@ -1,0 +1,7 @@
+sector 1 full active rank minimum singular value 0.76849632
+sector 2 full active rank minimum singular value 0.70499976
+Born inverse-mass loss coefficient 0.111399472
+lambda 0.300 Schur 0.10749759 direct 0.10749763
+lambda 0.100 Schur 0.11358263 direct 0.11358264
+lambda 0.030 Schur 0.11241659 direct 0.11241647
+lambda 0.010 Schur 0.11177150 direct 0.11177136

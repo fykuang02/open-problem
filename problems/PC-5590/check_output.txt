@@ -1,0 +1,5 @@
+maximum added mass bound 125/384
+derivatives U-V, density power -1.4625780 -1.5631853
+r=2^-8   boundary depth / prediction 1.00460145
+r=2^-16   boundary depth / prediction 1.00009638
+r=2^-24   boundary depth / prediction 1.00000161

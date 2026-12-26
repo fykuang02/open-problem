@@ -1,0 +1,5 @@
+analytic arc orders, before and after injection: [2, 3, 4, 6]
+denominator 2 one-sided squared norm below 1002 / 1000
+denominator 10 one-sided squared norm below 1002 / 1000
+denominator 1000 one-sided squared norm below 1002 / 1000
+dyadic inverse-density integrability threshold checked
