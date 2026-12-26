@@ -1,0 +1,11 @@
+L=9, N=3, momentum index=1, dimension=9, B squared AGP per state=1.5144033, all five matrices PASS
+L=10, N=3, momentum index=2, dimension=12, B squared AGP per state=1.6841202, all five matrices PASS
+L=12, N=5, momentum index=1, dimension=66, B squared AGP per state=3.8930976, all five matrices PASS
+Order I D B Y C
+L= 128 ratios to leading terms 0.953737 0.909052 0.953794 0.938891 0.968933
+L= 129 ratios to leading terms 0.954147 0.909779 0.954147 0.959825 0.976744
+L= 512 ratios to leading terms 0.988319 0.976738 0.988323 0.984463 0.992199
+L= 513 ratios to leading terms 0.988346 0.976786 0.988346 0.989799 0.994152
+L=2048 ratios to leading terms 0.997073 0.994152 0.997073 0.996099 0.998048
+L=2049 ratios to leading terms 0.997074 0.994155 0.997074 0.997440 0.998536
+PASS

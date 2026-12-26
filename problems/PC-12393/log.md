@@ -1,0 +1,7 @@
+# PC-12393 research record
+
+2026-12-26. Checked the official statement, accepted list and all-state issue search. No same-problem predecessor was found. I read Pandey and Bar Lev on open-chain FSA, consulted the original text of the related periodic calculation PC-3548 in the research archive and compared the open-chain residual studied in #4263. I also checked the abstract and introduction of arXiv:2503.16327 for the distinction between the central tower and other zero modes.
+
+The first approach was to estimate the energy variance of an FSA eigenvector. A divergent variance is insufficient to control the weight of any selected line. I instead used antisymmetric local defects whose first derivative has an exact local source. In the interior layers I could cancel the two-slot term against a second local count. A separate commutator with directed hopping was needed for the two endpoint regions where the density of the source can vanish.
+
+Ran `python -B -I -X utf8 check.py`. The exact integer identities passed in the 103682-dimensional ring space at length 24. Two separated source slots had 16 joint output components. At lengths 8 to 16 the full kernel dimensions were 7, 13, 22, 37 and 59. Their maximal squared FSA projections were 0.9973103, 0.9947177, 0.9905580, 0.9839539 and 0.9736143. The gap theorem one might hope to obtain from perturbing projected eigenvectors is still missing. I restricted the claim to the proved obstruction to that method.

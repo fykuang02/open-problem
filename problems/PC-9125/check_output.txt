@@ -1,0 +1,4 @@
+L=6 down=any dim=64 |< -k | [V,Q] | k >|=0.2886751346 PASS
+L=12 down=1 dim=12 |< -k | [V,Q] | k >|=0.2886751346 PASS
+L=12 down=6 dim=924 |< -k | [V,Q] | k >|=0.2886751346 PASS
+Both signs tested. Cell dynamics, spin strengths and charge identities passed.

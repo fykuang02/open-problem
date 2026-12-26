@@ -1,0 +1,5 @@
+power 1 numerical nullity 1 next singular value 0.0155649
+power 2 numerical nullity 2 next singular value 0.0013413
+power 3 numerical nullity 2 next singular value 0.0001596
+width-one z 0.48910057, c1 1.27729492
+All stride partitions through width 14 checked.

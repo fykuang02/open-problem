@@ -19,6 +19,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-2559](problems/PC-2559/README.md) | An all-orders low-temperature expansion of free-end work in the pinned quartic chain | [#5597](https://github.com/OpenRSI-Foundation/physics-commons/issues/5597) |
 | [PC-2560](problems/PC-2560/README.md) | A sharp stretched-exponential tail for the free-end equilibrium spectrum | [#7421](https://github.com/OpenRSI-Foundation/physics-commons/issues/7421) |
 | [PC-2561](problems/PC-2561/README.md) | A length-uniform resolvent estimate and positive equilibrium work for the unpinned quartic chain | [#7522](https://github.com/OpenRSI-Foundation/physics-commons/issues/7522) |
+| [PC-2709](problems/PC-2709/README.md) | Two nested susceptibility measures and a logarithmic current coefficient for the SU(3) permutation chain | Prepared |
 | [PC-2945](problems/PC-2945/README.md) | Strict static improvements of the Abel and response bounds in the pinned quartic chain | [#5970](https://github.com/OpenRSI-Foundation/physics-commons/issues/5970) |
 | [PC-3087](problems/PC-3087/README.md) | Power bounds and two interaction crossovers for spin and eta transport in the Hubbard chain | [#5071](https://github.com/OpenRSI-Foundation/physics-commons/issues/5071) |
 | [PC-3088](problems/PC-3088/README.md) | A two-way current recursion test for sharp-time spin spreading and crossover scales | [#5620](https://github.com/OpenRSI-Foundation/physics-commons/issues/5620) |
@@ -45,7 +46,11 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-8538](problems/PC-8538/README.md) | A conserved transfer-matrix sign obstructs XXZ end-spin equilibration at large field | [#7982](https://github.com/OpenRSI-Foundation/physics-commons/issues/7982) |
 | [PC-8678](problems/PC-8678/README.md) | A jointly analytic density harmonic for quantum jellium | [#6823](https://github.com/OpenRSI-Foundation/physics-commons/issues/6823) |
 | [PC-8779](problems/PC-8779/README.md) | Off-diagonal ETH in shrinking frequency windows from a positive-filter concentration bound | [#7983](https://github.com/OpenRSI-Foundation/physics-commons/issues/7983) |
+| [PC-8839](problems/PC-8839/README.md) | A weak-anharmonicity Abel law and a smaller low-frequency spectral area for the random-mass chain | Prepared |
+| [PC-9125](problems/PC-9125/README.md) | An exact spin-transport map doubles any positive crossover exponent for a pair of SU(2) perturbations | Prepared |
+| [PC-9126](problems/PC-9126/README.md) | Three AGP scaling laws and exponentially degenerate first-order levels for a bilocal XX deformation | Prepared |
 | [PC-9127](problems/PC-9127/README.md) | A bilocal crossing perturbation in a homogeneous two-layer qubit circuit | [#6643](https://github.com/OpenRSI-Foundation/physics-commons/issues/6643) |
+| [PC-9418](problems/PC-9418/README.md) | A strict Toda sound-coupling sign and two bounds on eliminating the cubic charge | Prepared |
 | [PC-9483](problems/PC-9483/README.md) | Classification of local conserved quantities in the spin-one XY scar chain | [#6525](https://github.com/OpenRSI-Foundation/physics-commons/issues/6525) |
 | [PC-9484](problems/PC-9484/README.md) | A permutation-independent obstruction for finite-temperature tensor states | [#6824](https://github.com/OpenRSI-Foundation/physics-commons/issues/6824) |
 | [PC-9491](problems/PC-9491/README.md) | The proposed cubic quotient of the harmonic chain is empty | [#6641](https://github.com/OpenRSI-Foundation/physics-commons/issues/6641) |
@@ -202,6 +207,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4274](problems/PC-4274/README.md) | A two-species nearest-neighbor sector with no dimer or frozen-segment representative | [#6446](https://github.com/OpenRSI-Foundation/physics-commons/issues/6446) |
 | [PC-4278](problems/PC-4278/README.md) | One injective Type II class supports mobile-vacancy gaps of every even power | [#6464](https://github.com/OpenRSI-Foundation/physics-commons/issues/6464) |
 | [PC-4565](problems/PC-4565/README.md) | A qubit reflector with an all-length formula for the first echo | [#6038](https://github.com/OpenRSI-Foundation/physics-commons/issues/6038) |
+| [PC-4572](problems/PC-4572/README.md) | At least linearly many exact spin-one eigenstates have enhanced orbit weight at zero energy density | Prepared |
 | [PC-4573](problems/PC-4573/README.md) | Fixed-volume scarness vanishes in law but grows at least logarithmically in mean | [#7977](https://github.com/OpenRSI-Foundation/physics-commons/issues/7977) |
 | [PC-5045](problems/PC-5045/README.md) | A Class III gate with equally spaced levels in irreducible family sectors | [#6769](https://github.com/OpenRSI-Foundation/physics-commons/issues/6769) |
 | [PC-5362](problems/PC-5362/README.md) | Charge transfer with freely moving spectators at the three-halves threshold | [#5664](https://github.com/OpenRSI-Foundation/physics-commons/issues/5664) |
@@ -223,13 +229,16 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-11835](problems/PC-11835/README.md) | A sector-exact energy projection and a cancellation test for XXZ cactus factorization | [#7433](https://github.com/OpenRSI-Foundation/physics-commons/issues/7433) |
 | [PC-12054](problems/PC-12054/README.md) | Completeness for the full one-band hopping hierarchy and the bilocal quotient | [#6468](https://github.com/OpenRSI-Foundation/physics-commons/issues/6468) |
 | [PC-12055](problems/PC-12055/README.md) | The bare-charge coefficient need not decay with a purely multispin perturbation | [#6483](https://github.com/OpenRSI-Foundation/physics-commons/issues/6483) |
+| [PC-12393](problems/PC-12393/README.md) | Every fixed-width exact PXP energy packet loses its entire forward-scattering projection | Prepared |
 | [PC-12899](problems/PC-12899/README.md) | A two-moment obstruction for all higher symmetric powers of SU(d) | [#6585](https://github.com/OpenRSI-Foundation/physics-commons/issues/6585) |
 | [PC-13255](problems/PC-13255/README.md) | Sharp nearest-neighbour depth for the loss of redundant one-site records | [#6124](https://github.com/OpenRSI-Foundation/physics-commons/issues/6124) |
 | [PC-13389](problems/PC-13389/README.md) | A four-layer Choi bound improves the Haar entropy-rate deficit in every local dimension | [#5523](https://github.com/OpenRSI-Foundation/physics-commons/issues/5523) |
 | [PC-13957](problems/PC-13957/README.md) | Local revivals with exponentially small weight on every perturbed energy | [#5878](https://github.com/OpenRSI-Foundation/physics-commons/issues/5878) |
 | [PC-13959](problems/PC-13959/README.md) | Joint odd-time form factors at common disorder, with three linked spin doublets | [#5752](https://github.com/OpenRSI-Foundation/physics-commons/issues/5752) |
 | [PC-14027](problems/PC-14027/README.md) | A static Gaussian contribution to scrambling-front wandering in quartic SYK chains | [#5645](https://github.com/OpenRSI-Foundation/physics-commons/issues/5645) |
+| [PC-14065](problems/PC-14065/README.md) | Two equilibrium tests for a sharp weak XXX wall in a joint bias and time limit | Prepared |
 | [PC-14067](problems/PC-14067/README.md) | Rigorous weak- and strong-bias time windows for Heisenberg domain-wall transfer | [#7533](https://github.com/OpenRSI-Foundation/physics-commons/issues/7533) |
+| [PC-14070](problems/PC-14070/README.md) | Dressed scattering on both residual SU(2) rays of the hot SU(3) chain | Prepared |
 | [PC-14072](problems/PC-14072/README.md) | Time-first equilibration of growing blocks in the zero-field Kac ring | [#5663](https://github.com/OpenRSI-Foundation/physics-commons/issues/5663) |
 | [PC-14073](problems/PC-14073/README.md) | Exponential trapping of signed order in the exact strongly long-range Ising chain | [#5624](https://github.com/OpenRSI-Foundation/physics-commons/issues/5624) |
 | [PC-14082](problems/PC-14082/README.md) | Orthogonal component moments and a parity obstruction at even kick counts | [#6766](https://github.com/OpenRSI-Foundation/physics-commons/issues/6766) |
@@ -239,6 +248,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-14684](problems/PC-14684/README.md) | Locality from two-fermion entanglement growth, uniqueness and stability | [#6481](https://github.com/OpenRSI-Foundation/physics-commons/issues/6481) |
 | [PC-14694](problems/PC-14694/README.md) | A size-dependent saddle exponent and a quantum turnover for an integrable oscillator chain | [#6143](https://github.com/OpenRSI-Foundation/physics-commons/issues/6143) |
 | [PC-15262](problems/PC-15262/README.md) | Simultaneous finite-traversal gap bounds for boundary chaos | [#6771](https://github.com/OpenRSI-Foundation/physics-commons/issues/6771) |
+| [PC-15368](problems/PC-15368/README.md) | A width-two criterion for one Jordan block in full light-like transfers | Prepared |
 | [PC-90063](problems/PC-90063/README.md) | Sparse moving feedback cannot preserve a temperature interval | [#5960](https://github.com/OpenRSI-Foundation/physics-commons/issues/5960) |
 | [PC-90208](problems/PC-90208/README.md) | Exact three-site LTI gap termination depends on the bond representative | [#5757](https://github.com/OpenRSI-Foundation/physics-commons/issues/5757) |
 

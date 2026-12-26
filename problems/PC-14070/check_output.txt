@@ -1,0 +1,8 @@
+h 0.05000000 z 0.4    F ratio 0.8413971 target 0.8333333    kernel ratio 0.9710806
+h 0.05000000 z 2.5    F ratio 0.4249368 target 0.4444444    kernel ratio 0.9710806
+h 0.01250000 z 0.4    F ratio 0.8353928 target 0.8333333    kernel ratio 0.9924415
+h 0.01250000 z 2.5    F ratio 0.4394719 target 0.4444444    kernel ratio 0.9924415
+h 0.00312500 z 0.4    F ratio 0.8338526 target 0.8333333    kernel ratio 0.9980849
+h 0.00312500 z 2.5    F ratio 0.4431961 target 0.4444444    kernel ratio 0.9980849
+h 0.00078125 z 0.4    F ratio 0.8334635 target 0.8333333    kernel ratio 0.9995196
+h 0.00078125 z 2.5    F ratio 0.4441321 target 0.4444444    kernel ratio 0.9995196

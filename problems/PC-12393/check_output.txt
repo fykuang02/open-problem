@@ -1,0 +1,6 @@
+L 24 dimension 103682 two-source support 16 integer identities passed
+L 8 zero modes 7 max FSA weight 0.9973103 zero-FSA weight in exact kernel 0.9973068
+L 10 zero modes 13 max FSA weight 0.9947177 zero-FSA weight in exact kernel 0.9947122
+L 12 zero modes 22 max FSA weight 0.9905580 zero-FSA weight in exact kernel 0.9905445
+L 14 zero modes 37 max FSA weight 0.9839539 zero-FSA weight in exact kernel 0.9839181
+L 16 zero modes 59 max FSA weight 0.9736143 zero-FSA weight in exact kernel 0.9735268
