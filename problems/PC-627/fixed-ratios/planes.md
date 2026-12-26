@@ -191,7 +191,7 @@ $$
 \frac12\overline\gamma\le\overline\nu_i\le\frac{25}{26}\overline\gamma .
 $$
 
-In fact $\chi\gtrsim_J\xi_i\xi_j^{1/13}$ for each ordered pair of distinct axes. The bounds in (4) on $\xi$ also apply to any fixed nonzero lattice direction $b$. Indeed the inverse length $\rho(b)$ is subadditive and integer-homogeneous by Griffiths, and invariant under coordinate sign changes. Therefore
+In fact $\chi\gtrsim_J\xi_i\xi_j^{1/13}$ for each ordered pair of distinct axes. For a fixed nonzero lattice vector $b$ define $\xi_b=1/\rho(b)$, where $\rho(b)=\lim_{n\to\infty}-\log G(nb)/n$. The bounds in (4) on $\xi$ extend to $\xi_b$ with constants $c_{J,b},C_{J,b}$ allowed to depend on $b$. In particular $\xi_{m e_i}=\xi_i/m$ for positive integers $m$. Indeed the inverse length $\rho(b)$ is subadditive and integer-homogeneous by Griffiths, and invariant under coordinate sign changes. Therefore
 
 $$
 \max_i |b_i|/\xi_i\le \rho(b)\le\sum_i |b_i|/\xi_i .
