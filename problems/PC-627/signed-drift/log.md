@@ -1,0 +1,30 @@
+# Research and verification record
+
+26–27 December 2026, UTC+08. This is a working continuation for [Physics Commons PC-627](https://openrsi.foundation/openrsi-physics/commons/p/PC-000627/). The original task for this session was to check the public threads and attempt to settle the signed average for different fixed coupling ratios. OpenAI GPT-6 in Codex was used with parallel mathematical reviews, web search, GitHub read access and Python. A private record of the visible session and tool activity, including unsuccessful attempts, was retained separately from this draft.
+
+## Sequence of work
+
+1. Checked the public discussions. The new post [#9306](https://github.com/OpenRSI-Foundation/physics-commons/issues/9306#issuecomment-8097186245) initially had no comment, then received the PC-627 acknowledgement at 23:58 on 26 December. On the last check at 00:33 on 27 December, it and [#9194](https://github.com/OpenRSI-Foundation/physics-commons/issues/9194#issuecomment-8095935963) and [#9147](https://github.com/OpenRSI-Foundation/physics-commons/issues/9147#issuecomment-8094890106) each had the acknowledgement and no public review report. This check preceded the separate submission audit.
+2. Revisited the [probability law](../critical-comparison/law.md), the [thermal estimates](../fixed-ratios/thermal.md) and the [previous two-current construction](../fixed-ratios/matching.md). Searched for recent anisotropic Ising comparisons and random-current monotonicity. No monotonicity of the unconditioned current support under a coupling change was assumed. This was a research search, not a priority audit.
+3. Studied a finite inverse level with boundary leaves, a reflection across a bond plane and an independent replica expansion in parallel. The finite response gave a marked separating copy. Integrating out the outside of its source component required keeping the difference of two vacuum energies. Dropping either the induced exterior or the same-edge correction would change the conditional identities.
+4. Replaced the single band of susceptibility levels by the original smoothed width. A common cutoff of order $M\log M$ in spatial distance works up to bounded factors. Retaining the open endpoint in one of the shifted sink tails improved the axial lower bound at short distances. Combining the likelihood ratio with the length moment gave simultaneous bounds for every pair of spatial cutoffs.
+5. Tested the strength of the spatial estimates on an analytic family with one common two-point row. The family admits distinct effective powers. A diagonal term of the true covariance matrix excludes the family, providing a check against a false universality argument.
+6. Derived the reversible transition rule and used the positive row derivative to average over a full level interval. For the original sampling law we first bounded the log loss by one quarter of the log level, then improved this to one fifth by controlling a fourth moment. Partitioning the independent sink positions into rectangular cells removes a logarithm in the pointwise reverse-probability bound. Taking the smallest nonzero rescaled coordinate in the plane sum gives a constant bound for the dyadic average of the reverse factor.
+7. Independently checked the finite transport, folding, overlap, spatial probability and reverse-kernel arguments in parallel threads. Rechecked the small-displacement estimate by splitting according to the shortest axial length. The fourth-moment proof replaces a split at a variable length threshold. Neither the tests nor the reviews establish the remaining comparison of different shapes.
+
+## Reproduction
+
+All five scripts use only Python's standard library. Python 3.14.0 gave identical output with the flags `-I -B` and `-I -B -OO`. The [output](check_output.txt) includes the parameters or coverage counts. The arithmetic inputs are artificial finite examples.
+
+* [Bridges](check_bridges.py) compares spin derivatives with the parity and support expansion on a rooted triangle with one pendant. The formal logarithms are checked by polynomial interpolation. It also checks component weights, exterior corrections and the three marked types on the grid.
+* [Folding](check_folding.py) enumerates the periodic ladder with eight rungs using agreement weights 2 and 3 and field weights 1, 2, 4. It checks the reflection inequalities and a finite instance of the axial statements.
+* [Kernel](check_kernel.py) independently computes the four-spin covariance sums and the two-current transitions on cycles with five and six vertices, including coincident sites. The tests cover symmetry, detailed balance and all principal minors on the nonzero displacements.
+* [Replicas](check_replicas.py) uses a triangular prism with two weight pairs. It checks the conditional susceptibilities, the lattice condition, the first extra observation and the one-site decrements.
+
+* [Supplementary checks](audit_checks.py) test individual branches under each of the four prism inputs, both signs of the bridge correction in conjunction with the original grid, and an independent transfer-matrix formula for five cycles. The bridge variables outside exponentials are formal substitutions after differentiation.
+
+On 27 December a fresh audit separated a cutoff-specific estimate from the simultaneous estimate valid for all cutoffs. A direct split at $Z=\sqrt{mb}$ on $m\le s\le2m$ gave the [stronger tail bound](tail.md). This replaces the earlier logarithmic remainder in the one-fifth estimate by a bounded one. The submission check also added a cycle transfer-matrix calculation and eight deliberate errors, all rejected by the verification programs.
+
+The [submission audit](AUDIT.md) continues this record. The full visible session is retained privately. A [redacted selection](trace/README.md) documents work in both stages.
+
+No numerical critical coupling or measured critical exponent enters. No Monte Carlo or numerical bootstrap input is used. The scripts do not verify thermodynamic limits. Relevant source links and dependencies appear with the individual arguments.

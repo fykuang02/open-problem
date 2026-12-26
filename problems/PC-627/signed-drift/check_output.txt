@@ -1,0 +1,26 @@
+python -I -B -OO check_bridges.py
+3 spin inputs, 81 interpolation evaluations
+243 bridge means, 243 centered copy means, 729 mixed derivatives
+2808 conditional evaluations, 1512 with separating edges, 1512 with nonzero covariance correction
+8424 conditional bridge means, 8424 conditional centered copy means, 25272 conditional covariance entries
+2808 component masses, 243 marked type defects, 81 pairwise comparisons
+
+python -I -B -OO check_folding.py
+C8 x K2: 65536 spin configurations, 3 field weights
+8 reflected pairs, 16 normalized covariance bounds
+4 axial terms, 2 doublings: passed
+
+python -I -B -OO check_kernel.py
+C5, exp(K)=3/2: 25 displacement pairs, 4 Markov rows, 15 principal minors passed
+C6, exp(K)=2: 36 displacement pairs, 5 Markov rows, 31 principal minors passed
+
+python -I -B -OO check_replicas.py
+weights=(2,3) roots=(0,1) two_marks=50/173 full=71936/299209 decrements=192 third_marks=4
+weights=(2,3) roots=(0,3) two_marks=169/723 full=173857/897627 decrements=192 third_marks=4
+weights=(5,2) roots=(0,1) two_marks=19/347 full=1975/48841 decrements=192 third_marks=4
+weights=(5,2) roots=(0,3) two_marks=29/154 full=16665/97682 decrements=192 third_marks=4
+
+python -I -B -OO audit_checks.py
+Replica branches: 5832 checked, 2808 zero products, 60 positive ties, 2964 strict decreases
+Marked types: 18 log-odds derivatives, 112 groups with negative corrections
+Five cycles C3 to C7: 25 row derivatives and 5 reverse sums
