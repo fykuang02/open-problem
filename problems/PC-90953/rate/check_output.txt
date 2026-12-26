@@ -1,0 +1,5 @@
+equilibrium drift cancellation: OK
+time reflection: 5 periodic tests including the zero mode
+entropy centering: OK
+tail integral and cutoff scaling: OK
+balance exponent: 1/5
