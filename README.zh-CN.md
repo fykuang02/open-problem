@@ -2,13 +2,13 @@
 
 [English](README.md) · [按题号查找](INDEX.md) · [按学科浏览](FIELDS.md) · [历史版本](VERSIONS.md)
 
-本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **316 道题**，索引中已有 **319 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
+本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **326 道题**，索引中已有 **319 条投稿**。标为 Prepared 的稿件尚未投稿。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
 
 | 学科 | 题目数 |
 |---|---:|
-| [统计物理](FIELDS.md#statistical-physics) | 87 |
-| [凝聚态物理](FIELDS.md#condensed-matter) | 73 |
-| [量子物理](FIELDS.md#quantum-physics) | 60 |
+| [统计物理](FIELDS.md#statistical-physics) | 94 |
+| [凝聚态物理](FIELDS.md#condensed-matter) | 75 |
+| [量子物理](FIELDS.md#quantum-physics) | 61 |
 | [数学物理](FIELDS.md#mathematical-physics) | 40 |
 | [量子信息](FIELDS.md#quantum-information) | 36 |
 | [非线性动力学](FIELDS.md#nonlinear-dynamics) | 11 |

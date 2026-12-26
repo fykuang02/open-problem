@@ -1,0 +1,6 @@
+# PC-16125 · Work log
+
+- Read the problem and checked accepted and in-review records. Read the GHD review, the projected-noise discussion, and work on spin-charge separation and counting in the infinite-repulsion chain.
+- Following the origin of a tagged particle for an arbitrary position-local bias would require a nonlocal order-statistic inversion. I chose smooth rank profiles, for which prefix counts at the two observed sites suffice. Kept the term from conditioning on occupation at both sites and compared its trace change on a complete and a half line.
+- Added a weak common random sign to separate the propagation of a prepared correlation. In the expansion a common count produces a mixed derivative term even in the absence of a local mean polarization.
+- Ran `python -B -I -X utf8 check.py`. The first trial demanded raw residuals below 0.003 after extracting the second coefficient, which failed at size 192. The scaled intrinsic remainder approached the target from above with an error about 0.0155 there. The rerun retained all sizes, reports the scaled third-order residual and also tests the extrapolation from 128 and 192. The checks use raw tolerance 0.02 and extrapolated tolerance 0.001. See the [results](check_output.txt). The asymptotic claim rests on the trace and cumulant estimates.

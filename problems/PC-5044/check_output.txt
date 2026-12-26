@@ -1,0 +1,11 @@
+theta 0.000  norm distance 0.00000000  realignment defect rank 0
+theta 0.100  norm distance 0.09995834  realignment defect rank 4
+theta 0.010  norm distance 0.00999996  realignment defect rank 4
+theta 0.001  norm distance 0.00100000  realignment defect rank 4
+both parities checked through 200 layers
+moment 1 0
+moment 2 4
+moment 3 4
+moment 4 36
+moment 5 100
+moment 6 484

@@ -1,0 +1,7 @@
+{"time": "2026-12-26T08:56:14+08:00", "tool": "GitHub issues search, all states", "query": "repo:OpenRSI-Foundation/physics-commons is:issue \"PC-16126\"", "output": {"matching_issue_numbers": [], "incomplete": false}}
+{"time": "2026-12-26T08:56:16+08:00", "tool": "GET https://openrsi.foundation/openrsi-physics/commons/p/PC-016126/", "output": {"bytes": 15850, "problem": "PC-016126", "verification": "expert"}}
+{"time": "2026-12-26T09:03:17+08:00", "tool": "File creation time from filesystem metadata", "file": "check.py"}
+{"time": "2026-12-26T09:03:19+08:00", "tool": "File creation time from filesystem metadata", "file": "check_output.txt"}
+{"time": "2026-12-26T09:04:47+08:00", "tool": "File creation time from filesystem metadata", "file": "README.md"}
+{"time": "2026-12-26T09:05:16+08:00", "tool": "File creation time from filesystem metadata", "file": "log.md"}
+{"time": "2026-12-26T09:19:58+08:00", "finished": "2026-12-26T09:19:59+08:00", "tool": "python -B -I -X utf8 check.py", "exit": 0, "output": "u 0.711  d=1 amplitude 0.010140926  higher bound 2.55e-08\nu 0.712  d=1 amplitude 0.009946168  higher bound 2.44e-08\nu 0.780  d=1 amplitude 0.000402607  higher bound 9.49e-10\nDirect oscillator Weyl quadrature vs band formula: 15 checks below 1e-10\nu 0.711 R 100 center error 0.010141433\nu 0.711 R 400 center error 0.010140966\nu 0.711 R 1600 center error 0.010140936\nu 0.712 R 100 center error 0.009946706\nu 0.712 R 400 center error 0.009946209\nu 0.712 R 1600 center error 0.009946178\nquarter period normalized cross covariance -0.101356087"}
