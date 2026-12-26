@@ -1,0 +1,7 @@
+k= 2 scaled point-mass error 0.0543073 span second moment slope 1.00000000 shift variance slope 0.75000000
+k= 4 scaled point-mass error 0.0360447 span second moment slope 1.83333333 shift variance slope 0.70833333
+k= 8 scaled point-mass error 0.0500341 span second moment slope 2.59285714 shift variance slope 0.77321429
+k=16 scaled point-mass error 0.0380463 span second moment slope 3.31822899 shift variance slope 0.89205725
+k=32 scaled point-mass error 0.0231635 span second moment slope 4.02724520 shift variance slope 1.03806130
+k=64 scaled point-mass error 0.0127556 span second moment slope 4.72826590 shift variance slope 1.19769148
+All exact tests passed, k=2 through 64

@@ -1,0 +1,12 @@
+open-square Poincare constant checked via path spectrum, sides 2 to 25
+unit normal bonds, rigorous log-density lower estimates (rounded for printing)
+mu    side   log p lower estimate   charge cost upper bound   T ceiling
+1.000000    2 -5.126441e+06 0.50000000 1.55702e-04
+0.250000    4 -7.864935e+09 0.12500000 2.43926e-06
+0.062500    8 -9.395287e+12 0.03125000 3.81386e-08
+0.015625   16 -1.030792e+16 0.00781250 5.96014e-10
+two-rotor J, unit-charge gap, A-trial cost
+1.0 0.28082010 0.31010886
+10.0 0.25000098 0.26481778
+100.0 0.25000000 0.25449933
+1600.0 0.25000000 0.25110976

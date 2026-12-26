@@ -1,0 +1,1 @@
+ratio 20000 cells 107509 minimum times 1e6 >= 488 final C times 1000 >= 2302

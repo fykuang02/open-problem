@@ -1,0 +1,7 @@
+L=3, one electron of each spin, horizontal kinetic density 0.37601459
+mode 0 canonical mass 0.03653582 difference +0.33947877
+mode 1 canonical mass 0.37601459 difference +0.00000000
+tau 0.3 B 0.05609290 A 0.01767644 A/B 0.315128
+tau 1.0 B 0.03523787 A 0.03433304 A/B 0.974322
+tau 4.0 B 0.01001164 A 0.00980928 A/B 0.979787
+tau 9.0 B 0.00448578 A 0.00442302 A/B 0.986010

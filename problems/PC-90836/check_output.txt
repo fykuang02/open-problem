@@ -1,0 +1,12 @@
+side 2 maximum sharp/predicted pinned constant 0.042678
+side 3 maximum sharp/predicted pinned constant 0.044651
+side 5 maximum sharp/predicted pinned constant 0.049748
+side 8 maximum sharp/predicted pinned constant 0.054467
+nonempty-record norm squared 4.398021141
+outer radius, log(radius) times two-direction gradient cost
+4 8.2022858
+16 8.1081267
+64 8.0723779
+256 8.0542971
+1024 8.0434384
+4096 8.0361987

@@ -1,0 +1,18 @@
+two: lambda 0.10 renewal 0.07532563 killed 0.07532563
+k 3 lambda 0.1 states    6 active fraction 0.9767442 upper 1.4651163
+k 4 lambda 0.1 states   30 active fraction 0.9667345 upper 1.1326000
+k 5 lambda 0.1 states  144 active fraction 0.9608361 upper 0.9175168
+k 6 lambda 0.1 states  685 active fraction 0.9564447 upper 0.7688358
+k 7 lambda 0.1 states 3258 active fraction 0.9527981 upper 0.6604967
+two: lambda 1.00 renewal 0.64973826 killed 0.64973826
+k 3 lambda 1 states    6 active fraction 0.8571429 upper 1.2857143
+k 4 lambda 1 states   30 active fraction 0.7842263 upper 0.9187783
+k 5 lambda 1 states  144 active fraction 0.7384675 upper 0.7051737
+k 6 lambda 1 states  685 active fraction 0.7058276 upper 0.5673778
+k 7 lambda 1 states 3258 active fraction 0.6807849 upper 0.4719323
+two: lambda 5.00 renewal 1.58157807 killed 1.58157807
+k 3 lambda 5 states    6 active fraction 0.7368421 upper 1.1052632
+k 4 lambda 5 states   30 active fraction 0.6005072 upper 0.7035380
+k 5 lambda 5 states  144 active fraction 0.5139469 upper 0.4907756
+k 6 lambda 5 states  685 active fraction 0.4531652 upper 0.3642757
+k 7 lambda 5 states 3258 active fraction 0.4076843 upper 0.2826141

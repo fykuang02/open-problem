@@ -1,0 +1,4 @@
+L=8 reduced polynomial, descending: 1 461/64 18431/1024 74515/4096 12405/2048
+L=8 least positive in (0.66357, 0.66358)
+Other relative degrees through 23: positive energies > 2/3
+Degrees >=24: compression overlap <= 28336/1594323, lower bound 36442741/51018336

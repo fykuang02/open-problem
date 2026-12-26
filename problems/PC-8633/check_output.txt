@@ -1,0 +1,5 @@
+equilibrium terminal current below 1e-13, loop current 0.01734708
+marked-pair derivative -0.061133557, error below 1e-13
+h=0.020 voltage 0.108529203 chemical 0.108536630
+h=0.005 voltage 0.108539972 chemical 0.108540483
+h=0.001 voltage 0.108540707 chemical 0.108540730

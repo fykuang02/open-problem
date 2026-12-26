@@ -1,0 +1,4 @@
+N= 5 verified phases= 13 product diagonal=0.0010747 equal-energy off-diagonal=0.0013087
+N=10 verified phases= 28 product diagonal=0.0003295 equal-energy off-diagonal=0.0006713
+N=20 verified phases= 58 product diagonal=0.0000663 equal-energy off-diagonal=0.0003594
+N=40 verified phases=112 product diagonal=0.0000137 equal-energy off-diagonal=0.0001871

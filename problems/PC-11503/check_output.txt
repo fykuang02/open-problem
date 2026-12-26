@@ -1,0 +1,7 @@
+sleep 0.2 states 3213 heat 0.31896026 correction -0.01001095 bracket 0.17994225
+sleep 1.0 states 3213 heat 0.31896026 correction -0.04238781 bracket 0.14671428
+sleep 4.0 states 3213 heat 0.31896026 correction -0.10048234 bracket 0.10411440
+k=10000 t=1 radius 5.73373 Gaussian comparison 4.29193
+k=1000000000000 t=1 radius 12.16168 Gaussian comparison 7.43384
+k=1000000000 t=10000 radius 567.84547 Gaussian comparison 567.76924
+k=1000000000000 t=1e+12 radius 5256521.76976 Gaussian comparison 5256521.76976

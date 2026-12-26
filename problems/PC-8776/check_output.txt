@@ -1,0 +1,4 @@
+two-path upper 19980999/20000000 homogeneous lower 49975003/50000000
+certified gap at least 45011/100000000
+bad block probability below 2^(-249956), target 2^(-120000)
+196608 path and tile-size pairs, 125406 loop removals

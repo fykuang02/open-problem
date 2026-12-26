@@ -1,0 +1,4 @@
+32 cut and bond variances per energy density 51.694489 0.004612 0.010272
+64 cut and bond variances per energy density 54.895721 0.004645 0.010668
+128 cut and bond variances per energy density 53.868034 0.004628 0.010647
+256 cut and bond variances per energy density 54.193778 0.004633 0.010609

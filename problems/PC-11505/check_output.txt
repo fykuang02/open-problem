@@ -1,0 +1,6 @@
+sleep probability 1/3 cases 243 coalescence gain range 0 2105/6561
+sleep probability 1/2 cases 243 coalescence gain range 0 65/128
+100 stack comparisons, strict current order in 29
+x 0.1 asymptotic no-arrival lower bound 0.08831268
+x 1 asymptotic no-arrival lower bound 0.06525883
+x 4 asymptotic no-arrival lower bound 0.04116518

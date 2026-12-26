@@ -1,0 +1,7 @@
+boundary charge and interlacing on 4x4: 696 down sets
+plaquette U^3 times corrected energy 115.8547 118.9289 119.7299
+reference third coefficient 0.26981068
+U=   1000 disk third coefficient 0.27955286
+U=  10000 disk third coefficient 0.27280243
+U= 100000 disk third coefficient 0.27074823
+U=1000000 disk third coefficient 0.27010632
