@@ -1,0 +1,10 @@
+G'' grid upper 0.2309297398, continuum upper 0.2380718967
+trial r=0.4293456604, line intersection J=6.8121888595
+I upper 0.0026584201, gain lower at d=192 0.0012642497
+x 0.94 r 0.202: outer-left 0.000394009, crossing 0.000072692, outer-right 0.002963040
+x 0.94 r 0.212: outer-left 0.000548009, crossing 0.000071871, outer-right 0.002841040
+x 0.98 r 0.212: outer-left 0.000578261, crossing 0.000102123, outer-right 0.002871292
+x 0.98 r 0.220: outer-left 0.000699861, crossing 0.000094481, outer-right 0.002762492
+x 1.02 r 0.220: outer-left 0.000680635, crossing 0.000075255, outer-right 0.002743266
+x 1.02 r 0.230: outer-left 0.000830635, crossing 0.000056972, outer-right 0.002593266
+jump in J derivative exceeds 0.00070896

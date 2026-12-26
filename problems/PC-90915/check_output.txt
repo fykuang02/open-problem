@@ -1,0 +1,4 @@
+1296 ordered and backtracking tests passed
+weighted absorption OK
+frozen chain doubling powers near 7 verified
+Matsubara area and tail checks passed

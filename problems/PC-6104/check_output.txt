@@ -1,0 +1,5 @@
+b=2 recursion unit test: 2048 states, max error < 1e-13
+b=4 symmetric-sign bound: 1296 magnitude tuples
+b= 4 kappa=0.9587302 alpha=0.0300813 C=1224.978 lower power=1.000
+b= 8 kappa=0.6844805 alpha=0.2476963 C=898.295 lower power=1.500
+b=16 kappa=0.4863068 alpha=0.4282681 C=715.280 lower power=2.000

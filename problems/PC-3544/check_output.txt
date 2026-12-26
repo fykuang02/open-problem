@@ -1,0 +1,9 @@
+local bits=0 bound=0 loss=1365/4096
+local bits=1 bound=1/4 loss=341/4096
+local bits=2 bound=5/16 loss=85/4096
+local bits=3 bound=21/64 loss=21/4096
+local bits=4 bound=85/256 loss=5/4096
+local bits=5 bound=341/1024 loss=1/4096
+local bits=6 bound=1365/4096 loss=0
+centered potential: all 64 patterns reconstructed, six-site coefficient nonzero
+control: inf=2/5, mean=49/100, reweighted diagonal probability=5/8

@@ -1,0 +1,5 @@
+independent interior translates 5 9
+independent interior translates 8 36
+independent interior translates 13 121
+noncommuting trial pressure and trace bounds OK
+sorted spectral shift and log-ratio bound OK

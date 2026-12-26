@@ -1,0 +1,7 @@
+2560 open rod configurations checked
+matrix element on pair shell OK
+rate divided by g^2 nu(1-nu) 1.9346103749
+momentum grid 128 1.93268509
+momentum grid 512 1.93449012
+momentum grid 2048 1.93460286
+a two-body null mode changes on a regular triple OK

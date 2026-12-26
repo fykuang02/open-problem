@@ -1,0 +1,4 @@
+8 children, 2 labels, trees per geometry 65536
+cube: sharp nonempty 83 strict 65452
+saturation through m=64, occupied fraction 0.0001943191
+example m 392 failure lower bound 0.06494787

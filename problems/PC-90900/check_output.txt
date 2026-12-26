@@ -1,0 +1,7 @@
+262136 cuts with hidden-set choices checked
+L 4 bits 2 two-step connected, pairwise adjacent
+L 6 bits 3 two-step connected, pairwise adjacent
+L 8 bits 4 two-step connected, pairwise adjacent
+L 16 bits 8 two-step connected, pairwise adjacent
+L 32 bits 16 two-step connected, pairwise adjacent
+short-distance entropy budget 0.03872550, packing rate 0.13081204

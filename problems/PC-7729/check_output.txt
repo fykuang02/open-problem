@@ -1,0 +1,5 @@
+four insertions in three occupied bins, orders 0,2,6,10
+operator errors 1.71e-02 1.56e-05 1.16e-13 2.56e-16
+discarded nonzero singular values 44
+squared error, accumulated (loose) bound 0.43245 17.96725
+prefix tensor formula agrees at 1e-12, reverse-order discrepancy 0.210076

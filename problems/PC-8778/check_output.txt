@@ -1,0 +1,6 @@
+two-particle real-space and four-particle diagonal tests OK
+13 full sum and edge scale 0.027765 4.208754
+43 full sum and edge scale 0.062145 3.293713
+127 full sum and edge scale 0.0757 3.21379
+509 full sum and edge scale 0.081384 3.205803
+1021 full sum and edge scale 0.082358 3.205379

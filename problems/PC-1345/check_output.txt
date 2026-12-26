@@ -1,0 +1,5 @@
+four-replica enumeration: p=0.71428571 d2=-0.04081633 d3=-0.04081633
+11-particle periodic assignments: 36 loss ratios in [0.99867478, 0.99999991]
+quotient radius=0.010 mass/B=0.692055179 orbit density=0.691852476 error/r^2=2.027029
+quotient radius=0.003 mass/B=0.691870724 orbit density=0.691852476 error/r^2=2.027484
+quotient radius=0.001 mass/B=0.691854504 orbit density=0.691852476 error/r^2=2.027524

@@ -1,0 +1,7 @@
+square m 0 second difference 2.0 cell energy/site -0.500000000
+triangular m 0 second difference 0.875 cell energy/site -0.429687500
+five shells m 1 second difference 0.5 cell energy/site -0.406250000
+coincident True endpoint 0 imaginary expectation -0.375000
+coincident True endpoint 1 imaginary expectation 0.375000
+coincident False endpoint 0 imaginary expectation 0.375000
+coincident False endpoint 1 imaginary expectation -0.375000

@@ -1,0 +1,5 @@
+two ordered endpoint patterns [((2, 3), 1), ((3, 2), 1)]
+L=6 trial kinetic gain per site in units t 444104/2018481 0.22001892
+rigorous lower bound 16/117
+lower direction fraction in constrained ground sectors 8/117
+minimum number-sector density 125/351
