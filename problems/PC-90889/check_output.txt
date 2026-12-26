@@ -1,0 +1,8 @@
+n= 3   arcs=  36   dyadic pairings= 12   OK
+n= 4   arcs=  64   dyadic pairings= 16   OK
+n= 5   arcs= 100   dyadic pairings= 20   OK
+n= 8   arcs= 256   dyadic pairings= 32   OK
+n=11   arcs= 484   dyadic pairings= 44   OK
+n=16   arcs=1024   dyadic pairings= 64   OK
+n=25   arcs=2500   dyadic pairings=100   OK
+n=37   arcs=5476   dyadic pairings=148   OK

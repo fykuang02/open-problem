@@ -1,0 +1,6 @@
+# Work log · PC-11726
+
+- Read the two source papers on boundary scrambling and random environments and checked earlier issues. A mere gap in a two-point channel gives no estimate on high free cumulants. I looked for a stability criterion using only reference quantities.
+- A direct expansion of all matrix entries pays for all the copies of a fixed local kick at every time. That count gave a smallness threshold depending on the moment order. Switching to a commutator in the product rule revealed the second, splitting term. I tracked all cuts of each cyclic time list to bound the cost, and its monotone pieces to avoid imposing uniform prefactors across the number of folds.
+- The single-rise-and-fall condition can be proved by tracing emitted endpoints. The corresponding multi-fold condition remains a separate input.
+- Ran `python -B -I -X utf8 check.py`. All 87480 ternary-time split terms tested obeyed the combinatorial bounds. For times 013230 and cut 1 the single-insertion and split magnitudes were 0.03754667 and 0.02646685 and the combined derivative magnitude was 0.02923709. The two-site interval test reset its traceless channel under both choices of the inner gate. See [output](check_output.txt).

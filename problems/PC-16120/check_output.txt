@@ -1,0 +1,5 @@
+uniform rate3 0.222222222 residual_variance 0.327389118
+D 4.5  comoving errors 0.061285 0.028985 0.014564 0.007236
+half-turn rate3 0.444444444 residual_variance 1.309556470
+D 2.25  comoving errors 0.028985 0.014564 0.007236 0.003585
+Conservation, projected collision drift, polynomial residual and kinetic checks passed.

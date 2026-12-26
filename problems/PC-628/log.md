@@ -1,0 +1,6 @@
+# PC-628 · Work log
+
+- Read the square-box problem, the high-energy analysis by Rom-Kedar and Turaev and the fixed-energy persistence theorem of Broer and Huitema. Local symmetry alone could make a proposed example trivially nonergodic. Chose a wall acting anisotropically even inside the annuli.
+- The small parameter for separated tori is the inverse box size in the interaction, while the contact strength stays fixed. Disjoint radius bands keep the perturbation small in a complex neighborhood. Used nonzero radial actions and a bordered-Hessian test because individual circular orbits alone have zero Liouville measure.
+- Checked the possible disconnected-shell objection. At critical configurations all finite clusters collapse in the dilute limit and a virial identity forces the critical values towards integers. The minima have no such clusters, and a geometric path joins them inside the central disk.
+- Ran `python -B -I -X utf8 check.py`. The scaled twist determinant is −5/18. Three direct quadratures gave the scaled radial coefficient within 0.000000001 of 7/6. The annulus and bordered tests passed for 2, 5, 12 and 25 particles as shown in [output](check_output.txt). No estimate of a smallness threshold follows from the tests.
