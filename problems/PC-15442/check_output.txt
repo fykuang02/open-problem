@@ -1,0 +1,16 @@
+   1 to 2         certified floor 157950 / 1000000
+   3 to 4         certified floor  62437 / 1000000
+   5 to 6         certified floor  45447 / 1000000
+   7 to 9         certified floor  28702 / 1000000
+  10 to 13        certified floor  20304 / 1000000
+  14 to 18        certified floor  15539 / 1000000
+  19 to 25        certified floor  11368 / 1000000
+  26 to 35        certified floor   8369 / 1000000
+  36 to 50        certified floor   6106 / 1000000
+  51 to 75        certified floor   4278 / 1000000
+  76 to 115       certified floor   3262 / 1000000
+ 116 to 180       certified floor   2630 / 1000000
+ 181 to 300       certified floor   2141 / 1000000
+ 301 to 550       certified floor   1840 / 1000000
+ 551 to infinity  certified floor   1074 / 1000000
+Signed-star tests 162

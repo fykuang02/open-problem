@@ -1,0 +1,11 @@
+h s alpha derivative cross smaller-window min-Simon-margin 0.17 0.45 0.34 0.240208 0.204619 0.0478616 0.0605049
+h s alpha derivative cross smaller-window min-Simon-margin 0.25 1 0.18 0.123107 0.106646 0.0441169 0.00882698
+h s alpha derivative cross smaller-window min-Simon-margin 0.36 0.7 0.74 1.02025 0.634698 0.115689 0.256385
+Integrated tail at R=8192 for s 0.3 2608.54715
+Integrated tail at R=8192 for s 0.7 66.32893
+Integrated tail at R=8192 for s 1.0 9.01104
+u, derivative, lower bound, min cut, exterior error 0.0000000 0.2407434 0.0505659 0.9957861 0.0379009
+u, derivative, lower bound, min cut, exterior error 0.2500000 0.1554208 0.0525269 1.6519201 0.0287324
+u, derivative, lower bound, min cut, exterior error 0.5000000 0.0918911 0.0315044 1.9431632 0.0201069
+u, derivative, lower bound, min cut, exterior error 1.0000000 0.0257535 0.0079963 2.4832923 0.0080229
+FK endpoint, initial / union with independent edges / final 0.2300774 0.3121991 0.3527159

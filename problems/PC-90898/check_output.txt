@@ -1,0 +1,13 @@
+cycle length 3 positive totals 53
+cycle length 4 positive totals 270
+cycle length 5 positive totals 1372
+cycle length 6 positive totals 6937
+cycle length 7 positive totals 34995
+row N 4 mobile states 5
+row N 6 mobile states 22
+row N 8 mobile states 93
+N,d 4 2 attainable eligible totals 1
+N,d 4 3 attainable eligible totals 9
+N,d 6 3 attainable eligible totals 46
+N,d 8 4 attainable eligible totals 1281
+N,d 12 5 attainable eligible totals 95905

@@ -1,0 +1,7 @@
+c 1e-01 normalized slope 0.5931519 deficit <= 0.7006693
+c 1e-03 normalized slope 0.9349691 deficit <= 0.0700624
+c 1e-05 normalized slope 0.9930482 deficit <= 0.0070062
+t    10 tC 0.502275 resolvent 1.162036 lower 0.757324
+t   100 tC 0.472279 resolvent 2.240027 lower 1.519547
+t  1000 tC 0.480216 resolvent 3.334546 lower 2.478085
+t 10000 tC 0.490785 resolvent 4.447527 lower 3.549816

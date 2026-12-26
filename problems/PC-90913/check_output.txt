@@ -1,0 +1,4 @@
+two-site bound, endpoints 2.051984 1.768940 2.037532
+N 5 peak Qmin HS(T) tracecost 0.9729578 0.2294701 0.4803980 0.0030608
+N 13 peak Qmin HS(T) tracecost 0.9729332 0.2294337 0.4806567 0.0030788
+N 27 peak Qmin HS(T) tracecost 0.9729332 0.2294337 0.4806567 0.0030788

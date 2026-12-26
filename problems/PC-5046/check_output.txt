@@ -1,0 +1,16 @@
+K=0.69314718 L= 4 dim=16 initial repeats=0 rank=10 equal slopes=0 sumsq=3.20000000
+K=0.69314718 L= 6 dim=64 initial repeats=28 rank=35 equal slopes=7 sumsq=6.85714286
+K=0.69314718 L= 8 dim=256 initial repeats=183 rank=126 equal slopes=75 sumsq=17.77777778
+  theta=0.0001 below theta^2: 64, below 20 theta^2: 75
+  theta=0.001 below theta^2: 64, below 20 theta^2: 79
+  theta=0.01 below theta^2: 64, below 20 theta^2: 126
+  theta=.01 circular fraction r<.05=0.343750
+K=0.69314718 L=10 dim=1024 initial repeats=891 rank=462 equal slopes=451 sumsq=50.90909091
+K=1.61803399 L= 4 dim=16 initial repeats=0 rank=10 equal slopes=0 sumsq=3.20000000
+K=1.61803399 L= 6 dim=64 initial repeats=28 rank=35 equal slopes=7 sumsq=6.85714286
+K=1.61803399 L= 8 dim=256 initial repeats=183 rank=126 equal slopes=75 sumsq=17.77777778
+  theta=0.0001 below theta^2: 74, below 20 theta^2: 76
+  theta=0.001 below theta^2: 74, below 20 theta^2: 80
+  theta=0.01 below theta^2: 74, below 20 theta^2: 128
+  theta=.01 circular fraction r<.05=0.363281
+K=1.61803399 L=10 dim=1024 initial repeats=891 rank=462 equal slopes=451 sumsq=50.90909091

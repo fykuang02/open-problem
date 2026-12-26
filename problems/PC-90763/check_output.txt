@@ -1,0 +1,6 @@
+Four-qubit code passes every compression test.
+Spin flip and alternating purity sum agree.
+Sum of cut curvatures 0.263148
+Sum of cut curvatures 6.772426
+Sum of cut curvatures 21.527911
+Slopes, cut curvature and the missing Y direction verified.

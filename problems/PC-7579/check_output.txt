@@ -1,0 +1,7 @@
+Full S4 vs two-copy block dual and one-step twirl passed
+seed 0 d 6 15^(3d) Z 0 15^(3d) W 2738488868864 W/Z undefined
+seed 28 d 6 15^(3d) Z 564886477209600 15^(3d) W -98398606196736 W/Z -20853383/119715050
+seed 47 d 6 15^(3d) Z 0 15^(3d) W 1861274566656 W/Z undefined
+seed 142 d 6 15^(3d) Z 0 15^(3d) W 79674270547968 W/Z undefined
+beta 1/27 recursion loss at most 128/675
+All exact-integer simultaneous-return comparisons passed

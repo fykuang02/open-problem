@@ -1,0 +1,9 @@
+N=4 real q, trace variance=3.51159470
+N=4 circle, half sector projection norm=1.19910180
+N=6 real q, trace variance=3.14870320
+N=6 circle, half sector projection norm=1.80707914
+N=   16 scaled variance=0.8163560 log(Pnorm)/N=0.6045060
+N=   64 scaled variance=0.9540865 log(Pnorm)/N=0.7039145
+N=  256 scaled variance=0.9885216 log(Pnorm)/N=0.6939982
+N= 1024 scaled variance=0.9971304 log(Pnorm)/N=0.6962855
+N= 4096 scaled variance=0.9992826 log(Pnorm)/N=0.6929963

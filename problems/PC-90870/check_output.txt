@@ -1,0 +1,4 @@
+theta=1 c, Q, G, thermal scalar -0.286733102 1.327773063 1.311092252 4.000000000
+N=4 impacts=48 elapsed=21.4094370 mean spatial discrepancy=0.10280717 residual below 1e-9
+N=7 impacts=48 elapsed=5.4161063 mean spatial discrepancy=0.05046293 residual below 1e-9
+N=13 impacts=48 elapsed=1.9484920 mean spatial discrepancy=0.09470300 residual below 1e-9

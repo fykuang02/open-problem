@@ -1,0 +1,8 @@
+planar exterior partitions 14 terminal pairs 30
+(1, 2, 1, 0, 0) multiplicity 10 failure margin 9.499825425e-06
+(1, 3, 2, 0, 0) multiplicity 12 failure margin 0.002655996614
+(1, 3, 3, 0, 0) multiplicity 4 failure margin 0.006187699198
+(1, 4, 2, 0, 0) multiplicity 2 failure margin 0.001770790819
+(1, 4, 4, 0, 0) multiplicity 2 failure margin 0.008834195987
+bound on p 0.8548027621
+Direct repeated-channel checks passed

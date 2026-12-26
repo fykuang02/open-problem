@@ -1,0 +1,7 @@
+Ordered sextic contractions 24
+[-213/6656 + 63*sqrt(3)/6656, 0, 1/64, 0, -213/6656 - 63*sqrt(3)/6656]
+total -161/3328
+Curvature -1/4
+Maximizing triple 0.2690794229 0.4176326642 0.3132879130
+Projected product 0.035206154115
+Sharp excursion coefficient 0.466912560278

@@ -1,0 +1,9 @@
+shift 0.01 relative partition 0.996522122 layer bound 0.998061822
+shift 0.08 relative partition 0.865917003 layer bound 0.932926455
+shift 0.25 relative partition 0.106625994 layer bound 0.307910778
+coupling 0.10 free 0.48101516 deleted 0.55779702 bound 14.834941
+  mean squared density 1.000071088 Jensen check 1.000142183 max factor 0.48380494
+coupling 0.36 free 0.60364263 deleted 1.54807552 bound 14.834941
+  mean squared density 1.000548395 Jensen check 1.001096937 max factor 0.62822801
+coupling 1.10 free 0.00408110 deleted 0.31433101 bound 14.834941
+  mean squared density 1.000011164 Jensen check 1.000022220 max factor 0.00478481

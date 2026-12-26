@@ -1,0 +1,15 @@
+K=2.802775638, exponent=0.190132326
+scale=0.001 shifted energy surplus=0.000003204
+scale=0.200 shifted energy surplus=0.064681802
+scale=1.000 shifted energy surplus=0.283167802
+scale=3.000 shifted energy surplus=7.522723241
+L=   16 r=    8 I=2.28701607 signal=0.98335750 action=0.58770780 corrected log=-0.00028064
+L=   16 r=    4 I=2.06738757 signal=0.84842042 action=0.52133943 corrected log=-0.06350162
+L=   64 r=   32 I=3.16892143 signal=1.51243741 action=0.85162280 corrected log=-0.00186619
+L=   64 r=   16 I=2.94834968 signal=1.38045647 action=0.78570789 corrected log=-0.06758984
+L=  256 r=  128 I=4.05142389 signal=2.03971551 action=1.11522122 corrected log=-0.00196649
+L=  256 r=   64 I=3.83079229 signal=1.90791389 action=1.04932566 corrected log=-0.06785012
+L= 1024 r=  512 I=4.93396380 signal=2.56688171 action=1.37880167 corrected log=-0.00197287
+L= 1024 r=  256 I=4.71332845 signal=2.43509127 action=1.31290681 corrected log=-0.06786698
+L= 4096 r= 2048 I=5.81650604 signal=3.09404091 action=1.64238110 corrected log=-0.00197328
+L= 4096 r= 1024 I=5.59587046 signal=2.96225118 action=1.57648626 corrected log=-0.06786807

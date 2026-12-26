@@ -1,0 +1,8 @@
+disk lens mean 0.586503328  eta bound 0.090802821
+eta 0.08333333 w 0.10000000 drift margin 0.07820044
+eta 0.09000000 w 0.10465116 drift margin 0.00838469
+eta 0.09080282 w 0.10519188 drift margin 0.00000000
+z=4 basic=0.27465307 checker crossing=0.28696334 beta=0.28600 factor=0.99720547
+z=6 basic=0.17328680 checker crossing=0.18076970 beta=0.18000 factor=0.99607840
+Rational certificate at 143/500 factor below 499/500
+Rational certificate at 9/50 factor below 997/1000

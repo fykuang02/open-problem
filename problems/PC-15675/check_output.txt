@@ -1,0 +1,5 @@
+Cost, error bounds and guaranteed separation 2.11111111 0.24576878 0.34576878 0.40846244
+cutoff 3 deformed log ratio and max flip errors 3.5728778 0.1253451 0.1400768
+cutoff 4 deformed log ratio and max flip errors 3.5932741 0.1253535 0.1426658
+cutoff 5 deformed log ratio and max flip errors 3.5943972 0.1253553 0.1426573
+No dynamics bound is inferred from a cutoff.
