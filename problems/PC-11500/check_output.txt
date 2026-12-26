@@ -1,0 +1,6 @@
+potential entrants at 40 jumps per exterior side, unit density 4.577512849
+valid certificates 1781 unused endpoint budget 1132
+test gap 0.0400   coefficient / gap^(3/2) 145.428216
+test gap 0.0100   coefficient / gap^(3/2) 141.892501
+test gap 0.0025   coefficient / gap^(3/2) 141.043520
+physical-time and stack checks passed

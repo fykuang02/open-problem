@@ -1,0 +1,4 @@
+fourth variation, one direction: a**4/12
+fourth variation, equal amplitudes: (10*c**2 - 1)/(6*(2*c - 1)*(2*c + 1))
+threshold sign checks: OK
+triangular resonance: 3*a*b*t/2

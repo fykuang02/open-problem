@@ -1,0 +1,3 @@
+block count 506 max multiplicity 16
+column inequalities 992
+one-flip Gram bounds passed

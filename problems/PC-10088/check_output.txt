@@ -1,0 +1,6 @@
+N=  25  a+I1=0.39761476  PV I2=0.44707858
+N= 100  a+I1=0.39860997  PV I2=0.47343780
+N= 400  a+I1=0.39885918  PV I2=0.48670617
+N=1600  a+I1=0.39892150  PV I2=0.49335149
+conditional score modulo an additive constant: OK
+off-diagonal dyadic sum: OK

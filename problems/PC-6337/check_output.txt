@@ -1,0 +1,2 @@
+all proper star subsets 511 orbit strings 19171
+parent-coordinate map bijective, tree circuit matched

@@ -1,0 +1,2 @@
+register rank transitions r=1..5 and torus components: OK
+decoration identity and 256 conditional projections: OK

@@ -1,0 +1,6 @@
+R=5  two bare collision histories: 1/8 1/8
+absolute three-pair amplitude: 1/4
+R=  5  witness count= 100  three-pair majorant/R^2=9.230414
+R= 25  witness count= 324  three-pair majorant/R^2=3.629206
+R=125  witness count= 676  three-pair majorant/R^2=1.928361
+R=625  witness count=1156  three-pair majorant/R^2=1.713615

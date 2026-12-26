@@ -1,0 +1,4 @@
+n=3 k=4 lambda=0.35 states=30 active=1.24805500 sleep=0.08527833 all distances verified
+n=4 k=5 lambda=1 states=144 active=0.99692906 sleep=0.25307094 all distances verified
+n=4 k=7 lambda=3.5 states=272 active=1.48799818 sleep=0.26200182 all distances verified
+mixed correlations, variance and sleeper bound passed

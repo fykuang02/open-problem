@@ -1,0 +1,4 @@
+two three-row slabs, binary iid edge weights 1 and 5
+configurations 262144 strict lower 206164 strict upper 28288
+variance 14.208236694  sum of one-slab projection variances 13.720336914
+all interface and projection checks passed

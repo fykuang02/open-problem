@@ -1,0 +1,5 @@
+direct lower bounds times 10^6, floored: 2021 267341
+dual lower bounds times 10^6, floored: 65881 297686
+discarded negative tail below 1/10000
+Hessian / 4 exceeds 0.06 and 0.55 respectively
+sample trace thresholds: OK
