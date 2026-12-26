@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-26T13:00:15Z",
+  "ended": "2026-12-26T13:58:00Z",
+  "events": 44,
+  "events_with_time": 44,
+  "complete": false,
+  "omitted": [
+    "Selected original H16 public research events from the primary session only. Other problems, conversations, setup, private content, file management, account and publishing operations and subagent sessions are excluded.",
+    "Some calls, long outputs, scheduler details and duplicate diagnostics are omitted. The timestamped excerpts are not a replay script. Some commands rely on session-local helper functions. The complete mathematical argument and standalone checks are in the linked directory."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "local call IDs": "replaced by sequential labels"
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "name": "H16-public-extract.jsonl",
+      "sha256": "fa82e14086035fdb1951be488b3e7157bac9b21d973ffa2f9131c4036f51778f",
+      "records": 44
+    }
+  ]
+}

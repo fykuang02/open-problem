@@ -118,6 +118,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4354 H6 v2](versions/PC-4354/H6/v2/README.md) | Condensed matter | H6 eight-site bound for d-wave decay at T &gt;= 0.284703 | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | [PC-4354 H6 v3](problems/PC-4354/H6/spin-window/README.md) | Condensed matter | H6 pair decay for a positive spin-polarization window at T &gt;= 0.24983 | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
 | [PC-4354 H3](problems/PC-4354/H3/README.md) | Condensed matter | H3 uniform d-wave pair amplitude A &lt; 0.230496 in every ground state | [#6760](https://github.com/OpenRSI-Foundation/physics-commons/issues/6760) |
+| [PC-4354 H16](problems/PC-4354/H16/README.md) | Condensed matter | Adjacent charge-sector gaps at U/t ≥ 11.996 on large even square tori | Prepared |
 | [PC-4417](problems/PC-4417/README.md) | Condensed matter | A momentum rule and a dimer response identity across the level-six arc | Prepared |
 | [PC-4418](problems/PC-4418/README.md) | Mathematical physics | A negative defect multiplicity test for rational Haagerup-chain candidates | [#6138](https://github.com/OpenRSI-Foundation/physics-commons/issues/6138) |
 | [PC-4420](problems/PC-4420/README.md) | Mathematical physics | Momentum-resolved vacuum counting for the five-color Haagerup–Izumi chain | Prepared |

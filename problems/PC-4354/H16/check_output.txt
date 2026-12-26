@@ -1,0 +1,81 @@
+[check_site.py]
+PASS site U/t = 11996000000 / 1000000000 blocks 36 max size 100 positive leading minors 1024
+PASS site U/t = 12000000000 / 1000000000 blocks 36 max size 100 positive leading minors 1024
+
+[check_dimer.py]
+PASS CS dimer c 39274633/500000000 bonus 31/200 interval 2999/250 12 triples 19 smallest lower bound at (3, 3, 2) 12 slack floor in trillionths 2458524651
+
+[check_marked.py]
+PASS: all positive charges on 7 sites
+configurations 897
+deletions 4032
+doublon moves 6174
+holon moves 2142
+marked pairs 97048
+oriented paths 33705
+
+[check_ims.py]
+PASS exact full Fock IMS and spectator isometry
+backgrounds 393 paths 4362 basis states 1586 nonzero ordered kinetic matrix entries 23160 lifted matrix checks 78180 sign corrections 10452
+
+[check_dimer_operator.py]
+PASS dimer bound below -0.00245 on [11.996, 12] for 19 triples
+PASS operator identity for (a,b,r) (0, 0, 0) columns 1
+PASS operator identity for (a,b,r) (1, 0, 0) columns 4
+PASS operator identity for (a,b,r) (1, 1, 0) columns 16
+PASS operator identity for (a,b,r) (1, 1, 1) columns 16
+PASS operator identity for (a,b,r) (2, 1, 1) columns 64
+PASS operator identity for (a,b,r) (2, 2, 2) columns 256
+PASS operator identity for (a,b,r) (1, 1, 1) columns 256
+PASS 613 columns in 7 environments
+
+[check_site_charpoly.py]
+PASS 1499500000 / 125000000 extra rho 0 / 125000000 blocks 36 degree 1024 nnz 19712
+PASS 1499500000 / 125000000 extra rho 1250 / 125000000 blocks 36 degree 1024 nnz 19712
+PASS 1500000000 / 125000000 extra rho 0 / 125000000 blocks 36 degree 1024 nnz 19712
+PASS 1500000000 / 125000000 extra rho 1250 / 125000000 blocks 36 degree 1024 nnz 19712
+
+[Upstream worker replay with the pinned analytic stage, 18 shards]
+SELFTEST OK 3fd5555555555555 3fd5555555555556 3f6ffffffffffc80 0000000000000000
+n_dim_ids 67
+dim_marg_12 [0.00089815279615101288754446212936588816627808249192092401 +/- 7.63e-57]
+dim_marg_mono [0.0009 +/- 5.12e-5]
+n_ric 137025
+min_sl [9.82356807932051722867413946163337615556577078978432e-12 +/- 6.83e-63]
+eta_tail [0.2344813125018770813842188790207223049831494088095478 +/- 5.30e-53]
+n_poly_pts 34438
+min_poly_sl [0.00406034998951477160010791559377420905141530055372113358 +/- 9.09e-57]
+S_L_ub [2.08360358410643819976384429078910597628444973994519757596 +/- 2.39e-57]
+Delta0 [0.23059347940605518530561960066597338544594947945896248141 +/- 6.29e-57]
+slope_lb [0.474055222737714517364082698977523534975901986397009143732 +/- 2.85e-58]
+INPUTS READY 5.255241800099611
+worker finished 1 234 459.19
+worker finished 4 234 464.82
+worker finished 0 117 650.79
+worker finished 7 233 659.91
+worker finished 5 117 660.08
+worker finished 3 117 676.47
+worker finished 2 117 688.3
+worker finished 6 117 926.67
+worker finished 8 117 972.89
+worker finished 10 233 983.33
+worker finished 13 233 1169.54
+worker finished 9 117 1251.84
+worker finished 11 116 1370.88
+worker finished 16 233 1375.54
+worker finished 15 116 1379.28
+worker finished 12 116 1382.46
+worker finished 14 116 1382.72
+worker finished 17 116 1435.04
+min margin 1292 [3.81425501539034500161646362714762403811619151383638381958e-6 +/- 7.82e-65]
+max error 668 0.0175443378962252018171685818970217951573431491851806640625
+min Barta 673 0.0124635226336657634060856025826069526374340057373046875000
+split, r6, max n0, pcg it 2414 1140 896 57751738
+VERIFIED 2799 1436.5212858999148
+
+[check_boxes.py]
+PASS 2799 rows in ID order, 1400 Q1 and 1399 Q0
+min margin 2251538755224601/590295810358705651712 at ID 1292
+max error 5056811111161721/288230376151711744 min Barta ratio 449045727109607/36028797018963968
+split 2414 r6 1140 max n0 896 total PCG iterations 57751738
+SHA-256 of rows with LF endings 102ff2896d2b0817d41b14069793f9b020d6bf6658431e89da49de1bbbcd4b3c
