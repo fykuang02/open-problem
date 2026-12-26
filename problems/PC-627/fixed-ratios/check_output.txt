@@ -1,0 +1,7 @@
+spin sum chi 1057248803289600000/486109488560857697
+spin derivatives 703816086383877306329972759761920000/236302434868898640173619628284143809 646458311918388091275826935966720000/236302434868898640173619628284143809 570575804732545612411033621632000000/236302434868898640173619628284143809
+PASS current cluster size, three disconnection identities and multiplicity controls
+PASS all nine plane derivatives via separated currents with aligned sinks
+PASS first-exit tests including interior targets 1016
+PASS FK log response, 4096 bond configurations
+PASS annulus constants, conservative margin 151/250000

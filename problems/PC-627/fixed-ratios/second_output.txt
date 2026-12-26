@@ -1,0 +1,10 @@
+nonuniform PASS responses and bridges 175 with repeated labels 133
+nonuniform PASS connection bounds 875 and root-overlap control
+nonuniform E|C0| - chi(0) = 47505687808546268452/540981121304342167137
+nonuniform PASS first-exit bounds 375
+prism PASS responses and bridges 324 with repeated labels 216
+prism PASS connection bounds 1944 and root-overlap control
+prism E|C0| - chi(0) = 0
+prism PASS first-exit bounds 1116
+prism PASS both plane responses, degree 2
+prism PASS both plane responses, degree 1

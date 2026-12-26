@@ -1,0 +1,7 @@
+# Research trajectory for PC-627, fixed ratios
+
+[events.jsonl](events.jsonl) contains timestamped selections from the visible research and review sessions on 26 December 2026. Timestamps are in UTC. Add eight hours to compare them with the [research log](../log.md). The first phase starts with the follow-up on [#5389](https://github.com/OpenRSI-Foundation/physics-commons/issues/5389). See its [pinned materials](https://github.com/fykuang02/PC-627/tree/465a412d89dd289be4a3969f1df768d729098a6f) for the separate earlier contribution.
+
+Each line is one JSON object. The fields identify the time, thread by research topic, and event. Search entries give queries, including exploratory ones. Draft entries preserve selected formulas or code fragments from the editing calls, with patch markers removed. They can predate corrections. The progress excerpts are in the original Chinese. The two early cube outputs show the addition of the plane derivatives. The later records include the independent program and the negative controls. The [review](../AUDIT.md) explains the corrections.
+
+This public selection uses a custom format. It omits private conversations, account data, machine and session identifiers, raw search results, unrelated material and routine tool traffic. The original visible sessions and a fuller local record are retained separately. Only the final proofs in the parent folder state the claims.
