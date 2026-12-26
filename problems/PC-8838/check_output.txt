@@ -1,0 +1,8 @@
+mass derivative and interlacing max derivative error < 1e-7
+recurrence degree 0 coefficient -0.125
+recurrence degree 2 coefficient -0.230625
+recurrence degree 4 coefficient 9.1303687
+recurrence degree 6 coefficient 133.5653732
+cut integral order 1 monomials 87 residual coefficients < 1e-10
+cut integral order 2 monomials 471 residual coefficients < 1e-10
+positive filtered energy 10.1093236 core restriction verified

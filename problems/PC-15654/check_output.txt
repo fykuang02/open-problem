@@ -1,0 +1,6 @@
+W 2 d 49 radial pair and block identities passed
+W 3 d 135 radial pair and block identities passed
+W 5 d 240 radial pair and block identities passed
+time 0.8 seam error 1.022e-09 Duhamel matched
+time 5.0 seam error 0.004266 Duhamel matched
+time 20.0 seam error 0.2592 Duhamel matched

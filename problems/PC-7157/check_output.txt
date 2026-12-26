@@ -1,0 +1,11 @@
+y 0.018 range 1.954781 2.046661
+y 0.1 range 1.866248 2.148477
+y 0.56 range 1.730917 2.475777
+y 1.5 range 1.320075 2.629693
+y 5.0 range 1.480782 2.089529
+nonzero mean causes depletion or sign failure in soft cell
+T 1.0 q 1.0 decay 15.450743
+T 0.5 q 2.0 decay 107.605224
+T 3.0 q -1.0 decay 4.134318
+T 3.0 q 8.0 decay 115.172247
+common amplitude 15.450743

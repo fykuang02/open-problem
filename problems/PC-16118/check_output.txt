@@ -1,0 +1,22 @@
+N=6 J,gamma 0.0 0.3 C(k,1), C(k,2) 0.74081822 0.54881164
+N=6 J,gamma 0.2 1.0 C(k,1), C(k,2) 0.36034259 0.12734675
+N=6 J,gamma 1.0 0.3 C(k,1), C(k,2) 0.32403176 -0.01360472
+N=6 J,gamma 1.0 0.04 C(k,1), C(k,2) 0.32715254 -0.0779329
+R 1 defect^2 1 scaled 1.0
+R 4 defect^2 0.288859473 scaled 1.1554379
+R 16 defect^2 0.0728725994 scaled 1.1659616
+R 64 defect^2 0.0182284779 scaled 1.1666226
+R 256 defect^2 0.0045572809 scaled 1.1666639
+long-range commutator and radial form verified on 15 pairs
+unit antisymmetric pair and zero partial traces for m=2,3,5
+period-two span 1 arc 1.33333333 untuned 0.94270492 alternating finite-Galerkin quotient -0.0
+period-two span 2 arc 1.33333333 untuned 1.16774318 alternating finite-Galerkin quotient 0.5
+period-two span 3 arc 1.33333333 untuned 1.15223401 alternating finite-Galerkin quotient 0.49996667
+period-two span 4 arc 1.33333333 untuned 1.14875231 alternating finite-Galerkin quotient 0.4999585
+symbol 0.0 finite 0.99916736 infinite 1.0
+symbol 0.008 finite 0.99601541 infinite 0.99601595
+symbol 0.17 finite 0.92174591 infinite 0.92174591
+symbol 1.1 finite 0.65673369 infinite 0.65673369
+symbol 3.141593 finite 0.5 infinite 0.5
+iid variance coefficient 0.63661977 offsite squared weight 0.01912845
+two triple-word rigidity coefficients checked

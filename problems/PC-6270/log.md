@@ -1,0 +1,17 @@
+# PC-6270 · Research record
+
+Read the perturbed-Toda benchmark and kinetic review, the Lax-dynamics paper, Henrici and Kappeler on Toda coordinates and twist, Henrici on shift and reflection, and the cyclotomic resonance classification. The benchmark distinguishes harmonic mode energies from integrable coordinates. My calculation separates finite-block phase averaging from the missing control of deterministic memory. PC-8835 concerns a different kinetic equation and a different entropy threshold. No numerical scaling exponent from that study is transferred here.
+
+I looked for an explicit matrix element beyond the well-known right-left pairing exchanges. The harmonic four-to-two relation is available when the length is divisible by three. It matters whether writing the actual quartic perturbation in Toda variables makes its coefficient vanish. Two partitions of the six legs nearly cancel in the acoustic regime. I first checked their sums for several lengths, simplified them in a trigonometric parameter, then replaced the floating comparison by finite rational polynomial verification. The implicit surface argument is local in actions at fixed size. It does not prove that these channels mix a large system.
+
+A repeated cell can evade any harmonic entropy threshold simply through its reduced Fourier support. To test whether a limiting Lax distribution can detect that obstruction I needed another family that passes even with the same local law. A single large pulse would have unbounded site energy as size grows. Instead I used a projective trace mask, removed closely spaced centers, and applied a band-limited filter. The family has bounded site energies at fixed parameters but large rare local compressions. Fourier flatness of the original mask does not carry automatically through those operations. The local-function bound is used to handle the missing logarithmic uniform integrability in the entropy.
+
+The finite examples use a three-dimensional projective construction over two small prime fields. The shift masks are checked by direct Fourier transform. The code subtracts the exact mean in the initial filter and uses the isolated compression size after mean subtraction as its exponential scale. It also uses finite velocity scales and shorter thinning windows than in the proof. The integration is velocity Verlet in scaled variables with a trapezoidal running average before normalization. At the larger exponential scale the stretch change is below double precision. This check probes the force and Fourier spectrum of the frozen initial stretch to leading order. Both finite examples include a positive quartic perturbation chosen to give g=0.0001. The repeated spectrum test uses exact replication. No extrapolation of a long-time mixing rate is made.
+
+The random-phase construction in §5 uses a different family to remove the dependence on a small initial harmonic fraction. I checked the local interval estimate, the growth of derivatives of the flow and the sign of the logarithmic entropy contribution. Another reading checked (9) and the weighted normalization. A separate fixed realization of length 131072 tests the small-time effect on a narrow margin using two integration stepsizes. The short-time example is deliberately close to one half already at preparation.
+
+Reproduction command in the problem directory, with single-threaded numerical libraries
+
+    python -B -I -X utf8 check.py
+
+The isolated run matched the saved standard output after newline normalization. See [output](check_output.txt).

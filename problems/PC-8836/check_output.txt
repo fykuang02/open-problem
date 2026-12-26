@@ -1,0 +1,12 @@
+slope 3.404 minimum log residual norm 0.1114436 versus conditional ceiling 0.0613481
+slope 3.426 minimum log residual norm 0.1167857 versus conditional ceiling 0.0613481
+slope 3.448 minimum log residual norm 0.1220443 versus conditional ceiling 0.0613481
+at .426 stage standard deviation >= 0.7404472
+(800, 566, 764, 27, 2157) absolute mismatch 4.434532e-10 cosine mean 0.0625
+(2157, 407, 492, 60, 3116) absolute mismatch 2.393282e-09 cosine mean 0.0625
+(3116, 584, 606, 173, 4479) absolute mismatch 7.175158e-10 cosine mean 0.0625
+(713, 810, 811, 36, 2370) absolute mismatch 5.852663e-09 cosine mean 0.0625
+(2370, 782, 814, 166, 4132) absolute mismatch 1.072319e-07 cosine mean 0.0625
+real frequency basis support disjoint up to N = 8192
+early-time coefficient 0.38326318 highest mode 5733
+well test harmonic union bound 1.5800319e-18 normal maximum centering 3.6683293

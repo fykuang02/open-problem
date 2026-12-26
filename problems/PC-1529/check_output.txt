@@ -1,0 +1,6 @@
+4x4 torus independent enumeration 41025 coverings
+star identities 1200 endpoint checks 120 largest observed size 10
+offset 1.0 change 0.19633687 endpoint/change 0.25
+offset 0.01 change 0.0078421122 endpoint/change 0.25
+offset 1e-05 change 7.99984e-06 endpoint/change 0.25
+weighted metric checks 2940 max gap 3 max level 6

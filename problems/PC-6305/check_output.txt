@@ -1,0 +1,6 @@
+exchange  nearest=+0.0587452 max V/(block*compress)=1.0000000 checks=42
+hopping  nearest=-0.0029241 max V/(block*compress)=1.2029737 checks=42
+d_beta=3.04950664, z^2 coefficient per site range [-74.8611240, -46.7300527]
+d=1 K=0.04787154 K/2=0.02393577 K/6=0.00797859
+d=2 K=0.02125119 K/2=0.01062559 K/6=0.00354186
+d=3 K=0.00388170 K/2=0.00194085 K/6=0.00064695

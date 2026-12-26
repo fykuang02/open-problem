@@ -1,0 +1,9 @@
+n=2 random=False t=1..4 max channel-trace error 2.22e-16
+n=2 random=True t=1..4 max channel-trace error 2.22e-16
+n=2 delta=0.005 cycle radius=0.00010000 max map error=4.72e-17
+n=2 delta=0.18 cycle radius=0.12409714 max map error=9.71e-17
+n=3 delta=0.005 cycle radius=0.00999983 max map error=4.72e-17
+n=3 delta=0.18 cycle radius=0.35227423 max map error=2.22e-16
+n=4 delta=0.005 cycle radius=0.04641537 max map error=4.72e-17
+n=4 delta=0.18 cycle radius=0.49879327 max map error=2.22e-16
+Clean twist bounds passed for n=2,3,7 and t=1..4

@@ -1,0 +1,10 @@
+fish hierarchy assignments verified for 4096 edge patterns
+t=   1 D/sqrt(t)=1.70136280 last relative error < 0.003
+t=  16 D/sqrt(t)=1.76874169 last relative error < 0.003
+t= 256 D/sqrt(t)=1.77245385 last relative error < 0.003
+t=4096 D/sqrt(t)=1.77245385 last relative error < 0.003
+v=1 quartic skeletons=1 long-edge sets=16
+fish maximum and number of maximizers for d=7,8,9,13 [(-1, 1), (-2, 1), (-3, 1), (-7, 1)]
+v=2 quartic skeletons=2 long-edge sets=192
+v=3 quartic skeletons=5 long-edge sets=2560
+v=4 quartic skeletons=21 long-edge sets=58368

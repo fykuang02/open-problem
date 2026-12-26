@@ -1,0 +1,14 @@
+373 exact rational tests certify both terms and vertex factor 13
+five gaps including resonance agree with the one-window rate
+N 16257 retained 114 impulse error 0.34683
+fractions 0.240942 0.730511 0.243494 0.735804
+N 16257 retained 114 impulse error 0.34683
+fractions 0.240942 0.73058 0.243517 0.735804
+change upon halving step 6.94e-05
+N 113907 retained 235 impulse error 0.76056
+fractions 0.051176 0.568697 0.189565 0.735765
+N 113907 retained 235 impulse error 0.76056
+fractions 0.051176 0.568697 0.189565 0.735765
+change upon halving step 0.0
+flat band 131072 steps 24 initial 0.499988556 fraction 0.500009565 Taylor error 0.006821
+flat band 131072 steps 48 initial 0.499988556 fraction 0.500009565 Taylor error 0.00341

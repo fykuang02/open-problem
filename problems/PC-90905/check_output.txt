@@ -1,0 +1,17 @@
+six ordered complex bath pairs with an intermediate system map agree
+t 0.03 real and imaginary parts 1.08497991 0.11776167
+t 0.6 real and imaginary parts 0.62931167 0.22453456
+t 2.3 real and imaginary parts 0.04134778 0.03869428
+t 8.0 real and imaginary parts 0.00011396 0.00063851
+one-variable coefficient sum through degree 79 13.6811601
+hard cut time 0.1 physical errors 8.812e-07 2.653e-09 6.224e-12
+hard cut time 0.75 physical errors 0.0405 0.005102 0.0005475
+hard cut time 2.1 physical errors 0.292 0.07477 0.0266
+boundary m 20 scaled error 0.1866903 limit 0.1839397
+boundary m 60 scaled error 0.1849264 limit 0.1839397
+boundary m 180 scaled error 0.1842764 limit 0.1839397
+coherence m 4 scaled pole shift -0.0226 -2.9473
+coherence m 8 scaled pole shift -0.00198 -3.4784
+coherence m 16 scaled pole shift -0.000137 -3.7467
+coherence m 32 scaled pole shift -1.37e-05 -3.8744
+coherence m 48 scaled pole shift -3.81e-06 -3.9164

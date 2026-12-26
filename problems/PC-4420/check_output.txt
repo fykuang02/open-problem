@@ -1,0 +1,40 @@
+orbit sizes 1 1 first diagonal sums [0]
+orbit sizes 1 5 first diagonal sums [1, 4]
+orbit sizes 5 5 first diagonal sums [0]
+row sum 1 permitted rows 5
+row sum 4 permitted rows 5
+row sum 5 permitted rows 1
+L 3 physical dimension 140 orbits 10
+ground candidate -3.0 neutral zero-momentum gap 0.79189633
+Q 0 gaps by m 0.0000000 0.6975974
+Q 1 gaps by m 0.5364595 0.6290681
+Q 2 gaps by m 0.5763008 0.5722503
+L 3 ell 1 entropy 1.7419122
+L 6 physical dimension 19610 orbits 661
+ground candidate -5.03652016 neutral zero-momentum gap 0.33827826
+neutral 0 +----- first six 0.0000000 0.3382783 0.5000353 0.9015759 1.0800194 1.1272999
+neutral 2 ---+-- first six 0.2874848 0.7641398 0.9350296 1.0365202 1.0717573 1.1415936
+Q 0 gaps by m 0.0000000 0.8937004 0.2874848 0.8950707
+Q 1 gaps by m 0.2218587 0.8555344 0.2565388 0.8548456
+Q 2 gaps by m 0.2354751 0.9213667 0.2332975 0.8361556
+L 6 ell 1 entropy 1.7493641
+L 6 ell 2 entropy 2.8281216
+L 6 ell 3 entropy 3.0651346
+L 9 physical dimension 2744420 orbits 60994
+ground candidate -7.33444568 neutral zero-momentum gap 0.21527281
+neutral 0 +----- first six 0.0000000 0.2152728 0.3307135 0.5951549 0.7690622 0.8067662
+neutral 3 --+--- first six 0.1817920 0.5092032 0.6113398 0.6159455 0.7302979 0.8142140
+Q 0 gaps by m 0.0000000 0.6869186 0.6768250 0.1817920 0.6982959
+Q 1 gaps by m 0.1405259 0.6624959 0.6887950 0.1617068 0.6682338
+Q 2 gaps by m 0.1483930 0.7143055 0.6994213 0.1475129 0.6582614
+L 9 ell 1 entropy 1.7503819
+L 9 ell 2 entropy 2.8941112
+L 9 ell 3 entropy 3.3078993
+L 9 ell 4 entropy 3.4564215
+off multiple 4 ground charge pair 2 momentum index 0 E -3.09527389 next sector 0.09242826
+full path and sector spectra agree at L=4 for 735 levels
+off multiple 5 ground charge pair 2 momentum index 0 E -3.92521869 next sector 0.15493743
+off multiple 7 ground charge pair 2 momentum index 0 E -5.52223818 next sector 0.06523499
+off multiple 8 ground charge pair 2 momentum index 0 E -6.33137614 next sector 0.08483011
+anchor rings 6 9 cv 3.029818 twist ratios 0.101433 0.096872 0.099966 0.096549
+anchor rings 3 6 cv 3.680222 twist ratios 0.091688 0.084252 0.076981 0.068031

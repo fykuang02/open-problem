@@ -1,0 +1,35 @@
+substitution diagonal 0 third-charge words 0 range
+substitution bare flip 0 third-charge words 0 range
+substitution dressed golden 12 third-charge words 6 range
+substitution xor 28 third-charge words 7 range
+substitution hop 10 third-charge words 6 range
+substitution double 48 third-charge words 6 range
+substitution split 130 third-charge words 8 range
+substitution distance two 16 third-charge words 8 range
+substitution assisted 38 third-charge words 8 range
+substitution blocked hop 28 third-charge words 8 range
+substitution mixed 190 third-charge words 8 range
+local conditions 442 rank 113 factor confirmed
+z=1, r=s 2082 gives 1
+z=1, second factor zero 2519 gives 1
+lex u=1,v=0,x=0,y=0,w=0,z=0 11 generators 6 checks
+lex u=1,z=0,r=1,s=-1,d=0,e=0 10 generators 6 checks
+lex u=0,r=1,v=0,z=0,w=0 13 generators 8 checks
+lex u=0,r=0,z=0,v=1 15 generators 10 checks
+lex u=0,r=0,z=0,v=0,s=1 1 generators 1 checks
+lex u=0,r=0,z=0,v=0,s=0,t=1 21 generators 8 checks
+lex u=0,r=0,z=0,v=0,s=0,t=1,x=0,y=0 11 generators 2 checks
+lex u=0,r=0,z=0,v=0,s=0,t=0,y=1 14 generators 2 checks
+lex u=0,r=0,z=0,v=0,s=0,t=0,x=0,y=1,w=-2 8 generators 3 checks
+lex u=0,r=0,z=0,v=0,s=0,t=0,x=-1,y=2,w=-4 10 generators 5 checks
+lex u=0,r=0,z=0,v=0,s=0,t=0,x=1,y=0 10 generators 3 checks
+lex u=0,r=0,z=0,v=0,s=0,t=0,x=0,y=0,w=1 1 generators 1 checks
+11-site independent split check 199 states, error < 1e-9, charge norm 158.582337 detuned error 4.625926
+projected correction dimensions 5+10+8
+leading tests passed for all eight genuine range-five coordinates and z,r,s,u
+wide lex z=0,r=0,s=0,u=0,v=1,d=0,e=0,w=0 1 generators
+wide lex z=0,r=0,s=0,u=0,v=0,w=1 18 generators
+wide lex z=0,r=0,s=0,u=0,v=0,w=0,d=1 29 generators
+wide lex z=0,r=0,s=0,u=0,v=0,w=0,d=0,e=1 24 generators
+zero-charge family abcdex 18 oriented words
+zero-charge family abcxt 22 oriented words
