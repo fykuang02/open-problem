@@ -1,0 +1,6 @@
+lambda 0.0  Z*m 6.9720907  one spin 0.4685455  Jensen 0.2657229
+lambda 0.5  Z*m 3.9131764  one spin 0.4685455  Jensen 0.2657229
+lambda 1.0  Z*m 2.6988667  one spin 0.4685455  Jensen 0.2657229
+a 1/8  p 17/16  gap in powers 15/16  Agmon margin (c=kappa=1) 199/10000
+a 1  p 3/2  gap in powers 1/2  Agmon margin (c=kappa=1) 199/10000
+a 15/8  p 31/16  gap in powers 1/16  Agmon margin (c=kappa=1) 199/10000

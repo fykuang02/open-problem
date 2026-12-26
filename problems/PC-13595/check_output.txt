@@ -1,0 +1,6 @@
+spectral comparison on intersection dimension 3
+dimension 2 harmonic rank at 2^-64 125 Steklov sum 3906
+dimension 3 harmonic rank at 2^-64 3969 Steklov sum 164703
+dimension 4 harmonic rank at 2^-64 81375 Steklov sum 3732834
+dimension 6 harmonic rank at 2^-64 15884400 Steklov sum 795490752
+dimension 10 harmonic rank at 2^-64 79771835000 Steklov sum 4167791200144

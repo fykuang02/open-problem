@@ -1,0 +1,6 @@
+a1 1.0000000 a2 0.7500000 pair factors 0.0625000 0.2500000
+inverse mass loss phonon 0.039788736 pair 0.009947184 ratio 0.8125000
+open/closed loss ratio -0.07692308
+narrow weight 1.00 peak predicted 1.00000000 direct 1.00000000
+narrow weight 0.65 peak predicted 0.85266749 direct 0.85266749
+narrow weight 0.25 peak predicted 0.68640253 direct 0.68640253

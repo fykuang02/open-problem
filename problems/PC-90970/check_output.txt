@@ -1,0 +1,4 @@
+gamma 1e-06 sampled k [1.2109778, 3.5290639] scaled loss 135.515883
+gamma 1e-08 sampled k [1.0409625, 3.8893451] scaled loss 136.138223
+gamma 1e-10 sampled k [1.0086374, 3.9756869] scaled loss 136.403630
+gamma 1e-12 sampled k [1.0018524, 3.9947394] scaled loss 136.466952

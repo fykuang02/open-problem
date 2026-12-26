@@ -1,0 +1,6 @@
+rotating-core radius 0.30206105 exact 0.30206105
+ring B=0.05 slowest real part -0.01043561
+ring B=1.00 slowest real part -0.12500000
+ring B=5.00 slowest real part -0.12500000
+window margin and saddle tests passed
+heading-graph identity passed on 1681 points

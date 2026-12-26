@@ -1,0 +1,15 @@
+beta 0.0 C 1.9983376
+symmetric 1.9983376
+beta 1.3 C 2.0546685
+symmetric 1.7235937
+beta 4.0 C 2.1429317
+symmetric 0.7206665
+beta 0.0 delta 0.01 rate/delta^2 6.386757 limit 6.750000
+beta 0.0 delta 0.001 rate/delta^2 6.709975 limit 6.750000
+beta 0.0 delta 0.0001 rate/delta^2 6.745955 limit 6.750000
+beta 1.3 delta 0.01 rate/delta^2 5.808694 limit 6.099500
+beta 1.3 delta 0.001 rate/delta^2 6.067822 limit 6.099500
+beta 1.3 delta 0.0001 rate/delta^2 6.096303 limit 6.099500
+beta 4.0 delta 0.01 rate/delta^2 5.696213 limit 5.974094
+beta 4.0 delta 0.001 rate/delta^2 5.943889 limit 5.974094
+beta 4.0 delta 0.0001 rate/delta^2 5.971047 limit 5.974094

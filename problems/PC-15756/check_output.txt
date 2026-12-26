@@ -1,0 +1,2 @@
+slab restricted variance / t^(1-2 eta) 3.7126044373e-06
+reflected prefix comparisons 480 maximum ratio 0.0173

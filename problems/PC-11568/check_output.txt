@@ -1,0 +1,18 @@
+r 0.00 B3 0.00000000 core acoustic coefficient 0.33265051
+omega 0.14 damping ratio 1.0386191 corrected quartic ratio 1.0743227
+omega 0.05 damping ratio 1.0122097 corrected quartic ratio 1.0237167
+omega 0.015 damping ratio 1.0032789 corrected quartic ratio 1.0064641
+omega 0.005 damping ratio 1.0010379 corrected quartic ratio 1.0020626
+omega 0.001 damping ratio 1.0002017 corrected quartic ratio 1.0004027
+r 0.30 B3 0.00298639 core acoustic coefficient 0.28974177
+omega 0.14 damping ratio 4.2445110 corrected quartic ratio 1.0637437
+omega 0.05 damping ratio 1.1085529 corrected quartic ratio 1.0201922
+omega 0.015 damping ratio 0.9993218 corrected quartic ratio 1.0054397
+omega 0.005 damping ratio 0.9995944 corrected quartic ratio 1.0017167
+omega 0.001 damping ratio 0.9999784 corrected quartic ratio 1.0003300
+r 1.00 B3 0.03092278 core acoustic coefficient 0.19457656
+omega 0.14 damping ratio 1.1341353 corrected quartic ratio 1.0413353
+omega 0.05 damping ratio 0.9976243 corrected quartic ratio 1.0128677
+omega 0.015 damping ratio 0.9990717 corrected quartic ratio 1.0033691
+omega 0.005 damping ratio 0.9998710 corrected quartic ratio 1.0010340
+omega 0.001 damping ratio 0.9999942 corrected quartic ratio 1.0001907

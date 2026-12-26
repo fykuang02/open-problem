@@ -1,0 +1,10 @@
+d=2 delta=2^- 4  scaled J gap=0.0787022  scaled D=3.9821236
+d=2 delta=2^- 8  scaled J gap=0.0676650  scaled D=4.3932719
+d=2 delta=2^-12  scaled J gap=0.0651186  scaled D=4.4749106
+d=3 delta=2^- 4  scaled J gap=0.2792499  scaled D=12.0901843
+d=3 delta=2^- 8  scaled J gap=0.2215590  scaled D=13.7093977
+d=3 delta=2^-12  scaled J gap=0.2068676  scaled D=14.0367183
+Poincare lower bound on the two squared norms: 0.00266490037
+L 64  common prefactor 0.0625
+L 512  common prefactor 0.015625
+L 4096  common prefactor 0.00390625

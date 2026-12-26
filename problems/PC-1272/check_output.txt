@@ -1,0 +1,13 @@
+surface to floor ratio minimum 3.6666667
+area PSD lower bound 4.27649300e-31 V^2 m^2 / Hz
+minimum area variance 1.20151077e-23 V^2 m^2 at ratio 5.4069966
+RMS for unit square micron cells 3.4662815 microvolt
+alpha 1.0 saturation times ns 25.35544 147.78232 slow weight 0.500000
+alpha 1.3 saturation times ns 23.75431 157.74337 slow weight 0.703186
+alpha 1.7 saturation times ns 16.59101 225.85034 slow weight 0.905499
+ratio 3.0 positive mass 0.74073804 minimum patch contrast 3.7000098
+ratio 4.0 positive mass 0.70525881 minimum patch contrast 5.2537576
+ratio 5.0 positive mass 0.67530949 minimum patch contrast 6.9232101
+alpha 1.144704 beta 4.289407 diffusion fraction 1.000000
+alpha 1.030794 beta 3.789055 diffusion fraction 0.642935
+alpha 1.000000 beta 4.000000 diffusion fraction 0.000000
