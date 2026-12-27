@@ -1,6 +1,10 @@
-# PC-14065 · A resolvent criterion for both observables of a weak XXX wall
+# PC-14065 · Conditional joint convergence of a weak XXX wall and its spin transfer
 
-**Partial result.** Here is a linear hydrodynamic initial value problem with memory, a microscopic test for when it is valid, and a joint weak-field limit. The input is the **equilibrium** spin resolvent away from zero wave number and one scalar upper bound at zero cut. The latter closes a possible gap in inferring transport from a bulk scaling function. Neither the KPZ form of the equilibrium resolvent nor the upper bound for XXX is assumed to be established.
+**Partial result.** Under off-zero equilibrium scaling and one upper bound on a cut variance, the rescaled weak-wall response converges strongly in space and the cut transfers locally uniformly in a joint limit of small bias and long time. The first-order convolution is the known identity of [Ljubotina, Žnidarič and Prosen, Eqs. (5)–(7)](https://arxiv.org/pdf/1903.01329), see also [Bulchandani, Gopalakrishnan and Ilievski, Eq. (2)](https://arxiv.org/pdf/2103.01976). The contribution concerns conditional convergence and the possible loss at small wave number. The identity for the memory multiplier below does not independently determine the response.
+
+The new supplement derives two current formulas directly from the finite Hamiltonian and gives a variational criterion for the missing cut estimate. The required uniform bound for XXX and the scaling law itself remain open.
+
+[Supplement](supplement.md) · [Check](supplement.py) · [Output](supplement_output.txt) · [Record](supplement_log.md)
 
 ## Data and solution
 
@@ -18,7 +22,7 @@ $$
  z\widetilde G-\widehat G_0=-p^2\mathcal K(p,z)\widetilde G,\qquad
  \mathcal K=(R^{-1}-z)/p^2 .
 $$
-Here a tilde denotes both transforms. This formulation uses a Laplace multiplier and does not require a regular time kernel. $R>0$ since it averages $z/(z^2+\omega^2)$. The unique transform solution for the gradient is $-2\chi R$. Odd symmetry fixes the additive constant. In real space the solution and the predicted integrated current are
+Here a tilde denotes both transforms. This is an algebraic rewriting of a given response. It uses a Laplace multiplier and does not require a regular time kernel. $R>0$ since it averages $z/(z^2+\omega^2)$. The unique transform solution for the gradient is $-2\chi R$. Odd symmetry fixes the additive constant. In real space the solution and the conditional limiting integrated current are
 $$
  M(x,t)=\chi(s*f_t)(x),\qquad
  H(x,t)=\chi\int (|x-y|-|x|)\,df_t(y).

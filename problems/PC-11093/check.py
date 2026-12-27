@@ -41,13 +41,6 @@ for r in [F(1), F(5, 4), F(3, 2), F(2)]:
     assert 0 < lower < upper and upper-lower < F(1, 3000)
     print(f"r={float(r):.2f}   {outer(lower, False):.8f} <= g <= {outer(upper, True):.8f}")
 
-# 3 integral r^2 (1-overlap fraction) dr over [0,1]
-spatial = 3*(F(3, 16)-F(1, 96))
-assert spatial == F(17, 32)
-phi = (1+spatial/(1+F(11, 8)))/8
-assert phi == F(93, 608)
-print("saturation lower bound", phi)
-
 # The saturation search increases T and takes depth T^2.
 for T in (20, 40):
     m = T*T

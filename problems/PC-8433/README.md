@@ -14,7 +14,7 @@ $$
 
 * For every bounded real potential, $M(t)\le C(1+t)^3$ and $P(t)\le C(1+t)^4$. In particular exponential amplification of the total intensity at any positive asymptotic exponent is impossible here. Constants are not uniform as $g\downarrow0$.
 * For the independent uniform disorder with any $W>0$ there are deterministic $b<\infty$ and almost surely positive $c_\omega$ such that $P(t)\ge c_\omega(1+t)^{-b}$. Thus $\log P(t)=O_\omega(\log(2+t))$ on both sides. The left part of the normalized packet is confined up to polynomially small errors within a logarithmic distance of the origin.
-* A polynomially fast sequence of intensity records requires near-resonances of bounded integer order between the Kerr shifts in a fixed neighborhood of the record sites. For example, if $m_2(t)\to0$, then $P(t)=o(t^\epsilon)$ for every $\epsilon>0$. Section 4 gives a quantitative condition for small, possibly nonvanishing widths.
+* A polynomially fast sequence of intensity records requires near-resonances of bounded integer order between the Kerr shifts in a fixed neighborhood of the record sites. Independently, the reviewer showed that $\limsup m_2<1/4$ implies bounded $P$. The new supplement includes eventual equality and the rate condition $m_2(t)\le1/4+o(t^{-2})$.
 
 Section 5 adds a recovery theorem under an all-band Lyapunov exponent condition. All these results include $J_R=1,J_L=0.9,W=6,g=1,2$. They do not decide bounded versus unbounded $P$ or select an asymptotic growth exponent for $m_2$.
 
@@ -192,16 +192,13 @@ which is impossible. This proves (9).
 
 ### Consequences for sharp localization
 
-At the time with two large sites, one of them remains after removal of the largest site, whose intensity is at most $A$. Hence $\max_n\pi_n\le5p/(5p+1)$. For integer positions,
+The [reviewer of #8783](https://github.com/OpenRSI-Foundation/physics-commons/issues/8783#issuecomment-8098405258) gave the following stronger result, which replaces the previous (11). By taking two independent samples of site position one gets $m_2\ge(1-\max_j\pi_j)/2$. Thus under $\limsup m_2<1/4$ there is a site of mass greater than one half at every sufficiently late time. The open sets of times where individual sites have mass greater than one half are disjoint and cover a connected ray. Hence a fixed site $n_*$ has this property throughout the ray. From the conserved weighted sum,
 $$
- m_2=\tfrac12\sum_{i,j}\pi_i\pi_j(i-j)^2\ge\tfrac12(1-\max_j\pi_j).
+ P\le r^{-n_*}/\pi_{n_*}<2r^{-n_*},\qquad r=J_L/J_R. \tag{11}
 $$
-It follows that
-$$
- \limsup_{t\to\infty}m_2(t)<\frac1{2(5p+1)}
- \quad\Longrightarrow\quad P(t)=O((1+t)^{1/p}). \tag{11}
-$$
-Indeed the width hypothesis rules out any sequence $t_A=o(A^p)$ with $A\to\infty$, since the passage times must escape every compact time interval. Thus the running maximum is $O((1+t)^{1/p})$. The normalized largest-site weight is eventually bounded away from zero, proving (11). Sending $p$ through all integers proves the stated implication when $m_2(t)\to0$.
+This trajectory-dependent bound supersedes all the previous small-width consequences. The record resonance test (9) is separate. The supplement proves a bound for crossings of half-integer means and extends boundedness to $m_2(t)\le1/4+o(t^{-2})$. For bounded variance it also gives $P,M=O(1+t)$.
+
+[Supplement](supplement.md) · [Check](supplement.py) · [Output](supplement_output.txt) · [Record](supplement_log.md)
 
 Conversely (5) implies a bound in the broad regime. A window of radius $2\sqrt{m_2}$ about the instantaneous mean contains at least $3/4$ of the probability when $m_2>0$, by Chebyshev. Hence
 $$

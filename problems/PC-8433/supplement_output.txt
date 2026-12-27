@@ -1,0 +1,3 @@
+Threshold correction scaling: 32 checks
+Half-integer second-order coefficient: 132 checks
+Minimum coefficient: 0.9075

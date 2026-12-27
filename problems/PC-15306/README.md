@@ -1,12 +1,12 @@
-# PC-15306 · A finite algebraic ground-state formula and a three-particle obstruction to zero energy
+# PC-15306 · Exclusion of zero modes for a spherical relative-three pseudopotential
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-015306/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-I give a coordinate formula for every $N\ge5$. It uses determinants, derivatives, coefficient extraction and one specified **real algebraic number**. I also give a convergent series that avoids even that root operation. Neither construction takes eigenvectors, energies or fitted coefficients as input. The price is exponential size. These are spectral constructions and give no simple liquid ansatz or thermodynamic phase diagnosis.
+**Partial result.** I prove that there are no zero modes for $8\le N_\phi<4N-7$ whenever the antisymmetric space exists. In particular the ground energy is strictly positive at $N_\phi=3N-7$ for every $N\ge5$. The proof in Section 3 uses a local three-particle constraint.
 
-The claim concerns the explicit coordinate formula requested in the card, with no coefficients taken from numerical diagonalization. It does not give a short closed form of the kind sought in [the analytical discussion on p. 2](https://arxiv.org/pdf/2202.10395#page=2). Compare [the variational trial-state approach](https://arxiv.org/pdf/2011.04495).
+The requested analytic ground-state wavefunction remains open. Section 2 records only a general exact diagonalization procedure and an equivalent iterative series. Neither supplies structural information or closed-form ground-state coefficients specific to this Hamiltonian. See [the analytical discussion](https://arxiv.org/pdf/2202.10395#page=2) and [the trial-state approach](https://arxiv.org/pdf/2011.04495).
 
-Independently I prove that the ground energy is strictly positive for the entire sequence. This uses the local form of the spherical pair constraint and does not require evaluating the formula.
+
 
 ## 1. Operators on coordinates
 
@@ -35,7 +35,7 @@ $$
 
 These determinants form a basis, and $[w_i]D_j=\delta_{ij}$, where brackets extract one monomial coefficient. The physical Gram matrix $G$ in this basis is diagonal with entries proportional to $\prod_i\binom n{a_i}^{-1}$, by the sphere integral. Fix the common factor to one. The coordinate operator $A$ has rational entries and is self-adjoint for this metric.
 
-## 2. One formula without a trial-state overlap assumption
+## 2. Background on exact diagonalization for the checks
 
 Use finite numbers of differentiations and sums to form
 

@@ -1,8 +1,10 @@
-# PC-5611 · Mesoscopic correlation comparison without matching third moments
+# PC-5611 · Mesoscopic density-of-states comparison and concentration for embedded ensembles
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-005611/) · [Benet and Weidenmüller](https://arxiv.org/abs/cond-mat/0207656) · [Related Majorana SYK local law](https://arxiv.org/abs/2608.03771)
 
-**Partial result.** For both symmetry classes I compare smooth two-level difference statistics down to any scale $\eta\gg\ell^{-k/5}$, allowing nonzero third moments. The comparison holds also after empirical centering and width normalization. The proof exploits an odd-product restriction on transitions between occupation subspaces. This is stronger than agreement of fixed moments but leaves microscopic spacings and consecutive-gap ratios open. The mean bulk spacing is of order $\ell^{-m}$.
+**Partial result.** For both embedded symmetry classes I compare smoothed densities of states and prove concentration, also treating empirical normalization. The mean comparison for a smooth density is $O(\ell^{-k}\eta^{-5})$. It becomes small for $\eta\gg\ell^{-k/5}$. No assertion about connected level correlations or microscopic universality follows.
+
+**Baseline.** [Brailovskaya and van Handel, Theorem 2.10 and Remark 6.13](https://arxiv.org/pdf/2201.05142#page=56) already compare mean resolvents without matching third moments. Their trace estimate is bounded by a constant times $(\operatorname{Im} z)^{-4}\sum_i\mathbb E\tau|Z_i|^3$ for the independent summands. Here there are $O(\ell^{2k})$ blocks, with relative rank $O(\ell^{-k})$ and third absolute operator moment $O(\ell^{-3k/2})$ by the normalization and fourth-moment hypothesis. This yields $O(\ell^{-k/2}(\operatorname{Im}z)^{-4})$. Our gain for smooth mean density tests is the power $\ell^{-k}$ using the odd-product restriction, with the displayed scale cost. The two estimates concern different tests and need not be ordered uniformly in the scale.
 
 ## 1. Statistics and bounds
 
@@ -13,7 +15,12 @@ $$
  F_\eta(H)=\frac1{D(D-1)}\sum_{i\ne j}
  w(\lambda_i)\frac1\eta h\left(\frac{\lambda_j-\lambda_i}{\eta}\right).
 $$
-One can use $w=1$ as well. For Gaussian $G$ with the same normalization, I obtain
+With empirical probability measure $\mu_H$, this is exactly
+$$
+ \frac{D}{D-1}\int w(x)\int h((y-x)/\eta)\,\frac{d\mu_H(y)}{\eta}\,d\mu_H(x)
+ -\frac{h(0)}{\eta(D-1)}\int w\,d\mu_H.
+$$
+It averages a smoothed empirical density against the same measure with the diagonal removed. The estimate does not resolve a connected two-level signal. One may also take $w=1$. For Gaussian $G$ with the same normalization I obtain
 $$
  \begin{aligned}
  |\mathbb E F_\eta(H)-\mathbb E F_\eta(G)|&\le C\ell^{-k}\eta^{-5},\\
@@ -84,7 +91,7 @@ On $|b|\le1/4$ and $|q-1|\le1/4$, replacing eigenvalues by $(\lambda_i-b)/d_H$ c
 
 ## Scope and reproducibility
 
-The comparison is for smooth observations of pairs in a shrinking separation band or smoothed local counts. It gives no universality theorem at the mean spacing. The [check](check.py) verifies embedding signs, partially overlapping labels, the summed compression identity and the odd-word and rank bounds. Run `python -B -I -X utf8 check.py`. See [output](check_output.txt) and [research record](log.md).
+The comparison concerns smoothed densities and concentration. It gives no universality theorem at the mean spacing. The [check](check.py) verifies embedding signs, partially overlapping labels, the summed compression identity and the odd-word and rank bounds. Run `python -B -I -X utf8 check.py`. See [output](check_output.txt) and [research record](log.md).
 
 ## Reproducing the local checks
 

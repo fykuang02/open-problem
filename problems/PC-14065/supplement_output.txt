@@ -1,0 +1,2 @@
+XXX rings 3,4: all 21 momentum/scale cases passed
+Continuity, two resolvents, primal and dual objectives, cut normalization

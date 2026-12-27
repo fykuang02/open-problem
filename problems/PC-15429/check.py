@@ -1,119 +1,132 @@
-"""Signed early crossing test with the diagonal and oscillatory parts of C kept."""
-import os
-for key in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
-    os.environ[key] = "1"
+"""Post-transient study. Resample entire field realizations."""
 import numpy as np
 from scipy.linalg import eigh
-from scipy.optimize import brentq
+from itertools import combinations
+from threadpoolctl import threadpool_limits
+threadpool_limits(limits=1)
+ws=np.array([.5])
+weak=True
+seed=154292
+ts=np.r_[0.,np.geomspace(.25,320.,217)]
+bs=500
 
-rng = np.random.default_rng(15429)
+def operators(L):
+    states=list(combinations(range(L),L//2))
+    ix={sum(1<<i for i in state):j for j,state in enumerate(states)}
+    z=np.array([[1. if i in state else -1. for i in range(L)] for state in states])
+    zz=(z*np.roll(z,-1,axis=1)).mean(axis=1)
+    H=np.zeros((len(z),len(z)))
+    for state,col in ix.items():
+        for i in range(L):
+            j=(i+1)%L
+            if z[col,i]!=z[col,j]:
+                H[ix[state^(1<<i)^(1<<j)],col]=.5
+    return z,zz,H
 
-
-def sample(h):
-    L = len(h)
-    basis = np.array([i for i in range(2**L) if i.bit_count() == L//2])
-    z = 1-2*((basis[:, None] >> np.arange(L)) & 1)
-    zz = (z*np.roll(z, -1, axis=1)).mean(axis=1)
-    energy = z @ h/2 + L*zz/4
-    D = len(z)
-    H = np.diag(energy)
-    for i in range(L):
-        j = (i+1) % L
-        a = np.flatnonzero(z[:, i] != z[:, j])
-        b = np.searchsorted(basis, basis[a] ^ ((1 << i) + (1 << j)))
-        H[b, a] += 0.5
-    E, V = eigh(H)
-    gaps = np.sort((E[:, None]-E)[np.tril_indices(D, -1)])
-    assert gaps.min() > 1e-10 and np.diff(gaps).min() > 1e-10
-    F = V**2
-    near = np.argsort(abs(energy-energy.mean()))[:max(1, D//10)]
-    p = np.stack([np.full(D, 1/D), np.bincount(near, minlength=D)/len(near)])
-    mbar = F @ (F.T @ z)
-    ibar = p @ (mbar*z).mean(axis=1)
-    zzbar = p @ (F @ (F.T @ zz))
-    assert abs(zzbar[0]+1/(L-1)) < 1e-12
-    assert abs(ibar[0]-(F.T @ z).ravel().dot((F.T @ z).ravel())/(D*L)) < 1e-12
-    a = (1-p @ zz)/2
-    # Exact dephasing for a simple spectrum with nonrepeating positive gaps.
-    M = np.array([V.T @ (V*f[:, None]) for f in z.T])
-    off = (M*np.roll(M, -1, axis=0)).mean(axis=0)
-    off2 = (M**2).mean(axis=0)
-    np.fill_diagonal(off, 0)
-    np.fill_diagonal(off2, 0)
-    R = np.array([F.T @ (w[:, None]*F) for w in p])
-    cbar = (zzbar-p @ (mbar*np.roll(mbar, -1, axis=1)).mean(axis=1)
-            - (R*off).sum(axis=(1, 2)))
-    memory = p @ (mbar**2).mean(axis=1) + (R*off2).sum(axis=(1, 2))
-    assert np.all(abs(cbar-zzbar) <= memory + 1e-12)
-    # Independent plateau bound for the full product ensemble.
-    Hvar = E.var()
-    lam = L/(L-1)*(h-h.mean())/(2*Hvar)
-    assert max(abs((energy-energy.mean()) @ z / D - lam*Hvar)) < 1e-12
-    mazur = (lam**2).mean()*Hvar
-    B = (lam**2).mean()*energy.var()
-    cross = (lam*np.roll(lam, -1)).mean()*energy.var()
-    ipr = (F**2).sum()/D
-    assert ibar[0] >= mazur-1e-12
-    bound = ibar[0]-mazur+ipr
-    dephased = mbar-(energy-energy.mean())[:, None]*lam
-    residual = np.mean(dephased**2)+(R[0]*off2).sum()
-    assert -1e-12 < residual < bound+1e-12
-    assert abs(cbar[0]-zzbar[0]+cross) <= 2*np.sqrt(B*bound)+bound+1e-12
-    var_formula = L*(1-1/(L-1)**2)/16 + L*h.var()*L/(4*(L-1))
-    assert abs(energy.var()-var_formula) < 1e-12
-    assert abs(Hvar-var_formula-L**2/(8*(L-1))) < 1e-12
-    ia, ib = np.tril_indices(D, -1)
-    freqs = E[ia]-E[ib]
-    freq_weights = []
+def curves(index,z,zz,H,u,W):
+    D,L=z.shape
+    h=zz*(L/4)+z@(W*u/2)
+    np.fill_diagonal(H,h)
+    ini=np.argsort(abs(h-h.mean()))[:max(1,round(.01*D))]
+    E,V=eigh(H,driver="evd",overwrite_a=False,check_finite=False)
+    C=V[ini]
+    p=C*C
+    a=np.exp(-1j*E[:,None]*ts).T
+    # Apply V to real/imaginary parts to avoid repeated complex copies.
+    A=(C[None,:,:]*a[:,None,:]).reshape((-1,D))
+    P=((A.real@V.T)**2+(A.imag@V.T)**2).reshape(len(ts),len(ini),D)
+    one=P@z
+    I=(one*z[ini]).mean(axis=(1,2))
+    corr=(P@zz).mean(axis=1)-(one*np.roll(one,1,axis=2)).mean(axis=(1,2))
+    pdiag=p@(V*V).T
+    M=pdiag@z
+    ibar=(M*z[ini]).mean()
+    prod=(M*np.roll(M,1,axis=1)).mean()
+    naive=(pdiag@zz).mean()-prod
+    # In each eigenstate superposition, extra nonzero-frequency pairings
+    # give tr(Z_i rho_diag Z_j rho_diag) minus its a=b contribution.
+    q=(V*V).T@z
+    diag_term=(p*p)@((q*np.roll(q,-1,axis=1)).mean(axis=1))
+    c0=(z@np.roll(z,1,axis=1).T)/L
+    exchange=0.
     for w in p:
-        T = np.array([V.T @ (V*(f*w)[:, None]) for f in z.T])
-        spec = (T*M).mean(axis=0)
-        freq_weights.append(2*spec[ia, ib])
-    freq_weights = np.array(freq_weights)
-    assert np.allclose(freq_weights.sum(axis=1), 1-ibar)
-    assert np.allclose(freq_weights @ (freqs**2), 2*a)
-
-    def signals(t):
-        U = (V*np.exp(-1j*t*E)) @ V.T
-        W = abs(U)**2
-        m = W @ z
-        C = p @ (W @ zz-(m*np.roll(m, -1, axis=1)).mean(axis=1))
-        I = p @ (m*z).mean(axis=1)
-        if t == 0.001:
-            assert np.all(abs(C/t**2+a) < 4e-6)
-            assert np.all(abs((I-1)/t**2+a) < 4e-6)
-        return C, I
-
-    signals(0.001)
-    assert np.allclose(signals(1.37)[1], ibar+freq_weights @ np.cos(1.37*freqs))
-    return np.array([a, cbar, zzbar, memory, ibar]), signals, freqs, freq_weights
-
-
-print("W=0.5, eight draws per L, signed C(t), oscillatory plateau included")
-print(" L group        a        Cbar      ZZbar     memory    Ibar     t_quad   t_C       t_I")
-for L in (6, 8, 10):
-    data = [sample(rng.uniform(-0.5, 0.5, L)) for _ in range(8)]
-    stats = np.mean([r[0] for r in data], axis=0)
-    freqs = np.concatenate([r[2] for r in data])
-    weights = np.hstack([r[3] for r in data])/len(data)
-    for j, name in enumerate(("all", "center")):
-        a, cbar = stats[:2, j]
-        assert cbar < 0
-        t_quad = np.sqrt(-cbar/a)
-
-        def difference(t):
-            return np.mean([r[1](t)[0][j] for r in data])-cbar
-
-        right = 1.6*t_quad
-        assert difference(0) > 0 > difference(right)
-        root = brentq(difference, 0, right)
-        assert abs(difference(root)) < 1e-11
-        def spin(t):
-            return weights[j] @ np.cos(t*freqs)
-
-        high = next(k/20 for k in range(1, 2001) if spin(k/20) < 0)
-        spin_root = brentq(spin, high-0.05, high)
-        assert abs(spin(spin_root)) < 1e-11
-        vals = [*stats[:, j], t_quad, root, spin_root]
-        print(f"{L:2} {name:6}  " + " ".join(f"{x:9.5f}" for x in vals))
-print("Curvatures, plateau inequalities and crossing brackets passed.")
+        Y=(V*w)@V.T
+        exchange+=np.sum(Y*Y*c0)
+    delta=diag_term.mean()-exchange/len(ini)
+    if index==0:
+        direct=0.
+        for i in range(L):
+            X=(V.T*z[:,i])@V
+            Y=(V.T*z[:,(i+1)%L])@V
+            XY=X*Y
+            np.fill_diagonal(XY,0.)
+            direct-=((p@XY)*p).sum()/len(ini)/L
+        assert abs(delta-direct)<2e-11
+    assert abs(I[0]-1)<1e-10 and abs(corr[0])<1.e-10
+    # Longest energy wave. Bond centers for the exchange, sites for the fields.
+    site=np.exp(2j*np.pi*np.arange(L)/L)
+    bond=site*np.exp(1j*np.pi/L)
+    B=np.diag((z*np.roll(z,-1,axis=1))@bond/4+z@(u*W*site/2))
+    ix={tuple(x):i for i,x in enumerate(z)}
+    for row,state in enumerate(z):
+        for i in range(L):
+            j=(i+1)%L
+            if state[i]!=state[j]:
+                v=state.copy()
+                v[[i,j]]=v[[j,i]]
+                B[row,ix[tuple(v)]]+=.5*bond[i]
+    transformed=V.T@B@V
+    assert np.allclose(transformed,transformed.T)
+    weights=abs(transformed)**2
+    np.fill_diagonal(weights,0.)
+    weights/=weights.sum()
+    En=np.sum(((a.real@weights)*a.real+(a.imag@weights)*a.imag),axis=1)
+    assert abs(En[0]-1)<1e-10
+    return np.array([I-ibar,corr-(naive+delta),En-np.exp(-1.)])
+def crossing(a,t,up):
+    arr=a.reshape(-1,len(t))
+    mask=(arr[:,:-1]<0)&(arr[:,1:]>=0) if up else (arr[:,:-1]>0)&(arr[:,1:]<=0)
+    idx=mask.argmax(axis=1)
+    loc=np.arange(len(arr))
+    A,B=arr[loc,idx],arr[loc,idx+1]
+    x=t[idx]+(t[idx+1]-t[idx])*A/np.where(A!=B,A-B,1)
+    return np.where(mask.any(axis=1),x,np.inf).reshape(a.shape[:-1])
+def roots(a,t):
+    return np.stack([crossing(a[...,i,:],t,i==1) for i in range(a.shape[-2])],axis=-1)
+def quant(v):
+    return np.quantile(v,[.1,.5,.9],method="inverted_cdf")
+def fmt(v):return ' '.join(f"{x:.4f}" for x in v)
+results=[]
+print('L samples W  I [10 50 90]  Creturn [10 50 90]  tau_E [10 50 90]  Cearly  Creturn_coarse  misses_in_500')
+for L,ns in [(6,512),(8,256),(10,112),(12,32)]:
+    rng=np.random.default_rng(seed+L)
+    us=rng.uniform(-1,1,(ns,L))
+    z,zz,H=operators(L)
+    paths=np.array([[curves(index,z,zz,H,u,W) for W in ws] for index,u in enumerate(us)])
+    mean=paths.mean(axis=0)
+    main=roots(mean,ts)
+    coarse=roots(mean[...,::2],ts[::2])
+    early=crossing(mean[:,1,:],ts,False)
+    draw=rng.multinomial(ns,np.full(ns,1/ns),size=bs)/ns
+    boot=roots((draw@paths.reshape(ns,-1)).reshape(bs,*mean.shape),ts)
+    results.append(boot)
+    for j,W in enumerate(ws):
+        assert early[j]<main[j,1]
+        print(L,ns,W,' '.join(fmt([main[j,i],*quant(boot[:,j,i])]) for i in range(3)),fmt([early[j],coarse[j,1]]),np.isinf(boot[:,j,1]).sum(),flush=True)
+        if weak:
+            for i,name in enumerate(["I","C"]):
+                ratios=boot[:,j,i]/boot[:,j,2]
+                print(name+'/tau',fmt([main[j,i]/main[j,2],*quant(ratios)]))
+y=np.array(results)
+Ls=np.array([6,8,10,12])
+def compare(Y,x):
+    Y=Y-Y.mean(axis=1)[:,None]
+    x=x-x.mean()
+    b=(Y@x)/(x@x)
+    return np.sum((Y-b[:,None]*x)**2,axis=1),b
+if weak:
+    print('log-log slopes of paired ratios, bootstrap quantiles')
+    for i,name in enumerate(['I','C']):
+        logy=np.log((y[:,:,0,i]/y[:,:,0,2]).T)
+        logy=logy[np.isfinite(logy).all(axis=1)]
+        print(name,len(logy),fmt(quant(compare(logy,np.log(Ls))[1])))

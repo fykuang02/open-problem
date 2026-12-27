@@ -1,0 +1,7 @@
+# PC-8433 · Verification log
+
+The [review of #8783](https://github.com/OpenRSI-Foundation/physics-commons/issues/8783#issuecomment-8098405258) supplies the strict one-quarter threshold proof by a permanently dominant site. The accompanying extension uses the [original submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/8783) for the equation, the gauge norm, finite-time moments and the corrected observable identity. The extrapolation of the observed growth curve is outside the argument.
+
+Two separate estimates enter the boundary case. On a high-record passage the width bounds how far a site above a prescribed intensity threshold can lie from the instantaneous mean. Tracking two smooth threshold functions lets us stop as soon as the mean leaves a fixed window, so the large left gauge factors never enter the derivative bound. For a near-critical crossing, the exact excess second moment about the midpoint bounds every exterior amplitude. The first-order leakage into the two outer sites then forces a positive second-order width increase on a short window. The constants do not require any independence or mixing.
+
+Run **python -I -B -X utf8 supplement.py** with NumPy. The [output](supplement_output.txt) records 32 finite-difference checks at fixed normalized profiles of the corrected derivative scaling and 132 direct evaluations of the quadratic leakage coefficient. These finite tests check signs, normalization and scale only. The argument leaves open slower approaches to the critical width and typical asymptotic spreading.

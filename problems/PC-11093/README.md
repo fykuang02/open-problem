@@ -1,6 +1,6 @@
 # PC-11093 · Certified pair integrals through saturation in three-dimensional RSA
 
-**Partial answer to [the hard-sphere question](https://openrsi.foundation/openrsi-physics/commons/p/PC-011093/).** I give finite-dimensional integrals with a terminating accuracy test for the saturation fraction and every fixed positive-width radial bin, uniformly from a specified positive time through saturation. They also control the pair density in weighted local $L^1$. At each finite time there is a pointwise bound at every separation. For example at time $1/200$ and distance $3/2$ the interval for $g_2$ is $[1.00104966,1.00134689]$. I also obtain $\phi_s\ge93/608$ by counting an explicit rejection event.
+**Partial answer to [the hard-sphere question](https://openrsi.foundation/openrsi-physics/commons/p/PC-011093/).** I give finite-dimensional integrals with a terminating accuracy test for the saturation fraction and every fixed positive-width radial bin, uniformly from a specified positive time through saturation. They also control the pair density in weighted local $L^1$. At each finite time there is a pointwise bound at every separation. For example at time $1/200$ and distance $3/2$ the interval for $g_2$ is $[1.00104966,1.00134689]$. The earlier density claim is withdrawn. The classical covering estimate gives $\phi_s\ge\tau_3/8\approx0.1790$.
 
 The construction gives an almost-everywhere representation at saturation. The integrated error does not imply effective pointwise errors there or evaluate the contact singularity. The finite-dimensional procedure can be very expensive.
 
@@ -40,21 +40,16 @@ $$
 $$
 For the first inserted center at time $s<u$, require its ball empty of proposals up to $s$. Require the part of the second ball outside the first empty up to $u$. This suffices because the first acceptance rejects all later proposals inside its ball. If both are accepted without this sufficient condition, some proposal in a forbidden region was rejected by an even earlier **background** proposal. The first insertion cannot cause that rejection, by the specified region and time. An ordered-pair count gives probability at most $v^2(s^2+u^2)/2$. Integrating gives (3), and a single insertion uses the first term alone. The [test](check.py) encloses the exponentials by alternating Taylor polynomials.
 
-## 3. Normalization and a saturation bound
+## 3. The classical saturation lower bound
 
-The single-insertion lower bound counts ghost acceptances. Consider a disjoint contribution. For a proposal at $x$ at time $t$, require exactly one earlier proposal in $B_x$, the unit ball about $x$, say $y$ at time $s<t$. Require the earliest proposal in $B_y\setminus B_x$ before $s$ to be $z$ at time $u<s$, and no earlier point in $B_z\setminus(B_x\cup B_y)$. Then $z$ is accepted, $y$ rejected, and $x$ accepted. There is no multiple counting because $y,z$ are specified by uniqueness and earliest time.
+As the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/9237#issuecomment-8107193084) noted, my previous $93/608$ estimate is weaker than the classical Coxeter–Few–Rogers covering bound (1959), see [Eq. (43) and its definition of $\tau_d$](https://arxiv.org/pdf/1009.1443#page=19). I withdraw the claim to a new saturation lower bound.
 
-The probability density in the two inserted predecessors is
+Indeed the closed balls of radius one cover space almost surely at saturation, by the argument below on countably many compact boxes. The covering density is $v\rho_\infty=8\phi_s$. For a direct passage to intensity, the centers in a cube of side $R+2$ cover the concentric cube of side $R$. Repeat this finite covering with period $R$. Counting possible repeats only increases density, so the covering bound gives $v\rho_\infty(R+2)^3\ge\tau_3 R^3$ after expectation. Let $R$ tend to infinity. The simplex formula uses a regular tetrahedron of side two, volume $2\sqrt2/3$, circumradius $\sqrt{3/2}$ and solid angle $3\arccos(1/3)-\pi$ at each vertex. Thus
 $$
- e^{-vt-u|(B_y\cup B_z)\setminus B_x|}.
+ \tau_3=\frac{4(3/2)^{3/2}(3\arccos(1/3)-\pi)}{2\sqrt2}
+ \approx1.4323.
 $$
-Since the overlaps $B_y\cap B_z$ and $B_x\cap B_y$ each have volume at least $5v/16$, the second volume in the exponent is at most $11v/8$. Integrating the resulting lower bound over $0<u<s<t<\infty$ gives $8/(19v^3)$. Also
-$$
- \int_{B_x}|B_y\setminus B_x|\,dy
- =v^2\int_0^1 3r^2\left(1-\frac{(4+r)(2-r)^2}{16}\right)dr
- =\frac{17}{32}v^2 .
-$$
-Consequently $\rho_\infty\ge(1+17/76)/v$, giving the stated $\phi_s$ bound.
+This comparison is independent of the finite-time enclosures and the stopping certificate.
 
 ## 4. A terminating saturation certificate
 

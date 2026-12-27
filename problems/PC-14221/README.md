@@ -2,7 +2,7 @@
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-014221/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-The two strongest exclusions I obtain are conditional. At 6S, using the quoted inverse linewidth as the width of the actual detected isolated line would force a $1/e$ contrast time **above 36.8 ps** for an entire class of noise models. Separately, under an additive exponential-rate interpretation, an unsaturated term quadratic in pump power can supply **at most about 1.55%** of the required low-power extra rate using nominal times. The first test needs matched spectra, the second needs matched lifetimes. Neither identifies a microscopic scatterer.
+The isolated-line inequality survives the linewidth correction. The earlier exclusion at 6S does not. A separate conditional bound on additive exponential rates limits the unsaturated quadratic contribution to about 1.55% of the required extra rate under the nominal lifetime assumptions below. The microscopic cause of the turnover remains open.
 
 ## 1. What is measured
 
@@ -38,17 +38,13 @@ $$
 
 The script certifies the last inequality with rational Taylor bounds. This proves the claim by Fourier inversion. Reducing the width by a centered Gaussian window leaves the same lower time bound from the unfiltered width.
 
-For a crossing by 22.8 ps, $\Gamma$ must exceed $54.85$ microelectronvolts, compared to the nominal 6S width of about 34. The conditional lower times for 6S to 9S are 36.80, 39.08, 36.80 and 35.74 ps. In particular it is inconsistent to keep those precise linewidths fixed and explain the turnover solely by adding isolated-line Gaussian spectral diffusion with nonnegative noise covariance, or by adding a Markovian dephasing channel. Matched linewidth broadening would lift this obstruction.
+**Corrected convention.** Rogers et al., Eqs. (3)–(4) and Fig. 7, use a Lorentzian half width at half maximum $\Gamma_R$. For the starred entries in Chakrabarti et al. Table I, use $\Gamma=2\Gamma_R$ here. A crossing by 22.8 ps requires FWHM above 54.85 microelectronvolts, while the nominal 6S FWHM is 67.96. The corrected conditional floors for 6S to 9S are 18.40, 19.54, 18.40 and 17.87 ps. All fall below the benchmark. I withdraw the earlier 36.8 ps floor and the exclusion of Gaussian spectral diffusion or Markovian dephasing on this basis.
 
-## 3. How much other light would suffice?
+## 3. A doublet example
 
-Suppose the detected spectrum is a positive mixture of such an S line of weight $1-w$ and arbitrary other light of weight $w$. Allow the other normalized correlation to be any complex number of modulus at most one. At a putative crossing no later than $t_0=22.8$ ps the main component has contrast at least $F=\exp[-t_0\Gamma/(1.9\hbar)]$ by the chord bound. The triangle inequality gives
+The corrected inequality by itself requires **zero** other light. The former 11.1% and 31.6% requirements are withdrawn. In particular once the benchmark exceeds the guaranteed contrast-time floor one cannot extend the original lower chord bound out to that benchmark.
 
-$$
-w\ge \frac{F-e^{-1}}{F+1}.
-$$
-
-If the other light has lost all coherence there, replace the denominator by $F$. For 6S these thresholds are **11.1%** and **31.6%** in the selected channel. For a narrow doublet the destructive phase recurs at odd multiples of $\pi\hbar/\Delta E$. As a separate idealized exponential example, the 6S and 6D Table I energies imply 230 microelectronvolts separation, while the major 6S oscillation in Supplement Table S1 is quoted as 390 microelectronvolts. These numbers give different first destructive delays of 8.99 and 5.30 ps. Using the two nominal Lorentzian widths, approximately 30% and 31% D weights respectively give $1/e$ at those delays. The calculation does not assign the oscillation to a particular optical doublet. Time-resolved quantum beats and spectral admixture in an interferometer are different measurements.
+For an illustrative positive mixture of two ideal Lorentzians, take $t_S=\hbar/\Gamma_{R,S}=19.37$ ps and $t_D=9.4$ ps from Table I. At the first destructive phase $t=\pi\hbar/\Delta E$, set $s=e^{-t/t_S}$ and $d=e^{-t/t_D}$. A weight $w=(s-e^{-1})/(s+d)$ on the D component gives $(1-w)s-wd=e^{-1}$. The Table I separation of 230 microelectronvolts gives 8.99 ps and $w=0.25746$. The 390 microelectronvolt scale of the oscillation in Supplement Table S1 gives 5.30 ps and $w=0.29536$ if used as the separation. These are illustrative weights, with no assignment of a particular beat to two optical lines.
 
 If an independently measured prompt fraction is nearly constant in $n$ with negligible coherence at fitted delays, then the late envelope just acquires a nearly constant prefactor. A free-amplitude exponential fit is unchanged by a constant prefactor. This matters because [the later prompt/delayed study, Fig. 4](https://arxiv.org/pdf/2601.05372#page=6) finds a strong quality dependence of the integrated ratio but weak $n$ dependence at a fixed spot. Integrated ratios must be remeasured **after** the spectral selection. Coherent interference between overlapping emission amplitudes can invalidate the positive-component decomposition.
 
@@ -77,7 +73,7 @@ Continuing even this minimum exponent through 9S gives $T_2(9)\lesssim3.31$ ps, 
 
 Measure the complex fringe and the high-resolution emission spectrum at the same spot and power, vary the calibrated spectral window, and compare the measured fringe with its direct spectral prediction. Recovering an S-only trace with a narrow line and long time while the original slice has the predicted complex phase excursion would support admixture. A broadened S-only trace passing the inequality should next be tested against the power budget with simultaneous lifetime measurements, temperature matched independently. This leaves open the relative roles of charge disorder, phonons, heating and saturated interactions.
 
-Run `python -B -I -X utf8 check.py` using the standard library. It verifies the Fourier inequality margin, admixture thresholds, destructive-phase scales, power budgets and the conditional exponent test.
+Run `python -B -I -X utf8 check.py` using the standard library. It verifies the Fourier inequality margin, corrected width floors and doublet weights, destructive-phase scales, power budgets and the conditional exponent test.
 
 ## Reproducing the local checks
 

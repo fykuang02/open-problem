@@ -1,12 +1,12 @@
-# PC-6270 · A six-wave Toda action channel and an obstruction to predicting harmonic entropy
+# PC-6270 · Finite-size action dynamics and a six-wave Toda matrix element
 
 ## Findings
 
 * I obtain a nonzero action-space matrix element of the quartic perturbation on actual **nonlinear** Toda resonances near zero energy. For a four-to-two family with $3\mid N$ the normalized six-leg coefficient is exactly **13**. This family changes pair totals and phonon number, but it is disconnected by itself.
-* I derive the finite-window collision operator in exact Toda actions and give quantitative conditions for the corresponding action diffusion to predict an inverse-square passage time. The kinetic limit under deterministic evolution of a typical random-phase ensemble is **not proved**.
-* For homogeneous low-band ensembles as broadly stated, harmonic entropy cannot in general be recovered from even the whole time history of the **weak thermodynamic Lax distribution**. I construct two families with the same limiting local process and weak spectra. One never passes the requested threshold. The other passes in bounded time uniformly as $g\to0$. The example has exactly band-limited initial harmonic energies and fixed specific *full* energy. It uses coherent rare compressions, outside the usual weak, random-phase preparation.
+* Formula (1) is a second-order formula at fixed size $N$ and finite observation window $L$. Section 3 states conditional passage criteria. I have **no estimate uniform in the thermodynamic and kinetic limits**, no connected resonance network or rate law and no verification of the Section 3 hypotheses for an ensemble in the question. Thus the kinetic claim is limited to a finite-size formula, a matrix element and conditional criteria.
+* I withdraw the general weak-spectrum obstruction. Sections 4 and 5 are auxiliary boundary examples. In §4 the harmonic energy fraction is exponentially small in the compression amplitude and passage already occurs in the unperturbed chain. In §5 the initial effective fraction is $1/2-2u^8$. Neither addresses a weak perturbation of data carrying appreciable harmonic energy concentrated well below the half threshold.
 
-The distinction between the integrable coordinates and the measured ones arises in [Fu et al., the discussion after Fig. 2](https://arxiv.org/pdf/2603.23347). See also [the perturbed Toda simulations](https://arxiv.org/abs/1901.04245), [Lax dynamics](https://arxiv.org/abs/2504.15919) and [the kinetic review](https://arxiv.org/abs/2606.01358). An empirical eigenvalue measure discards mode-by-mode information. My obstruction does not apply to all possible finer action data, such as the exact pattern of closed gaps at finite size.
+The distinction between the integrable coordinates and the measured ones arises in [Fu et al., the discussion after Fig. 2](https://arxiv.org/pdf/2603.23347). See also [the perturbed Toda simulations](https://arxiv.org/abs/1901.04245), [Lax dynamics](https://arxiv.org/abs/2504.15919) and [the kinetic review](https://arxiv.org/abs/2606.01358). An empirical eigenvalue measure discards mode-by-mode information. These examples do not address finer action data, such as the exact pattern of closed gaps at finite size.
 
 Section 5 adds a separate random-phase construction with all initial energy kinetic. It requires a low-frequency band very close to half the modes. The near-threshold band and the dilution of the harmonic fraction in §4 are distinct limitations.
 
@@ -92,7 +92,7 @@ For clarity here are sufficient estimates linking (1) to the specified observabl
 
 A sufficient mixing test for the late margin in item 3 is convergence of the lifted **running** harmonic density to the flat vector, with mean square relative deviation strictly below one. Indeed for $M=N-1$ weights $p_n$ the effective fraction is at least $(M\sum p_n^2)^{-1}$. A uniform Poincaré gap of the collision form on the accessible sector and a bounded readout into the mean square norm give an $O(1/b)$ running error for bounded initial density deviations in the invariant $L^2$ norm, by integrating exponential decay. This requires a flat stationary readout and bounded normalization away from zero. The unperturbed microcanonical ensemble does give a flat harmonic readout since stretch and momentum covariances are separately permutation invariant subject to their zero sums. A gap on a sector with a different stationary readout need not suffice. In particular, an additive invariant with gradient orthogonal to every active $m$ obstructs mixing across its level sets. Spanning the tangent space after all true invariants are removed is a local connectivity test, weaker than the required coercivity.
 
-## 4. Equal weak spectra, different passage times
+## 4. A boundary example with a vanishing harmonic share
 
 Use traveling Fourier energies $E_n=(|\widehat p_n|^2+|\widehat r_n|^2)/2$, $n\ne0$. This is the usual harmonic energy by $\widehat r_n=(e^{2\pi in/N}-1)\widehat q_n$. Define $w_n(t)$ by averaging $E_n$ on $[0,t]$ **before** normalizing, and let $\mathcal F_N(t)=\exp[-\sum w_n\log w_n]/(N-1)$. A uniform random translation makes each of the following preparations spatially homogeneous without changing this statistic.
 
@@ -179,9 +179,9 @@ The two initial local laws agree in the limit by the identical Bernoulli window 
 
 Every fixed trace moment per site of the periodic Toda matrix (diagonal $p_j$, neighboring entries $e^{-r_j/2}$) is a local average, and spectra are bounded at fixed time. The Fourier coefficients of the harmonic energy measure likewise are fixed-distance correlations. Thus both weak measures agree at every finite time and under finite running averages. Taking size first gives the announced obstruction. The example leaves open an action kinetic theory with stronger preparation and spectral regularity hypotheses. In particular the harmonic energy here initially accounts for a small fraction of the full energy. If low-band preparation also requires almost all full energy to be quadratic, the example addresses only the band-support condition.
 
-## 5. A random-phase obstruction with entirely harmonic initial energy
+## 5. A boundary example starting just below the threshold
 
-There is another obstruction, with a different limitation. It works for a fixed band **just short of half the modes**, at arbitrary fixed $\varepsilon>0$. It does not settle an initial tenth of the modes. It uses genuinely independent phases on the active modes in the passing family, with all initial energy kinetic. This separates a near-threshold issue from the large initial compressions of §4.
+This second example also lies outside the intended low-band test. It works for a fixed band **just short of half the modes**, at arbitrary fixed $\varepsilon>0$. It does not settle an initial tenth of the modes. It uses genuinely independent phases on the active modes in the passing family, with all initial energy kinetic. This separates a near-threshold issue from the large initial compressions of §4.
 
 For any sufficiently small fixed $u>0$ let $b=1/4-u^8$. Use $r=0$ initially. On $0<|n|/N<b$ give the momenta equal Fourier moduli $\sqrt{2\varepsilon N/m_N}$, where $m_N$ is the number of active modes. Set the other components to zero. Use independent uniform phases on positive modes and conjugacy. Take $0\le\eta\le1$. The following statements hold as size tends to infinity.
 

@@ -1,6 +1,6 @@
-# PC-10568 · Tracial freezing at fixed real deformation and an exponential metric obstruction on the circle
+# PC-10568 · Exponential metric cost on the easy-plane circle
 
-**Partial result.** I treat the trigonometric endpoint of [PC-10568](https://openrsi.foundation/openrsi-physics/commons/p/PC-010568/). At fixed real $q$ with $|q|\ne 0,1$, and with the Klabbers–Lamers spatial potential, the infinite-temperature dynamics converges to the identity in tracial norm, even up to times $o(\sqrt N)$. This rules out a positive diffusion constant in the limit taking volume first at these fixed parameters. On the easy-plane circle, for all but countably many $q$, a positive metric for the symmetrized finite chains must have condition number at least $\exp((2\ln 2-o(1))N)$, already in the zero magnetization sector. No such metric can keep all the single-site longitudinal spins self-adjoint.
+**Partial result for [PC-10568](https://openrsi.foundation/openrsi-physics/commons/p/PC-010568/).** On the easy-plane circle, outside a countable exceptional set, any positive metric implementing self-adjointness of the symmetrized trigonometric chain has condition number at least $\exp((2\log 2-o(1))N)$ in the zero magnetization sector. No such metric keeps all local longitudinal spins self-adjoint. The real-deformation variance calculation below only diagnoses the choice of energy scale. I withdraw the previous transport inference.
 
 ## 1. Gauge, normalization and limits
 
@@ -16,7 +16,7 @@ $$
 $$
 multiplying the mean of the two transported exchanges. This is precisely the sine product in the first source with $q=e^{i\pi\eta/N}$. Thus our Hamiltonian $H_N$ equals $(2\pi/N)^2 N/[N]$ times $H^{\rm full}$ of the second source. This prefactor is important. Holding $\eta$ fixed would take $q\to1$, unlike the fixed-anisotropy regime analyzed here. Multiplication by an additional factor of $N$ would define a different time scale.
 
-## 2. A tracial norm estimate at infinite temperature
+## 2. Dependence of the variance on energy normalization
 
 Use the normalized trace $\tau_N=2^{-N}\operatorname{Tr}$ and its associated Schatten norms. The spectrum with multiplicities from Eqs. (1.32), (1.37)–(1.39), and the motif counting description around (1.57) of the second source gives the law of $H_N$ under $\tau_N$ as
 $$
@@ -37,18 +37,11 @@ $$
  =\frac{3\sum_j w_j^2-2\sum_{j=1}^{N-2} w_j w_{j+1}}{16}
  =\frac{C^2}{16N}+O_\gamma(N^{-2}).
 $$
-Moreover $\|H_N-\tau_N H_N\|_4=O_\gamma(N^{-1/2})$. Split the centered sum into odd and even bonds. Within each part the variables are independent, with fourth moment of their sum bounded by $4(\sum_j w_j^2)^2$ by expanding and deleting singletons. Apply the triangle inequality. This calculation concerns spectral moments only. It makes no assumption that the physical spin basis diagonalizes the Hamiltonian.
-
-For $\alpha_t(A)=e^{itH_N}A e^{-itH_N}$, trace Hölder and integration give
+At fixed real $q$ each potential is $O(N^{-2})$, and the transported exchanges are uniformly bounded. The triangle inequality gives $\|H_N\|=O(1)$. Thus the chosen normalization suppresses the energy fluctuations. With the extensive rescaling $\widehat H_N=NH_N$ the variance is $C^2N/16+O_\gamma(1)$. The elementary tracial estimate for a bounded observable $A$,
 $$
- \|\alpha_t(A)-A\|_2
- \le 2|t|\|H_N-\tau_N H_N\|_4\|A\|_4 .
+ \|A(t)-A\|_2\le 2|t|\,\|A\|_\infty\sqrt{\mathrm{Var}_{\tau_N}(\widehat H_N)},
 $$
-This covers both local observables of bounded operator norm and $A=\sum_j a_j Z_j$ with $Z_j=2S^z_j$, real $\sum a_j^2=1$. The latter has fourth moment at most three by independent-sign counting. The longitudinal Fourier modes follow by splitting into real and imaginary parts. More directly the $Z_j$ are orthonormal under the tracial scalar product and Bessel's inequality gives
-$$
- \sum_x|\tau_N(Z_x\alpha_t(Z_j))-\delta_{xj}|^2=O_\gamma(t^2/N).
-$$
-Thus at every fixed time there is no bulk spreading in the tracial limit. This is a statement about infinite temperature and zero **mean** spin, not an operator-norm thermodynamic limit. No uniform second spatial moment bound is inferred. The same proof shows freezing when $q$ approaches one along the real axis if $|t|/(\sqrt N\sinh\gamma)\to0$ by the uniform weight bound.
+follows by integrating the commutator after subtracting the trace. At a fixed nonzero time it is of order $\sqrt N$ as a bound and gives no useful suppression. The sign or existence of a diffusion coefficient cannot be inferred from this argument. The metric estimate below is unchanged by a nonzero real scalar rescaling.
 
 ## 3. Metric cost on the easy-plane circle
 

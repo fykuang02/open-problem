@@ -1,10 +1,10 @@
-# PC-7510 · A deterministic-field window above one half for SK dynamics
+# PC-7510 · A sorted-threshold SK gap bound through 0.50013 and mixing for unbounded deterministic fields
 
 **Partial theorem.** For every fixed $1/2\le\beta\le 0.50013$ and every sequence of fields $h\in\mathbb R^n$ chosen independently of the interaction, the random-scan heat-bath gap is at least $10^{-6}/n$ with probability tending to one. The worst-start mixing time at TV distance $1/4$ is $O(n^{5/2})$ on the same high-probability event, without a bound on the field entries. This does not address the rest of the interval to one.
 
 Use the [Randomstrasse convention](https://randomstrasse101.math.ethz.ch/posts/SKModel-Glauber/) with the diagonal erased. Thus $W_{ij}=W_{ji}$ for $i<j$ are independent $N(0,1/n)$ entries and the exponent is $\beta\sigma^\top W\sigma/2+h^\top\sigma$. The probability estimate is uniform in the choice of deterministic sequence. The event itself can depend on the sequence. The distinction is essential in Section 2.
 
-The input is [Sihan Wang, Lemma 3.4 and the summation in Section 3.1](https://arxiv.org/pdf/2608.22159). Wang's all-fields bound below $1/2$ has a better mixing order. The new point is to retain the actual site variances in that summation, control their lower tail of **absolute local fields** simultaneously over all configurations, and make the spectral bound pay for that tail without fixing its locations. Compare the rank-one approach of [Boban, Li and Oveis Gharan](https://arxiv.org/pdf/2609.13138). No zero-field gap claim beyond these sources is used.
+[Boban, Li and Oveis Gharan, v1](https://arxiv.org/pdf/2609.13138v1) already give the simultaneous local-field count for arbitrary fixed fields (Lemma 2.14), a spectral penalty without prescribed sites (Lemma 2.10), and a two-spin estimate uniform in its fields (Theorem 3.1). Although Theorem 1.5 is stated at zero field, their Section 3 argument appears to extend to deterministic fields for $\beta<1/2+5\times10^{-5}$. The Hamiltonian and update conventions must be matched when comparing gap constants. Here I combine **several sorted thresholds** with [Wang's two-spin Lemma 3.4 and Section 3.1](https://arxiv.org/pdf/2608.22159) to reach $\beta=0.50013$, then handle unbounded fields by clipping and coupling. Wang obtains better mixing order below $1/2$.
 
 ## 1. Retaining the local penalty
 
@@ -37,6 +37,8 @@ The numerical slack uses $1-c_0-2(0.501)^2>0.497$. Below we prove a margin large
 
 ## 2. An empirical constraint valid for all spin configurations
 
+This is a version of the counting step in Boban, Li and Oveis Gharan, Lemma 2.14. Applying it at a finite list of thresholds supplies the input to Section 3.
+
 For each fixed $\sigma$, the Gaussian vector with coordinates $\sigma_i(W\sigma)_i$ has diagonal covariance $(n-1)/n$ and off-diagonal covariance $1/n$. Thus its law is
 $$
  \sqrt{1-2/n}\,g_i+g_0/\sqrt n
@@ -55,6 +57,8 @@ $$
 The grid choices exist, are nondecreasing, and end at $183/200$. They can be checked by integer arithmetic. Equation (3) says that the Bernoulli relative entropy $D(q_j\|p_j)$ exceeds $\log 2$. The exponential Markov bound for the count, using the binomial moment generating function with parameter $p_j$, gives probability at most $e^{-nD(q_j\|p_j)}$ of at least $nq_j$ small fields at this threshold. The strict inequality pays for all $2^n$ configurations. A union bound over the fixed 110 thresholds now shows that with high probability **every** configuration has at least $\lfloor(1-q_j)n\rfloor$ coordinates with $|l_i|>t_j$, for every $j$.
 
 ## 3. A Gaussian comparison with sorted penalties
+
+The use of a penalty whose location is free is already present in Boban, Li and Oveis Gharan, Lemma 2.10. The quantitative comparison below tracks several ordered levels together.
 
 Put $z_j=0.497t_j^2$, $z_0=0$ and $\theta_j=1-q_j$. Let $\mathcal P$ be all permutations of the penalty vector with $\lfloor\theta_j n\rfloor$ coordinates at least $z_j$, obtained by adding successive increments $z_j-z_{j-1}$ on nested initial segments of those lengths. Thus Section 2 implies that for each configuration some $p\in\mathcal P$ satisfies $0.497l_i^2\ge p_i$ at every site.
 

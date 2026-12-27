@@ -62,7 +62,17 @@ $$
 
 Indeed enlarge the trace of this positive error from the shell to the sector. For each seed word there are at most the displayed binomial number of compatible exterior words. When $M\ge f\binom{L}{L/2}$ for fixed $f>0$, the factor is $O(1/(f\sqrt{1-p}))$ by Stirling. For 50 states this estimate can be useless. In that case retain $\eta_I$, for example the square root of the shell weight of a discarded seed subspace if $G=U_P(I_{\rm seed}-Q)$ with $Q$ its projector.
 
-**Why smooth?** For the exact seed unitary an all-up input remains product, giving $m(U_P)=1$. The small average error permits rare exceptional states. There is no algebraic incompatibility between the two small parameters even with charge conservation. As a comparison only, take independent Haar unitaries on seed charge sectors and set $G$ equal to them for up counts $|k-n|\le n/4$, zero elsewhere. Then $\eta^2$ is an exponentially small binomial tail. Each retained dimension $D_k=\binom{2n}{k}$ exceeds $\exp(1.2n)$ for large $n$ by Stirling. For fixed product inputs and outputs the probability of an individual sector matrix element exceeding $x$ is at most $(1-x^2)^{D_k-1}$ by the uniform complex sphere law and projection contraction. Use $1/8$-nets on each of the four unit spheres, of size at most $17^{2\cdot 2^n}$ each by volume packing. The union bound over these nets and sectors tends to zero at $x=e^{-0.1n}$. Telescoping the four vectors costs at most $m(G)/2$, so $m(G)\le 2(2n+1)x$ with high probability. This comparison says nothing about the dynamics of a local seed at the required times.
+**A necessary speed restriction (following the review of [#8681](https://github.com/OpenRSI-Foundation/physics-commons/issues/8681)).** The interaction-picture generator is a sum of three products of half-chain unitaries. Indeed the central exchange is a sum of three Pauli products and its conjugations here use decoupled halves. The Dyson expansion for $U_P$ thus has total absolute weight at most $\sum_j (3t)^j/j!=e^{3t}$ on product unitaries. It follows that $m(U_P^\dagger G)\le e^{3t}m(G)$, even with the exterior attached. Every normalized product input $x$ therefore obeys
+$$
+ \|(U_P-G)x\|^2\ge 1-2 e^{3t}m(G).
+$$
+Averaging on a product basis gives the same bound for $\eta^2$, and for $\eta_I^2$ on the entire zero-magnetization sector. Thus at $t=cn$ and $m(G)\le e^{-\kappa n}$, vanishing error in either of these tests requires $\kappa\le3c$. Exact smoothing with $G=U_P$ cannot succeed either, since the all-up state remains product.
+
+On a smaller shell this same argument quantifies the entanglement that a stronger hypothesis would require in advance. For the normalized Schmidt truncation $a$ above, put $Y=U_P^\dagger G$. Since $\|(I-Y)\phi_\alpha\|=\|(U_P-G)\phi_\alpha\|$, expanding $\langle a,Y\phi_\alpha\rangle$ into the truncation and its tail yields
+$$
+ \sqrt z\le\sqrt z K e^{3t}m(G)+\sqrt{1-z}+\|(U_P-G)\phi_\alpha\|.
+$$
+If $\kappa>3c$ and $\eta_I=o(1)$, take $K=\lfloor e^{(\kappa-3c)n-\sqrt n}\rfloor$. The truncation argument already forces mean entropy at least $((\kappa-3c)/2-o(1))n$ even without invoking the insulation estimate or eigenstate dynamics. This also holds for all but a vanishing fraction of states by Markov's inequality. Comparisons with unrestricted random unitaries cannot justify the required local dynamics.
 
 ## 3. Exterior spectral weight, gaps and entropy deficit
 
@@ -92,6 +102,8 @@ $$
 \liminf \mathbb E s\ge \frac{\kappa p_1}{2\log2},\qquad
 \limsup \mathbb E s\le 1-\frac{(1-p_2)q_0}{2\log2}.
 $$
+
+**Scope of this floor.** For seed-only data with $\eta=o(1)$, or for the full sector with $\eta_I=o(1)$, the preceding restriction gives $\kappa\le3c<1/(6e)<0.062$. Hence the *certified floor* is below $0.045p_1$. This does not impose that upper bound on the actual entropy. A larger $\kappa$ on a different shell presupposes extensive entanglement there as quantified in Section 2.
 
 In addition the mean exterior polarization variance stays at least $q_0$ in the limit inferior. The subtraction of $b$ matters. Spectral midpoint can differ from infinite temperature and even thermal states can have an entropy density below $\log2$. If the shell has vanishing energy-density spread, persistent variance rules out convergence in mean square to a common smooth local thermal prediction at that density (assuming uniform continuity in energy density). With $\eta_I=o(1)$ the entropy lower estimate also holds for all but a vanishing fraction of the shell by Markov's inequality. This prevents attributing the variance solely to rare low-entanglement states, since spins are bounded.
 

@@ -1,8 +1,8 @@
-# PC-13498 · Identical clean singlet liquids, different dilution laws
+# PC-13498 · Embedding the dilute XY heat law in a neutral sector and comparing two vacancy responses
 
 **Partial answer for a solvable family.** I give two short-range SU(2)-invariant tetrahedron chains with identical clean low-energy singlet Hamiltonians and the same randomly removed spins. Their residual magnetic moments are identical in the low sectors. One chain retains the clean linear heat capacity, while in the second the neutral specific heat crosses over on the scale of the defect concentration to a stretched exponential. Neither develops a spin glass. A separate pressure bound limits a proposed host-wide frozen overlap, with no assumption on dimensionality. No specific threshold for herbertsmithite is inferred.
 
-[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-013498/) · [Syzranov and Ramirez, singlet liquids](https://arxiv.org/abs/2611.16428) · [Arlego and Brenig, a different tetrahedron chain](https://arxiv.org/abs/cond-mat/0509371). The finite-segment method and even-segment origin of the low-temperature heat in the diluted XY model are established in [Thorpe and Miyazima](https://doi.org/10.1103/PhysRevB.24.6686). I use that mechanism in **magnetically neutral** sectors. The comparison comes from how a physical vacancy acts on a local singlet multiplicity.
+[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-013498/) · [Syzranov and Ramirez, singlet liquids](https://arxiv.org/abs/2611.16428) · [Arlego and Brenig, a different tetrahedron chain](https://arxiv.org/abs/cond-mat/0509371). The dilute XY chain law of [Thorpe and Miyazima, Phys. Rev. B **24**, 6686 (1981)](https://doi.org/10.1103/PhysRevB.24.6686) already gives the low-temperature heat capacity of the neutral segment model B, including the factor $(T_0/T)^{5/4}\exp[-2\sqrt{T_0/T}]$. Here it enters a magnetically neutral sector. The contribution is the embedding, its comparison with a transmitting model under identical vacancies and control of finite magnetic gaps. I make no priority claim for the dilute XY crossover.
 
 ## 1. A bound on a collective frozen response
 
@@ -52,7 +52,7 @@ $$
 $$
 Here $y=(l+1)T/(\pi t)$. Linearize the cosine at its middle separately on each parity, and take the two Riemann sums with spacing $2T/(\pi t)$. Domination follows from $\sin v\ge2v/\pi$ for $0\le v\le\pi/2$ and $F(w)\le C e^{-|w|/2}$: each segment sum is bounded by $C(1+y)$. The two terms in (2) interlace to give $\sum_{j\in\mathbb Z}F(j/y)$. At $x\downarrow0$ the result tends to $\pi^2/6$ by a second Riemann sum, the clean value. Thus the purity regime in B at low temperature requires $n\ll T/(\pi t)$ for this crossover variable to be small. In A there is no such condition for neutral heat.
 
-At fixed $n$ the low-sector logarithmic law is
+The dilute XY chain law of [Thorpe and Miyazima, Phys. Rev. B **24**, 6686 (1981)](https://doi.org/10.1103/PhysRevB.24.6686) already gives the low-temperature heat capacity of the neutral segment model B, including the factor $(T_0/T)^{5/4}\exp[-2\sqrt{T_0/T}]$. In our normalization the logarithmic rate corresponds to $T_0=\pi t s$. The following short proof only recovers its logarithm, losing the known prefactor. At fixed $n$,
 $$
  \lim_{T\downarrow0}\sqrt T\,\log c_B=-2\sqrt{\pi t s}.              \tag{3}
 $$

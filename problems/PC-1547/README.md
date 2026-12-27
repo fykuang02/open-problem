@@ -1,6 +1,6 @@
 # PC-1547 · Testing the metastate relation by resampling a window from its shell
 
-**Partial result.** I give a quantitative reduction of the zero-overlap ensemble to two independent Gibbs fills of a window, coupled only through their boundary data and the shared disorder. I use it to give two sufficient conditions for the exponent identity, and necessary obstructions if the exponents differ. Neither sufficient condition is established throughout the spin glass phase.
+**Partial result.** I give a quantitative reduction of the zero-overlap ensemble to two independent Gibbs fills of a window, coupled only through their boundary data and the shared disorder. The shell comparison of Section 2 gives a sufficient moment test for the exponent identity. The separate zero-discrepancy result of Section 3 implies only the nondecaying case when $q_{\rm EA}>0$. In particular positive discrepancy is already forced by decay of $C_\rho$ whether the exponents agree or disagree. No general equality in the spin glass phase follows here.
 
 [Read](https://arxiv.org/pdf/1407.4136) studies correlations in the metastate-averaged state. The proposed comparison to the replicon appears explicitly in [Ruiz-Lorenzo, §3](https://arxiv.org/pdf/2006.12930). In the [numerical metastate construction](https://arxiv.org/pdf/1704.01390), averaging over the outer couplings precedes the large-window limit. This differs from taking two replicas of one sample and conditioning on the **global** overlap. I retain the distinction. The window argument is related to [Read's information bounds](https://arxiv.org/pdf/2108.11849) and uses the finite-change covariance of metastates as in [Read's structural analysis](https://arxiv.org/pdf/2406.13071). The quantity controlled below is the cost of discarding an exact overlap constraint locally.
 
@@ -65,7 +65,7 @@ $\theta\ge(1-1/p)\alpha-\eta_p/p$. This concerns the distribution of the **scala
 
 There is also a necessary tail event if $\theta<\alpha$. For each $0<\delta<\alpha-\theta$ let $F_W$ be where $d\mu_B/d\mu_A>W^{\alpha-\theta-\delta}$. Its $\mu_A$ probability is at most $W^{-\alpha+\theta+\delta}$, but it must carry $1-o(1)$ of the $Y$-weighted $\mu_B$ mean, by bounding the complementary integral by $W^{\alpha-\theta-\delta}u_A$. The reverse case exchanges the labels. These tests need no ratio of pointwise signed four-point functions.
 
-## 3. A one-bond obstruction
+## 3. A one-bond diagnostic for nondecay
 
 Here is a separate diagnostic that makes no moment assumption on likelihood ratios. Use the symmetric bimodal or Gaussian couplings and a metastate covariant under finite bond changes, such as a periodic Aizenman–Wehr limit. For each of $A,B$ sample the two replicas and condition on all disorder and the joint spin tail. The resulting state is a product of two random single-copy Gibbs states. Indeed the conditional rule outside growing boxes factors, and the reverse martingale theorem gives the assertion on each finite cylinder. Let $\Gamma_A,\Gamma_B$ be the first factors sampled independently conditional on $J$ from the respective laws. The two marginal factor laws within each experiment agree by exchange symmetry. With $S_b=\sigma_i\sigma_j$ on bond $b=ij$, put
 $$
@@ -77,7 +77,7 @@ $$
  V_*=0\quad\Longrightarrow\quad C_4(x\mid0)=C_\rho(x)
  \quad\text{for every fixed }x. \tag{6}
 $$
-In particular unequal exponents require a positive single-bond discrepancy. The condition is strong. Distinct states at positive density of bonds are discussed in [Arguin et al., Definition 1.1](https://arxiv.org/pdf/1403.1208). Here the states come from *different* sampling procedures, one conditioned on an exact overlap. Mere equality of unconditional bond means is insufficient.
+The condition is very restrictive. Distinct states at positive density of bonds are discussed in [Arguin et al., Definition 1.1](https://arxiv.org/pdf/1403.1208). Here the states come from *different* sampling procedures, one conditioned on an exact overlap. Mere equality of unconditional bond means is insufficient.
 
 **Finite-change argument.** For a finite set of bonds $F$ reverse their signs to give $J^F$, and set
 $$
@@ -98,6 +98,19 @@ $$
  \frac{\cosh(2\beta J_b)-g_{\{b\}}}{\sinh(2\beta J_b)} .
 $$
 No bond is zero almost surely. The resulting path correlations thus agree for independent conditional draws. They are then deterministic given $J$ in both experiments, by independence and equality. Multiplying the two conditional tail factors in each law proves (6).
+
+**Scope under positive Edwards–Anderson order.** As pointed out in the [review of #8801](https://github.com/OpenRSI-Foundation/physics-commons/issues/8801), the determinism obtained above forces nondecay. In experiment $A$, write $\Gamma$ for a tail-conditioned single-replica factor, $m_i=\Gamma(\sigma_i)$ and $q_{\rm EA}=\mathbb E m_0^2$. These factors are pure almost surely by tail decomposition of the single-copy Gibbs laws (the product conditional factors above coincide with single-copy tail conditioning). In particular
+$$
+ C_\rho(x)=\mathbb E[\Gamma(\sigma_0\sigma_x)^2]
+          =\mathbb E[m_0^2m_x^2]+o(1)
+ \quad (|x|\to\infty)
+$$
+when $V_*=0$. For the last step, conditioning $\sigma_0$ in each pure state on the spins exterior to a growing cube converges in mean to $m_0$ by reverse martingale convergence and tail triviality. The resulting error bounds the covariance with every unit-bounded exterior spin, and bounded convergence removes the conditioning on the state. For cubes $\Lambda$ exhausting space, stationarity and the mean ergodic theorem now give
+$$
+ \lim_{\Lambda}\frac1{|\Lambda|}\sum_{x\in\Lambda} C_\rho(x)
+ =\mathbb E[(\mathbb E[m_0^2\mid\mathcal I])^2]\ge q_{\rm EA}^2,
+$$
+where $\mathcal I$ is the invariant sigma field for the joint disorder and state law. No ergodicity is required. For $q_{\rm EA}>0$, within the assumed power laws this leaves only $\zeta=D,\ \theta(0)=0$ by (6). Thus $V_*>0$ follows whenever $C_\rho$ decays, regardless of the proposed exponent relation. In the decaying regime the separate moment test (5) is the relevant comparison.
 
 For unit signs, this gives an explicit, though rapidly deteriorating, stability estimate for paths of length $r\ge1$:
 $$

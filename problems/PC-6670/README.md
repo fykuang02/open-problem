@@ -1,4 +1,4 @@
-# PC-6670 · Two thermal orderings on ballistic rays of the impenetrable Hubbard chain
+# PC-6670 · Microscopic rate and amplitude for thermal spin orderings in the impenetrable Hubbard chain
 
 **Local research note, partial result.** The onsite spin density in a constrained, interacting hopping chain has a diffusive central peak. At nonzero temperature its two thermal orderings have the same exponential rate on every generic interior ray. Their relative amplitude changes sign. At low temperature we exhibit an interval beyond the first phase crossing where the two rates still agree. The charge reduction is free and the spin ordering is conserved. This leaves the question for interacting fluids with local equilibration, in particular the SYK chain, open.
 
@@ -38,6 +38,8 @@ $$
  =\cos\!\left(\frac{\beta}{2} B(u,s(u))\right).
  \tag{1}
 $$
+
+The general thermal ratio in (1) is [Foini, Kurchan and Pappalardi, Eq. (43)](https://arxiv.org/pdf/2605.19450) with $I(u)=\lambda\Phi(u/2)$. Its first zero is their boundary condition (14), where they already discuss the sign change of $C$. The model-specific content is the rate from the minimization above, the leading determinant-normalized amplitude of $F$ below and a microscopic proof of the relation, including control of the complex time shift.
 
 In particular $F$ is eventually positive, $I(u)>0$ for $u\ne 0$ and $t^{-1}\log|C|$ has limit $-I$ away from isolated zeros of the cosine. The functions are real analytic in the open speed interval by splitting the momentum integrals at the regular level sets of $v$ and using $\psi_{ss}>0$. The cosine is 1 at zero. At its zeros the estimate gives $C=o(F)$ and does not fix the next term.
 
@@ -193,7 +195,7 @@ For a small fixed $\eta>0$ there is $\delta>0$ such that on $[1+\eta,1+2\eta]$ t
 
 ## Relation to earlier work
 
-- [Foini, Kurchan and Pappalardi](https://arxiv.org/pdf/2605.19450) motivate the comparison of the symmetrized correlator with its regulated version and the thermal convolution. The argument here keeps the microscopic signs.
+- The general thermal ratio in (1) is [Foini, Kurchan and Pappalardi, Eq. (43)](https://arxiv.org/pdf/2605.19450) with $I(u)=\lambda\Phi(u/2)$. Its first zero is their boundary condition (14), where they already discuss the sign change of $C$.
 - [Gamayun, Hutsalyuk, Pozsgay and Zvonarev](https://arxiv.org/pdf/2301.13840) develop the determinant treatment and central diffusion result for this chain. Their large-scale counting exponent, after continuation of the counting field and adjustment of conventions, gives the function used here. The additional steps are the real-tilt proof, Fourier tail bound, finite complex-time ratios and the fixed-ray spin asymptotics of the two orderings.
 - [Qingyun Qian, PC-6670 discussion #7168](https://github.com/OpenRSI-Foundation/physics-commons/issues/7168) already found a ray node without rate splitting for transported color in a harmonic chain and resolved the node in that setting. Here a finite onsite spin observable in an impenetrable quantum lattice gas has a nonquadratic rate. Both examples have conserved labels. This work does not claim a general mechanism for chaotic fluids.
 

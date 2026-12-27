@@ -1,4 +1,4 @@
-# PC-3633 · Period-three PXP return lines and their momentum-sector constraints
+# PC-3633 · Line weights and momentum-sector constraints for period-three PXP returns
 
 [Physics Commons PC-3633](https://openrsi.foundation/openrsi-physics/commons/p/PC-003633/) · Partial result for the period-three signal
 
@@ -32,6 +32,8 @@ $$
 The formula follows from the eigenvector $(1,(E-C)^{-1}u)$, with uncoupled eigenspaces of $C$ removed. Since the cat initially connects by removing any one of $m$ excitations, the orbit construction gives a **single** neighboring orbit with $u=\sqrt m$ times a basis vector, up to phase. Indeed all removals are translates by multiples of three, and the remaining defect word has full period. Thus large residues require small admixture from this one orbital channel, quantitatively specified by the second equation.
 
 ## 2. Nonzero energies contributing to a return
+
+[Turner et al., Phys. Rev. B **98**, 155134, Figs. 5–6](https://arxiv.org/pdf/1806.10933) already report the period-three overlaps at $N=30$ in the zero and $\pm 2\pi/3$ sectors and fidelity revivals at $N=24$. Here the sizes are smaller. The line-resolved calculation groups equal energies and opposite-energy partners, assigns their physical weights with conjugate momenta counted, and evaluates their signed contributions at the sampled peaks. A large overlap alone does not give that signed contribution.
 
 [The code](check.py) computes the spectrum in the two requisite orbit sectors. Positive and negative partners are combined and $h=1$ includes its conjugate sector. For positive energy $E$, the physical mass is $W=2\mu_0(\{E\})/3$ for $h=0$ and $4\mu_1(\{E\})/3$ for $h=1$. These lines contribute $W\cos(Et)$ to the real return amplitude. Here are the four largest **nonzero** grouped masses at $N=18$ at the sampled peak $t=3.5489937$.
 
@@ -75,6 +77,8 @@ $$
 $$
 
 This filter is coarse on the scale of neighboring scar lines. These estimates concern its energy envelope, not the resolution of the doublets in Section 2. Since $g$ is nonnegative with integral $20\pi$, each point mass is at most $20\pi/\sqrt{2\pi m}+O(m^{-5/2})$, giving the persistence statement. In particular any $o(\sqrt m)$ distinct energies together make a vanishing contribution to the amplitude uniformly in time.
+
+The $O(m^{-1/2})$ line scale follows also from the product-state [Berry–Esseen theorem, Theorem 1](https://arxiv.org/pdf/2605.03829), and [earlier work on revivals](https://arxiv.org/pdf/1911.05637) already used this type of bound to require a growing set of contributing energies. Indeed, the periodic Hamiltonian extends to the full qubit chain by the same local PXP terms and leaves the constrained sector invariant. The product word has variance $m$ and $N=3m$, so a distribution-function error $O(N^{-1/2})$ against a continuous Gaussian bounds every jump by twice this error. Positivity gives $\mu_0\le3\mu$ and $\mu_1\le3\mu/2$ as measures. No product assumption on the cats is needed. The model-specific estimates above resolve the two sectors, give an explicit coefficient in the line bound and gain two further powers in the fixed-filter error by cumulant cancellation.
 
 Here are details. The Fourier representation of $g$ is the characteristic function of the sum of two independent uniform random variables on $[-1/20,1/20]$. Its triangular density is bounded and supported on $[-0.1,0.1]$. For a transition between different translates the $2m$ changed sites must be flipped an odd number of times and the others evenly. Dropping blockade tests and counting orderings in the exponential gives
 

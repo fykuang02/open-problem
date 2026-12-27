@@ -1,66 +1,33 @@
-# PC-15430 · Which crossing is being scaled in the random-field chain?
+# PC-15430 · Connected return times, disorder pairing and branch sensitivity on short rings
 
-**Partial result.** For the literal first passage of the averaged connected nearest-neighbor curve in the [question](https://openrsi.foundation/openrsi-physics/commons/p/PC-015430/) there can be a short-time crossing which is unrelated to approach from a late-time tail. I derive a sufficient condition and its size scaling. In an exact-diagonalization experiment this crossing occurs before time 0.8 for all twenty size–disorder pairs. The spin autocorrelation behaves very differently. Its finite-size fits and censoring are reported below. Neither a transition field nor a thermodynamic growth exponent is estimated here.
+This revision supersedes the earlier interpretation of the connected crossing. [Lezama et al., Sec. I and Figs. 1(d), 2(d,e)](https://arxiv.org/pdf/2102.11882) place equilibration after the initial transient. I use their post-transient branch. For the signed convention of Eq. (7) the transient first goes down through the plateau, and the later crossing returns upwards. I withdraw the suggestion that using the return changes the question. The wording about a first crossing can also pick out an early root. It is useful only as a check of the initial transient.
 
-[Original study, Eqs. (1), (6) and (7), Figs. 2 and 3](https://arxiv.org/pdf/2102.11882). The calculations below use Pauli signs $Z_i=2S_i^z$ and
+## Observable and estimator
+
+For the periodic isotropic spin-1/2 chain with unit exchange and independent uniform longitudinal fields on $[-W,W]$, use all zero-magnetization basis vectors, in number $D=\binom L{L/2}$. For each field sample, select the $\max(1,\mathrm{round}(0.01D))$ product vectors nearest the mean sector energy, using their energy expectations. Write $Z_i=2S_i^z$. The connected signal is the mean over sites of $\langle Z_i Z_{i+1}\rangle_t-\langle Z_i\rangle_t\langle Z_{i+1}\rangle_t$ in each evolved vector. The spin autocorrelation multiplies the single-spin means by their initial signs. Average over starts and disorder **before** finding the crossing.
+
+For a start with energy probabilities $p_a$, write $M_i=\sum_a p_a(Z_i)_{aa}$ in the energy basis. With simple eigenvalues and nonrepeating positive gaps (the generic-disorder prescription), the time average of the product of the two single-spin means is
 $$
- I(t)=L^{-1}\sum_i z_i\langle Z_i(t)\rangle,\qquad
- C(t)=L^{-1}\sum_i[\langle Z_i Z_{i+1}\rangle_t-
-                         \langle Z_i\rangle_t\langle Z_{i+1}\rangle_t].
+ M_iM_{i+1}+\sum_{a\ne b}p_ap_b(Z_i)_{ab}(Z_{i+1})_{ba}.
 $$
-Here $z$ is the initial product string. The Hamiltonian uses actual spin operators with exchange one on a periodic even chain of length $L\ge4$ and longitudinal fields uniform on $[-W,W]$. I take the connected subtraction **within each evolving pure state**, average over starts and fields, and cross the mean of the same observable. A crossing selected on a later return branch is a different statistic. This study does not establish which root was selected by any other implementation.
+This follows by keeping frequency pairs summing to zero. The first term alone would give a different plateau. The code checks the exchange correction by a second evaluation in the energy basis for the first realization of each size and disorder. The other observable averages use ordinary diagonal dephasing.
 
-## A uniform early-root theorem
+Compute $C-\bar C$ by dense diagonalization at zero and 217 logarithmic times from 0.25 through 320. After the initial downcrossing select the first sampled negative-to-nonnegative bracket and interpolate linearly in time. The autocorrelation uses the first downcrossing. Crossings are grid estimates. Intervening short oscillations can be missed. Sample counts for $L=6,8,10,12$ are respectively 512, 256, 112, 32. The uncertainty ranges are 10th and 90th percentiles of 500 resamples of entire field realizations within each size, including the plateau, initial-state selection and all times as a single unit. Missing crossings are recorded as infinity for quantiles, with fits restricted to complete resamples. These intervals quantify sample sensitivity, excluding discretization, branch ambiguity and systematic size effects.
 
-Write $p_L$ for the mean initial fraction of unequal neighboring signs and $\bar C_L$ for the averaged time mean. At bounded $W$,
-$$
- C_{\rm av}(t)=-p_L t^2+O_W(t^4),\qquad C'_{\rm av}(t)=-2p_L t+O_W(t^3) .   \tag{1}
-$$
-The constants are independent of volume and sampling law. Indeed the covariance equals the expectation of the product of the two changes from the initial signs, minus the product of their expectations. The latter starts at order four. Through second order only the single bond swap flipping both sites contributes to the former. Its probability coefficient is $1/4$, and its two changes have product $-4$. Reality in the product basis gives evenness. The fourth derivatives are bounded by the nested commutators of order at most four on the two-site support and its four-neighborhood, including the product rule. Terms whose support misses the preceding operator commute and drop out. This argument does not use a norm bound on the extensive Hamiltonian.
+Run `python -I -B -X utf8 check.py` with NumPy, SciPy and threadpoolctl. [Code](check.py) · [Full results](check_output.txt). The output includes the earlier downcrossing and a return estimate using every second grid point.
 
-If $p_L$ is bounded away from zero and $a_L=-\bar C_L>0$ tends to zero then the **first** crossing exists and satisfies
-$$
- t_*^C=\sqrt{a_L/p_L}\,[1+O_W(a_L)] .                              \tag{2}
-$$
-Indeed the derivative has fixed negative sign up to a uniform small time, and (1) brackets the root on that branch. For a fixed positive fraction of the half-filled product strings selected for each field, $p_L\to1/2$ even if the selection uses diagonal energy. In the uniform half-filled ensemble the mean is $L/[2(L-1)]$. The variance of the fraction is $O(1/L)$ by counting adjacent pairs and observing that disjoint bonds have covariance $O(1/L)$ by sampling four sites without replacement. Conditioning on an event of probability at least a fixed fraction bounds the mean absolute deviation by the unconditional standard deviation divided by the square root of that fraction. This estimate is uniform in the fields.
+## Disorder and size dependence
 
-For example, a connected plateau $-\lambda/L+o(1/L)$ with $\lambda>0$ implies $t_*^C\sim\sqrt{2\lambda/L}$, even if another crossing time diverges. The error constant in (2) also depends on the positive lower bound on $p_L$. The plateau assumption is explicitly **conditional**. As a calibration, the uniform Haar pure-state ensemble on the zero-magnetization sector has mean connected neighbor value $-D/[(D+1)(L-1)]$, $D={L\choose L/2}$. The first term is the trace average $-1/(L-1)$ and the product term divides this by $D+1$ by the Haar second moment. Actual evolved states are not assumed Haar.
+Use the same standardized random fields at each $W$ within each size, and resample jointly across disorder strengths. The third crossing column of the output diagnoses the *early* root under diagonal-only dephasing of the product, omitting the exchange correction. All returns below use the full plateau. I compare both size fits on log time by residual sum of squares, using two parameters for either $\log t=a+b\log L$ or $\log t=a+b L$. Ties count one half. The last statistic below is the fraction preferring the power fit among resamples with returns at all four sizes. It is a sensitivity diagnostic, without a model probability interpretation.
 
-## Time means for nonlinear observables
+| $W$ | $L=6$ | $8$ | $10$ | $12$ | complete / 500 | power fraction |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1.125 | 1.957 | 8.499 | 32.91 | 66.96 | 500 | 0.964 |
+| 1.5 | 2.356 | 11.235 | 67.93 | 193.09 | 499 | 0.531 |
+| 2 | 2.401 | 15.907 | 89.85 | 266.52 | 443 | 0.966 |
+| 2.5 | 2.502 | 16.229 | 106.25 | unobserved | 66 | 0.773 |
+| 3 | 2.628 | 5.347 | 86.88 | 308.41 | 395 | 0.071 |
 
-Let $p_a=|\langle a|z\rangle|^2$ and $B=\sum_a p_a |a\rangle\langle a|$ in the energy basis. For a sample with simple energies and no repeated nonzero ordered gaps,
-$$
- \overline{\langle Z_i\rangle_t\langle Z_j\rangle_t}
- =\operatorname{tr}(B Z_i)\operatorname{tr}(B Z_j)
- +\operatorname{tr}(B Z_i B Z_j)
- -\sum_a p_a^2 (Z_i)_{aa}(Z_j)_{aa}.
-$$
-The second pairing cancels opposite frequencies, with the diagonal counted only once. This is the nonresonant formula used in the experiment. At degeneracies one must group equal frequencies explicitly. The gap assumption for the continuous-disorder samples is not used in (1)–(2). The code compares two evaluations of the correction on the first draw at every setting. The output column offset is the change in $\bar C$ relative to multiplying the two separate diagonal means. It reaches about 0.01675 for $L=6,W=3$, shifting the sampled first crossing from 0.825 to 0.751. The fast branch persists with either plateau prescription.
+For part (i) the extra test relative to the published size plots is the paired-disorder and grid sensitivity of the return branch. At $W=1.125$ the bootstrap log-power slope across these four short rings has median 5.20 [5.09, 5.51]. At 1.5 it rises to 6.11 [5.52, 6.66], but the shape preference there is nearly split. For $L=12$ the return at $W=1.5$ spans [118.26, 233.05]. At $W=2$ the upper quantile exceeds the observation window. At $L=10,W=2$ decimating the time grid changes 89.85 to 124.81. At $L=10,W=3$ the lower bootstrap quantile is only 3.06 versus 86.88 for the full mean. These are concrete warnings against treating sampled first returns as smooth relaxation times.
 
-## Matched-disorder test
-
-Use $L=6,8,10,12$, respectively 512, 256, 96 and 24 independent field vectors. Use the same normalized field vector within each size at $W=1.125,1.5,2,2.5,3$. Select the nearest 1% of the half-filled product basis by distance of the diagonal energy from the sector trace mean, rounding to nearest integer with minimum one. This is an explicit central-energy convention. Evolve each selected string exactly by eigendecomposition at zero and on 145 log-spaced times from 0.25 to 320. Locate the first sampled sign change with linear interpolation. Recompute after dropping every other point. A sampled crossing is an upper bracket at the first reversed grid point, not an exclusion of narrower missed excursions. The coarse grid additionally omits the earliest nonzero point.
-
-| $W$ | $I$, lengths 6, 8, 10, 12 | $C$, same lengths |
-|---:|---|---|
-| 1.125 | 1.90, 8.44, 35.72, 80.79 | 0.687, 0.564, 0.494, 0.436 |
-| 1.5 | 1.87, 15.61, 65.31, 135.66 | 0.695, 0.597, 0.516, 0.449 |
-| 2 | 1.87, 15.27, 96.19, 262.19 | 0.714, 0.635, 0.582, 0.502 |
-| 2.5 | 1.85, 22.42, 143.53, censored | 0.745, 0.665, 0.640, 0.579 |
-| 3 | 1.76, 2.29, 87.60, censored | 0.751, 0.697, 0.697, 0.647 |
-
-For the 300 bootstrap resamples per size the independent unit is the entire field vector with all its starts and all $W$ values. Resample the **curves and their thresholds together** before crossing. These quantify sampling sensitivity, not grid bias or uncertainty from the choice of window. For $W=1.125,1.5,2$, respectively 300, 300 and 299 complete bootstrap trajectories across sizes give smaller log-time residuals for a line in $\log L$ than for a line in $L$ in 99.3%, 100% and 100% of the complete trajectories for $I$. The median log-power slopes are 5.48, 6.25 and 7.19. Four small sizes with a very early root at size six are insufficient to extrapolate these slopes.
-
-At $W=2.5,3$, only 43 and 19 of the 300 bootstrap trajectories are complete through $L=12$. For $L=8,W=3$ the 10th and 90th percentiles of the $I$ crossing are 2.09 and 33.95. At $L=10,W=3$ the two grids give 87.60 and 138.65. These differences make a single smoothed growth fit unsafe. As an additional diagnostic fit $\ln t_*^I$ versus $W$ to a line and profile the alternative $a-\beta\ln(W_c-W)$ over $W_c=3.05,3.10,\ldots,7.95,9,12,18,30,60,120$, $\beta\ge0$. At $L=10$, 283 resamples admit a positive profile slope and 99.6% of these select the *largest* allowed $W_c$. This is the near-linear regime, not evidence for $W_c=120$. At size 12 only one resample is complete across $W$. A stable critical-field fit or drift verdict cannot be extracted. Whether the autocorrelation ultimately grows exponentially and how its scale depends on $W$ remain open.
-
-Run `python -B -I -X utf8 check.py` with NumPy, SciPy and threadpoolctl. [Code](check.py) · [Output with offsets, plateaus, wall fractions and bootstrap quantiles](check_output.txt) · [Log](log.md).
-
-## Reproducing the local checks
-
-Run the following command in this directory with python 3.14.0, numpy 2.4.3, scipy 1.17.1, threadpoolctl 3.6.0. Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, MKL_NUM_THREADS and NUMEXPR_NUM_THREADS to 1 for a single-threaded run.
-
-```text
-python -B -I -X utf8 check.py
-```
-
-Compare standard output with [check_output.txt](check_output.txt). These are author checks. The analytical scope and assumptions are in the text above.
+For part (ii) the fitted slope of log return against $W$ using a free intercept at each fixed size has median 0.111, -0.129, 0.236 and 0.635 respectively. The middle two ranges contain zero and at 12 only 48 of 500 joint resamples have all five returns. The fits therefore show no size-independent smooth growth on this grid. Missing returns and earlier oscillatory crossings prevent interpreting this as evidence against such growth on larger rings. In particular the last two rows are severely selection-sensitive. Neither a stable critical field nor a change to exponential growth is established.

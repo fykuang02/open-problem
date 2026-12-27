@@ -2,7 +2,7 @@
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-007732/) · [Titov, #8577](https://github.com/OpenRSI-Foundation/physics-commons/issues/8577) · [Earlier proof, Sections 1–3](https://github.com/DTitovAI/physics-commons-research/blob/7054422e124060132e4f481551bde4d167f1d0cb/pc-7732-routed-recovery/proof.md)
 
-**Improvement.** For the same routed layouts I obtain squared overlap at least $\exp(-\sum_j h_j)$ with a single normalized PEPS of bond dimension at most $d^w$. There is no sum of square roots in the error criterion. I exhibit bounded autonomous square-lattice Hamiltonians at time $\pi L/2$ where this test works with constant load and vanishing error, but the previous test fails for **every** logarithmic-load layout at any fixed accuracy below one. The separation concerns the sufficient tests, not a lower bound against PEPS.
+**Partial result.** For the same routed layouts I obtain squared overlap at least $\exp(-\sum_j h_j)$ with a single normalized PEPS of bond dimension at most $d^w$. There is no sum of square roots in the error criterion. I exhibit bounded autonomous square-lattice Hamiltonians at time $\pi L/2$ where this test works with constant load and vanishing error, but the previous test fails for **every** logarithmic-load layout at any fixed accuracy below one. The example only separates the two sufficient tests. Its output is already within vector error $\sim1/\sqrt{2L}$ of an explicit bond-dimension-2 PEPS, a smaller error than this test certifies. The helper budget $|B_j|\le 2w=O(\log(L/\varepsilon))$ and the simultaneous condition $\sum h_j=O(\varepsilon^2)$ are restrictive.
 
 ## Test from squared Schmidt spectra
 
@@ -15,7 +15,9 @@ $$
  H\le -2\log(1-\varepsilon^2/2),\qquad w=O(\log(L/\varepsilon)).
  \tag{1}
 $$
-In contrast the earlier criterion is $\sum_j\sqrt{1-e^{-h_j}}\le\varepsilon\sqrt{1-\varepsilon^2/4}$. The new infidelity bound $1-\prod_j e^{-h_j}$ is no larger than $\sum_j(1-e^{-h_j})$.
+Each helper is distinct from the root. Its last path edge into that root carries weight two. The four incident edges have total load at most $4w$, so $|B_j|\le2w$. Meanwhile the right hand side of the entropy test is $\varepsilon^2+O(\varepsilon^4)$. These restrictions leave open whether the test captures less explicit evolved families.
+
+The earlier criterion is $\sum_j\sqrt{1-e^{-h_j}}\le\varepsilon\sqrt{1-\varepsilon^2/4}$. The new infidelity bound $1-\prod_j e^{-h_j}$ is no larger than $\sum_j(1-e^{-h_j})$.
 
 ## A common imaginary power for all steps
 
@@ -55,6 +57,12 @@ At time $\pi L/2$ each port pair is maximally entangled. The [mirror transfer ch
 On any cut crossing $b$ grid edges the entropy is at least $b\log 2$ and at most $b\log 2+L^2s_p/2$. In any site ordering the half-size prefix has $b\ge L/2$: if fewer than half the rows are mixed there must be both a full and an empty row, forcing a crossing in every column. Its largest squared Schmidt weight is at most $2^{-b}$, so any chain representation with Schmidt rank $R$ there has squared overlap at most $R2^{-b}$ by projection onto the Schmidt support.
 
 For a product of independent pure pairs, $h_j$ counts twice the entropies of pairs joining $C_j$ to $P_{j-1}\setminus B_j$, by direct cancellation. Use single-site steps with all previous nearest neighbors as helpers and direct paths. Then $w\le2$, and $H\le L^2s_p=O((\log L)/L)$. Setting $p=0$ in the preparation gives $H=0$ with the same area entanglement from the ports for every even size and any requested error. For the nonzero $p=L^{-3}$ above this certifies a vanishing error, for instance $\varepsilon=\sqrt{L^2s_p}$ for large $L$.
+
+As the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/9326#issuecomment-8107781624) observed, using the very same evolution with $p=0$ gives an explicit bond-dimension-2 PEPS. It is just the port Bell pairs with all other qubits zero. Its overlap with the target is $(1-p)^{L^2/4}$, so the phase-optimized vector error is
+$$
+ \sqrt{2-2(1-L^{-3})^{L^2/4}}\sim (2L)^{-1/2}.
+$$
+This beats the sufficient error $\sqrt{L^2s_p}\sim\sqrt{3\log(L)/L}$. Thus the example does not establish a new hard-to-recognize family admitting PEPS approximations.
 
 Now take **any** layout of load $w=O(\log L)$. A mirror pair that contributes nothing has both ends in one block, or one in a block and the other among its helpers. Its two paths to the root together cross the central cut. Each site is in only one mirror pair, so at most $wL$ mirror pairs are covered this way. At step $j$ let $m_j$ count newly charged mirror pairs. There are at most $1+4w$ sites in $C_j$, by the incident edges of its root. Hence
 $$

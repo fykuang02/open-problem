@@ -1,10 +1,10 @@
-# PC-6550 · A finite-density Jacobi window with controlled factorization and an explicit correlation correction
+# PC-6550 · A dilute independent-entry estimate and a tuned Jacobi example
 
-[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006550/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
+[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006550/) · [Block checks](check.py) · [Output](check_output.txt) · [Original log](log.md) · [Review](https://github.com/OpenRSI-Foundation/physics-commons/issues/9501#issuecomment-8109993848)
 
-I construct a disordered, strictly localized ensemble for which the independent-draw marginal flow gives the exact limiting decimation density throughout a finite interval of strong resonances. The density per state stays positive as the small parameter $1/N$ goes to zero. A positive fraction of strong matrix elements are **lost by rotation** before they can become pivots. I also perturb the ensemble at fixed initial marginal and derive the leading joint-law correction to the predicted density.
+**Partial result.** Section 5 adds an untuned example with independent sparse entries, mean degree about $c$, and a relative error bound on the strong-resonance window. In mean decimation measures, taking $N\to\infty$ before $c\downarrow0$, the error against the closed density is $O(c^3)$ in total variation, or $O(c^2)$ relative to the total pivot density there. Bin averages have vanishing relative error also on mark intervals of width $c$. This dilute window has positive density for every fixed small $c$, vanishing with $c$. I do not establish pointwise relative error at arbitrary fine resolution or universal validity of the closure.
 
-This is an existence example for the question. It uses finite components with a deliberately specified law. It does not assert propagation of independence on generic random graphs, in the weak-entry tail, or at a delocalization transition.
+The original three-site ensemble below is deliberately tuned for agreement with the closed law. The parameter $1/N$ removes finite-size error only. Section 3 shows that even in the infinite system a change of order $\eta$ in that component law can produce an order-$\eta$ error at unchanged entry marginal. The fixed-density construction by itself is an exactly solvable example.
 
 ## 1. Ensemble and observable
 
@@ -97,7 +97,37 @@ The uniform $O(1/N)$ normalization correction can be retained separately. At $\e
 
 ## 4. Verification and scope
 
-Run `python -B -I -X utf8 check.py` with NumPy. The code tests actual three-site Jacobi rotations, samples the exact cluster law for several perturbations, and checks the finite-size front formula. The analytical claim concerns the top resonance window. Weak fragments elsewhere in the matrix are generally correlated. The construction controls the error in the requested observable without deriving a general-purpose independence principle.
+Run `python -B -I -X utf8 check.py` with NumPy. The code tests actual three-site Jacobi rotations, samples the exact cluster law for several perturbations, and checks the finite-size front formula. The analytical claim concerns the top resonance window. Weak fragments elsewhere in the matrix are generally correlated. The tuning controls only this chosen observable in this window.
+
+## 5. Independent entries and a relative estimate at small connectivity
+
+Now consider a separate ensemble on $N$ vertices. Each edge is present independently with probability $c/N$, where $0<c<1/4$. Give present edges independent uniform marks $t\in[0,1]$, magnitude $1.1-0.1t$, and independent fair signs. The diagonal law is the one in Section 1. All upper triangular entries are independent. This is a localized regime in the component sense. The expected size of the component of a random vertex is at most $\sum_{k\ge0}c^k=1/(1-c)$ by summing simple paths. Eigenvectors may be taken component-supported.
+
+Write $\nu_N$ for the expected empirical measure per state of actual Jacobi pivots on this window before the first pivot below it. A pivot larger than 1.1 can be processed and discarded from the counts. Take the independent-draw flow of Section 2 with the initial population marginal $m_N\,dt$ where $m_N=(1-1/N)c/2$. Supply the angle law of a fresh two-site rotation at the current pivot magnitude using the original diagonal law. Its support obeys the strong-angle condition used there. This is an explicit closure, with no fitting to a desired pivot distribution. Its cumulative count converges to $\tfrac14\log(1+2ct)$, thus its continuum prediction in $dt$ is
+$$
+ r_c(t)=\frac{c/2}{1+2ct}.
+$$
+For the finite closure this use of Section 2 is convergence of cumulative counts. The variation estimate below compares the true expectation with the **continuum density**.
+
+The component count is particularly simple because pivoting never creates intercomponent entries. On isolated edges the only pivot has the input mark. On an isolated two-edge path the earlier mark is the only pivot in the window, by Section 1. Relative to the input measure, each such path therefore subtracts its later mark, with density $2t$. The mean number of these paths per vertex is exactly
+$$
+ b_N=\binom{N-1}{2}(c/N)^2(1-c/N)^{3N-8}
+    =\tfrac12c^2+O(c^3+c^2/N)
+$$
+for $N\ge3$. Indeed choose the two neighbors of the center, require the closing edge absent and all three vertices disconnected from the outside.
+
+To control the rest, any present edge in a component with at least three edges extends to three distinct connected edges by adding an adjacent edge, then one touching the enlarged vertex set. Conditional on presence, the union bound over the at most $2N\cdot3N$ ordered choices gives probability at most $6c^2$. Therefore per vertex these components have at most $3c^3$ edges in expectation. On any component the squared mass of the strict upper triangle drops by precisely the squared pivot magnitude at each step. Consequently at most 1.21 times its initial edge count can be pivots of size at least one. This bound needs no assumption on the angles or order inside large components.
+
+With total variation defined as the whole variation mass, counting both deleted inputs and inserted outputs gives
+$$
+ \left\|\nu_N-(m_N-2b_Nt)\,dt\right\|_{\rm TV}
+ \le 3(1+1.21)c^3 .
+$$
+The linear term $c/2-c^2t$ differs from $r_c(t)$ by at most $2c^3$ uniformly. Combining the bounds,
+$$
+ \|\nu_N-r_c(t)\,dt\|_{\rm TV}\le C(c^3+c/N).
+$$
+Here $r_c\ge c/3$, so after taking $N\to\infty$ the upper limit of the relative error in the mass of any interval of width $h$ is at most $C' c^2/h$. This works uniformly for $h=c$. It captures the first depletion term $-c^2t$ caused by rotations. Ignoring mixing altogether loses that term. The comparison concerns the mean measure and the specified independent-draw flow, with the fresh angle distribution. It does not address the weak-entry tail.
 
 ## Reproducing the local checks
 

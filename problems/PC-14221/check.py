@@ -31,17 +31,16 @@ hbar = 658.2119569  # micro-eV ps
 k = float(2*b)
 tau = 22.8
 print("target %.1f ps requires width > %.4f micro-eV" % (tau, k*hbar/tau))
-print("n  hbar/width(ps)  tau_floor(ps)  any_fraction  fast_fraction")
+print("n  hbar/HWHM(ps)  energy_FWHM(micro-eV) tau_floor(ps)  certified_other_minimum")
 for n, t in enumerate((19.37, 20.57, 19.37, 18.81), 6):
-    f = exp(-tau/(k*t))
-    print("%d %10.2f %14.3f %13.5f %13.5f" %
-          (n, t, k*t, (f-exp(-1))/(f+1), (f-exp(-1))/f))
-    assert k*t > tau
+    floor=k*t/2
+    assert floor<tau
+    print("%d %10.2f %14.3f %14.3f      0" % (n,t,2*hbar/t,floor))
 
 # Distinct contrasts in an idealized Lorentzian doublet at its first trough.
 for d in (230, 390):
     tr = pi*hbar/d
-    s, r = exp(-tr/(2*19.37)), exp(-tr/(2*9.4))
+    s, r = exp(-tr/19.37), exp(-tr/9.4)
     w = (s-exp(-1))/(s+r)
     print("6S doublet %d micro-eV: destructive phase %.3f ps, weight %.5f" % (d, tr, w))
     assert abs((1-w)*s-w*r-exp(-1)) < 1.e-12

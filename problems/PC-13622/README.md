@@ -1,12 +1,12 @@
-# PC-13622 · Infrared bounds under sparse deletions and square-summable random changes
+# PC-13622 · Infrared bounds for bounded deletions with bounded detours and square-summable disorder
 
-**Partial result on the perturbation question.** I give a cyclic integral proof of the sharp homogeneous estimate, then obtain a uniform multiplicative bound for two families that need not have any reflection symmetry. One permits complete bond deletions under a detour condition. The other permits centered independent changes of every bond with a bounded total variance, including arrays whose absolute strengths have divergent sum. The random conclusion holds in expectation and with a common high-probability factor for all modes at once. Both estimates are uniform down to arbitrarily low temperatures.
+**Partial result on the perturbation question.** The deletion bound is uniform in volume and temperature only with bounded deletion count and bounded detour length. Its constant in (3) includes a determinant factor that can grow exponentially in the number of defects. Literal bond deletion or coupling variation requires fixed-length spins. With variable lengths these are changes of gradient stiffness that include on-site terms. A separate result treats centered independent changes with bounded total variance, even when the sum of absolute strengths diverges. It holds in expectation and with a common high-probability factor for all modes.
 
 [Question and normalization](https://openrsi.foundation/openrsi-physics/commons/p/PC-013622/) · [Biskup, §§3–5 and open problems](https://arxiv.org/abs/math-ph/0610025) · [Han, Theorems 2.2–2.7 on Gaussian domination and its limitations](https://arxiv.org/abs/2512.13449).
 
-The homogeneous argument uses a positive Gaussian kernel between equal slices and trace Hölder. It invokes no spatial reflection, but the positive kernel is also what supplies positivity in a reflection proof. There is no claim to have eliminated this underlying structure. The perturbation estimates use neither reflection symmetry of the changed model nor any slice factorization for its law. They do not cover general fixed-amplitude bulk perturbations.
+[Fröhlich, Simon and Spencer, Commun. Math. Phys. **50**, 79 (1976), Theorem 2.1](https://math.caltech.edu/SimonPapers/65.pdf) give the homogeneous estimate and the transfer-operator proof using trace cyclicity and Hölder's inequality. Section 1 recalls their method in incidence-matrix notation, using the induced edge projection and the multiplicity convention described below. The perturbation estimates in Sections 2–3 apply this reference estimate to laws without reflection symmetry. They do not cover general fixed-amplitude bulk perturbations.
 
-## 1. Homogeneous reference estimate
+## 1. Homogeneous reference estimate of Fröhlich, Simon and Spencer
 
 Put $\lambda=\beta/d$ per unordered edge, $B$ an oriented incidence matrix and $K=B^TB$. Write $V=L^d$. For periodic lengths at least three count one edge per site and positive direction. At length two use periodic multiplicity as required for the given Fourier symbol. Matrices on sites or edges act identically on each spin component. All determinants and traces of edge matrices below count the edge indices only, before multiplying by the spin dimension. For a compactly supported law $\mu$ set $\rho(ds)=e^{\lambda d|s|^2}\mu(ds)$. Define
 $$
@@ -54,7 +54,7 @@ $$
 $$
 Use $\cosh(tY)\ge t^2 Y^2/2$ and $t^2=2(1-r)/\sigma_f^2$. This avoids differentiating an inequality with slack at the origin. The zero variance case is immediate.
 
-For deletion of $m$ bonds with a retained path of length at most $l$ joining the ends of each, $r\le ml/(1+ml)$. In fact $r$ is the supremum over gradients of their fractional squared norm on deleted bonds, and Cauchy–Schwarz along the detours bounds the deleted energy by $ml$ times the retained energy. Thus (3) is uniform for any fixed $m,l$, e.g. isolated missing bonds with intact three-step detours. The graph after deletion can lack all coordinate reflection symmetries.
+For deletion of $m$ bonds with a retained path of length at most $l$ joining the ends of each, $r\le ml/(1+ml)$. In fact $r$ is the supremum over gradients of their fractional squared norm on deleted bonds, and Cauchy–Schwarz along the detours bounds the deleted energy by $ml$ times the retained energy. Thus (3) is uniform for any fixed $m,l$, e.g. isolated missing bonds with intact three-step detours. The graph after deletion can lack all coordinate reflection symmetries. In fact $\det(I-A)^{-\nu/2}\le (1+ml)^{m\nu/2}$ by this norm estimate, so this argument gives no volume-independent constant for a growing number of deletions.
 
 ## 3. Independent disorder on an unbounded number of edges
 

@@ -1,6 +1,6 @@
-# PC-4422 · A chiral five-state spectrum and a local obstruction for the literal projector labels
+# PC-4422 · Boost obstruction and spectra for the operator as printed, and a possible integrable label correction
 
-The literal projector labels lead to a substantial discrepancy with the standard periodic parafermion interpretation. I obtain two results for the labels and bicharacter specified in this question.
+The results in Sections 1 to 3 concern the labels **as printed** in Eq. (127). They may well reflect a label misprint of the intended integrable chain. Following the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/8787#issuecomment-8098406319), I analyze the operator with the coefficient of $P_4$ moved to $P_1$ in Section 4. The latter passes the boost test. For $5\mid N$ and $\gamma=3+\sqrt5$ its components give the antiferromagnetic Fateev–Zamolodchikov clock chain, for which the literature reports $c=1$. The distinction matters when interpreting the proposed $8/7$.
 
 1. There is an exact obstruction to the range-three constrained boost test underlying the proposed integrable combination. It remains present with an arbitrary endpoint-preserving range-three correction.
 2. In a single alternating path component the low sector energies fail the charge-conjugate pairing test of the usual periodic $\mathbb Z_5$ parafermion spectrum on the available sizes. Even allowing a relabeling of the vacuum charge, the four non-vacuum minima do not look like two doublets. This is **finite-size evidence against that identification**, not a proof that the thermodynamic central charge differs from $8/7$.
@@ -61,6 +61,25 @@ The table gives $N(E_Q-\min E)$ for each charge-sector minimum. The $N=5$ row co
 At $N=10$, a separate Lanczos calculation in the zero crystal momentum block gives the minima within that block as $(4.87651837,4.71809404,4.59088223,4.56805127,4.66247891)$. This checks the variational scale but does not exclude lower states in other momentum blocks. At $N=20$, increasing the retained dimension to 96 gives $(8.972284,9.065211,8.980324,8.935009,8.931575)$, or scaled differences approximately $(0.814,2.673,0.975,0.069,0)$. The smallest estimated splitting is comparable with the change of individual energies under refinement. The much larger spread of the remaining minima survives. Independent alternating product seeds at dimension 72 give $8.97449,8.98207,8.93361$ in sectors 0, 2, 4 at that size. Sector truncation, metastability of variational sweeps, and slow crossover remain possible. In particular, the $N=15$ charge-four estimates vary by about 0.008 between different seeds and bond cuts.
 
 An offset of all charges cannot repair the discrepancy in the sorted gaps. The ratios of largest to smallest positive entries are roughly 15, 14, 9 and 42 in these four rows, compared to $3/2$ for the target towers. In the literal neutral-vacuum assignment even the ordering is problematic. This evidence disfavors the simple periodic parafermion interpretation at the accessible lengths. It does not discriminate between an incommensurate crossover, additional effective sectors, and a different asymptotic theory. Establishing a nonzero limiting splitting would require larger commensurate rings with controlled sector errors.
+
+## 4. The alternative labels suggested in review
+
+For the modified operator $P_1+\gamma P_2+P_3$ the centered list is $g=(\gamma,1,0,0,1)$, since $g_j=f^{\rm new}_{j+2}$. On each clock component conjugate by the product of $Z_i^{-2}X_i^{2i}$ over the sites. It sends $X_i$ to $\omega^2 X_i$ and $Z_i$ to $\omega^{2i}Z_i$, hence every oriented bond to $\omega^2 Z_i^\dagger Z_{i+1}$ when $5\mid N$. Thus each local polynomial is shifted to the centered list. Other lengths would require keeping track of a boundary twist.
+
+The centered Fourier coefficients are
+$$
+ d_0=(\gamma+2)/5,\qquad d_k=(\gamma+2\cos(2\pi k/5))/5\quad(1\le k\le4).
+$$
+For $\gamma=3+\sqrt5$, $d_1=d_4>0$ and $d_2=d_3>0$ with $d_1/d_2=(1+\sqrt5)/2=\sin(2\pi/5)/\sin(\pi/5)$. Hence, apart from $2Nd_0 I$, the Hamiltonian equals
+$$
+ d_1\sin(\pi/5)\sum_{i=1}^N\sum_{k=1}^4
+ \frac{X_i^k+(Z_i^\dagger Z_{i+1})^k}{\sin(\pi k/5)} .
+$$
+This has positive coupling, i.e. the antiferromagnetic sign. [Finch, Flohr and Frahm, Sections II and IV.2](https://arxiv.org/pdf/1710.09620) report $c=1$ at $(n,\ell_{\rm FZ},J)=(5,1,+1)$, distinct from the ferromagnetic parafermion assignment. At $\gamma=-2-\sqrt5$ the nonconstant coefficients are the negatives of those above with the two harmonic pairs interchanged. The relabeling $|a\rangle\mapsto|2a\bmod5\rangle$ sends $X$ to $X^2$ and $Z$ to $Z^3$, effecting precisely this interchange on the even list. Thus the second choice has the opposite sign after a permutation and a constant shift.
+
+For both choices one may set the boost correction to zero. In the notation of Section 2, substituting $d_k$ gives $M(k,\ell)-M(\ell,k)=0$ for all 16 pairs of nonzero indices. A finite exact verification is given in [the cyclotomic check](labels.py) and [its output](labels_output.txt). It works in the integer polynomial quotient by $1+x+x^2+x^3+x^4$ and multiplies every coefficient by five before testing the homogeneous cubic. Terms with a zero index cancel between consecutive oriented pairs because their coefficients are opposite under index exchange. Translating each polynomial by the same cyclic shift just multiplies $M(k,\ell)$ by a common phase depending on $k+\ell$. This algebraic check also works locally without imposing $5\mid N$.
+
+These conclusions and the proposed change of labels follow the reviewer's observation. The change is consistent with the local test but does not establish which operator was simulated in Fig. 21. No identification of the continuum limit of the printed Hamiltonian is proved here.
 
 ## Reproduction
 

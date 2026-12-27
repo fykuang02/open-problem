@@ -16,6 +16,8 @@ $$
 
 The first formula is local to the disk as well. The weighted holomorphy holds with values in $C^{2,1/2}$ in $a$ on each compact ball. The Hölder exponent of the second nuclear derivatives is sharp even in weighted operator norm at $E=0$.
 
+**Classical inputs.** After the change of variables $r\mapsto Zr$, $E=Z^2\epsilon$, the channelwise content of (1) is classical. The energy-analytic regular solution, the factor $(1-\exp(-2\pi Z/\sqrt E))^{-1}$ and normalized bound states are part of Coulomb-function theory. Full weighted low-energy expansions for attractive Coulomb-type potentials are also known. See [DLMF 33.14.4–14, after Seaton and Humblet](https://dlmf.nist.gov/33.14) and [Fournais and Skibsted, (1.2) and Theorems 1.1–1.2](https://arxiv.org/pdf/math-ph/0306051), respectively. Section 1 records conventions and normalization. The claims advanced here are trace-norm holomorphy after summing channels with exponential weights, and sharp regularity under translation of the nucleus in Sections 2 and 3.
+
 Thus the continuum density has a finite nonzero right limit and a full Taylor asymptotic expansion with a flat correction. The density on the negative side after deleting the levels is zero. The second line of (1) concerns the *deleted masses*, giving independent access to the same analytic function. These statements address the model threshold only. They do not supply multicluster threshold limits or justify threshold estimates on a general molecule.
 
 ## 1. The analytic candidate

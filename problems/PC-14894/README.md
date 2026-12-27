@@ -1,4 +1,4 @@
-# PC-14894 · Integer neighbor counts certify a Coulomb concavity defect
+# PC-14894 · An exact certificate of a Coulomb concavity defect at twelve points
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-014894/) · [Nerattini, Brauchart and Kiessling](https://arxiv.org/pdf/1307.2834#page=10)
 
@@ -7,9 +7,9 @@ $$
  e_{11}(1)+e_{13}(1)-2e_{12}(1)>59\cdot10^{-6}.
  \tag{1}
 $$
-The sign also holds for every Riesz exponent $|s-1|\le 5\cdot 10^{-6}$. The certificate uses an arithmetic constraint. At every point the number of other points having inner product at least $4/25$ with it is either at most four or at least five. Keeping this integer split in a degree-ten harmonic bound suffices. Dropping integrality permits fractional distance distributions through the same degree whose second difference relative to the icosahedron has the opposite sign.
+The sign also holds for every Riesz exponent $|s-1|\le 5\cdot 10^{-6}$. The certificate uses a row count that applies for every size and every configuration. At every point the number of other points having inner product at least $4/25$ with it is either at most four or at least five. Keeping this integer split in a degree-ten harmonic bound suffices. Dropping integrality permits fractional distance distributions through the same degree whose second difference relative to the icosahedron has the opposite sign.
 
-This is one mechanism for a specific magic number. It does not classify all $N$, prove a congruence law for triangulations or count extra disclinations. Recent preprints on [eleven charges](https://arxiv.org/abs/2612.10505) and [thirteen charges](https://hexagonmath.org/pdf/2612.01219v3) report optima that already imply the Coulomb sign using the icosahedron as a trial configuration. The contribution here is an independent, short arithmetic certificate, an explicit comparison with fractional rows and an interval of exponents. Neither reported optimum is used.
+The icosahedron enters only as a trial configuration at twelve points. The proof does not relate the defect to a number-theoretic property of twelve or to restrictions on triangular arrangements. Recent preprints on [eleven charges](https://arxiv.org/abs/2612.10505) and [thirteen charges](https://hexagonmath.org/pdf/2612.01219v3) report optima that already imply the Coulomb sign using the icosahedron as a trial configuration. The contribution here is an independent, exact certificate, an explicit comparison with fractional rows and an interval of exponents. Neither reported optimum is used.
 
 ## 1. A bound that retains row integrality
 
@@ -86,7 +86,7 @@ Consider the relaxation in which the common row distribution is any probability 
 $$
  \int F\,d\nu_{11}+\int F\,d\nu_{13}<1.48974<2I .
 $$
-Each gives a noninteger value of $(n-1)\nu_n([4/25,1))$. Thus even imposing the row square inequality on identical fractional rows would leave this obstruction. The gap between the two integer branches in the proof removes that possibility. This identifies a limitation of the specified relaxation, without identifying the actual neighbor graphs of the minimizers.
+Each gives a noninteger value of $(n-1)\nu_n([4/25,1))$. Thus even imposing the row square inequality on identical fractional rows would leave this obstruction. The gap between the two integer branches in the proof removes that possibility. This identifies a limitation of the specified relaxation, without identifying the actual neighbor graphs of the minimizers. Real configurations can mix rows, so this comparison is only about the chosen relaxation.
 
 ## 4. Stability under changing the kernel
 
