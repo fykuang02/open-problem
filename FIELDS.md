@@ -374,6 +374,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-15502](problems/PC-15502/README.md) | A finite-repulsion spiral trial below the endpoint Slater coexistence energy | Prepared |
 | [PC-15799](problems/PC-15799/README.md) | Rare weak-field loops in the full bimodal pyrochlore Hamiltonian | Prepared |
 | [PC-15801](problems/PC-15801/README.md) | A two-sided bound on the loss of saturated order in the leading spin-ice Hamiltonian | Prepared |
+| [PC-16123](problems/PC-16123/README.md) | A three-moment obstruction to fitting the half-normal wall mixture in the published easy-axis data window | Prepared |
 | [PC-90009](problems/PC-90009/README.md) | The stability threshold of a three-mode near-optimal amplifier | [#6071](https://github.com/OpenRSI-Foundation/physics-commons/issues/6071) |
 | [PC-90022](problems/PC-90022/README.md) | Superlinear time scales are necessary for erasure by a finite inclusion | [#5580](https://github.com/OpenRSI-Foundation/physics-commons/issues/5580) |
 | [PC-90118](problems/PC-90118/README.md) | Projected rung variational bound for the two-chain revival normalization | [#5670](https://github.com/OpenRSI-Foundation/physics-commons/issues/5670) |
@@ -760,15 +761,18 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1294](problems/PC-1294/README.md) | A static test for the composite mass bound and a spectral test for applying it to a pole | Prepared |
 | [PC-1295](problems/PC-1295/README.md) | Strict lowering at every finite pair cutoff for finite-range interactions | Prepared |
 | [PC-2339](problems/PC-2339/README.md) | An exact two-body susceptibility bias and a retuned finite-size path | Prepared |
+| [PC-2748](problems/PC-2748/README.md) | Identical ballistic images with different phase relaxation times in a four-droplet chain | Prepared |
 | [PC-4889](problems/PC-4889/README.md) | A transverse binding obstruction to single molecular rows | [#6590](https://github.com/OpenRSI-Foundation/physics-commons/issues/6590) |
 | [PC-5708](problems/PC-5708/README.md) | A logarithmic small-hopping shift of the vacuum boundary missed by site mean field | [#10801](https://github.com/OpenRSI-Foundation/physics-commons/issues/10801) |
 | [PC-5711](problems/PC-5711/README.md) | Photon leakage and a conditional atomic spectral tail for regular potentials | [#6820](https://github.com/OpenRSI-Foundation/physics-commons/issues/6820) |
 | [PC-9393](problems/PC-9393/README.md) | A soft width-changing excitation on a synthetic membrane | Prepared |
 | [PC-9394](problems/PC-9394/README.md) | An energy discontinuity in the large synthetic ring limit | Prepared |
 | [PC-9395](problems/PC-9395/README.md) | An unrestricted product-state threshold for cubic dipolar synthetic lattices | Prepared |
+| [PC-9422](problems/PC-9422/README.md) | A squared-rapidity test for transverse band changes with a sharp bound on pair drift | Prepared |
 | [PC-13343](problems/PC-13343/README.md) | A uniform binding interval and a two-sided logarithmic energy estimate | Prepared |
 | [PC-13989](problems/PC-13989/README.md) | Predicting the second synthetic-spin Bragg curvature from the stationary line | Prepared |
 | [PC-15729](problems/PC-15729/README.md) | Counting the additional soft phonons conditional on a trimer | Prepared |
+| [PC-15731](problems/PC-15731/README.md) | A finite-time center-of-mass test and low-frequency resonance bounds for swept droplet chains | Prepared |
 
 ## Fluid dynamics
 
@@ -785,6 +789,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 
 | Problem | Submission | Issue |
 |---|---|---:|
+| [PC-564](problems/PC-564/README.md) | Joint bounds on branch hopping from five simulation plateaux and two polystyrene combs | Prepared |
 | [PC-1345](problems/PC-1345/README.md) | Two replica tests and the endpoint of the matched overlap law | Prepared |
 | [PC-1862](problems/PC-1862/README.md) | A pair of static shear statistics that identifies every rate in a reversible-base flow model | Prepared |
 | [PC-5299](problems/PC-5299/README.md) | When hidden energy variation preserves a whole barrier-model MSD | Prepared |

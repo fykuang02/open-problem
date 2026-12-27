@@ -7,6 +7,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | Problem | Field | Submission | Issue |
 |---|---|---|---:|
 | [PC-484](problems/PC-484/README.md) | Condensed matter | A sharp moment bound for band-limited flux noise from spin-conserving clusters | Prepared |
+| [PC-564](problems/PC-564/README.md) | Soft matter | Joint bounds on branch hopping from five simulation plateaux and two polystyrene combs | Prepared |
 | [PC-627](problems/PC-627/README.md) | Statistical physics | A uniform 1/180 directional response bound for the anisotropic 3D Ising model | [#5389](https://github.com/OpenRSI-Foundation/physics-commons/issues/5389) |
 | [PC-627 fixed ratios](problems/PC-627/fixed-ratios/README.md) | Statistical physics | Plane susceptibilities and finite tests for universality at distinct Ising coupling ratios | [#9147](https://github.com/OpenRSI-Foundation/physics-commons/issues/9147) |
 | [PC-627 layer comparison](problems/PC-627/layer-comparison/README.md) | Statistical physics | Layer comparisons and a finite zero-field criterion for the critical isotherm | [#9194](https://github.com/OpenRSI-Foundation/physics-commons/issues/9194) |
@@ -75,6 +76,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-2600](problems/PC-2600/README.md) | Condensed matter | A capacitive bound on phase-slip damping and a test using two increases of capacitance | [#10803](https://github.com/OpenRSI-Foundation/physics-commons/issues/10803) |
 | [PC-2687](problems/PC-2687/README.md) | Optics & photonics | How a delayed surface signal can replace a localized width plateau | Prepared |
 | [PC-2709](problems/PC-2709/README.md) | Statistical physics | Two nested susceptibility measures and a logarithmic current coefficient for the SU(3) permutation chain | Prepared |
+| [PC-2748](problems/PC-2748/README.md) | Atomic and molecular | Identical ballistic images with different phase relaxation times in a four-droplet chain | Prepared |
 | [PC-2850](problems/PC-2850/README.md) | Nonlinear dynamics | Separated late-time intensity laws in a slowly varying ergodic NLS ensemble | [#5863](https://github.com/OpenRSI-Foundation/physics-commons/issues/5863) |
 | [PC-2945](problems/PC-2945/README.md) | Statistical physics | Strict static improvements of the Abel and response bounds in the pinned quartic chain | [#5970](https://github.com/OpenRSI-Foundation/physics-commons/issues/5970) |
 | [PC-2947](problems/PC-2947/README.md) | Statistical physics | A replica tree estimate for a family of high-dimensional window cumulants | Prepared |
@@ -347,6 +349,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-9418](problems/PC-9418/README.md) | Statistical physics | A strict Toda sound-coupling sign and two bounds on eliminating the cubic charge | Prepared |
 | [PC-9420](problems/PC-9420/README.md) | Condensed matter | A finite-coupling ray coefficient and a logarithmic phase from two particles | Prepared |
 | [PC-9421](problems/PC-9421/README.md) | Condensed matter | Ballistic word fluctuations and the charged Rényi crossover in a phase-scattering chain | [#6818](https://github.com/OpenRSI-Foundation/physics-commons/issues/6818) |
+| [PC-9422](problems/PC-9422/README.md) | Atomic and molecular | A squared-rapidity test for transverse band changes with a sharp bound on pair drift | Prepared |
 | [PC-9434](problems/PC-9434/README.md) | Quantum physics | Randomized relative compression of directed interacting lattice-gas influence matrices | [#5522](https://github.com/OpenRSI-Foundation/physics-commons/issues/5522) |
 | [PC-9437](problems/PC-9437/README.md) | Quantum physics | Finite-width estimates and the first three spectral coefficients near dual unitarity | [#5404](https://github.com/OpenRSI-Foundation/physics-commons/issues/5404) |
 | [PC-9438](problems/PC-9438/README.md) | Quantum physics | Two insertions obstruct a common decay exponent for spectral-transfer coefficients | Prepared |
@@ -571,6 +574,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-15657](problems/PC-15657/README.md) | Mathematical physics | Spectral-window delocalization beyond the uniform local-law regime | Prepared |
 | [PC-15675](problems/PC-15675/README.md) | Quantum physics | Parity protects spin memory in a structured noncommuting bath | Prepared |
 | [PC-15729](problems/PC-15729/README.md) | Atomic & molecular | Counting the additional soft phonons conditional on a trimer | Prepared |
+| [PC-15731](problems/PC-15731/README.md) | Atomic and molecular | A finite-time center-of-mass test and low-frequency resonance bounds for swept droplet chains | Prepared |
 | [PC-15749](problems/PC-15749/README.md) | Quantum information | Extracting the dissipative boundary dimension from posterior correlations of two phase records | Prepared |
 | [PC-15750](problems/PC-15750/README.md) | Statistical physics | Random hard disks with polylogarithmic transverse excursions | Prepared |
 | [PC-15756](problems/PC-15756/README.md) | Statistical physics | A slab obstruction and a conditional route to flow rates | Prepared |
@@ -585,6 +589,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-16119](problems/PC-16119/README.md) | Statistical physics | A collision-rate floor controls the crossover between fractional and ordinary density fluctuations in hard rods | Prepared |
 | [PC-16120](problems/PC-16120/README.md) | Statistical physics | A growing Gaussian sound window from microscopic fixed-range triple collisions in a one-dimensional gas | Prepared |
 | [PC-16122](problems/PC-16122/README.md) | Statistical physics | Hard-rod current generating function across multiple velocity relaxation rates | [#7436](https://github.com/OpenRSI-Foundation/physics-commons/issues/7436) |
+| [PC-16123](problems/PC-16123/README.md) | Condensed matter | A three-moment obstruction to fitting the half-normal wall mixture in the published easy-axis data window | Prepared |
 | [PC-16125](problems/PC-16125/README.md) | Statistical physics | An explicit second covariance coefficient for smoothly rank-polarized Hubbard particles | Prepared |
 | [PC-16126](problems/PC-16126/README.md) | Statistical physics | A resolution-dependent Bragg onset bracket with surviving correlations between distant cells | Prepared |
 | [PC-16182](problems/PC-16182/README.md) | Optics & photonics | Exact refill branching through four Moore–Read quasiholes | Prepared |
