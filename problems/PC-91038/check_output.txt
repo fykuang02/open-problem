@@ -1,0 +1,3 @@
+period 3 positive margin 7.999979, exact words 84
+period 4 positive margin 9.999923, exact words 220
+period 5 positive margin 11.999756, exact words 455

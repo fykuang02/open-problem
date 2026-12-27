@@ -1,0 +1,6 @@
+refinement 1 quadratic variance 3/5 cross variance 3/10 CF error 0.0067448
+refinement 4 quadratic variance 3/20 cross variance 3/40 CF error 0.0016532
+refinement 16 quadratic variance 3/80 cross variance 3/160 CF error 0.0004112
+refinement 64 quadratic variance 3/320 cross variance 3/640 CF error 0.0001027
+refinement 256 quadratic variance 3/1280 cross variance 3/2560 CF error 0.0000257
+one-direction masked fourth moment 9/10 Gaussian 27/100

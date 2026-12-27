@@ -1,0 +1,6 @@
+barrier coefficient lower bound 0.0947153
+modes k>=3 integral 1.0513435
+N=  9, scaled k=2 gap=0.936972, sampled scaled excess=[0.0, 0.13402, 0.46978, 0.92931, 1.31768]
+N= 31, scaled k=2 gap=0.963919, sampled scaled excess=[-0.0, 0.13791, 0.48393, 0.95955, 1.47535]
+N=101, scaled k=2 gap=0.973424, sampled scaled excess=[-0.0, 0.13927, 0.48875, 0.96918, 1.52366]
+N=301, scaled k=2 gap=0.978452, sampled scaled excess=[0.0, 0.13999, 0.49128, 0.9742, 1.54152]

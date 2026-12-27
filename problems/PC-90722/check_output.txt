@@ -1,0 +1,7 @@
+841 shell identities OK
+discrete chord and sign OK
+n 1 avoidance 3/4
+n 2 avoidance 25/36
+n 3 avoidance 65/108
+n 4 avoidance 1479/2500
+n 5 avoidance 11025/20164

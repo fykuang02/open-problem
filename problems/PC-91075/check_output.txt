@@ -1,0 +1,7 @@
+Ward identity component and order checks passed for 6 words
+N 2 T 1.82941979398 negative derivatives 4 cofactor and dilation tests passed
+N 3 T 3.04516008797 negative derivatives 9 cofactor and dilation tests passed
+N 4 T 4.25677650517 negative derivatives 16 cofactor and dilation tests passed
+packet exponent 2/5 largest error exponent 0
+packet exponent 9/20 largest error exponent -1/4
+packet exponent 1/2 largest error exponent -1/2

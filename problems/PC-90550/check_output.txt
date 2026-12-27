@@ -1,0 +1,4 @@
+60 row and compression checks passed, 55 with at least two levels
+conditional scale=0.16, derivative and score both -0.0169365
+conditional scale=1.3, derivative and score both -0.2535342
+conditional scale=3, derivative and score both -0.2407099

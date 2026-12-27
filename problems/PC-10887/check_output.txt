@@ -1,0 +1,2 @@
+exact angular tests: 17600 largest normalized loss: 1
+dyadic exponent checks: 181230

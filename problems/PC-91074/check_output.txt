@@ -1,0 +1,3 @@
+normalized rectangle missing radius = 0.429204
+largest sampled integral of inverse interpolation factor = 5.142573
+uniform kinetic, overlap and quadratic error margins passed

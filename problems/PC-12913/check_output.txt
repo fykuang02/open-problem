@@ -1,0 +1,6 @@
+d 1 crossing and volume exponents verified
+d 2 crossing and volume exponents verified
+d 3 crossing and volume exponents verified
+d 4 crossing and volume exponents verified
+d 5 crossing and volume exponents verified
+oriented-edge conditional offsets checked 80

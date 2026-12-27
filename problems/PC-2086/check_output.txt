@@ -1,0 +1,4 @@
+time 1 second and fourth moments verified
+time 3 second and fourth moments verified
+time 12 second and fourth moments verified
+two-dimensional transverse trap: five tail tests passed

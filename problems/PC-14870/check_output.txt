@@ -1,0 +1,2 @@
+6 disjoint block trials, 21 interval checks passed
+Macroscopic residuals in this test do not certify microscopic localization.

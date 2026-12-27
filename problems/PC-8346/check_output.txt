@@ -1,0 +1,4 @@
+N 10 twelve degree-five samples, four cutoffs each, shell tests passed
+N 6 twelve degree-five samples, four cutoffs each, shell tests passed
+closed propagation operator and leakage bounds passed
+1000 median comparisons passed

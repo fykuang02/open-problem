@@ -1,0 +1,2 @@
+CSS subspaces 16 distinct (I3,I2,Is) in bits [(0, 0, 1), (1, 0, 0), (1, 1, 2), (2, 1, 1), (2, 2, 3), (3, 2, 2)]
+Y on logical x gives 2 bits

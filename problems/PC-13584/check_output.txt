@@ -1,0 +1,4 @@
+delta=0.001, blocks=32, duration=1.6712, max integrated difference=0.193738
+delta=1e-06, blocks=34, duration=3.3981, max integrated difference=0.040884
+delta=1e-09, blocks=34, duration=5.1250, max integrated difference=0.007477
+largest integrated perturbed distance=10.558582

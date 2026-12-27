@@ -1,0 +1,6 @@
+N 3 last collision cutoff 0 orders joined 2
+N 4 last collision cutoff 1 orders joined 6
+N 5 last collision cutoff 1 orders joined 24
+N 6 last collision cutoff 2 orders joined 120
+N 7 last collision cutoff 2 orders joined 720
+N 8 last collision cutoff 3 orders joined 5040

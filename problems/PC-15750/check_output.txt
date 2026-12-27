@@ -1,0 +1,5 @@
+two-sided mean normal speed 0.63661977
+t 1000 columns 48 one-side miss 0.181503
+t 1000000 columns 191 one-side miss 0.0325375
+t 1000000000 columns 430 one-side miss 0.0057626
+t 1000000000000 columns 764 one-side miss 0.00102667

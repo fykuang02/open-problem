@@ -1,0 +1,5 @@
+negative-side threshold 162716829/40850000
+numerator <= 169823137169/512000000000
+denominator >= 43289011381/512000000000
+ratio <= 94398631/24062819
+shifted torque boxes accepted, discarded, max depth 382 1 12

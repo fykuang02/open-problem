@@ -1,0 +1,3 @@
+complex elimination passed
+2500 finite triples passed
+five-pair reconstruction passed

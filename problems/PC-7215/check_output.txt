@@ -1,0 +1,5 @@
+order 1 loss, Kerr and two hopping inequalities OK
+order 2 loss, Kerr and two hopping inequalities OK
+order 3 loss, Kerr and two hopping inequalities OK
+order 4 loss, Kerr and two hopping inequalities OK
+Kerr energy loss OK

@@ -1,0 +1,2 @@
+side 2 trees 4 optimal 2 two-way shortcut tests passed
+side 3 trees 192 optimal 4 two-way shortcut tests passed

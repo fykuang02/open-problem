@@ -1,0 +1,4 @@
+time increments, conjugated trace and three moment orders passed
+degree=4, transform reconstruction within 1e-6
+degree=8, transform reconstruction within 1e-6
+degree=12, transform reconstruction within 1e-6

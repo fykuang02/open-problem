@@ -1,0 +1,10 @@
+cubic -1 cos -0.45 relative errors ['0.1093', '0.0518', '0.02524']
+cubic -1 cos 0.0 relative errors ['0.1093', '0.0518', '0.02524']
+cubic -1 cos 0.6 relative errors ['0.1093', '0.0518', '0.02524']
+cubic 0 cos -0.45 relative errors ['0.119', '0.05614', '0.0273']
+cubic 0 cos 0.0 relative errors ['0.119', '0.05614', '0.0273']
+cubic 0 cos 0.6 relative errors ['0.119', '0.05614', '0.0273']
+cubic 1 cos -0.45 relative errors ['0.1288', '0.06052', '0.02937']
+cubic 1 cos 0.0 relative errors ['0.1288', '0.06052', '0.02937']
+cubic 1 cos 0.6 relative errors ['0.1288', '0.06052', '0.02937']
+signed reduced amplitude 0.00140229885057

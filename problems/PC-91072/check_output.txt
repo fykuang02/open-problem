@@ -1,0 +1,6 @@
+fixed covariance and critical tails verified through j=80
+p 201/100 lambda 1/1296048 example log2 R 12960481
+p 5/2 lambda 1/880 example log2 R 8801
+p 3 lambda 1/336 example log2 R 3361
+p 4 lambda 1/336 example log2 R 3361
+p 17/2 lambda 1/336 example log2 R 3361

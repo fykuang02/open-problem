@@ -1,0 +1,8 @@
+four-phase reconstruction passed
+zeta -1.0 phase 0.1 D 7.974 final error 6.7e-05
+zeta -1.0 phase 3.242 D 10.1291 final error 4.1e-05
+zeta 0.0 phase 0.1 D 7.974 final error 9.4e-05
+zeta 0.0 phase 3.242 D 10.1291 final error 4.7e-05
+zeta 0.7 phase 0.1 D 7.974 final error 0.000114
+zeta 0.7 phase 3.242 D 10.1291 final error 4.6e-05
+positive plateau and growing rim passed

@@ -1,0 +1,3 @@
+cutoff 2 collision, contact row, translation and velocity identities OK
+cutoff 3 collision, contact row, translation and velocity identities OK
+cutoff 4 collision, contact row, translation and velocity identities OK

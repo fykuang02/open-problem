@@ -1,0 +1,4 @@
+linear 0.04580548, excess 0.10000000, total 0.14580548
+linear 0.04804310, excess 0.15625000, total 0.20429310
+linear 0.29504118, excess 0.23823529, total 0.53327647
+energy cancellation OK

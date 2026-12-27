@@ -1,0 +1,2 @@
+support kernel, endpoint third derivative and dilated layer coefficient OK
+tail and dual mass normalization OK, profile and contact identities k=0,...,7 OK

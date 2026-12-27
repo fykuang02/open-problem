@@ -1,0 +1,6 @@
+tiles 1 selections 1
+tiles 2 selections 3
+tiles 4 selections 15
+tiles 8 selections 255
+tiles 16 selections 65535
+positive-support constructions 8190

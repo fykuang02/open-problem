@@ -1,0 +1,4 @@
+common event lower bound 0.0000260792
+limiting contradiction factor 3.19998526
+window bound OK, eta 0.002
+window bound OK, eta 0.0004

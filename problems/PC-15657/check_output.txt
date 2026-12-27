@@ -1,0 +1,2 @@
+four diagonal changes, Schur and projector inequalities passed
+diagonal resolvent difference=0.127944, residual bound=13.897801

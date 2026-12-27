@@ -1,0 +1,4 @@
+capacity at h=J=1/2 exceeds 1.70556
+simplex, multiplier, centering and root separation bounds passed
+triangle and rim identities passed for every spin string, n=3..9
+capacity derivative positive and matched central difference

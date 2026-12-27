@@ -1,0 +1,3 @@
+Airy integral 1.0887358095
+lower 2.0844464549, upper 6.0638380817
+one-wall exponent normalization OK

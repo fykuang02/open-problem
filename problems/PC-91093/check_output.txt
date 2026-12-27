@@ -1,0 +1,6 @@
+1/h=8, scaled overlap=31.0876871, max sampled symbol=1.93637
+1/h=16, scaled overlap=31.0877343, max sampled symbol=4.15370
+1/h=32, scaled overlap=31.0877372, max sampled symbol=7.74886
+1/h=64, scaled overlap=31.0877374, max sampled symbol=10.48692
+1/h=128, scaled overlap=31.0877374, max sampled symbol=11.58390
+contrast exponent threshold 1.23205081

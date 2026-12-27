@@ -1,0 +1,4 @@
+triangle integrals [2/3, 8/15, 4/9, 1/3, 8/15, 16/45]
+MSD [1, -4/3, 4/3]
+susceptibility [0, 64/15, -704/45]
+non-Gaussianity [-2, 64/15, -64/15]

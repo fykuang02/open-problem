@@ -1,0 +1,6 @@
+s 1e-02 edge count / leading term 1.17986927
+s 1e-04 edge count / leading term 1.08993464
+s 1e-06 edge count / leading term 1.05995642
+u=s^0.2  Sigma/scale 1.00000000  x^2/scale 3.00000000  kappa/scale 0.99999999
+u=s^0.5  Sigma/scale 1.00000000  x^2/scale 3.00000000  kappa/scale 0.99999000
+u=s^0.8  Sigma/scale 0.99985005  x^2/scale 2.99970007  kappa/scale 0.99010193

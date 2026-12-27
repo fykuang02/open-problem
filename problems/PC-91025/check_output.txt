@@ -1,0 +1,3 @@
+averaged coefficient bounds verified
+R 2 gap 0.074297655 lower bound 0.003881430
+R 3 gap 0.036877897 lower bound 0.020142097

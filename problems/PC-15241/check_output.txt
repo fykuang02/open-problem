@@ -1,0 +1,8 @@
+rank=15, q=1, integral/midpoint=1.000000
+rank=15, q=1.25, integral/midpoint=0.851764
+rank=15, q=2, integral/midpoint=0.650827
+rank=15, q=3, integral/midpoint=0.567928
+rank=14, q=1, integral/midpoint=1.000000
+rank=14, q=1.25, integral/midpoint=0.866341
+rank=14, q=2, integral/midpoint=0.710271
+rank=14, q=3, integral/midpoint=0.715003

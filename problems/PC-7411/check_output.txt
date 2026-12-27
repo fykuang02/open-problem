@@ -1,0 +1,12 @@
+d 2 edges 50 m 6
+binary A 54659/200000 upper 531441/1000000
+Gaussian beta 1 A 0.08326451666 half-time lower 3.002479448
+Gaussian beta 2 A 0.0005320055051 half-time lower 469.9199493
+Gaussian beta 3 A 2.034554615e-07 half-time lower 1228770.16
+a=3/2 log half-time cubic coefficient lower 3/2
+d 3 edges 375 m 10
+binary A 61168903/400000000 upper 3486784401/10000000000
+Gaussian beta 1 A 0.02534731868 half-time lower 9.862976166
+Gaussian beta 2 A 7.744216431e-06 half-time lower 32282.15562
+Gaussian beta 3 A 1.970344471e-11 half-time lower 1.26881367e+10
+a=3/2 log half-time cubic coefficient lower 5/2

@@ -1,0 +1,6 @@
+bright eigenvalue 1250/343 square overlap 44/125 exit probability 440/1593
+escape coefficient 2200/1593
+zero-mode dimension at 5 particles 6
+zero-mode dimension at 6 particles 1
+integrated branching identity passed
+orbital and unpaired counts agree through Q=30

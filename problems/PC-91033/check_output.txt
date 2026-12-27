@@ -1,0 +1,3 @@
+lower integral truncated at 60 0.252815392
+lower integral truncated at 60 0.262333074
+theta -0.021092445 old 0.320637458 new 0.315851302

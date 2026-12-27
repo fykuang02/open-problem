@@ -1,0 +1,2 @@
+single-reservoir cosets and two-time gauge products passed
+positive Choi decomposition with 4096 coordinates passed

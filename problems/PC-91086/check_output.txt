@@ -1,0 +1,6 @@
+isolated carry kernel, exact recurrence verified
+first 100 carry positions, nonzero 28
+first 200 carry positions, nonzero 55
+first 400 carry positions, nonzero 101
+first 800 carry positions, nonzero 208
+finite decimal diagnostic, no density inference
