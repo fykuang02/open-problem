@@ -1,0 +1,4 @@
+rho - p bound 49/800
+conditional test exponent gap -281/100000
+critical nearby-cell saving exceeds 0.188 in the time exponent
+critical dispersion mismatch t*kappa*r/h has power below -0.02

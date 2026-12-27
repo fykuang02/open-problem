@@ -1,0 +1,5 @@
+critical h, lambda, delta, b, c: 0.657113111779 0.743095105769 0.547261734024 0.832827292918 0.285565558894
+Gaussian exponent relative to forced square: -0.093645948843
+scale and target comparisons passed
+finite-lag angular telescoping through 128 steps: exact
+logarithmic derivative identity and limiting interval curvature passed

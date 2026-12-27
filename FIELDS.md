@@ -475,7 +475,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-13957](problems/PC-13957/README.md) | Local revivals with exponentially small weight on every perturbed energy | [#5878](https://github.com/OpenRSI-Foundation/physics-commons/issues/5878) |
 | [PC-13959](problems/PC-13959/README.md) | Joint odd-time form factors at common disorder, with three linked spin doublets | [#5752](https://github.com/OpenRSI-Foundation/physics-commons/issues/5752) |
 | [PC-14027](problems/PC-14027/README.md) | A static Gaussian contribution to scrambling-front wandering in quartic SYK chains | [#5645](https://github.com/OpenRSI-Foundation/physics-commons/issues/5645) |
-| [PC-14065](problems/PC-14065/README.md) | Two equilibrium tests for a sharp weak XXX wall in a joint bias and time limit | Prepared |
+| [PC-14065](problems/PC-14065/README.md) · [Research](problems/PC-14065/research/README.md) | Two equilibrium tests for a sharp weak XXX wall in a joint bias and time limit | Prepared |
 | [PC-14067](problems/PC-14067/README.md) | Rigorous weak- and strong-bias time windows for Heisenberg domain-wall transfer | [#7533](https://github.com/OpenRSI-Foundation/physics-commons/issues/7533) |
 | [PC-14070](problems/PC-14070/README.md) | Dressed scattering on both residual SU(2) rays of the hot SU(3) chain | Prepared |
 | [PC-14072](problems/PC-14072/README.md) | Time-first equilibration of growing blocks in the zero-field Kac ring | [#5663](https://github.com/OpenRSI-Foundation/physics-commons/issues/5663) |
