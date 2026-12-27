@@ -1,0 +1,34 @@
+PASS local CAR, norms D=1 and hopping=2, top multiplicities 2 2
+PASS commutator coefficients 64 8 8 16 1
+PASS variance 26 dilution 24/5 losses 704/5 613/15 after rounding and tiling 149 46
+PASS nonzero mode mass 1 second moments per axis 9/2 Euclidean 9 l1 13
+PASS recovery constants 25044 23208 1664 conditional deficit 3/1000000
+PASS 4x3 singlet test, 576 bond Gram entries, 576 one-body entries, P = 7/576
+PASS annular w(0,2) in (626/10000, 627/10000), limiting sqrt(Q) > 23/1000
+PASS 11 squared lengths and chord tail, c-=w(1,0), c+=w(2,1)
+PASS -321838835345 < 10^12 c- < -321838835344, 84285664414 < 10^12 c+ < 84285664415
+PASS dimer CAR, quadrature norms, number and field derivatives
+PASS hopping polynomial and onsite centering
+PASS slope interval -4 44/7 curvature terms 8 8 8
+PASS contact coefficients 12 24
+PASS box observable, 64 neutral terms per ordered pair of centers
+PASS rectangular geometry, five linear cases and two quadratic identities
+PASS singleton integer assignment, both residual orders, energy range 4
+PASS square-root polynomial tail, induction slack 3*j+2
+PASS fixed-range recovery, energy 968 <= 1000, observable 324*(R+1), excess 1008
+PASS three-orbital CAR and interaction, dimension 64 max (Wv)/v 11420753096/35515145 < 324
+PASS 6x6 pair Fourier transform, 1296 coefficients, S0 <= 1/2, S0*S2 <= 1
+PASS double commutator 11/2 return cost 9 spectral numerator 10 linear shell constant 80
+PASS five-site CAR star, dimension 1024 joint multiplicities of 32 Delta*Delta at 0,4,8 [[256, 0, 0], [320, 128, 64], [64, 128, 64]]
+PASS sharp local Delta*Delta <= n_x/4, total pair mass <= 5/24
+PASS 5/24 cutoff, exhaustive three-mode rational cases 4096
+PASS exact 6x6 K_R sum and shell bounds, optimal cutoffs 42
+PASS coarse area cap 10, weighted clique tests 16384 plus ten-clique and 8 torus profiles
+PASS profile excess 25512 fourth moment costs 120 384 commutator 1664 filter 4063232
+PASS neutral hopping double commutator, integer probes 160
+PASS site loads for all 36 displacements at L = 6 pair 4/V charge 8/V
+PASS double commutator pair 1024 + 2560 = 3584 charge 6144
+PASS filter norms squared 1 5/2, autocorrelation times 32 32 0 -40 20 0 -1
+PASS squared filtering constants 17920 30720
+PASS far-pair packing, square tests 6040 finest denominator 1024 clique bound 88991/9920 < 9
+PASS integer half-angle grid, symmetric vertices 320049 interval width units 82 attaining points 8

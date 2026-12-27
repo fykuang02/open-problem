@@ -1,0 +1,17 @@
+PC-4354 H14, pre-submission verification, 27 December 2026
+CPython 3.14.0, standard library only
+
+Copied the nine Python files and check_output.txt to a fresh directory.
+Ran python -I -B -S check_all.py and python -I -B -S -O check_all.py.
+Each runner launches the eight checkers with and without -O.
+Both runs matched all 34 lines after newline normalization.
+check_output.txt SHA-256 (LF)
+5f80fd91ca40d3d74cccbafdc7bf7975bdaa56999834832e7fb730a14263eacb
+
+Negative controls, one edit at a time in disposable copies under -O
+verify_spectrum.py   n<=324*d changed to n<=321*d    rejected, weighted rows
+verify_packing.py    31220 changed to 31221          rejected, clique ratio
+verify_profiles.py   32*g.get changed to 33*g.get    rejected, G(G-4I)(G-8I)
+
+These tests concern finite arithmetic. The thermodynamic arguments and
+the implications for a complete H14 comparison require expert review.

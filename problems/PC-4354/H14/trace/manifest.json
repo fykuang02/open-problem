@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-27T08:30:38.117Z",
+  "ended": "2026-12-27T09:02:13.525Z",
+  "events": 29,
+  "events_with_time": 29,
+  "complete": false,
+  "omitted": [
+    "Selected timestamped public research excerpts for H14 from the primary agent. User messages, private content, other problems, setup, account operations and parallel sessions are excluded.",
+    "Includes search terms and selected result headings, exploratory calculations, a proof extension and the independent packing check. Tool excerpts can depend on session helpers or intermediate file versions. Intermediate bounds were subsequently sharpened. See the standalone checks for reproduction."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "local call IDs": "sequential labels",
+    "tool wrappers": "only selected public research content retained"
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "name": "H14-public-extract.jsonl",
+      "sha256": "cfd7d057ea1843bf599bfe7bce8bec6fe71e0bc86064448ae0e9ee4b56ac35c9",
+      "records": 29
+    }
+  ]
+}
