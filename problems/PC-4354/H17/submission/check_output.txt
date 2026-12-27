@@ -1,0 +1,49 @@
+== check_endpoint.py ==
+PASS singlet signs, 384 ordered projector overlaps and local coefficients
+PASS U >= 16 d* < 91/100 tile rows floor(10^15 * margin) 258884670440645
+PASS U >= 18 d* < 21/25 tile rows floor(10^15 * margin) 30021913421805
+PASS U >= 24 d* < 29/40 tile rows floor(10^15 * margin) 13665160799143
+PASS U >= 32 d* < 161/250 tile rows floor(10^15 * margin) 26276092721544
+PASS U >= 64 d* < 127/250 tile rows floor(10^15 * margin) 10087738725606
+PASS U >= 68 d* < 1/2 tile rows floor(10^15 * margin) 32388881923453
+PASS U >= 144 d* < 2/5 tile rows floor(10^15 * margin) 934172479459
+PASS U >= 825 d* < 1/4 tile rows floor(10^15 * margin) 140839875166
+PASS U >= 1951 d* < 1/5 tile rows floor(10^15 * margin) 30468948544
+PASS uniform chord test at 1/124, floor(10^12 * gap) 571114
+PASS U >= 12220 d* < 1/8 tile rows floor(10^15 * margin) 126491428
+PASS U >= 29537 d* < 1/10 tile rows floor(10^15 * margin) 35962775
+PASS U >= 466431 d* < 1/20 tile rows floor(10^15 * margin) 451704
+PASS U >= 100000000 d* < 7/500 tile 12 floor(10^15 * margin) 177258359
+PASS U >= 10000000000 d* < 17/10000 tile 34 floor(10^15 * margin) 1338578
+PASS U >= 1000000000000 d* < 97/500000 tile 100 floor(10^15 * margin) 1545
+== check_kernel.py ==
+PASS scalar identities and endpoint signs
+PASS L 4 U 18 steps 8 internal gaps 120 endpoint gaps 16
+PASS L 4 U 19 steps 8 internal gaps 120 endpoint gaps 16
+PASS L 4 U 24 steps 8 internal gaps 120 endpoint gaps 16
+PASS L 6 U 18 steps 8 internal gaps 280 endpoint gaps 16
+PASS L 6 U 19 steps 8 internal gaps 280 endpoint gaps 16
+PASS L 6 U 24 steps 8 internal gaps 280 endpoint gaps 16
+PASS L 8 U 18 steps 8 internal gaps 504 endpoint gaps 16
+PASS L 8 U 19 steps 8 internal gaps 504 endpoint gaps 16
+PASS L 8 U 24 steps 8 internal gaps 504 endpoint gaps 16
+PASS 9 runs, 2712 internal gaps, 144 endpoint gaps
+== check_pressure.py ==
+PASS P2 boundary allocation, 65536 subsets in two directions
+PASS exact margin polynomial in n-8, increasing degree
+77696064 70496320 27026400 5701056 716968 53880 2244 40 0
+PASS exact CAR trial energies for n=8,10,...,20
+n=8 l 8 s 4063 t0 -6 upper slack 25834/41
+n=8 l 512 s 260092 t0 -1322343 upper slack 9976531/41
+n=8 l 560 s 284476 t0 -1730207 upper slack 1150395/41
+n=8 l 568 s 288540 t0 -1805423 upper slack -665629/41
+PASS n=8 through l=560. The chosen upper witness fails at l=568.
+PASS first branch of (6) evaluated at r=1/64, bound 23557/2663360
+PASS mixture constants, A 3520471/146160 D 2671/7105
+l 846 field loss 20 slack in 320 comparison 12117280181/19982812500
+l 847 field loss 21 slack in 320 comparison -589163821/792968750
+PASS existence bound through l=846, no thermodynamic certificate
+PASS two-bound estimate through l=868, slack 2125857053/172229957508
+PASS estimate changes sign at l=869. This does not disprove feasibility.
+PASS scalar non-implication, dyadic exponents through 1024
+PASS all finite H17 checks. Thermodynamic claims require the proofs.
