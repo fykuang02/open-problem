@@ -2,7 +2,7 @@
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-011345/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-I derive a constraint on the possible two-dimensional extrapolations. **If the branches become locally indistinguishable after translation averaging, and both have nonnegative excitation energies in the probed channel, their limiting spin spectra must agree on every fixed positive-frequency window** in the sense of measures. This holds separately at K and at each M. Conversely, a persistent difference at fixed resolution requires a difference in some finite-region density matrix. Equality of the energy densities is far weaker.
+**Partial result.** The DMRG studies [at the coupling in this question](https://arxiv.org/pdf/2602.14892) and [at a nearby coupling](https://arxiv.org/pdf/2603.08650) report local differences on the measured cylinders, including nearest-neighbor bonds and equal-time structure factors. I have no evidence that $D_p$ vanishes, so the comparison theorem does not currently constrain the actual LE and HE branches. I instead add a width-dependent test of the actual published LE pinning data in Section 5A, including the transverse response required by rotation and the sensitivity of extrapolated 120-degree order to curvature. **If the branches become locally indistinguishable after translation averaging, and both have nonnegative excitation energies in the probed channel, their limiting spin spectra must agree on every fixed positive-frequency window** in the sense of measures. This holds separately at K and at each M. Conversely, a persistent difference at fixed resolution requires a difference in some finite-region density matrix. Equality of the energy densities is far weaker.
 
 I give a convergent hierarchy of local equal-time tests for the lower edge of each energy-weighted spectrum, a first-moment identity tying the entire M star to the energy even for a nematic state, and small-torus checks at $J_2/J_1=0.12$. These restrict the extrapolations. They do not determine which limits the LE and HE states actually reach.
 
@@ -123,7 +123,45 @@ The two 18-site shapes change the available M intensity by a factor above five. 
 
 ## 5. Relation to the open question
 
-[Jiang et al.](https://arxiv.org/pdf/2602.14892) compare the two branch spectra, including cylinders missing some momenta. [The later sector comparison](https://arxiv.org/pdf/2603.08650) questions a purely topological distinction. [Touma, Zhou and Kim](https://arxiv.org/abs/2612.23143) investigate easy-plane anisotropy. [Earlier spectral work](https://arxiv.org/abs/2209.00739) reports gapless signatures but does not supply the two required sequences of branch-local limits. My contribution is the local hierarchy and comparison test at the isotropic point, including quantitative witnesses and commensurate checks. To decide the two gap questions requires branch data or additional estimates controlling those limits and the possible downward transitions of HE.
+[Jiang et al.](https://arxiv.org/pdf/2602.14892) compare the two branch spectra, including cylinders missing some momenta. [The later sector comparison](https://arxiv.org/pdf/2603.08650) questions a purely topological distinction. [Touma, Zhou and Kim](https://arxiv.org/abs/2612.23143) investigate easy-plane anisotropy. [Earlier spectral work](https://arxiv.org/abs/2209.00739) reports gapless signatures but does not supply the two required sequences of branch-local limits. In particular, the two studies report finite-width differences in bond correlations and equal-time structure factors. See Jiang et al., Figs. 1, 5 and S6, and the later comparison at $J_2/J_1=0.125$, Figs. 2–3 and Table I. Without evidence of $D_p\to0$, the comparison theorem does not currently constrain the actual LE and HE branches. No identification of labels across geometries or couplings is assumed. To decide the two gap questions requires branch data or additional estimates controlling those limits and the possible downward transitions of HE.
+
+## 5A. A width test using the measured LE pinning response
+
+I use [Jiang et al., Supplement VII and Fig. S7(a–c)](https://arxiv.org/pdf/2602.14892#page=17), specifically the **LE** branch at $J_2/J_1=0.12$. For width $W=6,9$ and length $2W$ the two ends have in-phase three-sublattice pinning with fields $(0.5,-0.25,-0.25)$ in units $J_1=1$. Let $m_W$ be the reported central magnitude of the local longitudinal moment after extrapolation in truncation error, averaged over XC and YC as in panel (c). I interpret the magnitude as that of the expectation value, since the operator absolute value of $S^z$ is identically $1/2$. These are graphical readings, not raw DMRG data. I use representative values 0.0215 and 0.0149, and vary them over illustrative reading windows $[0.0213,0.0217]$ and $[0.0144,0.0154]$. These are sensitivity ranges. They are not estimates of systematic DMRG errors.
+
+### An exact rotation constraint
+
+For each geometry use the corresponding pinning convention $H_{\rm pin}=H-\sum h_i S_i^z$, absorbing the overall sign in $h_i$. Take $A_z$ to be the weighted central spin average with coefficients chosen to extract the measured pattern, e.g. multiply each spin by the sign of its local expectation before averaging. Freeze those signs for all rotations. Write $A_x$ for the same combination of transverse spins, and $B_x=\sum h_i S_i^x$ on the edges. Rotating the pinning field through angle $\theta$ about $y$ rotates the entire LE state, by exact covariance of the exchange Hamiltonian. Hence the derivative of $\langle A_x\rangle$ along this rotated branch at zero is its initial $\langle A_z\rangle$. The derivative of $\langle B_x\rangle$ is $\sum h_i\langle S_i^z\rangle\le W/3$ because there are two edges of $W$ spins with the stated pattern.
+
+For a nondegenerate pinned ground state denote the static susceptibility to $-sD$ by
+$$
+ \chi_{CD}=2\operatorname{Re}\sum_{n\ne0}
+ \frac{\langle0|C|n\rangle\langle n|D|0\rangle}{E_n-E_0}.
+$$
+First-order perturbation theory makes the two derivatives $\chi_{A_xB_x}$ and $\chi_{B_xB_x}$. The positive quadratic form and Cauchy–Schwarz, also valid after averaging over the two geometries, require
+$$
+ \overline{\chi_{A_xA_x}}\ \ge\ \frac{3m_W^2}{W},\qquad
+ \overline{\chi_{A_xB_x}}=m_W .                                           \tag{6}
+$$
+Here the bar averages the two response measurements, each with its own central operator. For width six this gives a central transverse susceptibility floor about $2.31\times10^{-4}$, or at least $2.26\times10^{-4}$ across the illustrative range. At width nine the analogous numbers are $7.40\times10^{-5}$ and $6.91\times10^{-5}$, in units $1/J_1$. These are requirements on a ground-state interpretation of the reported pinning data. They are not direct measurements of a susceptibility. The rotation identity applies to the rotated variational state as well. The positive spectral sum does require the additional stationarity and gap-sign assumptions. No such assumptions on HE were made.
+
+The following cancellation uses the full signed cross spectrum. It need not hold after an energy cutoff. Since the center and both edges are disjoint, for each geometry the purely local odd commutator with one $H_{\rm pin}$ vanishes if no direct interaction links their supports. More generally, with interaction-graph distance $d$ every odd $p<d$ gives zero in (1) with $X_q,X_{-q}$ replaced by $B_x,A_x$ and the symmetrized normalization for a cross measure. This follows by disjoint support. Thus the nonzero inverse moment in (6) coexists with exact cancellations in the low positive odd moments of this signed spectrum. The response cannot in general be inferred by treating cross intensities as positive.
+
+### How much curvature can erase the extrapolated order?
+
+Suppose the same protocol has a smooth size envelope $m_W=f(1/W)$ with $\sup_{[0,1/6]}|f''|\le B$. This assumption must be checked by additional sizes. A two-point extrapolation and its exact remainder give
+$$
+ |f(0)-(3m_9-2m_6)|\le B/108.
+$$
+This follows from the product of the distances $1/6$ and $1/9$ divided by two. For the representative readings the intercept is $0.0017$. Vanishing limiting response requires $B\ge0.1836$ at those readings. The quadratic $f(x)=a x-0.0918 x^2$ through both points with $f(0)=0$ attains this threshold, so the constraint is sharp. The selected reading windows alone allow the linear intercept to range from $-0.0002$ to $0.0036$. Thus even before estimating curvature the sign of a small extrapolation is not robust to these variations.
+
+There is a further test on a commensurate width. The same interpolation remainder at $1/12$ gives
+$$
+ |m_{12}-(1.5m_9-0.5m_6)|\le B/864 .
+$$
+At the representative readings the linear continuation predicts $0.01160$, and the zero-intercept quadratic predicts $0.0113875$. Distinguishing those two continuations from width 12 alone requires controlling uncertainties well below their separation $0.0002125$, including the errors in both input moments. Even that separation only tests those two envelopes. These are constraints on the published LE order diagnostic under the stated assumptions. They do not prove spontaneous order or a momentum-resolved triplet gap.
+
+[Arithmetic](pinning.py) · [Output](pinning_output.txt). The script uses the graph readings above. It performs no new DMRG runs.
 
 ## Reproducing the local checks
 

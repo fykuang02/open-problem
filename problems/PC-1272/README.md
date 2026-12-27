@@ -55,7 +55,7 @@ For a locally flat exponent $\alpha=1.7$ at 2.6 MHz the least-variance mixture h
 
 ## 3. A spatial bound and an absolute scale
 
-The [scanning gold-electrode experiment, Fig. 2 and text on p. 4 of the preprint](https://arxiv.org/pdf/2412.17528#page=4) describes axial heating at $d=75$ micrometers falling to about one fourth after a displacement of 100 micrometers along $x$. The axial frequency is 2.6 MHz. The same experiment finds a near-surface field exponent around 1.7 and a large-height exponent around 0.6. Its [axial background model, Eq. (S19)](https://arxiv.org/pdf/2412.17528#page=17) includes a constant spatial floor around $1.1\times10^{-16}$ in $\mathrm{V^2\,m^{-2}\,Hz^{-1}}$.
+The [scanning gold-electrode experiment, Fig. 2 and text on p. 4 of the preprint](https://arxiv.org/pdf/2412.17528#page=4) gives axial heating rates at $d=75$ micrometers of $2.3\pm0.2$ phonons/s at the center and $0.6\pm0.2$, $1.3\pm0.2$ at the two points displaced by 100 micrometers along $x$. The axial frequency is 2.6 MHz. The same experiment finds a near-surface field exponent around 1.7 and a large-height exponent around 0.6. Its [axial background model, Eq. (S19)](https://arxiv.org/pdf/2412.17528#page=17) includes a constant spatial floor around $1.1\times10^{-16}$ in $\mathrm{V^2\,m^{-2}\,Hz^{-1}}$.
 
 **Spatial averaging test.** For a fixed frequency let $0<s_{\min}\le s(\mathbf r)\le\kappa s_{\min}$. In units of $d$ put $D=100/75$ and define normalized kernels
 
@@ -70,17 +70,18 @@ $$
 \kappa\ge1+\frac{R-1}{\int(K_0-RK_D)_+\,dx\,dz}.
 $$
 
-Equality uses a two-valued map. The positive set up to a null line is the disk centered at $(-D/(t-1),0)$ with squared radius $D^2/(t-1)^2+D^2/(t-1)-1$, $t=R^{1/5}$. For $R=4$ the integral is 0.70526 and **the local area spectrum must vary by a factor of at least 5.25**. Adding a common positive floor to both points can only reduce the measured ratio. If patches have common area, this is also a constraint on their voltage spectra. Without a positive lower envelope the contrast is unbounded. Trap edges and gaps that alter the planar response require recomputing the two kernels.
+Equality uses a two-valued map. The positive set up to a null line is the disk centered at $(-D/(t-1),0)$ with squared radius $D^2/(t-1)^2+D^2/(t-1)-1$, $t=R^{1/5}$. The measured rate ratios are $3.833\pm1.321$ and $1.769\pm0.313$, using independent linear error propagation for each ratio (they share the central measurement). The corresponding contrast bounds are **4.99 and 1.97**. Moving the ratios down and up by one propagated standard error gives 2.99 to 7.19 and 1.56 to 2.39 for the respective bounds. These are sensitivity ranges. The value 5.25 pertains only to a hypothetical exact $R=4$. Adding a common positive floor to both points can only reduce the measured ratio. If patches have common area, this is also a constraint on their voltage spectra. Without a positive lower envelope the contrast is unbounded. Trap edges and gaps that alter the planar response require recomputing the two kernels.
 
-**Nominal magnitude test.** For a numerical scenario keep only the surface and spatially constant floor $F$ above, treating Johnson and other position-dependent terms as negligible or removed. Assume local exponents at 2.6 MHz equal the reported fit scales $\alpha_{\rm tot}=1.7$, $\alpha_F=0.6$. Write the surface contribution at the central point as $yF$. Then the surface exponent is $\alpha_s=1.7+1.1/y$. The relaxation model requires $\alpha_s<2$, hence $y>11/3$. The measured fourfold spatial ratio alone would require $y\ge3$.
+**Nominal magnitude test.** For a numerical scenario keep only the surface and spatially constant floor $F$ above, treating Johnson and other position-dependent terms as negligible or removed. Assume local exponents at 2.6 MHz equal the reported fit scales $\alpha_{\rm tot}=1.7$, $\alpha_F=0.6$. Write the surface contribution at the central point as $yF$. Then the surface exponent is $\alpha_s=1.7+1.1/y$. The relaxation model requires $\alpha_s<2$, hence $y>11/3$. A common floor can be subtracted from the central measurement under this model.
 
-With $C=32\pi d^4/3$, the average area spectrum is therefore above $4.27\times10^{-31}\ \mathrm{V^2\,m^2\,Hz^{-1}}$. To obtain a variance bound minimize the rightmost expression in (1), namely $C F\omega y/[2\sqrt{\alpha_s(2-\alpha_s)}]$. With $a=1.7(2-1.7)$, $\delta=1.1$, $b=2(1-1.7)\delta$, the unique interior minimum satisfies $2ay^2+3by-4\delta^2=0$, giving $y=5.407$. This yields
+For the axial mode of a singly charged beryllium-9 ion use the one-sided field convention $S_E=4m\hbar\omega\dot{\bar n}/e^2$, taking $m=9.012$ atomic mass units. With $\dot{\bar n}=2.3$ phonons/s one obtains $y=S_E/F-1=83.00$ and $\alpha_s=1.7133$. The old free minimization at $y=5.407$ would require a rate of only 0.175 phonons/s and is inapplicable. For $C=32\pi d^4/3$, the mean area spectrum $CFy$ is $9.68\times10^{-30}\ \mathrm{V^2\,m^2\,Hz^{-1}}$. Substitution in (1) gives
 
 $$
-V\ge 1.20\times10^{-23}\ \mathrm{V^2\,m^2}.
+ V\ge\frac{CF\omega y}{2\sqrt{\alpha_s(2-\alpha_s)}}
+ \simeq 1.128\times10^{-22}\ \mathrm{V^2\,m^2}.
 $$
 
-For an illustrative uniform patch area of one square micrometer this is a kernel-averaged rms voltage of at least 3.46 microvolts. These thresholds use nominal values and a background model, not a confidence interval or an independent estimate of patch size.
+For a common patch area of one square micrometer the nominal kernel-averaged rms lower bound is 10.62 microvolts. Varying only the central rate from 2.1 to 2.5 changes this bound from 10.15 to 11.07 microvolts. The floor, local slopes, geometry and patch area are held fixed. This sensitivity check does not capture model uncertainty.
 
 ## 4. Can a distribution of diffusion constants explain the exponents?
 

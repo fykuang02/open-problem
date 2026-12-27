@@ -1,0 +1,49 @@
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.0000 U 1 ground 0 plus 0.1749797 minus 0.1749797 min 0.1749797
+theta/pi 0.0000 U 8 ground 0 plus 0.0749972 minus 0.0749972 min 0.0749972
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.1250 U 1 ground 0 plus 0.1522794 minus 0.1991878 min 0.1522794
+theta/pi 0.1250 U 8 ground 0 plus 0.0480902 minus 0.1026210 min 0.0480902
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.2500 U 1 ground 0 plus 0.1309922 minus 0.2249439 min 0.1309922
+theta/pi 0.2500 U 8 ground 0 plus 0.0218918 minus 0.1310408 min 0.0218918
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.3750 U 1 ground 0 plus 0.1109973 minus 0.2522184 min 0.1109973
+theta/pi 0.3750 U 8 ground 2 plus 0.2070615 minus 0.0035463 min 0.0035463
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.5000 U 1 ground 0 plus 0.0921757 minus 0.2809100 min 0.0921757
+theta/pi 0.5000 U 8 ground 2 plus 0.1902292 minus 0.0281362 min 0.0281362
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.6250 U 1 ground 0 plus 0.0744265 minus 0.3108576 min 0.0744265
+theta/pi 0.6250 U 8 ground 2 plus 0.1728594 minus 0.0517828 min 0.0517828
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.7500 U 1 ground 0 plus 0.0576607 minus 0.3418649 min 0.0576607
+theta/pi 0.7500 U 8 ground 2 plus 0.1548626 minus 0.0744116 min 0.0744116
+L W cap N dim 8 4 2 4 51336
+theta/pi 0.8750 U 1 ground 0 plus 0.0417777 minus 0.3737330 min 0.0417777
+theta/pi 0.8750 U 8 ground 2 plus 0.1361286 minus 0.0959904 min 0.0959904
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.0000 U 1 ground 0 plus 0.0266352 minus 0.4058783 min 0.0266352
+theta/pi 1.0000 U 8 ground 2 plus 0.1165394 minus 0.1165394 min 0.1165394
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.1250 U 1 ground 4 plus 0.3737330 minus 0.0417777 min 0.0417777
+theta/pi 1.1250 U 8 ground 2 plus 0.0959904 minus 0.1361286 min 0.0959904
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.2500 U 1 ground 4 plus 0.3418649 minus 0.0576607 min 0.0576607
+theta/pi 1.2500 U 8 ground 2 plus 0.0744116 minus 0.1548626 min 0.0744116
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.3750 U 1 ground 4 plus 0.3108576 minus 0.0744265 min 0.0744265
+theta/pi 1.3750 U 8 ground 2 plus 0.0517828 minus 0.1728594 min 0.0517828
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.5000 U 1 ground 4 plus 0.2809100 minus 0.0921757 min 0.0921757
+theta/pi 1.5000 U 8 ground 2 plus 0.0281362 minus 0.1902292 min 0.0281362
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.6250 U 1 ground 4 plus 0.2522184 minus 0.1109973 min 0.1109973
+theta/pi 1.6250 U 8 ground 2 plus 0.0035463 minus 0.2070615 min 0.0035463
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.7500 U 1 ground 4 plus 0.2249439 minus 0.1309922 min 0.1309922
+theta/pi 1.7500 U 8 ground 4 plus 0.1310408 minus 0.0218918 min 0.0218918
+L W cap N dim 8 4 2 4 51336
+theta/pi 1.8750 U 1 ground 4 plus 0.1991878 minus 0.1522794 min 0.1522794
+theta/pi 1.8750 U 8 ground 4 plus 0.1026210 minus 0.0480902 min 0.0480902
+flux means [0.09513962 0.05245218] number softer at U=8 11

@@ -17,11 +17,16 @@ def variance(x):
     return factor*F*w*x/(2*sqrt(u*(2-u)))
 opt = minimize_scalar(variance,bounds=(z_min+1.e-6,100.),method='bounded')
 assert abs(opt.x-z)<.0001
-V = variance(z)
-print("surface to floor ratio minimum %.7f" % z_min)
-print("area PSD lower bound %.8e V^2 m^2 / Hz" % (factor*F*z_min))
-print("minimum area variance %.8e V^2 m^2 at ratio %.7f" % (V,z))
-print("RMS for unit square micron cells %.7f microvolt" % (sqrt(V/1.e-12)*1.e6))
+# One-sided electric field spectrum for the axial mode.
+from scipy.constants import hbar,e,atomic_mass
+m=9.012*atomic_mass
+coef=4*m*hbar*w/e**2
+print("Unconstrained optimum would imply heating rate", (1+z)*F/coef)
+for rate in [2.1,2.3,2.5]:
+    y=coef*rate/F-1
+    V=variance(y)
+    print("rate %.2f y %.5f slope %.6f area PSD %.5g variance bound %.5g rms bound %.5f microvolt"%
+          (rate,y,alpha+delta/y,factor*F*y,V,sqrt(V/1.e-12)*1.e6))
 # Construct an extremizer at a single frequency with given log slope and zero log curvature.
 for u in (1.,1.3,1.7):
     r = sqrt(1-u*(2-u)/2)
@@ -41,7 +46,13 @@ for u in (1.,1.3,1.7):
 
 # Positive region K_0>R*K_D in units of d. Integrate over the Apollonius disk.
 D=100/75
-for R in (3.,4.,5.):
+ratios=[4.]
+for rate in [.6,1.3]:
+    R=2.3/rate
+    err=R*sqrt((.2/2.3)**2+(.2/rate)**2)
+    print("measured ratio %.6f propagated SE %.6f"%(R,err))
+    ratios.extend([R,R-err,R+err])
+for R in ratios:
     t=R**.2
     center=-D/(t-1)
     radius=sqrt(center**2+D**2/(t-1)-1)
@@ -53,7 +64,7 @@ for R in (3.,4.,5.):
     I=quad(strip,center-radius,center+radius,epsabs=1.e-10)[0]
     assert 0<I<1
     contrast=1+(R-1)/I
-    print("ratio %.1f positive mass %.8f minimum patch contrast %.7f"%(R,I,contrast))
+    print("ratio %.6f positive mass %.8f minimum patch contrast %.7f"%(R,I,contrast))
 
 # Check mixed relaxation/diffusion identities at finite surface length scale.
 for nu, diff, ell in [(0.,.2,0.),(.3,.2,.1),(1.,0.,0.)]:

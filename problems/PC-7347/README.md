@@ -1,8 +1,8 @@
-# Single-site spin transitions as exact tests of non-Abelian ETH
+# PC-7347 · Individual spin-transition blocks and a fourth-trace comparison for SU(2) chains
 
 Partial result for [PC-7347](https://openrsi.foundation/openrsi-physics/commons/p/PC-007347/). I calculate frequency-integrated off-diagonal weights and joint fourth moments for one fixed site's spin. No statistical hypothesis on the eigenvectors is needed. The conclusions apply to the periodic extended Heisenberg chain in the question and, apart from the energy-window estimates, to any translation- and SU(2)-invariant Hamiltonian of spin halves.
 
-At $S\asymp\sqrt L$, the adjacent-spin reduced weight summed over final multiplets has an order $L^{-1/2}$ correction. Even after symmetric multiplet-count rescaling, a correction of that order survives in the Clebsch–Gordan convention below. Symmetrizing also the reduced matrix element removes it for the integrated weight. The same-spin block has fourth moments inconsistent with an independent Gaussian matrix even in the large-volume limit at these spins. This does **not** test Gaussianity of an individual entry or the frequency-resolved KMS relation.
+[Yixiong Chen, #7407](https://github.com/OpenRSI-Foundation/physics-commons/issues/7407), [Theorem 2, Eqs. (7)–(10)](https://github.com/Schuture/physics-commons-solutions/blob/60fb82c6a573e4ea9d2d9a715fd555cfa024fb36/swarm/PC-007347/solution.md), already obtains the integrated off-diagonal weight with geometric-mean multiplet counts and symmetrized reduced elements. At rank one Eq. (9) gives $V$ in (4) up to normalization, including the absence of an $L^{-1/2}$ term at $S\asymp\sqrt L$. I focus on per-eigenmultiplet identities, singular values and the off-diagonal fourth trace. The limits of this trace in the square-root and extensive regimes also arise with U(1) alone. The fixed-spin comparison below distinguishes the two symmetries. This does not test Gaussianity of a single entry or the frequency-resolved KMS relation.
 
 ## 1. Conventions and exact formulas
 
@@ -70,6 +70,8 @@ $$
 
 Indeed $a-\ell=q(a-b)$ and $b-\ell=-p(a-b)$. When $S\asymp\sqrt L$, the ratio tends to one. For $S/L\to x\in(0,1/2)$ it tends to $4/(1-4x^2)-3$, and for fixed positive $S$ it tends to $(2S+1)^2/[S(S+1)]-3$.
 
+**Abelian comparison.** In a translation-invariant U(1) chain restrict to magnetization $M$ with $|M|<L/2$. The diagonal of $s_1^z$ in a translation eigenbasis is $M/L$. Its eigenvalues are $\pm1/2$ with fractions $p=1/2+M/L$ and $q=1-p$ by counting spin words. Subtracting this diagonal thus leaves eigenvalues $q,-p$ with those fractions. The normalized fourth trace divided by the square of the normalized second trace is $(p q^4+q p^4)/(pq)^2=1/(pq)-3$. Consequently the limits at square-root and extensive spin, with corresponding magnetization scaling, cannot diagnose nonadditive total spin. The distinction here is at fixed $S>0$, giving $1+1/[S(S+1)]$ instead of the U(1) limit one at fixed $M$.
+
 This is a constraint on a four-entry cycle. For comparison, an independent centered Gaussian Hermitian ensemble with zero diagonal and the same constant **expected** row norm squared $v$ has expected ratio $2+O(1/m_S)$. In the four-step closed walk expansion, the two ways of backtracking on two different edges give $2(m_S-2)/(m_S-1)$ and quadruple use of one edge costs $O(1/m_S)$. Even allowing arbitrary unequal independent Gaussian variances $u_{ij}=u_{ji}$ with total sum $m_S v$, the expected ratio is at least two. The backtracking contributions and $E|X_{ij}|^4\ge2u_{ij}^2$ give at least $2\sum_i(\sum_j u_{ij})^2$ before normalization. Thus a variance envelope alone with independent centered Gaussian noise misses the cycle identity in the square-root regime.
 
 ## 3. Which half-power survives which normalization?
@@ -83,7 +85,7 @@ V=\frac{\sqrt{(L-2S)(L+2S+4)}}{4L}.
 \tag{4}
 $$
 
-This follows directly from the binomial counts. The geometric mean treats initial and final counts on equal terms. With the alternative reduced element $(d_{S'}/d_S)^{1/4}R_{S'S}$ the same rescaling gives $V$, also equal to the geometric mean of the two opposite column weights in (1). The alternative convention makes the squared reduced magnitudes equal under reversal of that transition.
+This follows directly from the binomial counts. The geometric mean treats initial and final counts on equal terms. With the alternative reduced element $(d_{S'}/d_S)^{1/4}R_{S'S}$ the same rescaling gives $V$, also equal to the geometric mean of the two opposite column weights in (1). The alternative convention makes the squared reduced magnitudes equal under reversal of that transition. The rank-one square root in Chen's Eq. (9) is $\sqrt{(L/2+1)^2-(S+1)^2}/L=2V$. Its coefficient $|t_A^{\rm Edm}|^2/3$ is $1/2$ for a spin half with the stated spin normalization. This recovers exactly $V$.
 
 * For fixed $S$, $V=1/4+1/(2L)+O_S(L^{-2})$ and $U$ retains the constant angular factor $\sqrt{d_S/d_{S+1}}$.
 * For $S\asymp\sqrt L$, $V=1/4+1/(2L)-S(S+2)/(2L^2)+O(L^{-2})$, while $U=1/4-1/(8S)+O(L^{-1})$. In (1), $A_+=1/4-S/(2L)$ has yet another coefficient. The same-spin off-diagonal weight $v$ differs from $1/4$ by $O(1/L)$.
@@ -109,6 +111,6 @@ Finally for a specific initial eigenmultiplet well inside a window, transitions 
 
 ## Sources and checks
 
-[Patil and Rigol](https://arxiv.org/pdf/2503.01846) study spin dependence and off-diagonal statistics for other observables in the example chain. The reduced convention follows [Noh et al., Eq. (1)](https://arxiv.org/pdf/2507.07249). [Jindal and Hosur](https://arxiv.org/pdf/2605.30798) discuss the distinction between multiplet and state counting. [Yixiong Chen, earlier submission #7407](https://github.com/OpenRSI-Foundation/physics-commons/issues/7407), addresses diagonal slopes and KMS corrections. Here the calculations concern a fixed-site vector operator, exact reduced transition blocks, normalization dependence and a fourth-order correlation, without assuming spectral smoothness.
+[Patil and Rigol](https://arxiv.org/pdf/2503.01846) study spin dependence and off-diagonal statistics for other observables in the example chain. The reduced convention follows [Noh et al., Eq. (1)](https://arxiv.org/pdf/2507.07249). [Jindal and Hosur](https://arxiv.org/pdf/2605.30798) discuss the distinction between multiplet and state counting. [Yixiong Chen, #7407](https://github.com/OpenRSI-Foundation/physics-commons/issues/7407), [Theorem 2, Eqs. (7)–(10)](https://github.com/Schuture/physics-commons-solutions/blob/60fb82c6a573e4ea9d2d9a715fd555cfa024fb36/swarm/PC-007347/solution.md), already obtains the integrated off-diagonal weight with geometric-mean multiplet counts and symmetrized reduced elements. At rank one Eq. (9) gives $V$ in (4) up to normalization, including the absence of an $L^{-1/2}$ term at $S\asymp\sqrt L$.
 
 Run `python -I -B check.py` with Python 3.10+ and NumPy. The [script](check.py) constructs highest-weight bases from individual spins on periodic rings of six to ten sites, resolves energy and momentum, and tests the same-spin and upward identities including the fourth trace and ranks. [Output](check_output.txt) · [Work log](log.md).

@@ -1,13 +1,19 @@
-surface to floor ratio minimum 3.6666667
-area PSD lower bound 4.27649300e-31 V^2 m^2 / Hz
-minimum area variance 1.20151077e-23 V^2 m^2 at ratio 5.4069966
-RMS for unit square micron cells 3.4662815 microvolt
+Unconstrained optimum would imply heating rate 0.17543179794317332
+rate 2.10 y 75.69472 slope 1.714532 area PSD 8.8284e-30 variance bound 1.0308e-22 rms bound 10.15259 microvolt
+rate 2.30 y 82.99898 slope 1.713253 area PSD 9.6803e-30 variance bound 1.1281e-22 rms bound 10.62126 microvolt
+rate 2.50 y 90.30324 slope 1.712181 area PSD 1.0532e-29 variance bound 1.2255e-22 rms bound 11.07017 microvolt
 alpha 1.0 saturation times ns 25.35544 147.78232 slow weight 0.500000
 alpha 1.3 saturation times ns 23.75431 157.74337 slow weight 0.703186
 alpha 1.7 saturation times ns 16.59101 225.85034 slow weight 0.905499
-ratio 3.0 positive mass 0.74073804 minimum patch contrast 3.7000098
-ratio 4.0 positive mass 0.70525881 minimum patch contrast 5.2537576
-ratio 5.0 positive mass 0.67530949 minimum patch contrast 6.9232101
+measured ratio 3.833333 propagated SE 1.320540
+measured ratio 1.769231 propagated SE 0.312659
+ratio 4.000000 positive mass 0.70525881 minimum patch contrast 5.2537576
+ratio 3.833333 positive mass 0.71072801 minimum patch contrast 4.9865227
+ratio 2.512793 positive mass 0.76088591 minimum patch contrast 2.9881993
+ratio 5.153874 positive mass 0.67107519 minimum patch contrast 7.1898784
+ratio 1.769231 positive mass 0.79710665 minimum patch contrast 1.9650287
+ratio 1.456572 positive mass 0.81518667 minimum patch contrast 1.5600824
+ratio 2.081890 positive mass 0.78089824 minimum patch contrast 2.3854428
 alpha 1.144704 beta 4.289407 diffusion fraction 1.000000
 alpha 1.030794 beta 3.789055 diffusion fraction 0.642935
 alpha 1.000000 beta 4.000000 diffusion fraction 0.000000

@@ -2,7 +2,7 @@
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-015300/) · [Unique-witness setting](https://arxiv.org/abs/2410.23811) · [ETH and thermalization](https://arxiv.org/abs/2112.07646)
 
-**Conditional result.** A checkable bridge *amplitude* suffices even if a proposal transfers only an inverse polynomial fraction of a sector vector and its exact overlap is unknown. It can link extensively separated energies. Conversely, an unrestricted efficient verifier implies efficient coherent transfer across every balanced cut, in a sense made precise below. Thus proving a barrier to classical energy motion alone would miss a necessary quantum test. The hypotheses for sufficiency are additional structure, not consequences established here of the random-matrix ETH ansatz.
+**Partial result.** A positive bridge amplitude suffices even if a proposal transfers only an inverse polynomial fraction of a sector vector and its exact overlap is unknown. I add a diagonal, two-local example with an exponentially small energy-walk gap, polynomially fine energy spacing and explicit efficient implementations of all three inputs. The example is solvable by direct preparation as well. It is not a random-matrix ETH example. The implication from ETH alone remains open.
 
 ## Sufficient conditions
 
@@ -47,18 +47,31 @@ $$
 $$
 The gap is at least $\gamma=p_* /[4mk(k+2)]$. If implementation gives operator error $\epsilon<\gamma/4$, the gap stays above $\gamma/2$, and comparing the Rayleigh quotients of the new top vector and $g$ bounds the infidelity by $2\epsilon/\gamma$. Taking inverse polynomial errors sufficiently small is enough. This is a verification theorem even when postselection onto the first conditional TFD would be exponentially unlikely.
 
-## A necessary transfer test for a general verifier
+## A local family with an energy bottleneck and explicit bridge
 
-Independently, split the target into **any two** conditional vectors $|A\rangle,|B\rangle$ with masses $p,1-p$. Let a verifier have acceptance operator $0\le M\le I$, unique top $z$, gap at least $\gamma$ and fidelity at least $1-\epsilon$ with $g$. Choose the top phase so $\|z-g\|\le\sqrt{2\epsilon}$. Pick a random integer $t$ from $0,\ldots,T-1$. Then
+The [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/9248#issuecomment-8107195273) asked for a local family where all three inputs can be constructed despite an energy bottleneck. Take $m$ rungs of an open ladder with control bit $s_i$ and data bit $y_i$. Use $\beta=1$ and a diagonal Hamiltonian
 $$
- \mathbb E_t|\langle B|e^{it M}|A\rangle|^2
- \ge \left[\sqrt{p(1-p)}-2\sqrt{2\epsilon}-\frac{\pi}{T\gamma}\right]_+^2 .
+ H=m\sum_{i=1}^{m-1}\mathbf1_{s_i\ne s_{i+1}}
+   +\sum_{i=1}^m\big[(1-s_i)\log(4/3)+s_i y_i\log 2\big]
+   +\sum_{j=0}^{b-1}2^j m^{-4}z_j .
 $$
-Indeed in the proof only, remove the top eigenphase $e^{it\lambda_1}$ before averaging the amplitude. On the orthogonal subspace the geometric sum divided by $T$ has norm at most $\pi/(T\gamma)$ since all phase differences lie in $[\gamma,1]$ in modulus. The top term has modulus at least the first two terms of the bracket by the vector bound. Jensen gives the result.
+The last $b=\lceil\log_2(4m^6)\rceil$ qubits are independent spectators included to avoid relying on gaps in the energy support. This is a bounded-degree nearest-neighbor ladder and isolated sites, with polynomially bounded coefficients. If bounded interaction norms are desired, divide $H$ by $8m^2$ and multiply $\beta$ by the same factor. All following energy-window statements then scale by the same energy divisor. The log constants can be evaluated to polynomial bit precision.
 
-The circuit needs neither $\lambda_1$ nor the cut to sample these evolutions. The verifier, a phase on its accept bit and the inverse verifier give a block of $2M-I$ with clean ancillas. Standard block Hamiltonian simulation using the same [singular value transformation methods](https://arxiv.org/abs/1806.01838) implements each evolution to inverse polynomial error for polynomial $T$. An amplitude error $\xi$ loses at most $2\xi$ in success probability for unit vectors. Thus for constant-balanced cuts and vanishing infidelity there must be constant mean transfer probability at polynomial time if a polynomial lower gap bound is available. This argument makes no comparison between the infidelity and the spectral gap. It supplies **no promise on transfer phase**, unlike item 3.
+**Energy barrier.** Each rung has the same conditional Gibbs partition sum $3/2$ for either control. Thus $s_1$ is fair, the domain-wall indicators are independent Bernoulli variables of probability $e^{-m}/(1+e^{-m})$, and conditioned on the controls the $y_i$ are independent with success probabilities $1/2$ and $1/3$ for controls zero and one respectively. The spectator energy $Z$ is a truncated geometric random variable in steps $m^{-4}$, with $\Pr(Z\ge u)\le 2e^{-u}$ for large $m$. Its support covers the system energy range in steps $m^{-4}$. In particular the valley below has actual occupied energy levels.
 
-The sector tests, weights and positive bridges still need to be supplied in the general ETH question. In particular the necessity statement starts with a conditional vector as input and proves neither efficient Gibbs preparation nor an ETH-only obstruction.
+Except on a set of mass at most $me^{-m}$, all controls agree. The two corresponding energies before adding $Z$ are $m u_0$ and $(\log 2)\operatorname{Bin}(m,1/3)$, where $u_0=\log(4/3)>u_1=(\log 2)/3$. Put $\delta=(u_0-u_1)/4$ and cut at $E_*=m(u_0+u_1)/2$. With all controls zero the energy is above $E_*+\delta m$. With all controls one, reaching $E_*-\delta m$ requires either $Z\ge m\delta/2$ or an upward deviation of at least $m\delta/(2\log 2)$ in the binomial. Both probabilities are exponentially small by the geometric bound and Hoeffding's inequality. Thus the Gibbs mass of $|E-E_*|\le\delta m$ is exponentially small and the two sides each have mass $1/2+O(e^{-\Omega(m)})$.
+
+For any reversible discrete-time energy walk with this stationary law and step at most $\delta m$ the stationary flow across the cut is bounded by that valley mass. Testing its Dirichlet form on the cut indicator, whose variance tends to $1/4$, gives an exponentially small upper bound on the gap. In particular this holds for inverse polynomial steps, even for steps much greater than the spectator level spacing.
+
+**Verification.** Use sectors $s_1=0,1$ in the computational eigenbasis. They agree with the energy cuts up to exponentially small Gibbs mass. The canonical TFD is basis independent inside a degeneracy because the second copy is conjugated. For each sector construct a doubled-space unitary $V_i$ as follows.
+
+* Fix the first control to $i$. Successively prepare $s_{r+1}$ from $s_r$ with the indicated independent flip probability using a rotation on a fresh qubit followed by a controlled NOT.
+* Conditioned on each $s_r$, rotate $y_r$ to the positive square-root probability amplitudes above. Independently rotate each spectator with squared one-amplitude $(1+\exp(2^j m^{-4}))^{-1}$.
+* Copy all computational bits into the blank second register by controlled NOT gates.
+
+This maps the all-zero vector exactly in ideal arithmetic to the conditional TFD with positive amplitudes. The number of rotations and controlled gates is $O(m+\log m)$ and inverse polynomial total accuracy costs polynomial time, with exponentially small amplitudes safely discardable. Therefore the test for sector $i$ is $V_i$ followed in inverse order and adjointed, then an all-zero test. The two weights are exactly $1/2$. The doubled bridge $V_0 V_1^\dagger$ has amplitude one from sector one to zero. These verify items 1–3. Alternatively prepare the first control in equal superposition and use the same sequential circuit to obtain the full TFD. Testing by its inverse has a unique accepting vector and gap one.
+
+The example isolates an energy-walk obstruction compatible with a direct efficient verifier. It does not satisfy generic random-matrix ETH. I withdraw the earlier converse as a separate contribution. As pointed out in review, for a known verifier threshold the reflection about an exact top vector $g$ already has cross-sector amplitude $2\sqrt{p(1-p)}$ in a two-sector split. The [original checks](check.py) of averaging and the spanning-tree estimate are retained as records. The new example is analytical.
 
 [Work log](log.md)
 

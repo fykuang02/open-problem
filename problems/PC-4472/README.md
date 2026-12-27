@@ -1,6 +1,6 @@
 # PC-4472 · When disorder fluctuations put both latent-heat endpoints in a periodic metastate
 
-I give sufficient conditions in terms of periodic pressures and disorder responses. The first uses a two-energy hypothesis and an upper bound on finite-size rounding. The second needs no exclusion of other phases and uses a sharp Gaussian response inequality. Neither assumes that the desired metastate weights are positive. I do not prove that every surviving first-order transition satisfies a criterion.
+**Partial result.** Under a two-energy hypothesis, the original secant condition (1) just reformulates positivity of the two weights. The new sufficient input in Section 2A is a finite-volume test of phase selection and of correlations across separated seams in a two-sheet system. I derive square-root rounding from these tests, strong interaction decay and the independent Gaussian law. This gives conditions on finite Gibbs systems that force the limiting mean energy into the interior. I have not verified them for a particular surviving transition.
 
 The distinction is important in [Newman, Read and Stein, Theorem 1 and discussion (b)–(d)](https://arxiv.org/pdf/2207.10208). Their single-replica result separates distinct invariant energies *within* a Gibbs state drawn from the metastate. It does not determine which energies occur with positive weight *across* the metastate.
 
@@ -35,7 +35,13 @@ $$
  \liminf_L S^+_L(h)\ge u_-+\epsilon,\qquad
  \limsup_L S^-_L(h)\le u_+-\epsilon , \tag{1}
 $$
-then both weights are positive. In particular (1) holds if for some constant $C$ independent of $h$ the limsup of $\sqrt V\,|p_L(\beta)-p(\beta)|$ at $\beta=\beta_c,\beta_c\pm h/\sqrt V$ is at most $C$ for arbitrarily large fixed $h$. The limiting secants of $p$ are $u_\pm$, and the error is at most $2C/h$. A surface-to-volume $O(L^{-1})$ pressure estimate by itself would not suffice in dimensions above two.
+then both weights are positive by Section 4. Conversely the exact identity is
+$$
+ w_+=\frac{\lim_L p'_L(\beta_c)-u_-}{\Delta},\qquad w_-=1-w_+.
+$$
+Here and below the limit is along the metastate subsequence. It follows by averaging the local energy against the joint limit, as in Section 3. Since $S_L^-(h)\le p'_L(\beta_c)\le S_L^+(h)$, positivity implies (1) for every fixed $h>0$ and sufficiently small $\epsilon$. Thus (1) is equivalent to positivity in this setting, as stressed in the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/8779#issuecomment-8098064360). The implication from (1) to positivity uses disorder tilting, not just the secant sandwich.
+
+The additional content is to force the limiting derivative into the interior from a pressure error bound. In particular (1) holds if for some constant $C$ independent of $h$ the limsup of $\sqrt V\,|p_L(\beta)-p(\beta)|$ at $\beta=\beta_c,\beta_c\pm h/\sqrt V$ is at most $C$ for arbitrarily large fixed $h$. The limiting secants of $p$ are $u_\pm$, and the error is at most $2C/h$. A surface-to-volume $O(L^{-1})$ pressure estimate by itself would not suffice in dimensions above two.
 
 For any finite nonempty family of shapes $F$ let
 $$
@@ -50,6 +56,45 @@ $$
  \tag{2}
 $$
 If needed decrease $\epsilon$ so it is strictly below $\Delta$. Without the two-energy hypothesis, the same lower bounds hold for the mean fractions $\mathbb E[(U-u_-)/\Delta]$ and $\mathbb E[(u_+-U)/\Delta]$. A mean fraction is not an endpoint probability.
+
+## 2A. A sufficient finite-volume criterion for the square-root pressure error
+
+Here is a derivation from constrained correlation and probability tests. It avoids equality in (4), which would in particular make endpoint selection insensitive in the joint limit to the independent scale scores outside $F$. All tests concern finite systems. They are sufficient conditions, with no claim that every surviving transition obeys them.
+
+Fix a compact temperature-parameter interval about $\beta_c$, and assume the following bounds uniformly there and at all sufficiently large dyadic multiples of the sizes of interest. Require the extra tail estimate
+$$
+ \sum_{\operatorname{diam}A\ge l/100} (|\mu_A|+\sigma_A)=O(l^{-d/2}).
+$$
+In dimension $d>2$ this is stronger than a surface-moment bound. Use rectangular tori with lengths $l$ and $2l$ and a common cutoff $\operatorname{diam}A<l/100$. Denote the expected pressure by $p_B$ on a rectangle $B$ with $V_B$ sites. The change in expected pressure from any of the larger cutoffs needed at this step is $O(l^{-d/2})$ by the preceding tail and log-sum-exp.
+
+Double one of the remaining short directions of $B$, obtaining $B'$. View two copies of $B$ as sheets numbered 0 and 1. Mark seams at that coordinate's origin and at $\lfloor l/2\rfloor$. On crossing an active seam a spin interaction continues on the opposite sheet. Thus no seams gives two copies and exactly one gives $B'$. Use two independent sheet arrays of disorder, each coupling attached to the sheet of its anchor. A support is lifted using signed offsets from the anchor. No support encounters both seams.
+
+Use a fixed finite list of nonempty spin restrictions $E_i$ on the two sheets, independent of the disorder and invariant under swapping the sheets throughout one of the two slabs between the seams. For example, one may choose the same interval of a spin statistic separately on all four half-sheets, counting only bonds internal to each half-sheet. Different intervals can represent different phases. The restrictions may depend on the size and doubling direction. For the comparison one uses precisely the same restrictions for all seam choices. Test the following.
+
+* **Selection.** For both zero and one active seam, with disorder probability at least $a>0$, some $E_i$ has Gibbs probability at least $a$. The index can depend on the sample. The list length is uniformly bounded. No requirement is made that both phases occur.
+* **Constrained clustering.** Interpolate each seam independently by replacing the spin product of each crossing interaction with $(1-s)$ times the ordinary product plus $s$ times the switched product, and similarly with parameter $t$ at the second seam. Write $X_b$ for switched minus ordinary product on a crossing bond or shape $b$. In the Gibbs law restricted to each $E_i$, suppose the disorder root mean square of the thermal connected covariance of $X_b,X_{b'}$ at opposite seams is at most $C l^{-\xi}$ with $\xi\ge\max(0,3d/2-2)$, uniformly in $s,t\in[0,1]$ and all crossing supports. Exponential decay suffices. One can relax this to the corresponding bond-weighted sum bound in the argument below.
+
+**Claim.** These assumptions imply the uniform $O(L^{-d/2})$ pressure error on the cubes of interest, hence (1) and (2) at a surviving transition.
+
+**Proof.** Let $A_i(s,t)$ be the expected log partition function with restriction $E_i$, without dividing by volume. Its mixed derivative is the sum over opposite seams of
+$$
+ \beta^2\mathbb E[J_bJ_{b'}\operatorname{Cov}_{E_i,s,t}(X_b,X_{b'})].
+$$
+This follows by differentiation since the two groups are disjoint. All finite Gaussian moments exist. Each shape's number of crossing anchors is bounded by $C l^{d-1}\operatorname{diam}A$. By Cauchy–Schwarz, the Gaussian fourth moment bound and the first-moment summability in Section 1,
+$$
+ \sup_{s,t}|\partial_s\partial_t A_i|
+ \le C l^{2d-2-\xi}\left(\sum_A\operatorname{diam}A (|\mu_A|+\sigma_A)\right)^2
+ \le C l^{d/2}.
+$$
+One may instead test the integral over the interpolation square of the sum of absolute expected weighted covariances against $C l^{d/2}$. Swapping sheets in one slab reverses both seam choices at the corners. It permutes the independent identically distributed couplings for each shape according to their anchors. The restrictions are unchanged. Thus $A_i(0,0)=A_i(1,1)$ and $A_i(1,0)=A_i(0,1)$. Integrating the mixed derivative proves $|A_i(0,0)-A_i(1,0)|\le C l^{d/2}$.
+
+At either corner let $Y$ be the sample log partition function and $Y_i$ its restricted counterpart. The Gaussian variance bound gives $\operatorname{Var}(Y),\operatorname{Var}(Y_i)\le C V_B$, since each derivative in a standardized coupling is bounded by $|\beta|\sigma_A$. With probability at least $1-a/2$, all the variables are within $C_a\sqrt{V_B}$ of their means by Chebyshev and the bounded list size. Intersect with the selection event. On that nonempty intersection $Y\le\max_iY_i+\log(1/a)$, hence
+$$
+ 0\le\mathbb E Y-\max_i\mathbb E Y_i\le 2 C_a\sqrt{V_B}+\log(1/a).
+$$
+The unrestricted expected logs are $2 V_B p_B$ and $2 V_B p_{B'}$. The last two comparisons give $|p_B-p_{B'}|=O(l^{-d/2})$. Perform the $d$ doublings, change cutoff at the resulting cube, and sum the geometric errors at $l=L,2L,\ldots$. The thermodynamic pressure limit then gives the claimed uniform estimate. This argument allows a different dominant phase in different samples and never requires an estimate of their relative weights.
+
+A restriction forcing a particular interface at a seam may have tiny probability, and conditioning on a phase may leave correlations which fail the clustering test. Both hypotheses must therefore be checked. The criterion replaces an assumption on the unknown infinite-volume pressure error by tests on finite partial sums and correlations, without proving existence of a transition.
 
 ## 3. A finite set of disorder coordinates suffices
 

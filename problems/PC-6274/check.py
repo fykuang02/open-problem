@@ -257,16 +257,16 @@ def experiment(N, n, eps, seed=27, total=128, tau=6., fine=False, direct=False,
           f" | {side[0]:+.5f} {side[1]:+.5f}"
           f" | {raw*L/U-1:+.2e} {err:.2e} {rmin:+.3f}", flush=True)
     if direct or split:
-        print(f"  direct second {B2/U:+.6f}, closure {(R+Q+B2)/U-1:+.2e}")
+        print(f"  direct residual {B2/U:+.6f}, closure {(R+Q+B2)/U-1:+.2e}")
     if split:
         print(f"  filtered second {R2/U:+.6f}, boundary {Q2/U:+.6f}, "
-              f"third {(B2-R2-Q2)/U:+.6f}, nestedError {independent:.2e}")
+              f"thirdAndHigher {(B2-R2-Q2)/U:+.6f}, nestedError {independent:.2e}")
     assert err < 1.e-4 and rmin > -1. and abs(raw*L/U-1) < .005
     return U, R, xi, shift, cap, coh
 
 
 if __name__ == "__main__":
-    print("n N eps seed t tau h | upper xi | filtered boundary second | "
+    print("n N eps seed t tau h | upper xi | filtered boundary remainder | "
           "shift spread skew coherence | lowWing upperWing | "
           "fluxError energyError minimumStretch")
     for n in (3, 5):
@@ -276,12 +276,17 @@ if __name__ == "__main__":
         experiment(1024, n, .003, seed=28)
         for N in (2048, 4096):
             experiment(N, n, .003)
-        endpoints = []
-        for eps in (.0015, .003, .005):
-            endpoints.append(experiment(8192, n, eps))
-        U, R, xi, shift, cap, coh = np.array(endpoints).T
-        signals = np.array([U, xi, R, shift+cap*coh[1], shift+cap])
-        sec = np.log(signals[:, -1]/signals[:, 0])/np.log(.005/.0015)
-        print(f"  endpoint exponents upper {sec[0]:.4f} xi {sec[1]:.4f} "
-              f"filtered {sec[2]:.4f} frozenCoherence {sec[3]:.4f} "
-              f"capacity {sec[4]:.4f}")
+        experiment(1024,n,.003,tau=3.)
+        shifts=[]
+        for seed in range(27,35):
+            endpoints=[experiment(8192,n,eps,seed=seed) for eps in (.0015,.003,.005)]
+            U, R, xi, shift, cap, coh = np.array(endpoints).T
+            signals = np.array([U, xi, R, shift+cap*coh[1], shift+cap])
+            assert np.all(signals>0)
+            sec = np.log(signals[:, -1]/signals[:, 0])/np.log(.005/.0015)
+            print(f"  seed {seed} endpoint exponents upper {sec[0]:.4f} xi {sec[1]:.4f} "
+                  f"filtered {sec[2]:.4f} frozenCoherence {sec[3]:.4f} "
+                  f"capacity {sec[4]:.4f}")
+            shifts.append([sec[3]-sec[0],coh[-1]/coh[0]])
+        print("frozen minus measured, chi ratio:",np.array(shifts))
+        print("mean and sample SD",np.mean(shifts,axis=0),np.std(shifts,axis=0,ddof=1))

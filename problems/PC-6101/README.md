@@ -1,8 +1,8 @@
-# PC-6101 · The finite-step longitudinal pole and the weight of the uniform source
+# PC-6101 · Positive-field continuation and the finite-step uniform response
 
-**Conditional result.** At the stationary $R$-step saddle of the truncated replica theory the growing part of the response has a pole in a *longitudinal* direction with source weight of order $1/R$. I compute the exact finite-$R$ response and its joint small-momentum, large-$R$ limit. A positive stabilizing correction with a gap comparable to $R^{-2}$ gives order $R$ in the periodic uniform mode. Corrections of the same norm can give much larger responses when the residual gap is smaller. I give a test for whether that softening is visible to this source. This leaves the self-energy of the short-range model undetermined.
+**Conditional result.** I replace the saddle in the original analysis, following the [review of #8821](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821). At fixed finite hierarchy depth the nonnegative continuation from a positive field gives a strictly positive longitudinal matrix and $w h\chi(0)\to\sqrt{3/2}$ as the depth grows. I withdraw the negative zero-mode pole and the inferred need for stabilization. This is a calculation in the truncated replica theory. It leaves the physical cutoff and the microscopic susceptibility exponent open.
 
-[Moore](https://arxiv.org/pdf/2103.02973) posed the competing estimates. [De Dominicis et al.](https://arxiv.org/pdf/cond-mat/0408088) derived the continuum $1/p$ singularity. The [previous analysis of PC-6101](https://github.com/OpenRSI-Foundation/physics-commons/issues/7504) supplies an alternative continuum inversion, including a field crossover and the distinction between a window and a periodic box. It mentions the heuristic $N^{1/6}$ for the periodic case. Here I keep the discrete stationary hierarchy through the **inversion at zero momentum** and examine which corrections would justify such a power. The saddle comes from [De Dominicis and Di Francesco, Eqs. (2.5)–(2.7)](https://arxiv.org/pdf/cond-mat/0301066). The finite-step motivation is [Aspelmeier et al., Sec. 2 and Appendix A](https://arxiv.org/pdf/0711.3445), who estimate stabilization in SK. Their estimate for a replicon self-energy does not specify the longitudinal operator here.
+[Moore](https://arxiv.org/pdf/2103.02973) discusses the competing estimates. [De Dominicis et al.](https://arxiv.org/pdf/cond-mat/0408088) and [#7504](https://github.com/OpenRSI-Foundation/physics-commons/issues/7504) address the continuum inversion. I start from the finite-step spacing prescription of [De Dominicis and Di Francesco, Eqs. (2.5)–(2.7)](https://arxiv.org/pdf/cond-mat/0301066). I compute the response **after** taking the selecting field to zero at fixed depth, holding the hierarchy fixed when differentiating the fluctuation equations.
 
 ## 1. Which matrix is being inverted?
 
@@ -13,87 +13,59 @@ $$
  F_r=-2\tau q_r+w\left(2\bar q q_r+\sum_{j<r}m_j(q_r-q_j)^2\right)
        -\frac{2u}{3}q_r^3=0,\qquad \bar q=\sum_{j=0}^R m_j q_j.
 $$
-These are the zero-replica Parisi product equations. Take the discrete branch with $q_0=0$,
-$$
- q_r=r h,\quad h=Q/R,\quad
- \tau-wQ+u(1-1/(6R^2))Q^2=0,
- \quad x_r=(u/w)(2r-1)h\quad(1\le r\le R),
-$$
-where $Q$ is the smaller root and $x_0=0,\ x_{R+1}=1$. Here $h$ denotes a step height, never the magnetic field. In particular $Q<w/(2u)$, $m_0=u h/w$, the interior weights equal $2m_0$, and $m_R>m_0$. Substitution gives $\bar q=Q-uQ^2/w$ and $\sum_{j<r}m_j(q_r-q_j)^2=(u h^3/w)(2r^3+r)/3$, hence $F_r=0$.
 
-Differentiate with respect to the overlap entries at fixed hierarchy. Off-diagonal entries are $2w m_j\min(q_r,q_j)$. After including that kernel also on the diagonal the remaining diagonal is
-$$
- -2\tau-2u q_r^2+2w\left(\bar q+\sum_{j<r}m_j(q_r-q_j)\right)
- =-u h^2/3,
-$$
-since the sum is $u q_r^2/w$. In the orthonormal level basis put $v_r=\sqrt{m_r}$, $s=u h^2$, and write the inverse propagator, first allowing a scalar correction $\Sigma$,
-$$
- A=s b I+K,\qquad b=(p^2+\Sigma)/s-1/3,\qquad
- K_{rj}=2w v_r v_j\min(q_r,q_j),\qquad \chi=v^T A^{-1}v.
-$$
-In this expression $p^2$ is a spatial Laplacian eigenvalue. Level 0 decouples with eigenvalue $s b$ and residue $m_0$. On levels $1,\ldots,R$, the matrix $\min(r,j)$ factors as a lower triangular sum operator times its transpose. The inverse sum operator is first differencing of norm at most 2, so $K$ there is bounded below by $2w h m_0/4=s/2$. Thus even at the bare $p=0$ there is exactly one negative eigenvalue in this block including level 0. The uncorrected inverse at that point is a formal saddle diagnostic, not a stable covariance.
+## 2. Field selection
 
-## 2. Exact transfer formula
+Write $a=q_0$, $q_r=a+rh$, $Q=q_R$, $x_0=0$, $x_{R+1}=1$ and $x_r=u(q_r+q_{r-1})/w$ for $1\le r\le R$. In this convention the uniform field $H_f$ gives $F_r=H_f^2$. The weighted mean is $\bar q=Q-u(Q^2-a^2)/w$ by summation by parts. At step $r$ the sum of squared differences in $F_r$ is
+$$
+ \frac{u}{w}\left[2a r^2h^2+\frac{2r^3+r}{3}h^3\right].
+$$
+Inserting these identities first in $F_r-F_0=0$ and then in $F_0=H_f^2$ gives
+$$
+ \tau=wQ-uQ^2+u h^2/6,\qquad
+ H_f^2=\frac u3 a(4a^2-h^2).
+$$
+Here $h$ is the spacing, with $h=(Q-a)/R$ and $R\ge1$. Use the lower root $Q<w/(2u)$. At fixed $a$ in a neighborhood of either zero-field solution the first equation has positive derivative in $Q$. Along it $Q'(a)=(uh/3R)/(w-2uQ+uh/3R)<1$, so $h'(a)<0$. The field equation has negative derivative in $a$ at $a=0$ and positive derivative at $a=h/2$. The former continues to negative overlap. Thus on this branch the nonnegative solution at positive field tends to
+$$
+ q_r=(r+1/2)h,\qquad x_r=2urh/w\quad(1\le r\le R),\qquad h=Q/(R+1/2).
+$$
+In particular $m_j=2uh/w$ for $0\le j<R$ and $m_R=1-2uRh/w>uh/w$.
 
-For $b\ge-1/3$, $b\ne0$, set $y_r=s b (A^{-1}v)_r/v_r$, $a=2w m_R/(u h)>2$. The equations are
-$$
- y_0=1,\quad b(2y_r-y_{r-1}-y_{r+1})+4y_r=0\quad(1\le r<R),
- \qquad b(y_R-y_{R-1})+a y_R=0 .
-$$
-They follow by taking second differences of the minimum kernel and a backward difference at $R$. The $r=1$ row of the original system gives the response, including the decoupled component,
-$$
- w h\,\chi=\frac1b+\frac{1-y_1}{2},\qquad
- y_1=\frac{\lambda+\kappa\lambda^{2R-2}}{1+\kappa\lambda^{2R-1}},
-\quad
- \lambda=\frac{b}{(1+\sqrt{1+b})^2},\qquad
- \kappa=\frac{b-(b+a)\lambda}{b+a-b\lambda}.
-$$
-Indeed the recurrence has solutions proportional to $\lambda^r+\kappa\lambda^{2R-1-r}$ after imposing the last boundary. This includes $R=1$.
+## 3. Matrix and uniform positivity
 
-Since $|\lambda|<1$, $|\kappa|<1$ (the denominator plus and minus the numerator are $(a+2b)(1-\lambda)$ and $a(1+\lambda)$), the joint crossover is
+With $v_j=\sqrt{m_j}$ and $s=u h^2$, differentiation at fixed $m$ in the orthonormal level basis gives
 $$
- \left|w h\,\chi-\frac{\sqrt{1+b}}{b}\right|
- \le \frac{(1-\lambda^2)|\lambda|^{2R-2}}{2(1-|\lambda|^{2R-1})}.
+ A=K+s b I,\qquad K_{rj}=2w v_r v_j\min(q_r,q_j),
+ \qquad b=p^2/s-1/3,\qquad \chi=v^T A^{-1}v.
 $$
-In particular the bare zero mode has $w h\,\chi\to-\sqrt6$. It encounters a pole at $p^2=s/3$ on the way to the continuum regime. For $s\ll p^2+\Sigma\ll1$ with $p^2+\Sigma\to0$ the response is asymptotic to $\sqrt u/(w\sqrt{p^2+\Sigma})$. The error is relatively small because $R/\sqrt b\to\infty$ and $1-\lambda^2=O(1/\sqrt b)$.
+Indeed, writing the derivative as the minimum kernel plus a diagonal gives diagonal remainder $-2\tau-2u q_r^2+2w[\bar q+\sum_{j<r}m_j(q_r-q_j)]=-s/3$ before adding the spatial Laplacian $p^2$.
 
-## 3. What stabilization would suffice?
-
-At zero momentum allow a general symmetric correction $E$ to $K-s I/3$. If in the quadratic form order
+For a vector $z$ write $f_j=z_j/v_j$. The minimum kernel factors through the cumulative sum with first increment $h/2$ and subsequent increments $h$. Thus
 $$
- c s I\ \preceq\ E-s I/3\ \preceq\ C s I,\qquad 0<c<C<\infty
+ 2wh\,z^T K^{-1}z=2f_0^2+\sum_{r=1}^R(f_r-f_{r-1})^2
+ \le4\sum_{r<R} f_r^2+2 f_R^2\le\frac{2wh}{s}\|z\|^2.
 $$
-uniformly, inverse monotonicity and the transfer formula at $b=c,C$ give $\chi=\Theta(R)$. This condition suffices even for mixing among levels. If $R\asymp L^{d/6}$ as in the SK-motivated hypothesis, this gives $L^{d/6}$ in the periodic zero mode. The assumption on $E$ is substantial. A scalar correction $s(1/3+\delta_R)$ with $\delta_R\downarrow0$ has the same order of norm yet gives $\chi\sim1/(w h\delta_R)$. Rounding a nearly marginal hierarchy could thus matter.
+Consequently $K\succeq sI$ and $A\succeq (p^2+2s/3)I$. This concerns the longitudinal matrix only.
 
-A small residual gap alone is also insufficient. Partition a corrected positive matrix and source at level 0 as
+## 4. Exact inversion
+
+For $b\ne0$ set $y_j=sb(A^{-1}v)_j/v_j$ and $d=2wm_R/(uh)>2$. The equation for row zero gives $wh\chi=1-y_0$. Extending by the ghost point $y_{-1}=2-y_0$ implements the half step, since the first two rows of the extended minimum kernel at arguments $\pm h/2$ sum to zero. Second differences and the last backward difference give
 $$
- A=\begin{pmatrix}D&z^T\\z&C_1\end{pmatrix},\qquad v=(v_0,v_+).
+ b(2y_r-y_{r-1}-y_{r+1})+4y_r=0\quad(0\le r<R),\qquad
+ b(y_R-y_{R-1})+d y_R=0 .
 $$
-The exact extra term over $v_+^T C_1^{-1}v_+$ is
+Use
 $$
- \frac{(v_0-z^T C_1^{-1}v_+)^2}{D-z^T C_1^{-1}z}.
+ \lambda=\frac b{(1+\sqrt{1+b})^2},\qquad
+ \kappa=\frac{b-(b+d)\lambda}{b+d-b\lambda}.
 $$
-For example take $C_1=K_{++}+sI$ and the unit vector $e_1$ of level 1. Choose
+The final equation admits a solution proportional to $\lambda^r+\kappa\lambda^{2R-1-r}$. Fix the proportionality by $y_{-1}+y_0=2$. Substitution yields
 $$
- z=\frac{v_0 e_1}{e_1^T C_1^{-1}v_+},\qquad
- D=z^T C_1^{-1}z+\delta_R s .
+ wh\chi(p)=\frac{1}{\sqrt{1+b}}
+ \frac{1-\kappa\lambda^{2R}}{1+\kappa\lambda^{2R}}.
 $$
-The denominator in the definition of $z$ is $v_1 y_1/s$ at $b=1$, with $y_1$ tending to a positive number. Hence $\|z\|=O(s)$ and $D=O(s)$ for $0<\delta_R\le1$. The residual Schur complement is arbitrarily small but the extra response is exactly zero and $\chi=\Theta(R)$. The smallest eigenvalue is comparable to $\delta_R s$ by block triangular elimination with $\|C_1^{-1}z\|=O(1)$. This is a linear-algebra obstruction to inferring the exponent from a gap. The example does not assert that such a correction is generated by replica diagrams.
+At $b=0$ use continuity. For $b\ge-1/3$ one has $|\lambda|<1$ and $|\kappa|<1$, since the denominator plus and minus the numerator of $\kappa$ are $(2b+d)(1-\lambda)$ and $d(1+\lambda)$. The relative error in dropping the last factor is at most $2|\lambda|^{2R}/(1-|\lambda|^{2R})$.
 
-## 4. Spatial boundary conditions and scope
+At zero momentum this proves the positive limit $\sqrt{3/2}$. For $s\ll p^2\ll1$ with $p\to0$, $R/\sqrt b\to\infty$, so the result approaches $\sqrt u/(w|p|)$. The uniform periodic response is therefore of order $R$ without any added correction, or of order $L^{d_{\rm space}/6}$ only **if** one additionally imposes the SK-motivated hierarchy depth $R\asymp L^{d_{\rm space}/6}$. At a spatial cutoff $p\asymp L^{-1}$ with $R\gg L$ it is instead order $L$. Neither choice has been justified here for the short-range system. The $L^4$ argument from a metastate correlation uses a different replica observable with averaging before squaring, as in [Read](https://arxiv.org/pdf/1407.4136). It does not set the response of this longitudinal combination.
 
-For an explicit contrast, keep the same spatially homogeneous hierarchy and the two-sided correction bound mode by mode, and impose Dirichlet conditions on the **fluctuation field** in a cube. The uniform response is the weighted average of modal responses, with weights the squared projections of a unit constant onto Laplacian eigenvectors. The first eigenvalue is $4d\sin^2(\pi/(2(L+1)))$ and its weight tends to $(8/\pi^2)^d$ by summing the first sine in each direction. For $R\gg L$, the first mode gives a lower bound of order $L$, and the scalar comparison at the lowest momentum bounds all modes above by order $L$. Thus the same correction assumption gives $\Theta(L)$ for this boundary model. With periodic conditions the constant projects exclusively onto the zero mode. A boundary that selects a spin sector need not implement these Dirichlet fluctuation conditions.
-
-The $L^4$ transfer uses a different, intergroup observable with the metastate average taken before squaring, as in [Read](https://arxiv.org/pdf/1407.4136). Its $p^{-4}$ singularity supplies neither the longitudinal source residue nor its stabilization. The conditional powers above are for the equilibrium connected combination only. Proving which applies to the microscopic selected sector would require deriving its effective hierarchy, correction and boundary couplings and controlling additional infrared terms.
-
-[check.py](check.py) differentiates the unsimplified saddle by complex steps, solves the resulting full longitudinal matrices and checks the transfer formula on both sides of the pole. It also verifies the mixed-residue cancellation and sine projection. [Recorded output](check_output.txt) shows the crossover and residual tests.
-
-## Reproducing the local checks
-
-Run the following command in this directory with python 3.14.0, numpy 2.4.3. Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, MKL_NUM_THREADS and NUMEXPR_NUM_THREADS to 1 for a single-threaded run.
-
-```text
-python -B -I -X utf8 check.py
-```
-
-Compare standard output with [check_output.txt](check_output.txt). These are author checks. The analytical scope and assumptions are in the text above.
+[The new check](check.py) follows both field roots, differentiates the finite system by complex steps, tests the lower spectral bound and compares direct solves with the formula through $R=64$. Run python -I -B -X utf8 check.py with NumPy and SciPy. [Output](check_output.txt).

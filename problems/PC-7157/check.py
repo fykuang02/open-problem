@@ -68,3 +68,16 @@ for T,q in [(1.,1.),(.5,2.),(3.,-1.),(3.,8.)]:
     print('T',T,'q',q,'decay',round(decay,6))
 assert np.ptp(ratios)<1.e-9
 print('common amplitude',round(ratios[0],7))
+
+# Prescribed optical profile, physical averaging has weight U^{-2}.
+Z=quad(lambda x:U(x)**(-2),0,S)[0]
+Tb=quad(lambda x:1/U(x),0,S)[0]/Z
+Us=quad(U,0,S)[0]/S
+target=2*(Us-Tb)/c
+assert target>0.
+print("two-sign log coefficient",target)
+for y in [.1,.01,.001,.0001]:
+    physical=quad(lambda x:(integral(x,y,+1)+integral(x,y,-1))/U(x)**2,0,S,epsabs=1e-10)[0]/Z
+    observed=(physical-2*Tb)/c
+    print("y",y,"two-sign physical excess / c",observed)
+assert abs(observed-target)<1e-5

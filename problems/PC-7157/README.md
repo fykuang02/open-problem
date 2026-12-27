@@ -1,6 +1,8 @@
-# PC-7157 · A nonlinear acoustic layer and a single temperature law with a slowness condition on wave action
+# PC-7157 · A necessary infrared wave-action deficit for a conditional acoustic closure
 
 ## Result and limitations
+
+**Revised scope.** For nonconstant data this conditional closure requires a growing depletion of the exact spatially averaged wave action at frequencies below the fixed acoustic layer. Section 6A proves the matching signed logarithm directly from the kinetic equation under the stated hypotheses, localizes the required negative part and gives a test that would invalidate the hypotheses. I cannot rule out that the hypotheses are incompatible for nonconstant data.
 
 Here is a conditional hydrodynamic limit for the **full nonlinear** four-phonon equation. Space is periodic and time is restricted to a fixed macroscopic interval. Assume existence of solutions with the usual entropy inequality and
 $$
@@ -183,6 +185,69 @@ $$
 $$
 Strict convexity modulo constants follows from the positive weights and strict convexity of the exponential on every interval of $y$. Distinct potentials modulo constants have differing increments on a set of positive measure in $(s,l)$. Hence the selected potential is the unique minimizer modulo constants. This argument uses existence from the kinetic limit and does not establish attainment for arbitrary input profiles.
 
+## 6A. Exact wave-action balance and a necessary infrared deficit
+
+The [review of #8811](https://github.com/OpenRSI-Foundation/physics-commons/issues/8811) identified a consequence which the fixed-band derivation missed. Here I prove the matching deficit, localize it away from the very lowest modes and give a necessary dynamical estimate on the exact collision term. This is a compatibility requirement on sequences satisfying the hypotheses. I do **not** establish the existence of such a sequence for nonconstant initial data.
+
+Write $\langle\cdot\rangle$ for spatial mean and $T_b=\langle T_0\rangle$. Set $a_\delta(t,k)=\langle E(t,\cdot,k)\rangle-T_b$. For a bounded nonnegative smooth time test $\varphi$ compactly supported in $(0,L)$ define
+$$
+ D_\delta(p)=\int_0^L\varphi(t)\int_{|k|<p\delta}
+                 a_\delta(t,k)\,\frac{dk}{\omega(k)}\,dt,\qquad
+ G(t)=\frac{\langle T^3\rangle}{\langle T^2\rangle}-T_b .
+$$
+Under the assumptions of the conditional limit, along the same subsequence as in Section 6,
+$$
+ \lim_{\delta\downarrow0}D_\delta(p)
+  =-\frac{2}{c}\log(1/p)\int_0^L\varphi G\,dt+O_\varphi(1)
+ \qquad (p\downarrow0).                                           \tag{A}
+$$
+Here $c=\pi$. The order of limits matters. The energy identity gives $\langle T\rangle=T_b$ a.e. and $G$ is nonnegative, strictly positive at every nonconstant time slice by strict positive covariance of $T$ and $T^2$ there.
+
+**Exact finite-scale statement.** Average (2) over space first, so
+$\delta^{8/3}\partial_t a_\delta=\langle Q\rangle$ and $a_\delta(0,k)=0$. Cauchy–Schwarz in time, space and the resonance measure, the entropy estimate and the bounded energy give
+$$
+ \sup_{0\le t\le L}\int_{|k|<h}|a_\delta(t,k)|\,\frac{dk}{\omega(k)}
+ \le C_L\delta^{-4/3}
+ \left(\int_{|k|<h}V/\omega^2\,dk\right)^{1/2}
+ \le C_L(h/\delta^4)^{1/3}.                                    \tag{B}
+$$
+The time supremum can be taken on the integrated representative. Indeed $\omega^{-1}Q$ is the signed integral of $\prod E_i\,\Delta(\omega/E)$, and the measure of the cut resonance set is bounded by $C h^{2/3}$. Thus the subtracted spatial mean is absolutely integrable against the singular weight at each fixed $\delta$. Integrating the exact wave-action collision invariant proves $\int a_\delta\,dk/\omega=0$. This argument avoids subtracting two infinite totals. It does not require absolute convergence before spatial averaging of a streaming initial profile.
+
+**Passage to the limit outside the lowest band.** For $R\ge1$ the part of this identity on $|k|>R\delta$, tested with $\varphi$, is bounded by
+$$
+ C_\varphi(R^{-1}+R^{-4/3}+\sqrt\delta\,|\log\delta|).
+$$
+Indeed replace $T_b$ there by the spatial mean of $\bar E=\int E\,dk$ using energy conservation. Subtract and add $\theta$ as in (6), integrate $\delta|B|/\omega^2$, apply weighted Cauchy–Schwarz to $r/\omega$, and use $\|\theta-\bar E\|_2=O(\sqrt\delta)$. On the fixed band $p\delta<|k|<R\delta$, Section 6 gives the limit
+$$
+ \frac1c\int\varphi(t)\int_p^R
+   \left\langle e_+(s(x),y)+e_-(s(x),y)-2T_b\right\rangle
+     \frac{dy}{y}\,dt .
+$$
+The mean is in physical $x$. The fixed-band passage follows by using the same translated tests as for the energy current, now with the sum of the signs and a bounded weight on this band. The tail estimate makes the limit Cauchy as $R\to\infty$.
+
+On $0<y<1$, the $s$-mean of $U$ is $\langle T^3\rangle/\langle T^2\rangle$. Each sign in (3) differs from this mean by at most $C y^\alpha+C y^{\alpha-1}\operatorname{osc}H$. Indeed the uncorrected average has the bounded-primitive estimate of Section 6. The relative exponential change is at most a constant times $y^{\alpha-1}\operatorname{osc}H$ when this product is at most one. For a larger product use boundedness of the corrected and uncorrected solutions. Since $H'=T\mathcal B/c$ in optical coordinates, the oscillation is integrable in time by bounded $T$ and the projection moment estimate. Both error terms are integrable with $dy/y$. Combining the fixed band, the tail and the finite-scale identity proves (A).
+
+**Where the negative weight must occur.** Denote positive and negative parts by $[z]_\pm=\max(\pm z,0)$. From (B) the region $|k|<\delta^4$ costs only $O_\varphi(1)$. Hence
+$$
+ \liminf_{\delta\downarrow0}\int\varphi\int_{\delta^4<|k|<p\delta}
+       [a_\delta]_-\,\frac{dk}{\omega}\,dt
+ \ \ge\ \frac2c\log(1/p)\int\varphi G\,dt-C_\varphi .             \tag{C}
+$$
+In particular, if $\int\varphi G>0$, for **each fixed** $p_0>0$ the negative-part mass in $\delta^4<|k|<p_0\delta$ tends to infinity. Apply (C) with any smaller $p$ and then let $p$ decrease. Since $a_\delta$ is bounded, a bounded logarithmic width of depleted frequencies is insufficient. For nonconstant $T_0$ a time test with positive integral exists since (5) gives a weak trace at zero and continuity of smooth spatial test averages.
+
+**A collision-level diagnostic.** To distinguish this from an upward-relaxation approximation, put $P_j(t)=\langle\bar E(t,\cdot)^j\rangle$ and
+$$
+ F_\delta(t,k)=\langle Q(E)\rangle
+       -V(k)\,[P_3(t)-P_2(t)\langle E(t,\cdot,k)\rangle].
+$$
+This is a computable residual on the full trajectory, including spatial covariance and all collision corrections. The scalar equation for $a_\delta$ has damping $VP_2/\delta^{8/3}$ and forcing $[V(P_3-T_bP_2)+F_\delta]/\delta^{8/3}$. The first forcing term is nonnegative by the same covariance argument. Integrating from zero and using $P_2\ge m^2$ gives
+$$
+ \int_0^L\varphi(t)[a_\delta(t,k)]_-dt\le
+ \|\varphi\|_\infty\min\left(\frac{L}{\delta^{8/3}},\frac{1}{m^2V(k)}\right)
+ \int_0^L[F_\delta(t,k)]_-dt .
+$$
+Thus the right side integrated with $dk/\omega$ on the band in (C) must also meet that lower bound. If the exact dynamics admits a uniform bound on this weighted negative forcing over $|k|<p_0\delta$, then (1), (9) and the entropy hypotheses **cannot** hold together for nonconstant data. A model that simply drops this forcing misses the necessary infrared layer. No such uniform bound follows from the fixed-annulus approximation (7), which cannot be integrated down to zero with this weight. The question of whether the full kinetic solution develops that deficit or fails the hypotheses is left open.
+
 ## 7. Nonlinear dissipation and the order of the closed equation
 
 The cell gives more than a linear consistency check. For the limits above define
@@ -232,7 +297,7 @@ $$
 $$
 Write $I_j(\xi)=\int_0^\infty y^{\alpha-j}/(y^{2\alpha}+\xi^2)\,dy$ for $j=0,1,2$. The wave-action constraint yields $\bar T\,\widehat d=\widehat\vartheta I_1/I_2$. The energy current is $-2ic\xi\widehat\vartheta (I_0-I_1^2/I_2)$. Cauchy–Schwarz is strict, and $\xi=cq/(\nu\bar T^2)$ for physical wavenumber $q$. This gives decay proportional to $\bar T^{-6/5}|q|^{8/5}$ with the wave-action subtraction. This consistency check uses the linearized equations only. No interchange of small-amplitude and hydrodynamic limits is needed for §§1–6.
 
-The [script](check.py) checks the optical propagation signs by an independent periodic transfer calculation, tests the effect of a nonzero mean attenuation correction, and compares direct quadrature with the linear elimination and temperature scaling. See the [fixed output](check_output.txt).
+The [script](check.py) also checks the two-sign coefficient of the logarithm for a prescribed optical profile. This tests the normalization, without simulating the exact infrared layer. It checks the optical propagation signs by an independent periodic transfer calculation, tests the effect of a nonzero mean attenuation correction, and compares direct quadrature with the linear elimination and temperature scaling. See the [fixed output](check_output.txt).
 
 ## Reproducing the local checks
 

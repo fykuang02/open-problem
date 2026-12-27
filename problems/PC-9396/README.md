@@ -1,6 +1,6 @@
-# PC-9396 · An exchange sum rule and a finite-rate test for directional spin diffusion
+# PC-9396 · Probe-scale checks for triangular spin diffusion and the limits of a noise illustration
 
-**Conditional result.** For an ideal triangular layer with exchange ratio 0.7 the initial current-weight ratio is only 1.694 at infinite temperature. I bound the frequency scale on which an anisotropy of ten thousand could emerge in that model. I then exhibit a chain-correlated noise mechanism producing that anisotropy in the full interacting current resolvent, with rigorous lower and upper bounds at finite rates. The rates needed for this example are very large. This does not establish the microscopic mechanism of the measured solid.
+**Partial result.** The original infinite-temperature Abel test does not constrain the measured frequency band. I add a real-frequency calculation for the inferred diagonal hopping direction and a clean finite-temperature quantum cluster test at the experimental frequency scales. A simple incoherent hop law with transverse rate ratio $0.7^2$ predicts a low-to-high field relaxation ratio about 1.88 rather than the roughly 32 implied by inverse-square-root scaling, under the assumptions below. Small clean clusters have large geometric and elastic-line effects. The earlier white-noise example is **only a mathematical illustration**. I withdraw it as a candidate explanation of this solid.
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-009396/) · [Oshima et al., Fig. 3 and discussion](https://arxiv.org/pdf/2410.20076) · [Kenny, Jacko and Powell, scalene model](https://arxiv.org/abs/2104.02277). The experiment associates the easy axis with the diagonal dimer direction and infers a lower limit from a muon-relaxation fit. Exchange estimates and even the assignment of the strongest bond vary between electronic models. We designate the reported easy direction as the row direction. The real lattice metrics and fitted hopping rates need not equal the Cartesian conductivity convention used below.
 
@@ -42,7 +42,49 @@ $$
 $$
 The code checks these polynomials by exact interpolation of the unnormalized degree-four moments, independently of the Pauli computation.
 
-## A microscopic noise model with finite-rate bounds
+## A comparison at the measured field scales
+
+As the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/8886#issuecomment-8100691120) notes, the previous Abel restriction extends to about $6\times10^{11}\ {\rm s}^{-1}$ if $J/k_B=240$ K, above the probes. I use this exchange scale as an illustration, see [the susceptibility fit discussed here](https://arxiv.org/abs/1007.5381). [Oshima et al., Eq. (1) and Fig. 3](https://arxiv.org/pdf/2410.20076) report approximately $B^{-1/2}$ spin relaxation over the range 0.1 to 100 mT below 2 K and a longitudinal rate of order $10^{12}\ {\rm s}^{-1}$. I test that field dependence, which has a normalization-independent endpoint ratio $\sqrt{1000}\simeq31.62$. The endpoints below are reference scales, not a claim of specific measured values at the endpoints.
+
+**Local return test.** Suppose the low-frequency spin dynamics entering the local muon signal is a continuous-time nearest-neighbor diffusion process on the triangular layer, with symmetric rates $k$ per directed row hop and $rk$ per oblique hop in each direction. Here $r$ in this paragraph is a *rate* ratio, distinct from the exchange ratio. Let the scalar-contact relaxation be proportional to the cosine transform of its onsite return probability at $\omega=\gamma_e B$. Assume no field-independent background. Setting $x=\omega/k$, the return transform times $k$ is
+$$
+ F_r(x)=\frac1\pi\int_0^\pi
+ \operatorname{Re}\frac{dq}{
+ \sqrt{(a+8r\sin^2(q/4))(a+8r\cos^2(q/4))}},\qquad
+ a=4\sin^2(q/2)+ix .
+$$
+Indeed in reciprocal coordinates the generator has positive decay rate divided by $k$ equal to $2(1-\cos q)+4r(1-\cos(q/2)\cos y)$ after shifting the other reciprocal coordinate by $q/2$. The cosine transform takes the real part of its resolvent. Integrating $1/(c-d\cos y)$ around the circle gives $1/\sqrt{c^2-d^2}$ by the tangent half-angle substitution with the branch continued from positive real $c>d$. This yields the formula. Its row-only limit agrees with the lattice one-dimensional return function.
+
+For $k=10^{12}\ {\rm s}^{-1}$ and $\gamma_e=1.76086\times10^{11}\ {\rm rad\,s}^{-1}{\rm T}^{-1}$, numerical quadrature gives the following ratios relative to 100 mT.
+
+| Oblique/row rate | 0.1 mT | 1 mT | 10 mT |
+|---|---:|---:|---:|
+| 0 | 31.69 | 10.02 | 3.17 |
+| 0.00001 | 28.00 | 10.80 | 3.20 |
+| $1/14999.5$ | 15.88 | 9.61 | 3.34 |
+| 0.49 | 1.88 | 1.59 | 1.30 |
+| 0.70 | 1.86 | 1.57 | 1.29 |
+
+The third line has a Cartesian dc anisotropy of exactly $10^4$, since $(D_x,D_y)=k(1+r/2,3r/2)$ in unit length. Even it suppresses the predicted endpoint ratio by about half for this choice of $k$. In particular the ansatz of incoherent rates proportional to squared exchanges with a common timescale fails this field-shape test. The rate ratio is not deduced from the quantum Hamiltonian. The fitted convention for rates, nonlocal coupling form factors, backgrounds and temperature dependence can all change the inference. I do not infer a new experimental lower confidence limit from this test.
+
+**Clean quantum check.** I separately compute a current anisotropy of the isolated Heisenberg model at exchange ratio 0.7 on periodic parallelograms spanned by $n_x b_0,n_y b_+$. There is no added noise. Diagonalize all total-spin-$z$ blocks, using spin inversion for equal partner contributions. In row-exchange units the finite-resolution dissipative current coefficients are proportional to
+$$
+ \sum_{a,b}
+ \frac{e^{-\beta E_a}-e^{-\beta E_b}}{\beta(E_b-E_a)}
+ |(I_i)_{ab}|^2\,
+ \frac{\eta}{(E_a-E_b-\omega)^2+\eta^2},
+$$
+with the continuous value $e^{-\beta E_a}$ at equality. This is the Kubo transform (integrate the thermal weight along the imaginary-time interval and Fourier transform with a Lorentzian resolution). The common partition function cancels in the ratio. Use $J/k_B=240$ K, $J/\hbar=240\cdot1.3092034\times10^{11}\ {\rm s}^{-1}$ and $\eta=\omega/4$. Fields set probe frequencies only, with zero-field exchange dynamics. The table gives the **nonelastic** $x/y$ ratios.
+
+| Torus | 1.5 K, 0.1 mT | 1.5 K, 100 mT | 4.7 K, $2\pi$ times 9.1 GHz |
+|---|---:|---:|---:|
+| $3\times3$ | 6.825 | 6.825 | 6.825 |
+| $3\times4$ | 3.416 | 3.416 | 3.416 |
+| $4\times3$ | 53.769 | 53.769 | 53.769 |
+
+[Program](probe.py) · [Output](probe_output.txt). I also use $\eta=\omega/2$ and separate the zero-gap contribution, with a check that no numerical gaps lie between $10^{-11}$ and $10^{-9}$. The current norms recover the exact equal-time weights. The near-constant entries reflect probing below the cluster lines. Including the broadened elastic response on $3\times3$ changes the first ratio to about $1.8\times10^{15}$ because the longitudinal zero-frequency term dominates. The two even clusters instead retain the indicated ratios at this precision, but exchanging the short and long directions changes the result by over an order of magnitude. These are diagonal current components, not principal values on a finite sheared torus. They are neither muon relaxation rates nor ESR linewidths. They show specifically why the clean small clusters cannot extrapolate a dc anisotropy, even using frequencies in the correct range.
+
+## A purely mathematical noise illustration
 
 Add independent white longitudinal fields per site of strength $u>0$ and independent common fields per row of strength $v\ge0$. Equivalently specify the dissipative quadratic form by
 $$
@@ -68,11 +110,11 @@ $$
 $$
 These bounds are size independent and pass to any limiting ratio, with volume first and $\eta\downarrow0$ last if desired. Reflection reversing the row coordinate interchanges the two oblique bonds and removes the off-diagonal response. The noise correlations select the row axis.
 
-For $u=10$ in row-exchange units, the upper test makes $v\gtrsim73487$ necessary for a ratio at least ten thousand in the dc limit. The lower test makes $v=75000$ sufficient. Thus the mechanism works mathematically but requires a severe hierarchy. The spatially uncorrelated dephasing case $v=0$ at that $u$ is excluded by the upper bound. A useful test for this explanation would measure relative dephasing within and between diagonal rows. The assumptions of white fields and strong common-mode correlations are independent inputs.
+For $u=10$ in row-exchange units, the upper test makes $v\gtrsim73487$ necessary for a ratio at least ten thousand in the dc limit. The lower test makes $v=75000$ sufficient. Thus the mechanism works mathematically but requires a severe hierarchy. The spatially uncorrelated dephasing case $v=0$ at that $u$ is excluded by the upper bound. In fact the lower bound could certify this ratio only with $v\ge7349u+7350\Omega_0^2/u$, minimized at about $2.1\times10^4$ in exchange units. At the assumed exchange scale this means $\hbar v$ around 0.4 keV or more, compared with the order-eV electronic repulsion used by Oshima et al. This lies far outside a spin-only description. The estimate concerns the cost of this sufficient certificate. I exclude this mechanism from the physical interpretation.
 
 ## Scope and checks
 
-No ordering temperature is calculated, no evidence is asserted for such noise in the material, and equality of the current coefficient to the fitted diffusion rate is conditional on a hydrodynamic interpretation. This example quantifies a possible filter and its cost. A low-temperature equilibrium mechanism for the reported rates, axis and absence of order remains open.
+No ordering temperature is calculated, no evidence is asserted for such noise in the material, and equality of the current coefficient to the fitted diffusion rate is conditional on a hydrodynamic interpretation. The noise calculation serves only as a bound on an artificial dynamics. A low-temperature equilibrium mechanism for the reported rates, axis and absence of order remains open.
 
 Run `python -B -I -X utf8 check.py` with NumPy and SciPy. [Code](check.py) separately computes the Pauli moments and checks the two variational bounds using an occupation-basis sparse resolvent on a nine-site torus in a fixed sector. [Output](check_output.txt) · [Log](log.md).
 

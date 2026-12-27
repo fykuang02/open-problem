@@ -1,4 +1,4 @@
-# PC-6682 · A marked-hull representation of both channels and a reflection-positivity test
+# PC-6682 · Marked-hull insertions, a shorter-arc relation and a reflection-positivity test
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006682/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
@@ -30,6 +30,8 @@ c_0P=\mathbb E_{\rm hulls}\big[F(I)F(J)\big].
 \tag{2}
 $$
 
+[Karcher, Gruzberg and Mirlin, Eqs. (62) and (64)](https://arxiv.org/pdf/2203.12617) already give (2), $c_0P=\mathbb E[F(I)F(J)]$ with $F(N)=1-z^{2N}$. Their Eqs. (66), (68) and (70) give $x=5/4$ and the $r^{3/4}\gamma^{5/7}$ law.
+
 The cancellation is exact before scale estimates. The sign is an auxiliary representation of the exchange observable, with no identification as a microscopic spin. No extra term for a noncontractible cycle arises in this argument.
 
 ## 2. Proposed continuum insertion
@@ -58,7 +60,7 @@ where $I_{<s}$ is the part traversed before $s$, starting at the sampled occurre
 
 For a conformal change $w=f(z)$ transport $\mu$ by $d\mu'=|f'|^D d\mu$ along curves and take $\lambda'(f(z))=|f'(z)|^{-D}\lambda(z)$. Then the entire mark law and (3) are invariant. Each field as an area density transforms by $|f'|^{D-2}$ and so has weight $x_1=2-D=1/4$. This is covariance with a transformed source. Holding the same nonzero constant width in an arbitrary new coordinate chart would violate that prescription.
 
-## 3. A minimum-length test of the fusion power
+## 3. Relation between the shorter-arc tail and the known correlator scaling
 
 Use lattice units, $R=r^D$, $T=\min(|I|,|J|)$, and $G=c_0P$. An advantage of (2) is that one need not postulate a precise joint density or statistical independence of the two lengths. For every ensemble,
 
@@ -71,7 +73,7 @@ $$
 
 The lower estimate retains two long pieces. The upper follows by bounding the product by $\min(1,\lambda T)$.
 
-Here are sufficient geometric inputs for testing the continuum proposal in the bulk regime $1\ll r\ll\lambda^{-1/D}\ll L$ on a torus of linear size $L$.
+Here are sufficient geometric inputs for transferring a tail assumption to the correlator in the bulk regime $1\ll r\ll\lambda^{-1/D}\ll L$ on a torus of linear size $L$.
 
 * Up to constants, for $R\lesssim t\le1/\lambda$, assume $\Pr(T>t)\asymp r^{3/4}t^{-5/7}$. This is the two-long-piece form of the hull hierarchy of [Karcher et al., Eq. (58)](https://arxiv.org/pdf/2203.12617). In that scaling argument, ordered lengths $u\ge v\gg R$ have density proportional in order to $r^{3/4}u^{-1-1/7}v^{-1-4/7}$. Integrating first in $u\ge v$ and then in $v\ge t$ gives just this power. The corresponding annular picture uses a two-leg factor from each point to scale $r$ and four legs from $r$ to $t^{1/D}$, namely $r^{-1/2}(r/t^{1/D})^{5/4}$.
 * For short lengths use the one-point bounds $\Pr(\text{hull length}>t)\lesssim t^{-1/7}$ and $\Pr(\text{hull leaves a disk of radius }r/3)\lesssim r^{-1/4}$ for central links. To see why these suffice, explore separately in disjoint disks around the two links until exit or closure. At each site require exit or a completed length greater than $t$. The events are independent in the percolation model and both are necessary if $T>t$. Thus $\Pr(T>t)\lesssim (r^{-1/4}+t^{-1/7})^2\lesssim t^{-2/7}$ for $1\le t\le R$. This uses local independence only for the disk explorations.
@@ -82,9 +84,9 @@ $$
 G\asymp r^{3/4}\gamma^{5/7}.
 $$
 
-Thus the fused dimension extracted from $x-2x_1=3/4$ is $x=5/4$, also consistent with $x/D=5/7$. This checks the representation using geometric exponents as inputs. It does not rederive those exponents from a new local action.
+The input already contains the fused dimension $5/4$. There is no independent extraction of that exponent here. Indeed, for any $1/2<x<7/4$, replace the long-tail assumption by $\Pr(T>t)\asymp r^{x-1/2}t^{-4x/7}$. Then (4) gives $G\asymp r^{x-1/2}\lambda^{4x/7}$ by exactly the same integration. The short contribution relative to this scale is $O((\lambda R)^{1-4x/7})$. The useful implication is the relation between a one-length tail and the two-mark observable, including the partial converse below.
 
-The test is nearly reversible. Suppose the upper and lower scaling bounds on $G$ hold uniformly over a broad bulk window. The left inequality of (4) gives the upper tail bound at all intermediate $t$ by setting $\lambda=1/t$. In the right inequality split at $\eta/\lambda$ for a small fixed $\eta$. The short estimate and that upper tail make the first part at most $o(r^{3/4}\lambda^{5/7})+C\eta^{2/7}r^{3/4}\lambda^{5/7}$. Choose $\eta$ small enough to absorb this in the assumed lower bound. Monotonicity bounds the remainder by $\Pr(T>\eta/\lambda)$. This gives the matching lower tail away from window edges. A measurement of the shorter length alone can therefore test the proposed power.
+The implication is nearly reversible. Suppose the upper and lower scaling bounds on $G$ hold uniformly over a broad bulk window. The left inequality of (4) gives the upper tail bound at all intermediate $t$ by setting $\lambda=1/t$. In the right inequality split at $\eta/\lambda$ for a small fixed $\eta$. The short estimate and that upper tail make the first part at most $o(r^{3/4}\lambda^{5/7})+C\eta^{2/7}r^{3/4}\lambda^{5/7}$. Choose $\eta$ small enough to absorb this in the assumed lower bound. Monotonicity bounds the remainder by $\Pr(T>\eta/\lambda)$. This gives the matching lower tail away from window edges. The shorter length can therefore be used to compare the two observables away from the window edges.
 
 At fixed finite torus size the $\gamma\to0$ asymptotic is instead $G\sim4\gamma^2\mathbb E[|I||J|]$ by bounded length. Small $r/L$ and $r\gamma^{4/7}$ alone do not justify uniformity of the bulk law through that finite-size limit.
 

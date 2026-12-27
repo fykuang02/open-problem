@@ -1,6 +1,6 @@
-# PC-10277 · A square-root opening of the projective-local region at perfect axial anticorrelation
+# PC-10277 · Removing the logarithmic loss near perfect axial anticorrelation
 
-**Partial answer.** In the physical triangle of [PC-10277](https://openrsi.foundation/openrsi-physics/commons/p/PC-010277/), write $z=|u|$. I obtain a sufficient condition for a single local model for all projective measurements:
+**Partial answer.** In the physical triangle of [PC-10277](https://openrsi.foundation/openrsi-physics/commons/p/PC-010277/), put $z=|u|$. The [hidden-state criterion of Zhang and Zhang, Sec. IV](https://arxiv.org/pdf/1709.09124) and CHSH already imply exponent $1/2$. The additional step here removes the logarithmic loss to give $T(z)=\Theta(\sqrt{1-z})$. The gain over previous local constructions is confined to the vicinity of $u=-1$. I obtain a single projective-local model under the condition
 $$
                   2t^2+z\le1.                                          \tag{1}
 $$
@@ -9,7 +9,7 @@ $$
  \sqrt{(1-z)/2}\le T(z)\le \sqrt{1-z^2}
  \qquad(1/\sqrt2\le z<1).
 $$
-Consequently $\lim_{z\uparrow1}\log T(z)/\log(1-z)=1/2$. The limiting prefactor and the global boundary remain undetermined. The lower curve eliminates a logarithmic loss relative to the hidden-state construction in this corner.
+The limiting prefactor and global boundary remain undetermined. Convex mixtures of earlier constructions already cover the portion of (1) with $z\le0.92$ as shown in Section 3.
 
 ## 1. Reducing to correlations and splitting the outputs
 
@@ -61,7 +61,7 @@ For a single common model over all setting lists take the space of deterministic
 
 ## 3. The two sides of the boundary
 
-The upper bound follows from CHSH using the axial and one transverse axis on the first side and the normalized sum and difference of their images on the second, giving $2\sqrt{z^2+t^2}$. The lower curve is physical in the stated interval since $2|t|\le1+z$. Convexity, reflection of both transverse coordinates and the same compactness argument give an attained threshold. An entangled interval above $(1-z)/2$ is therefore covered. Taking logarithms proves the exponent.
+The upper bound follows from CHSH using the axial and one transverse axis on the first side and the normalized sum and difference of their images on the second, giving $2\sqrt{z^2+t^2}$. The lower curve is physical in the stated interval since $2|t|\le1+z$. Convexity, reflection of both transverse coordinates and the same compactness argument give an attained threshold. An entangled interval above $(1-z)/2$ is therefore covered. 
 
 For comparison the projective hidden-state criterion for Bell-diagonal states in [Zhang and Zhang, Sec. IV](https://arxiv.org/pdf/1709.09124) is
 $$
@@ -70,6 +70,14 @@ $$
  \ \le 1\quad(0<|t|<z).
 $$
 At the lower curve of (1), the second term grows relative to $1-z$ as $\tfrac14\ln(1/(1-z))+O(1)$. Thus the present Bell-local model covers steerable states arbitrarily close to the corner. It uses two classical parties and the planar local-correlation theorem. Near the Werner line the stronger specialized bounds, such as those discussed in [Porto et al.](https://arxiv.org/abs/2612.28059), should be used.
+
+To see the earlier exponent explicitly, write $\delta=1-z$ and substitute $|t|=\sqrt{\delta/\log(1/\delta)}$ in the hidden-state test. The extra term after $z$ is $(1/2+o(1))\delta$. Hence this lower curve together with the CHSH upper curve already forces the logarithmic slope $1/2$.
+
+**Convex comparison.** In $(z,|t|)$ coordinates use the planar correlation model $(0,1/\sqrt2)$, the Werner point $(0.687,0.687)$ rounded down from [the certified visibility near 0.6875, Eq. (4)](https://arxiv.org/pdf/2302.04721), the hidden-state point $(0.98,0.075)$ and the separable axial point $(1,0)$. The third point gives less than $0.999$ on the left of the hidden-state criterion. For instance $\sqrt{0.98^2-0.075^2}>0.977$ and the inverse hyperbolic sine is below $3.27$. The planar point is used as a local correlation model, without a physical-state requirement on each component. A shared independent fair sign restores unbiased marginals by a common simultaneous flip and the transverse magnitude can be reduced by mixing opposite transverse signs.
+
+The first chord dominates $\sqrt{(1-z)/2}$ up to $z=0.687$ since it starts at equality and its slope exceeds $-1/(2\sqrt2)$. The second chord reaches more than $0.2003$ at $0.92$, where (1) gives $0.2$. On this interval the chord has slope below $-2$, while the derivative of the square root is at least $-1.25$. Thus (1) adds nothing there. At $z=0.8$ the chord already gives over $0.45$.
+
+Conversely, the displayed hidden-state region has $|t|=o(\sqrt{1-z})$ near the endpoint. Indeed $t\to0$ by the integral formula and the inverse hyperbolic sine then diverges. The same little-oh holds throughout the convex hull of that region and the other points just used. For any $\epsilon>0$, each component obeys $|t|\le\epsilon\sqrt{1-z}+C_\epsilon(1-z)$ by bounding separately a compact interval away from one. Concavity carries this estimate through mixtures, also allowing opposite axial signs. Thus (1) strictly enlarges this comparison hull sufficiently close to the negative axial endpoint. No exact crossing is claimed. For $u\ge0$ positivity gives $2|t|\le1-u$, already in the separable region.
 
 Run `python -B -I -X utf8 check.py` with SciPy. [The calculation](check.py) integrates the shifted-angle model directly and checks activation weights, compares the two thresholds and includes points near the polar boundary. [Recorded output](check_output.txt).
 
