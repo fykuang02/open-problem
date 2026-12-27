@@ -1,8 +1,8 @@
-# PC-15729 · Counting the additional soft phonons conditional on a trimer
+# PC-15729 · Common soft-phonon asymptotics of a hybrid atom–dimer–trimer ground state
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-015729/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-For a mobile, hybridizing atom–dimer–trimer coupled linearly to a condensate's sound modes, I derive the joint distribution of the trimer component and **any fixed number** of additional soft phonons to leading infrared order. Recoil and noncommuting internal couplings are allowed. There is no spectral gap assumption. If the dressed diagonal soft vertex is nonzero and the trimer component has positive weight, the ground state has support at arbitrarily high additional phonon numbers even **within the trimer component**.
+Equation (1) describes the **whole hybrid ground state** in an effective model. Conditioning on any occupied internal component leaves the leading soft coefficient unchanged. The split between cluster-forming bosons and the extra Fock space is a model assumption. This result cannot tell whether a trimer itself binds a cloud or determine its strength.
 
 [Christianen, Cirac and Schmidt, p. 21](https://arxiv.org/pdf/2306.09075#page=21) distinguish the dressing of the molecule from using two excitations to form it. The [later three-level study](https://arxiv.org/pdf/2606.20440#page=3) treats atom–dimer–trimer mixing and notes the missing gapless scattering continuum. I retain an independent Fock space for that continuum. This effective-model result does not derive the cluster parameters from finite-range potentials or count atoms in the condensate deformation.
 
@@ -25,7 +25,7 @@ $$
 
 Here $h$ is a finite Hermitian cluster mixing matrix, $\mathcal M>0$ a positive mass matrix, for example $\mathrm{diag}(M,M+m,M+2m)$, and $G$ the Hermitian linear coupling to a bath density fluctuation. They need not commute. Energies in $h$ include removal of bound bath particles from the condensate. This model treats the density vertex exactly but omits other vertices, notably two-phonon scattering, changes of cluster form factors and phase-dependent conversion terms. [Lampart and Triay](https://arxiv.org/abs/2411.11655) obtain a Fröhlich regime under different repulsive hypotheses. That limit does not justify the present model at attractive unitarity.
 
-Assume $H(0)$ has a unique normalized ground vector $\psi$ up to phase, with energy $E$ equal to the infimum over all fibers. Let $T$ project onto the internal trimer state and set
+Assume $H(0)$ has a unique normalized ground vector $\psi$ up to phase, with energy $E$ equal to the infimum over all fibers. Let $T$ be any internal orthogonal projector, for instance onto the atom, dimer or trimer state, and set
 
 $$
 w_T=\|T\psi\|^2,\quad \gamma=\langle\psi,G\psi\rangle,\quad
@@ -102,7 +102,7 @@ Indeed $\Omega_I/\epsilon\to c\sum |q_i|$, while $f(\epsilon q_i)/\sqrt\epsilon\
 
 ## 4. Probabilities and finite-cutoff bounds
 
-The integral of $\|T v_I\|^2$ over the soft ball in every momentum is the trimer-weighted falling factorial moment of order $s=|I|$. Rescaling with $\epsilon=\Lambda$ gives the factor $\Lambda^{2s}$. The majorant after scaling is a constant times $\prod_i |q_i|^{-1}$ on unit balls by (3), so dominated convergence gives $w_T(A\Lambda^2)^s+o(\Lambda^{2s})$. Terms above occupation $s$ contribute at most the next factorial moment to the current one. This proves (1). Taking $T=I$ gives the unconditional result. For each fixed $s$ the corresponding probability is strictly positive for some small cutoff if $w_T A>0$, ruling out any finite total phonon truncation in the trimer component.
+The integral of $\|T v_I\|^2$ over the soft ball in every momentum is the projector-weighted falling factorial moment of order $s=|I|$. Rescaling with $\epsilon=\Lambda$ gives the factor $\Lambda^{2s}$. The majorant after scaling is a constant times $\prod_i |q_i|^{-1}$ on unit balls by (3), so dominated convergence gives $w_T(A\Lambda^2)^s+o(\Lambda^{2s})$. Terms above occupation $s$ contribute at most the next factorial moment to the current one. This proves (1). Taking $T=I$ gives the unconditional result. For each fixed $s$ the corresponding probability is strictly positive for some small cutoff if $w_T A>0$, ruling out any finite total phonon truncation in the selected component.
 
 For a region $B$ define
 
@@ -110,7 +110,7 @@ $$
 U_B=\int_B \|G\|^2|f(k)|^2/\omega_k^2\,dk .
 $$
 
-All unconditional factorial moments there are bounded by $U_B^s$. The total mean is finite even with no infrared cutoff. In particular the **bare trimer and no additional phonons** weight $Z_T$ obeys
+All unconditional factorial moments there are bounded by $U_B^s$. The total mean is finite even with no infrared cutoff. Specialize now to the trimer projector. In particular the **bare trimer and no additional phonons** weight $Z_T$ obeys
 
 $$
 \max(0,w_T-U_{\mathbb R^3})\le Z_T
@@ -127,9 +127,13 @@ $$
 
 Use zero if the denominator vanishes. The vector $B_k\psi$ here involves only recoil and $\omega_k$. Integrating the squared bound over a region and subtracting $U_B^2/2$ bounds $\Pr(T,N_B\ge1)$ from below by the first two factorial moments. The bound can become vacuous. Neither $w_T$ nor $Z_T$ equals the radio-frequency injection residue without specifying the source operator.
 
+## What conditioning can identify
+
+In Section 3 the vector limit is a scalar times $\psi$ **before** applying any projector. Therefore even for $T G=G T=0$, the conditional coefficient for $w_T>0$ is the same as in every other occupied component. For example set $G=g(1-T)$ with $g>0$ and allow off-diagonal mixing in $h$. Whenever the assumed ground state exists with $0<w_T<1$, $\gamma=g(1-w_T)>0$ despite zero trimer coupling. Equivalently $\Pr(T\mid N_\Lambda=s)\to w_T$ for each fixed $s$ when $A>0$. Attribution to a particular cluster would require independent microscopic information or a different diagnostic.
+
 ## Checks and limits
 
-Run `python -B -I -X utf8 check.py` with NumPy and SciPy. A three-level, four-mode recoil Hamiltonian with noncommuting $h,G$ tests conditional one-, two- and three-phonon probabilities as two test cells shrink. The occupation cutoff is increased independently. A radial integral checks the continuum normalization. The parameters are illustrative. Microscopic matching, hard-momentum cloud size and the full spectroscopy of the strongly attractive system remain open.
+Run `python -B -I -X utf8 check.py` with NumPy and SciPy. A three-level, four-mode recoil Hamiltonian with noncommuting $h,G$ tests conditional one-, two- and three-phonon probabilities as two test cells shrink. The occupation cutoff is increased independently. A radial integral checks the continuum normalization. As suggested in the review, the code also sets the trimer row and column of $G$ to zero. At test momentum 0.003 with occupation cap four, the one-phonon probabilities divided by the corresponding leading predictions are 1.0304, 1.0217 and 0.9858 in the atom, dimer and trimer channels respectively, with common $\gamma\simeq0.23523$. This is a finite-cell control for the interpretation. The parameters are illustrative. Microscopic matching, hard-momentum cloud size and the full spectroscopy of the strongly attractive system remain open.
 
 ## Reproducing the local checks
 

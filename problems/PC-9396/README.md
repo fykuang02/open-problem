@@ -1,6 +1,6 @@
-# PC-9396 · Probe-scale checks for triangular spin diffusion and the limits of a noise illustration
+# PC-9396 · A finite-temperature spectral-weight bound for clean triangular layers
 
-**Partial result.** The original infinite-temperature Abel test does not constrain the measured frequency band. I add a real-frequency calculation for the inferred diagonal hopping direction and a clean finite-temperature quantum cluster test at the experimental frequency scales. A simple incoherent hop law with transverse rate ratio $0.7^2$ predicts a low-to-high field relaxation ratio about 1.88 rather than the roughly 32 implied by inverse-square-root scaling, under the assumptions below. Small clean clusters have large geometric and elastic-line effects. The earlier white-noise example is **only a mathematical illustration**. I withdraw it as a candidate explanation of this solid.
+**Partial result.** A variational chirality rotation bounds the clean thermodynamic transverse current sum rule from below. At 1.5 K for the parameters below this gives $W_x/W_y<7220$, excluding a conductivity ratio of $10^4$ from spectral masses alone with identical normalized line shapes. The finite-resolution bound is much looser. [Oshima et al.](https://arxiv.org/pdf/2410.20076) already report failure of the two-dimensional diffusion fit and $D_\parallel/D_\perp>10^4$. This already excludes the illustrative rate ratio 0.49, which gives $D_x/D_y\simeq1.69$. I withdraw my independent field-shape rejection. The clusters cannot be extrapolated. Added noise serves only as a mathematical illustration.
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-009396/) · [Oshima et al., Fig. 3 and discussion](https://arxiv.org/pdf/2410.20076) · [Kenny, Jacko and Powell, scalene model](https://arxiv.org/abs/2104.02277). The experiment associates the easy axis with the diagonal dimer direction and infers a lower limit from a muon-relaxation fit. Exchange estimates and even the assignment of the strongest bond vary between electronic models. We designate the reported easy direction as the row direction. The real lattice metrics and fitted hopping rates need not equal the Cartesian conductivity convention used below.
 
@@ -42,6 +42,43 @@ $$
 $$
 The code checks these polynomials by exact interpolation of the unnormalized degree-four moments, independently of the Pauli computation.
 
+## A thermodynamic bound for the clean exchange layer at finite temperature
+
+Use open parallelograms and the zero-field Gibbs state at inverse temperature $\beta$ in row units. For axis $i$ take $X_i=\sum_j x_{j,i} S_j^z$ and $I_i=i[H,X_i]$ up to sign. Give the gap $E_b-E_a$ the positive mass $(p_a-p_b)|(I_i)_{ab}|^2/[N(E_b-E_a)]$ for each ordered pair with Gibbs probabilities $p_a,p_b$, using continuity at equality. This even Kubo measure includes a factor $\beta$ relative to the normalized imaginary-time average. Its mass $W_i$ and second moment $M_i$ satisfy
+$$
+ W_i=N^{-1}\langle[X_i,[H,X_i]]\rangle_\beta,\qquad
+ M_i=N^{-1}\langle[I_i,[H,I_i]]\rangle_\beta
+$$
+by inserting energy eigenstates. Rotation symmetry yields $W_i=-(2/3N)\sum_b J_b d_{b,i}^2\langle\mathbf S_{b_1}\cdot\mathbf S_{b_2}\rangle_\beta$ with bond displacement $d_b$. Thus writing $H=H_0+rV$ for row exchange plus both obliques,
+$$
+ W_y=-r\langle V\rangle_\beta/(2N),\qquad
+ W_x=W_y/3-2\langle H_0\rangle_\beta/(3N)\le W_y/3+1/3+o(1).
+$$
+For the inequality sum the three-spin bound $\mathbf S_1\cdot\mathbf S_2+\mathbf S_2\cdot\mathbf S_3\ge-1$ along rows, obtained by coupling the outer spins first.
+
+**Transverse lower bound.** Set $g_*=3/8-\log(2)/\beta>0$, $B=(3/8)(5+10r)$ and $Y=(rg_*/3)^2/(36B)$. Then $\liminf W_y\ge Y$. Indeed concavity of free energy per site gives $-r\langle V\rangle_\beta/N\ge f(0)-f(r)$. Estimate the difference with periodic boundaries, since changing boundary bonds costs $o(1)$ in free energy density. Take even row length or remove one boundary column at the same cost.
+
+In the decoupled Gibbs state let $g,g_2$ be the dot correlations at distances one and two within a row. Singlet dimers give $f(0)\le-3/8$, so the entropy bound implies $g\le-g_*$. Also $g_2\le1/4$. Label sites so that each $j$ couples to $j-1,j$ above. Rotate sites $A=0,D=1$ of one row and $C=1$ above with generator
+$$
+ G=(\mathbf S_A\times\mathbf S_D)\cdot\mathbf S_C .
+$$
+The first derivative from $H_0$ vanishes by stationarity. For oblique bonds,
+$$
+ r|\langle i[G,V]\rangle_0|=(2r/3)|g|(3/4-g_2)\ge rg_*/3 .
+$$
+In detail, commuting at $A$ sums upper-row correlations of $C$ with the neighbors of $A$, giving $g_2+g$. At $D$ the opposite sign multiplies $g+3/4$. Contracting the two alternating tensors with $\langle S_A^a S_D^b\rangle_0=g\delta_{ab}/3$ and the analogous upper pair gives the factor $2/3$ times the two dot correlations. Commuting at $C$ leaves one upper spin with zero mean, and bonds to third rows give zero. For $DC$ split the product commutator placing the $C$ commutator in its own term, which still has zero upper-row mean.
+
+Use a grid of these rotations with stride three in both lattice indices, omitting a boundary strip. No bond touches two copies. The energy second derivative per copy is bounded by $B$ at all angles. Indeed $\|G\|=\sqrt3/4$ by the three-spin matrix, each incident exchange has shifted norm $1/2$ before weighting, and there are five row and ten oblique incident bonds counted once. Apply $\|[G,[G,h]]\|\le4\|G\|^2\|h\|$. The initial oblique mean is zero. Choosing the favorable sign and angle $rg_*/(3B)$ on $N/9+o(N)$ copies preserves entropy and lowers the variational free energy per site by at least $(rg_*/3)^2/(18B)+o(1)$. This proves the bound.
+
+**Anisotropy.** For $r=0.7$ and $J/k_B=240$ K the limiting mass ratio is bounded by $1/3+1/(3Y)$, below 7220 at 1.5 K and 7594 at 4.7 K. A dc ratio of $10^4$ at 1.5 K thus requires the ratio of the two conductivities normalized by their respective spectral masses to be at least 1.385. This assumes finite positive dc conductivities and a common susceptibility for the diffusion interpretation. It excludes identical normalized line shapes under that target.
+
+Let $K_i(w,\eta)$ denote integration against $\eta/((\lambda-w)^2+\eta^2)$ with the clean measure above, applying resolution after the closed evolution. A local count gives $M_y\le C_2=2\cdot11\cdot16\cdot2(\sqrt3r/4)^2$. There are at most $2N$ inner current bonds of norm $\sqrt3r/4$, eleven touching exchange bonds of shifted norm at most $1/2$, and sixteen outer current bonds touching the connected union of at most three sites. Each commutator costs a factor two. For $0<r\le1$ Jensen's inequality and evenness give
+$$
+ \limsup_{N\to\infty}\frac{K_x(w,\eta)}{K_y(w,\eta)}
+ \le (1/3+1/(3Y))\left[1+(w^2+C_2/Y)/\eta^2\right].
+$$
+Indeed the denominator is at least $\eta W_y/(\eta^2+w^2+M_y/W_y)$ and the numerator at most $W_x/\eta$. For $\eta=w/4$ the caps at 1.5 K are about $5.16\times10^{23}$ and $5.16\times10^{17}$ at 0.1 and 100 mT. They do not exclude the experimental ratio or bound the pointwise limit. [Local algebra and constants](clean.py) · [Output](clean_output.txt). Run python -B -I clean.py with NumPy and SciPy.
+
 ## A comparison at the measured field scales
 
 As the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/8886#issuecomment-8100691120) notes, the previous Abel restriction extends to about $6\times10^{11}\ {\rm s}^{-1}$ if $J/k_B=240$ K, above the probes. I use this exchange scale as an illustration, see [the susceptibility fit discussed here](https://arxiv.org/abs/1007.5381). [Oshima et al., Eq. (1) and Fig. 3](https://arxiv.org/pdf/2410.20076) report approximately $B^{-1/2}$ spin relaxation over the range 0.1 to 100 mT below 2 K and a longitudinal rate of order $10^{12}\ {\rm s}^{-1}$. I test that field dependence, which has a normalization-independent endpoint ratio $\sqrt{1000}\simeq31.62$. The endpoints below are reference scales, not a claim of specific measured values at the endpoints.
@@ -65,7 +102,7 @@ For $k=10^{12}\ {\rm s}^{-1}$ and $\gamma_e=1.76086\times10^{11}\ {\rm rad\,s}^{
 | 0.49 | 1.88 | 1.59 | 1.30 |
 | 0.70 | 1.86 | 1.57 | 1.29 |
 
-The third line has a Cartesian dc anisotropy of exactly $10^4$, since $(D_x,D_y)=k(1+r/2,3r/2)$ in unit length. Even it suppresses the predicted endpoint ratio by about half for this choice of $k$. In particular the ansatz of incoherent rates proportional to squared exchanges with a common timescale fails this field-shape test. The rate ratio is not deduced from the quantum Hamiltonian. The fitted convention for rates, nonlocal coupling form factors, backgrounds and temperature dependence can all change the inference. I do not infer a new experimental lower confidence limit from this test.
+The third line has a Cartesian dc anisotropy of exactly $10^4$, since $(D_x,D_y)=k(1+r/2,3r/2)$ in unit length. Even it suppresses the predicted endpoint ratio by about half for this choice of $k$. The longitudinal scale came from a quasi-one-dimensional fit. With rate ratio 0.49, fitting just the endpoint ratio to $\sqrt{1000}$ gives $k=1.2690552\times10^9\ {\rm s}^{-1}$. An amplitude can then set one endpoint. I have not fitted the whole experimental curve and withdraw the field-shape rejection. The rate ratio is not deduced from the quantum Hamiltonian. The fitted convention for rates, nonlocal coupling form factors, backgrounds and temperature dependence can all change the inference. I do not infer a new experimental lower confidence limit from this test.
 
 **Clean quantum check.** I separately compute a current anisotropy of the isolated Heisenberg model at exchange ratio 0.7 on periodic parallelograms spanned by $n_x b_0,n_y b_+$. There is no added noise. Diagonalize all total-spin-$z$ blocks, using spin inversion for equal partner contributions. In row-exchange units the finite-resolution dissipative current coefficients are proportional to
 $$

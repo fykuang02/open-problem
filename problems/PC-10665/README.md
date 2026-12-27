@@ -2,7 +2,7 @@
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-010665/)
 
-At fixed effective Planck constant I give a two-sided test of an observable–state pair in any finite spectral window. It decides the limiting bad-time fraction to arbitrary precision in exact spectral arithmetic. It also gives finite observation-time bounds when gaps nearly coincide. It needs the matrix elements in that window and a way to decide exact zero sums of frequencies. Finite-precision near coincidences alone cannot identify an exact resonance. The added hyperbolic-surface application below gives joint bounds in terms of effective Planck constant, symbol width and properties of the initial state. Symbol width alone is insufficient for this test.
+At fixed effective Planck constant I give a two-sided test of an observable–state pair in any finite spectral window. It decides the limiting bad-time fraction to arbitrary precision in exact spectral arithmetic. It also gives finite observation-time bounds when gaps nearly coincide. It needs the matrix elements in that window and a way to decide exact zero sums of frequencies. Finite-precision near coincidences alone cannot identify an exact resonance. The added hyperbolic-surface application below gives joint bounds in terms of effective Planck constant, symbol width and properties of the initial state. Han's Theorem 1.5 already implies the population bound at substantially finer scales. The additions concern coherences, repeated gaps and bad-time fractions.
 
 ## Exactly what is tested
 
@@ -60,6 +60,14 @@ Here Hilbert–Schmidt norms are unnormalized and the sum includes complete eige
 
 For rigor on width, no uniform symbolic calculus for the whole varying class is needed. On the Fréchet space of centered smooth real symbols with this fixed compact support, take the family of seminorms obtained by multiplying the square root of the left-hand slice sum by $\sqrt{T/M}$, one for each $h,\omega$ before the supremum. Each is continuous for fixed parameters since it involves finitely many matrix elements. They are pointwise bounded by the fixed-symbol estimate, with bounded $h$ away from zero handled by finite spectral rank on any such compact range. The closed sets where the supremum is at most integer $n$ cover the space. Baire's theorem gives one with interior, so subtraction of its center and homogeneity bound the supremum by a constant times a finite $C^K$ norm. Inserting the derivative bounds proves (2). This proof gives no numerical value of $K$.
 
+**Comparison with small-scale quantum ergodicity.** [X. Han, *Small scale quantum ergodicity in negatively curved manifolds*, Theorem 1.5](https://arxiv.org/pdf/1410.3911) gives eigenstate variance $O(T^{-\beta})$ for every fixed $0<\beta<1$ at symbol width $T^{-\alpha_0}$ for any fixed $\alpha_0>0$. The symbol classes include our coarser $(\log T)^{-A}$ families.
+
+Cover our interval with a bounded number of Han windows. For a left endpoint $e=E+O(h)$ use $h'=h/\sqrt{2e}$, giving a rescaled energy interval $[1,1+h']$ of physical length $eh'\asymp h$. The momentum dilation and its inverse are bounded. Recentering changes the shell mean by $O(hT^{\alpha_0})$. The factor $h'$ is comparable to $1/M$. Choose an eigenbasis diagonalizing each compression $P_j B P_j$. Han's estimate gives
+$$
+ M^{-1}\sum_j \|P_j B P_j\|_{\rm HS}^2=O(T^{-\beta}).
+$$
+Even for varying bases, failure along a sequence would give a subsequence with disjoint high-frequency windows on which the chosen bases extend to one eigenbasis. Thus the diagonal calculation below applies with this known variance. In particular $F=O(1)$ and $u=T^{-1/4}$ imply $q\le T^{-1/4+o(1)}$ already by Han, taking $\beta$ arbitrarily close to one.
+
 **From a strip estimate to a specified pair.** Let
 $$
  F=M\sum_j\|P_j\rho P_j\|_{\rm HS}^2,\qquad
@@ -74,7 +82,7 @@ $$
  \sum_{\omega\ne0}|c_\omega|^2
  \le M V \sum_{j\ne k}\|P_j\rho P_k\|_{\rm HS}^2=(G-F)V .
 $$
-Thus the limiting bad fraction is at most $GV/\epsilon^2$, or at most $(G-F)V/(\epsilon-\sqrt{FV})^2$ when the denominator has positive unsquared difference. This requires no nondegeneracy of eigenvalues or gaps. For any state with $G=O(1)$, widths $\ell=(\log T)^{-A}$ for any fixed $A>0$ give $V=T^{-1+o(1)}$. Taking $u=\epsilon=T^{-1/4}$ gives $q\le T^{-1/4+o(1)}$ and $p\le T^{-1/2+o(1)}$. For fixed width one simply uses $V=O(1/T)$.
+Thus the limiting bad fraction is at most $GV/\epsilon^2$, or at most $(G-F)V/(\epsilon-\sqrt{FV})^2$ when the denominator has positive unsquared difference. This requires no nondegeneracy of eigenvalues or gaps. For any state with $G=O(1)$, widths $\ell=(\log T)^{-A}$ for any fixed $A>0$ give $V=T^{-1+o(1)}$. Taking $u=\epsilon=T^{-1/4}$ gives $q\le T^{-1/4+o(1)}$ and $p\le T^{-1/2+o(1)}$. For fixed width one simply uses $V=O(1/T)$. I combine the nonzero-frequency estimate $(G-F)V$ with the bad-time test at these widths. I do not claim this coherent rate at Han's finer $T^{-\alpha_0}$ widths, where (2) alone gives $O(T^{-1+2K\alpha_0})$.
 
 For pure preparations $G=M$ is ineffective. Here is a separate statement with no gap hypothesis. Prescribe weights $w_j$ and unit vectors in the occupied energy eigenspaces, and assign independent uniform phases to their superposition. Suppose $\max_j w_j\le C_0/M$. Now $F\le C_0$, so the bias and exceptional bounds are deterministic. In the mean squared nonzero-gap coefficients the phase average kills all cross terms between distinct ordered energy pairs, even at repeated gaps. It gives
 $$

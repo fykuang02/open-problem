@@ -32,6 +32,10 @@ def test(R,tau,w,u):
             assert abs(residual(z,n)-field2).max()<2e-13
     v=np.sqrt(m)
     s=u*h*h
+    # Replicon transform directly from step differences, including q[R+1]=0
+    qhat=np.cumsum((np.cumsum(m)*np.diff(np.r_[q,0.]))[::-1])[::-1]
+    rep=-2*tau-2*w*qhat-2*u*q*q
+    assert np.all(rep<0) and np.max(abs(rep/s+1/3))<1e-9
     K=2*w*np.outer(v,v)*np.minimum.outer(q,q)
     B=K-s*np.eye(R+1)/3
     J=np.array([residual(q+1j*e*1e-24,m).imag/1e-24 for e in np.eye(R+1)]).T
@@ -48,7 +52,7 @@ def test(R,tau,w,u):
         err=max(err,abs(f-exact))
         if b==-1/3:bare=f
     assert err<1e-9
-    print(f"{R:3d}  {low:.7f}   {bare:.9f}   {err:.2e}")
+    print(f"{R:3d}  {rep.max()/s:.7f}  {low:.7f}   {bare:.9f}   {err:.2e}")
 for args in [(.15,1.,1.),(.24,1.1,.8)]:
-    print('tau,w,u',args,'R   lambda_min/s   wh*chi(0)  max_error')
+    print('tau,w,u',args,'R   max_rep/s  min_long/s   wh*chi(0)  max_error')
     for R in (1,2,3,6,12,32,64):test(R,*args)

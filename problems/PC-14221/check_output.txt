@@ -1,10 +1,12 @@
 certified margin > 0.00674
 target 22.8 ps requires width > 54.8510 micro-eV
-n  hbar/HWHM(ps)  energy_FWHM(micro-eV) tau_floor(ps)  certified_other_minimum
-6      19.37         67.962         18.401      0
-7      20.57         63.997         19.541      0
-8      19.37         67.962         18.401      0
-9      18.81         69.985         17.869      0
+n  hbar/HWHM(ps)  energy_FWHM(micro-eV) tau_floor(ps)
+6      19.37         67.962         18.401
+7      20.57         63.997         19.541
+8      19.37         67.962         18.401
+9      18.81         69.985         17.869
+If first crossing, 6S: floor minus reading 1.6015 ps, required FWHM > 74.44064 micro-eV
+If first crossing, 7S: floor minus reading 4.7415 ps, required FWHM > 84.50018 micro-eV
 6S doublet 230 micro-eV: destructive phase 8.991 ps, weight 0.25746
 6S doublet 390 micro-eV: destructive phase 5.302 ps, weight 0.29536
 low bound and high cap in ps^-1; maximum unsaturated fractions

@@ -54,13 +54,14 @@ for n in range(3,7):
     edges=[(i,j,(rng.normal()+1j*rng.normal())/(j-i)**3) for i,j in combinations(range(n),2)]
     test(n,edges,rng.normal(size=n),2.5,rng)
 
-# SI inputs. g returns micro-flux-quanta per aligned spin. x in nm.
+# SI inputs. g returns micro-flux-quanta per effective spin. x in nm.
 W=2000.
 perimeter=32.e-6
 density=2.6e17
 muB=9.274010e-24
 phi0=2.067834e-15
-C=4*pi*1.e-7*muB/(2*phi0)*1.e15
+C_full=4*pi*1.e-7*muB/(2*phi0)*1.e15
+C=C_full/sqrt(3.)  # common longitudinal projection with rms magnitude
 count=perimeter*density*1.e-9  # expected spins per nm across strip
 for ell in (20.,40.,80.):
     norm=2*asin(W/(W+2*ell))
@@ -73,6 +74,8 @@ for ell in (20.,40.,80.):
     mean=C/W
     total=2*count*integral(lambda x:g(x)**2)
     global_bound=2*count*integral(lambda x:(g(x)-mean)**2)
+    assert global_bound<log(10.)
+    assert abs(total-global_bound-count*C**2/W)<1e-10
     def cap(R):
         def osc(x):
             return max(g(max(0,x-R))-g(x),g(x)-g(min(W/2,x+R)))

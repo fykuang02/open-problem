@@ -47,3 +47,26 @@ for l,r in zip(edges,edges[1:]):
         ratio=actual/((hi-lo)*bmid**(1-q))
         assert .5*8**(1-q)-1.e-8<=ratio<=4**(q-1)+1.e-8
         print(f"rank={i+1}, q={q:g}, integral/midpoint={ratio:.6f}")
+
+# Bipartite minor control. Equality for staggered potentials at zero energy.
+for side in (4,6):
+    X=np.array(list(product(range(side),repeat=3)))
+    z=np.abs(X[:,None,:]-X[None,:,:])
+    graph=(np.minimum(z,side-z).sum(axis=2)==1).astype(float)
+    T=graph[1:,1:]
+    hh=graph[1:,0]
+    odd=X[1:].sum(axis=1)%2==1
+    D=W/2
+    u=np.linalg.solve(D*D*np.eye(len(hh))+T@T,hh)
+    assert np.linalg.norm(u[~odd])<1e-13
+    edge=1+hh@u
+    def bval(v,z):
+        return 1+np.linalg.norm(np.linalg.solve(T+np.diag(v-z),hh))**2
+    sat=bval(np.where(odd,D,-D),0)
+    assert abs(sat-edge)<1e-12
+    for j in range(20):
+        v=rng.uniform(-D,D,len(hh))
+        z=complex(rng.normal(),rng.uniform(.02,.1))
+        bound=edge+np.sum((D**2-(v-z.real)**2-z.imag**2)*u*u)
+        assert bval(v,z)>=bound-1e-12
+    print("side %d staggered edge %.9f and 20 complex minor tests passed"%(side,edge))

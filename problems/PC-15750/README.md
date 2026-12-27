@@ -2,7 +2,9 @@
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-015750/) · [Lorentz-gas survey](https://arxiv.org/abs/1402.7010) · [Kinetic limit](https://arxiv.org/abs/1812.11325) · [Semi-quenched scaling](https://arxiv.org/abs/2501.00519)
 
-**Partial result for the choice of disorder law.** Non-overlap, stationarity, translation ergodicity, connected free space and positive fixed density alone do not force a nondegenerate invariance principle. In the planar example below the transverse running maximum has annealed $p$-th moment $O_p((\log t)^{2p})$ for every fixed $p>0$. For almost every free-origin configuration and almost every direction, the maximum is eventually $O_\delta((\log t)^{1+\delta})$ for every $\delta>0$. These statements concern a correlated anisotropic law. They do not settle the equilibrium hard-disk gas, isotropic mixing laws, or the motion along the columns.
+**Prior obstruction.** Failure of a universal diffusive Brownian limit under non-overlap, stationarity and ergodicity is already known. Place radius-one disks on a square lattice with spacing greater than two and translate by a uniform point in a fundamental cell. The full translation group acts transitively on this uniform torus of offsets, giving stationarity and ergodicity. The free space is connected and horizontal and vertical corridors give infinite horizon. Conditioning the origin to be free and choosing a uniform velocity angle gives the equilibrium phase law modulo the lattice. The periodic infinite-horizon limit has scale $\sqrt{t\log t}$, with a nondegenerate Gaussian limit in this geometry. See [Szász and Varjú, J. Stat. Phys. 129, 59–80 (2007)](https://doi.org/10.1007/s10955-007-9367-0) and the flow invariance principle of [Dolgopyat and Chernov, Russ. Math. Surv. 64, 651–699 (2009), Theorem 5](https://doi.org/10.1070/RM2009v064n04ABEH004630). Consequently the displacement divided by $\sqrt t$ is not even tight.
+
+**Contribution.** The correlated, anisotropic example below suppresses motion across the columns. The transverse running maximum has annealed $p$-th moment $O_p((\log t)^p)$ for every fixed $p>0$. For almost every free-origin configuration and almost every direction it is eventually $O_\delta((\log t)^{1+\delta})$ for every $\delta>0$. Thus the diffusively rescaled transverse path converges to the zero path. Motion along the columns, the equilibrium hard-disk gas and isotropic mixing laws remain open here.
 
 ## A stationary array without contacts
 
@@ -30,7 +32,19 @@ $$
 $$
 The barrier selection was made separately for the full square before using stationarity.
 
-For the moment bound choose $A=p+4$ and $k=\lceil(p+2)(1+A\log t)\log t\rceil$, then use $H(t)\le t$. For the almost sure assertion choose $A=4$, $t=2^j$ and $k=\lceil(\log t)^{1+\delta}\rceil$. Both errors are summable. Borel–Cantelli, monotonicity in time and a countable family of positive $\delta$ tending to zero give the claim. Disintegration removes the disorder average. In particular the rescaled horizontal coordinate converges to zero uniformly on every compact rescaled time interval for almost every such trajectory. No Brownian limit with positive definite covariance is possible, in either sense in the question.
+For the moment bound fix $p>0$ and choose $A=p+4$. For $8\le u\le t$ take $k=\lfloor(u-4)/3\rfloor$ in (1). Absorbing rounding into a constant gives a tail bounded by $C_\rho(e^{-u/[3(1+A\log t)]}+t^{2-A})$. Since $H(t)\le t$, integration yields
+$$
+ \mathbb E H(t)^p=\int_0^t p u^{p-1}\Pr(H(t)>u)\,du
+ \le C_{\rho,p}\big(1+(1+A\log t)^p+t^{p+2-A}\big)
+ =O_{\rho,p}((\log t)^p).
+$$
+
+For the almost sure assertion choose $A=4$, $t=2^j$ and $k=\lceil(\log t)^{1+\delta}\rceil$. Both errors are summable. Borel–Cantelli, monotonicity in time and a countable family of positive $\delta$ tending to zero give the claim. Disintegration removes the disorder average. For each fixed $S>0$ this gives
+$$
+ \sup_{0\le s\le S}\frac{|X_1(ts)-X_1(0)|}{\sqrt t}
+ =\frac{H(tS)}{\sqrt t}\longrightarrow 0 .
+$$
+The convergence holds almost surely under the joint law and for almost every angle in almost every free-origin environment. This identifies a degenerate transverse limit, without establishing a two-coordinate limiting process.
 
 [Code](check.py) · [Output](check_output.txt). The checks test the gated-flux count and tail scales. No claim is based on short numerical trajectories.
 

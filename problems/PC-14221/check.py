@@ -31,11 +31,16 @@ hbar = 658.2119569  # micro-eV ps
 k = float(2*b)
 tau = 22.8
 print("target %.1f ps requires width > %.4f micro-eV" % (tau, k*hbar/tau))
-print("n  hbar/HWHM(ps)  energy_FWHM(micro-eV) tau_floor(ps)  certified_other_minimum")
+print("n  hbar/HWHM(ps)  energy_FWHM(micro-eV) tau_floor(ps)")
 for n, t in enumerate((19.37, 20.57, 19.37, 18.81), 6):
     floor=k*t/2
     assert floor<tau
-    print("%d %10.2f %14.3f %14.3f      0" % (n,t,2*hbar/t,floor))
+    print("%d %10.2f %14.3f %14.3f" % (n,t,2*hbar/t,floor))
+
+# Approximate points quoted by the reviewer, not fits or measured crossings.
+for n, t, reading in [(6,19.37,16.8),(7,20.57,14.8)]:
+    assert .95*t>reading
+    print("If first crossing, %dS: floor minus reading %.4f ps, required FWHM > %.5f micro-eV" % (n,.95*t-reading,1.90*hbar/reading))
 
 # Distinct contrasts in an idealized Lorentzian doublet at its first trough.
 for d in (230, 390):

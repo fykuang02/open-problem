@@ -1,6 +1,6 @@
-# PC-14866 · A simple-spectrum coupled-map chain with exponential OTO growth and collapsing unfolded gaps
+# PC-14866 · Exponential OTO growth, clustered eigenphases and a form-factor revival in a coupled Floquet chain
 
-[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-014866/). **Partial result in discrete time.** I give a nearest-neighbor Floquet counterpart with a fully hyperbolic classical limit. The number of sites and the one-site Hilbert dimension both diverge. The quantum step can have simple spectrum, its fixed-time classical limit is unchanged, and the empirical spacings in every invariant sector of dimension much greater than $p^3$ tend to a point mass at zero after normalization by the sector mean gap. There is a polynomial-time revival of the spectral form factor, while the total phase density is macroscopically uniform.
+[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-014866/). **Partial result in discrete time.** A nearest-neighbor Floquet chain has a fully hyperbolic classical limit and pre-Ehrenfest commutator growth from the classical tangent map. As the number of sites and the one-site dimension both grow, a finely tuned local splitting can give simple spectrum while confining the eigenphases to at most $R=p(p^2-1)$ narrow arcs. The phase density is uniform on macroscopic scales, yet the normalized spectral form factor revives near one at time $R$. For sectors of dimension $d\gg R$ the gap distribution normalized by the single sector mean collapses because the arcs cover very little length. The argument leaves local level repulsion and all statistics measured on the scale of the individual clusters open.
 
 This does not give a time-independent few-body Hamiltonian with a chaotic energy shell. Its logarithm need not be local. The example uses fine tuning below the mean spacing, and does not address stability to fixed perturbations. I use [classical cat map lattices](https://arxiv.org/abs/2208.03267), [mixing of coupled cats](https://arxiv.org/abs/2401.08521), and the [short quantum period mechanism](https://arxiv.org/abs/nlin/0207060) as starting points. Compare [Magán and Wu](https://arxiv.org/abs/2411.08186) and [Kieler et al.](https://arxiv.org/abs/2605.27052). [Challenge #7261](https://github.com/OpenRSI-Foundation/physics-commons/issues/7261) concerns the full-chaos requirement. The construction uses no mixed phase space.
 
@@ -38,7 +38,7 @@ $$
 $$
 The last implication follows by commuting with every Weyl. This arithmetic resonance is compatible with a uniform limiting phase density. For any fixed $s\ge1$, $|\operatorname{Tr}U_0^s|^2$ equals the number of labels fixed by $M^s$, by taking the trace of conjugation. Only blocks with an eigenvalue satisfying $\lambda^s=1$ can contribute to the kernel of $M^s-I$. There are at most $s$ choices for $\lambda$, at most two corresponding shift eigenvalues from the quadratic equation for $\kappa$, and at most two kernel dimensions per block. Hence $|\operatorname{Tr}U_0^s|^2\le p^{4s}$. All fixed nonconstant normalized Fourier coefficients vanish in the limit.
 
-## 4. Resolving degeneracies
+## 4. Simple spectrum, clustering and the spectral form factor
 
 Append a circuit of adjustable local gates in the inverse architecture of $U_0$ and a layer of on-site gates. Choose them within total operator-norm distance $D^{-2}$ of the identity (sum of gate distances) with the resulting Floquet operator $U$ simple. Such choices exist arbitrarily close. The discriminant of the characteristic polynomial is real-analytic in these gates (take absolute square). It is not identically zero on the connected product of unitary groups since one can cancel $U_0$ exactly and choose a tensor product of diagonal gates with all sums of local phases distinct. Its zero set has empty interior. No nontrivial symmetry is shared by all choices, since the last on-site gates vary independently. No claim of eliminating every size-dependent commutant is needed.
 
@@ -46,9 +46,19 @@ For $s$ steps the operator error is bounded by $sD^{-2}$. This preserves the pre
 $$
  \frac{|\operatorname{Tr}U^R|^2}{D^2}\ge (1-RD^{-2})^2
 $$
-for sufficiently large $p$. Each eigenphase of $U$ lies in one of at most $R$ arcs of length $O(D^{-2})$ by the normal-matrix resolvent bound. In any invariant sector of dimension $d\gg R$, at most $R$ circular gaps connect different arcs. All remaining gaps divided by $2\pi/d$ are $O(dD^{-2})$. This proves weak convergence to the point mass even though the empirical mean stays one. The sector form-factor revival also follows by compressing the operator bound. The same collapse applies after any unfolding with derivative bounded by a constant times $d$ on the arcs.
+for sufficiently large $p$. In fact $\|U^R-e^{i\theta_0}I\|\le RD^{-2}$, so the same lower bound holds for the normalized form factor in any invariant sector, using its dimension $d$ and its restricted trace. This is a revival on a time scale polynomial in $p$ even though the total dimension is exponential in the system size.
 
-In particular, resolving translation or reflection alone, when these symmetries survive the perturbation, cannot restore circular-ensemble spacings in large sectors. A decomposition into tiny arithmetic sectors is outside the bound. A continuous-time, energy-resolved version of the question remains open here.
+**Clustering.** Each eigenvalue of $U$ is within $D^{-2}$ of the spectrum of the normal matrix $U_0$ by the resolvent bound. Thus all phases belong to at most $R$ disjoint arcs of angular length $O(D^{-2})$ centered on the roots of $z^R=e^{i\theta_0}$. In a sector of dimension $d\gg R$, order the phases cyclically and denote their gaps by $g_j$. At most $R$ gaps run between arcs or across the complement of their union. All others satisfy
+$$
+ \frac{g_j}{2\pi/d}=O(dD^{-2}).
+$$
+Hence for every fixed $\epsilon>0$ the fraction above $\epsilon$ tends to zero, being at most $R/d$ for large $p$. The normalized empirical mean remains one because the exceptional gaps carry almost the entire circumference.
+
+**What this leaves open.** The sector mean $2\pi/d$ is a global scale. The estimate gives no distribution for spacings divided by a local mean inside a cluster. In particular at most $2R$ of the cyclic adjacent-gap ratios
+$$
+ r_j=\frac{\min(g_j,g_{j+1})}{\max(g_j,g_{j+1})}
+$$
+use an exceptional gap. All other ratios are unchanged by an independent common rescaling of the gaps within their respective cluster. Making the arcs narrow therefore imposes no such ratio law. Local Wigner–Dyson repulsion is compatible with this calculation. The construction establishes clustering and a spectral form-factor revival. It does not determine the splitting statistics under a generic local perturbation, or answer the continuous-time, energy-resolved question.
 
 ## Verification
 

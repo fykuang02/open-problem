@@ -2,7 +2,9 @@
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-014214/) · [Theory of Out-of-Time-Ordered Transport, Sec. IV D and Appendix C](https://arxiv.org/pdf/2512.11198)
 
-**Conditional result.** I derive $\lambda_1\ge|\lambda_2|/2$ from unitarity and a specified **on-source** static four-point matching hypothesis. It is enough to match real, collinear, finite Fourier profiles, in the particle-hole symmetric form (C16) of the cited paper. I also give a sufficient condition for strict nonzero $\lambda_2$ in terms of the momentum content of a microscopic quadratic response operator. The general implication from diffusion alone, in particular in the presence of cubic exchange terms, remains open.
+**Conditional result.** The full particle-hole symmetric static matching argument for $\lambda_1\ge|\lambda_2|/2$ overlaps with [Qian’s proof for #9588](https://github.com/QingyunQian/OpenProblemHunter/blob/13d91d3713f0005da7c1894573fe38f80ac873e4/problems/PC-014214/proof.md). The extension in §5 only needs matching away from opposite momentum pairs, with a quantitative bound at exceptional quadruples. Their coefficients need not converge. The proof uses unitarity and real collinear profiles with finitely many Fourier modes.
+
+For $\lambda_2<0$ I require full matching **and** a separate condition on the mixed cosine–sine response in §4. Its normalized weight at zero momentum transfer must stay below twice the combined weight at $\pm2k$ by a nonvanishing margin. Full matching alone allows $\lambda_2=0$. Deriving these hypotheses from diffusion and treating general cubic exchange remain open.
 
 No positivity is imposed on an effective action evaluated on arbitrary field histories. The example in Appendix B of the source explains the difficulty with that step. Here real laboratory source histories produce both extremal directions of the required integrated inequality.
 
@@ -70,7 +72,23 @@ $$
 $$
 In particular $V_{cs}-3V_{cc}=c\lambda_2$.
 
-Here is a sufficient microscopic condition that only singles out **one** momentum channel. Assume translation invariance and no aliasing of $0,2k,-2k$. Suppose the centered $B(\cos,\sin)$ has negligible normalized squared spectral weight at total momentum transfer zero, and the normalized weight in its $\pm 2k$ channels has positive liminf. Then $\lambda_2<0$. Indeed expand the two profiles into complex harmonics by bilinearity. In either nonzero channel exactly one ordered pair of harmonics contributes. Switching the second source from cosine to sine multiplies that part by a unit phase. The zero and nonzero channels are orthogonal in the Gibbs inner product by translation invariance, also after centering. Consequently $0<V_{cs}\le V_{cc}$, proving the assertion. More generally a zero-channel weight for the mixed probe strictly less than twice its nonzero weight in the limit suffices. These are additional assumptions on response matrix elements, not properties guaranteed by an ordinary positive diffusivity. The bound alone allows $\lambda_2=0$.
+Assume translation invariance of the dynamics and state, with $0,2k,-2k$ distinct modulo the reciprocal lattice. At each stage of the limit let $Z_{cs},Z_{cc}$ denote the normalized squared Gibbs norms of the zero-transfer parts of the respective centered response operators. Write $S$ for the combined normalized squared norm at $+2k$ and $-2k$. It is the same for the two probes. Indeed by bilinearity only one ordered harmonic pair contributes in each nonzero channel, and changing the second source from cosine to sine multiplies that contribution by a unit phase. Centering only changes the zero channel. Translation invariance makes the three channels orthogonal. Thus
+$$
+ V_{cs}=\lim(S+Z_{cs}),\qquad V_{cc}=\lim(S+Z_{cc}).
+$$
+
+**Strict sign test.** In addition to full matching (2), require $\liminf(2S-Z_{cs})>0$ with the normalization and order of limits of §2. This is an absolute margin. A strict inequality at each finite size need not persist. The identity
+$$
+ c\lambda_2=\lim(Z_{cs}-2S-3Z_{cc})\le -\liminf(2S-Z_{cs})<0
+$$
+proves the claim without assuming separate channel limits.
+
+**Saturation case.** If $Z_{cs}\to0$ and $\liminf S>0$, then $0<V_{cs}\le V_{cc}$. But §3 gives
+$$
+ V_{cs}-V_{cc}=\lim(Z_{cs}-Z_{cc})
+ =\frac c2(2\lambda_1+\lambda_2)\ge0 .
+$$
+Consequently $Z_{cc}\to0$, $V_{cs}=V_{cc}=c\lambda_1>0$, and $\lambda_2=-2\lambda_1$. This is the negative endpoint of the one-null case in the closing spectral-asymmetry discussion of [Qian’s proof for #9588](https://github.com/QingyunQian/OpenProblemHunter/blob/13d91d3713f0005da7c1894573fe38f80ac873e4/problems/PC-014214/proof.md). There the compensated test measures $2\lambda_1+\lambda_2$ and vanishes at this endpoint, while the sine test measures $2\lambda_1-\lambda_2>0$. In the present basis both harmonic variances are positive. It is their **difference** that vanishes. The positive-margin test above need not impose equality of these two variances.
 
 ## 5. Weaker matching for the non-strict inequality
 

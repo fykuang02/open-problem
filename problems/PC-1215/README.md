@@ -1,6 +1,8 @@
-# PC-1215 · A dynamical link field and a quantized photonic pair-loss displacement
+# PC-1215 · A photonic Z2 embedding of a lossy walk and equality of two monitoring variances
 
-[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-001215/) · Theoretical construction in a two-photon sector, with local electric-field monitoring. No device demonstration or finite-density phase classification.
+[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-001215/) · Theoretical construction in a two-photon sector, with local electric-field monitoring. Gauss's law fixes the links in this sector. The topological response is that of the known lossy walk. The additions are the gate-level embedding, a variance formula and a comparison of local and collective monitoring.
+
+**Prior work.** The mean recovers the [Rudner–Levitov result](https://arxiv.org/abs/0807.2048), including the robustness to time-dependent detuning and decay discussed there and in [the related pumping analysis](https://arxiv.org/abs/1005.4809). [Earlier circuit-QED work](https://arxiv.org/abs/1601.01774) obtained quantization under qubit dephasing.
 
 ## Microwave cavity and link model
 
@@ -30,7 +32,7 @@ A reset ancilla on each bond can couple $|11,0_{\rm anc}\rangle$ to $Z_j|00,1_{\
 
 ## What is transported
 
-Start with all $X=+1$ and two photons at site zero. Before the loss the invariant subspace is spanned by $D_j$ (two photons at site $j$, all links positive) and $B_j$ (one photon at each end of link $j$, only that link negative). The photon motion creates an electric string segment and erases it on recombination. Both configurations have $G_i=+1$ everywhere. There is no filled band. Use repeats of the local gauge-neutral pair preparation, not a chemical potential or a single-photon Bloch band.
+Start with all $X=+1$ and two photons at site zero. Before the loss the invariant subspace is spanned by $D_j$ (two photons at site $j$, all links positive) and $B_j$ (one photon at each end of link $j$, only that link negative). The photon motion creates an electric string segment and erases it on recombination. Both configurations have $G_i=+1$ everywhere. Fixing the left electric boundary to $+1$ makes $X_j=\prod_{i\le j}(-1)^{n_i}$ by the Gauss equations. Thus every link value in the occupation basis is determined by the photons. Erase these redundant labels and call the two sites of cell $j$ simply $D_j,B_j$. Then the coherent term is the Rudner–Levitov bipartite walk with onsite detuning $\Delta$ on $B$, the loss operators are $\sqrt{\Gamma}\,|\mathrm{vac}\rangle\langle B_j|$, and monitoring gives $\sqrt{\mu}\,|B_j\rangle\langle B_j|$. This is exact including both reservoirs. Link dynamics does not modify the topological response here. There is no filled band. Use repeats of the local gauge-neutral pair preparation, not a chemical potential or a single-photon Bloch band.
 
 Take the infinite line and Fourier convention $\psi(k)=\sum_j e^{-ikj}\psi_j$. Until the first reservoir event the effective two-level matrix in each momentum is
 
@@ -79,11 +81,22 @@ $$
 
 The last equality follows by expanding the reciprocal in the Poisson kernel with ratio $\min(l,r)/\max(l,r)$. Exponential decay off the transition justifies the differentiations. This also proves finite variances for the two preparations since the momentum derivatives of the propagator have at most a polynomial prefactor times an exponential.
 
+## A single collective monitor has the same first two moments
+
+Replace all the monitoring jumps by $\sqrt{\mu}\sum_j |B_j\rangle\langle B_j|$. The no-event evolution stays the same. Let $K_X(k,q)$ be the time integral of the first-event lossy amplitude at $k$ times its conjugate at $k+q$, multiplied by $g$, for start $X=D,B$. Include the winding phase. Write $\langle\cdot\rangle$ for normalized $k$ integration and $p=\mu/g$. Then the characteristic functions for the physical link index are
+$$
+ C_{\rm collective}(q)=\left\langle\frac{(1-p)K_D}{1-pK_B}\right\rangle,\qquad
+ C_{\rm local}(q)=\frac{(1-p)\langle K_D\rangle}{1-p\langle K_B\rangle}.
+$$
+Indeed the unresolved first monitor leaves an unnormalized $B$ density matrix with momentum kernel multiplied pointwise by $pK_D$. Each subsequent monitor multiplies by $pK_B$. A last loss gives the remaining factor $1-p$ and Fourier summation over its location selects the indicated momentum difference. With resolved jumps the displacements instead convolve by renewal. Both geometric series converge as $|K_X|\le1$ by Cauchy–Schwarz.
+
+At zero argument both kernels equal one pointwise. Moreover $\partial_q K_B(k,0)=0$ pointwise by the **squared** difference in the integrated overlap above. Consequently in the two quotient expansions through order two the only monitor correction is $p\langle\partial_q^2K_B(k,0)\rangle/(1-p)$ in the second derivative. This proves exact equality of the means and variances, also after reversing the displacement sign. Smoothness follows from the same uniform decay. The equality need not extend to the whole distribution. The finite Fourier check compares both formulas and reports their distribution distances separately.
+
 ## Scope
 
 The photonic [quantum-link proposal](https://arxiv.org/abs/2606.02756) addresses dynamical matter in a different gauge theory. [Circuit-QED lossy walks](https://arxiv.org/abs/1601.01774) treat the winding and qubit dephasing. The present construction embeds the walk into the neutral sector of interacting bosonic cavities and dynamical $\mathbb Z_2$ links, and treats **spatially resolved** link resets through an exact renewal variance. It is a loss-position response in a particular sector. The quantization does not imply a finite-density Hall response, generic protection against number-changing perturbations, or an experimentally established phase.
 
-Run `python -I -B -X utf8 check.py` for [checks](check_output.txt) of the pulse filters, Gauss commutators and independently integrated first-event distributions.
+Run `python -I -B -X utf8 check.py` for [checks](check_output.txt) of the pulse filters, Gauss commutators independently integrated first-event distributions and both monitoring kernels.
 
 ## Reproducing the local checks
 

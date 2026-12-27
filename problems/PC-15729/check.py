@@ -13,7 +13,7 @@ h = np.array([[.4, -.17, 0.], [-.17, .1, -.23], [0., -.23, -.12]])
 G = np.array([[.35,.03,.01],[.03,.65,.08],[.01,.08,1.]])
 invm = 1/np.array([1.5, 2.5, 3.5])
 assert np.linalg.norm(h@G-G@h)>.01
-def run(cap, q):
+def run(cap, q, channel=2):
     states = list(product(range(cap+1), repeat=4))
     indices = {s:i for i,s in enumerate(states)}
     d = len(states)
@@ -43,7 +43,7 @@ def run(cap, q):
     v = v.reshape(d,3)
     gamma = np.vdot(v,v@G)
     pred = np.sum((gamma*f[2:]/W[2:])**2)
-    w = v[:,2]**2
+    w = v[:,channel]**2
     p = w.sum()
     ratios = [w[nums==j].sum()*factorial(j)/(p*pred**j) for j in (1,2,3)]
     return np.array([e[0],p,gamma,*ratios])
@@ -61,3 +61,15 @@ for K in (.3,.1,.03):
     num = quad(lambda q:q/(4*np.pi**2*(1+q*q/4)**1.5),0,K)[0]
     print("radial cutoff %.2f number ratio %.7f"%(K,num*8*np.pi**2/K**2))
 assert abs(num*8*np.pi**2/K**2-1)<.001
+
+# Negative control proposed in the review. No trimer entry in the vertex.
+G[2,:]=0
+G[:,2]=0
+assert np.all(G[2,:]==0) and np.all(G[:,2]==0)
+for q in (.03,.01,.003):
+    for j,name in enumerate(['atom','dimer','trimer']):
+        res=run(4,q,j)
+        print("zero trimer vertex q=%.3f %s weight %.6f gamma %.6f one-phonon ratio %.6f"%(q,name,*res[1:4]))
+        assert min(res[1:3])>0
+        if q==.003:
+            assert abs(res[3]-1)<.08

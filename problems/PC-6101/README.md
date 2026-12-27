@@ -1,6 +1,6 @@
-# PC-6101 · Positive-field continuation and the finite-step uniform response
+# PC-6101 · Formal longitudinal inversion at a replicon-unstable finite-step saddle
 
-**Conditional result.** I replace the saddle in the original analysis, following the [review of #8821](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821). At fixed finite hierarchy depth the nonnegative continuation from a positive field gives a strictly positive longitudinal matrix and $w h\chi(0)\to\sqrt{3/2}$ as the depth grows. I withdraw the negative zero-mode pole and the inferred need for stabilization. This is a calculation in the truncated replica theory. It leaves the physical cutoff and the microscopic susceptibility exponent open.
+**Result.** The positive-field half-step saddle is **unstable at $p=0$ for every finite depth**. Its replicon eigenvalue is $p^2-uh^2/3$. I withdraw the periodic-box prediction, including the putative $L^{d_{\rm space}/6}$ law. The positive longitudinal block admits a formal inverse with $wh\chi(0)\to\sqrt{3/2}$ as depth increases. No stabilizing correction is needed to invert that block alone. This calculation leaves full stability, the physical cutoff and the microscopic susceptibility exponent open. See the [review of #8821](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821).
 
 [Moore](https://arxiv.org/pdf/2103.02973) discusses the competing estimates. [De Dominicis et al.](https://arxiv.org/pdf/cond-mat/0408088) and [#7504](https://github.com/OpenRSI-Foundation/physics-commons/issues/7504) address the continuum inversion. I start from the finite-step spacing prescription of [De Dominicis and Di Francesco, Eqs. (2.5)–(2.7)](https://arxiv.org/pdf/cond-mat/0301066). I compute the response **after** taking the selecting field to zero at fixed depth, holding the hierarchy fixed when differentiating the fluctuation equations.
 
@@ -31,7 +31,7 @@ $$
 $$
 In particular $m_j=2uh/w$ for $0\le j<R$ and $m_R=1-2uRh/w>uh/w$.
 
-## 3. Matrix and uniform positivity
+## 3. Longitudinal positivity and replicon instability
 
 With $v_j=\sqrt{m_j}$ and $s=u h^2$, differentiation at fixed $m$ in the orthonormal level basis gives
 $$
@@ -47,7 +47,23 @@ $$
 $$
 Consequently $K\succeq sI$ and $A\succeq (p^2+2s/3)I$. This concerns the longitudinal matrix only.
 
-## 4. Exact inversion
+### Why the saddle is unstable
+
+The replicon block has no longitudinal minimum-kernel term. In the notation of [De Dominicis and Di Francesco, Eqs. (3.3) and (3.8)](https://arxiv.org/pdf/cond-mat/0301066#page=4), use $y=u$, $q_{R+1}=0$ and
+$$
+ \widehat q_{r+1}=\sum_{j=r+1}^{R+1}x_j(q_j-q_{j-1})
+ =-x_{r+1}q_r-\sum_{j>r}m_jq_j
+ =-\bar q-\sum_{j<r}m_j(q_r-q_j).
+$$
+The first equality on the right is summation by parts. Thus for every $0\le r\le R$ the lowest branch at level $r$ has inverse propagator
+$$
+ \lambda_{\rm rep}(r;r+1,r+1;p)
+ =p^2-2\tau-2w\widehat q_{r+1}-2u q_r^2
+ =p^2-uh^2/3 .
+$$
+For example at $r=0$ insert $\bar q=Q-u(Q^2-h^2/4)/w$ and the saddle equation for $\tau$. The difference between consecutive levels vanishes by $w x_r =u(q_r+q_{r-1})$. This calculation uses the half-step branch explicitly. Compare also [Aspelmeier et al.](https://arxiv.org/pdf/0711.3445). Modes with $|p|<h\sqrt{u/3}$ are unstable. The periodic zero mode is always among them for finite $R$. Its negative eigenvalue tending to zero from below cannot justify a stable finite-volume Gaussian theory. A uniform source projects onto the longitudinal sector at linear order, which explains why the following algebra can remain regular despite this failure.
+
+## 4. Formal longitudinal inversion
 
 For $b\ne0$ set $y_j=sb(A^{-1}v)_j/v_j$ and $d=2wm_R/(uh)>2$. The equation for row zero gives $wh\chi=1-y_0$. Extending by the ghost point $y_{-1}=2-y_0$ implements the half step, since the first two rows of the extended minimum kernel at arguments $\pm h/2$ sum to zero. Second differences and the last backward difference give
 $$
@@ -66,6 +82,6 @@ $$
 $$
 At $b=0$ use continuity. For $b\ge-1/3$ one has $|\lambda|<1$ and $|\kappa|<1$, since the denominator plus and minus the numerator of $\kappa$ are $(2b+d)(1-\lambda)$ and $d(1+\lambda)$. The relative error in dropping the last factor is at most $2|\lambda|^{2R}/(1-|\lambda|^{2R})$.
 
-At zero momentum this proves the positive limit $\sqrt{3/2}$. For $s\ll p^2\ll1$ with $p\to0$, $R/\sqrt b\to\infty$, so the result approaches $\sqrt u/(w|p|)$. The uniform periodic response is therefore of order $R$ without any added correction, or of order $L^{d_{\rm space}/6}$ only **if** one additionally imposes the SK-motivated hierarchy depth $R\asymp L^{d_{\rm space}/6}$. At a spatial cutoff $p\asymp L^{-1}$ with $R\gg L$ it is instead order $L$. Neither choice has been justified here for the short-range system. The $L^4$ argument from a metastate correlation uses a different replica observable with averaging before squaring, as in [Read](https://arxiv.org/pdf/1407.4136). It does not set the response of this longitudinal combination.
+At zero momentum this proves the positive limit $\sqrt{3/2}$. For $s\ll p^2\ll1$ with $p\to0$, $R/\sqrt b\to\infty$, so the result approaches $\sqrt u/(w|p|)$. As a formal longitudinal inversion about this unstable saddle, $\chi(0)$ is of order $R$. Plugging in $R\asymp L^{d_{\rm space}/6}$ would give the corresponding power algebraically. Neither is a periodic-box prediction. Evaluating the formal expression at nonzero momentum $p\asymp L^{-1}$ with $R\gg L$ gives order $L$ but cannot remove the negative mode at $p=0$. Restoring stability could also change the saddle and its longitudinal block. The $L^4$ argument from a metastate correlation uses a different replica observable with averaging before squaring, as in [Read](https://arxiv.org/pdf/1407.4136). It does not set the response of this longitudinal combination.
 
-[The new check](check.py) follows both field roots, differentiates the finite system by complex steps, tests the lower spectral bound and compares direct solves with the formula through $R=64$. Run python -I -B -X utf8 check.py with NumPy and SciPy. [Output](check_output.txt).
+[The new check](check.py) follows both field roots, differentiates the finite system by complex steps, evaluates the replicon branch by the discrete transform at every level, tests the longitudinal lower spectral bound and compares direct solves with the formula through $R=64$. Run python -I -B -X utf8 check.py with NumPy and SciPy. [Output](check_output.txt).

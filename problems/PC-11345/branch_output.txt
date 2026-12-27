@@ -1,0 +1,4 @@
+d LE 6 K window 0.2 0.5 weight floor 0.201062 extra uniform tolerance 0.213333
+f LE 9 K window 0.1 0.3 weight floor 0.226195 extra uniform tolerance 0.240000
+g HE 6 M window 0.2 0.9 weight floor 0.031416 extra uniform tolerance 0.033333
+h HE 8 M window 0.15 0.45 weight floor 0.094248 extra uniform tolerance 0.100000

@@ -6,3 +6,5 @@ rank=14, q=1, integral/midpoint=1.000000
 rank=14, q=1.25, integral/midpoint=0.866341
 rank=14, q=2, integral/midpoint=0.710271
 rank=14, q=3, integral/midpoint=0.715003
+side 4 staggered edge 1.078187603 and 20 complex minor tests passed
+side 6 staggered edge 1.078886409 and 20 complex minor tests passed

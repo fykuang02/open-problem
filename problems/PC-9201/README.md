@@ -1,10 +1,10 @@
-# PC-9201 · Support and frequency dependence of an initial entropy-slope test
+# PC-9201 · Slow-mode prediction of finite-time entanglement on a matched Ising section
 
 [Physics Commons PC-9201](https://openrsi.foundation/openrsi-physics/commons/p/PC-009201/) · Partial result
 
-For $H=\sum(ZZ+X+0.4 Z)$ I test which initial slopes can be distinguished by the means of translation-invariant commutator eigenmodes together with energy and initial entropy. **This tests only the derivative at zero.** Through width six I obtain an exact exclusion for speeds at most 0.85. At that same cutoff the pair becomes distinguishable at widths seven and eight. With the more restrictive speed 0.5 the numerical obstruction persists through width eight, retaining nontrivial even modes. None of these cutoffs is a fitted relaxation rate.
+**Main test (§5).** For $H=\sum(ZZ+X+0.4Z)$, I select two width-five modes by their estimated tracial memory over one reported orbit period. On 26 states of equal energy and initial entropy, their initial means predict six entropy samples from 0.5 to 3 with 0.0117 nats held-out interpolation RMSE, but 3.1665 when transferring a linear fit between the near and far groups. Near and far refer to the published orbit crossing in the chosen section. The near group has higher accumulated entropy on this grid but a smaller mean increase from time 2 to 3. There is no general explanation of slower growth here.
 
-The two conjugate preparations have energy density $0.19$ and equal initial entropy in $(0.080,0.081)$. Their slopes differ by more than 1.078 nats per unit time. Opposite signs alone follow from time reversal because the Hamiltonian is real. The calculation identifies which *restricted lists* of initial means fail to see that sign change. I withdraw any conclusion about predicting growth over a finite time window, including the times in Fig. 7 of the source. The [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/8685) reports a reversal of the entropy ordering by time 0.5.
+**Correction to the slope diagnostic.** Opposite initial slopes for conjugate preparations follow from time reversal. The width-six certificate at 0.85 is a finite-space result only. Even at 0.5 the numerical exclusion through width eight fails at larger support. The [review of #8685](https://github.com/OpenRSI-Foundation/physics-commons/issues/8685) reports a reflection-even, conjugation-odd mode of speed about 0.481 at width nine with pair contrast about 0.003, and at least six below 0.5 at width ten, lowest about 0.422 with subspace contrast at least 0.055. These are the reviewer's results. I withdraw any support-independent exclusion.
 
 ## 1. The entropy derivative at arbitrary phases
 
@@ -104,3 +104,42 @@ The following contrasts are the Euclidean norm of the difference of the two *per
 Thus the selected modes have nonzero discriminating power for the two energy-matched source examples. Distinguishing two examples alone is insufficient to reconstruct even the initial derivative over the ensemble. The analysis leaves open longer modes, correlations and higher moments of modes, or variables that predict only the later growth.
 
 Run `python -B -I check.py` using NumPy, SciPy and mpmath. [Recorded output](check_output.txt) · [Log](log.md). [Our earlier PC-12374 work](https://github.com/OpenRSI-Foundation/physics-commons/issues/7527) uses a related Pauli-word representation for different fields and an infinite-time stationarity test. Here the spectral problem, prepared-state test and entropy derivative use the couplings and ensemble of PC-9201.
+
+## 5. Finite-time prediction on a matched section
+
+**Selection by relaxation.** I use the period 2.09 reported in [Appendix D.1](https://arxiv.org/pdf/1905.08564#page=23) as a time scale independent of the entropy fits. For each candidate maximum support from three to six, take the first three nonenergy modes by speed. Estimate the normalized infinite-temperature autocorrelation of each at 2.09 by exponentiating the skew adjoint Pauli commutator in the reflection-even translation basis, projected during evolution to width eight. Width seven gives a numerical sensitivity check. The initial modes use the unprojected commutator norm of §3, including the exterior bonds. The orthonormal coordinates multiply a reversal-average coefficient by $\sqrt{B_*/2}$. The program checks skew symmetry, unit norms and both conjugation sectors.
+
+| Support | First memory | Second memory | Third memory |
+|---:|---:|---:|---:|
+|3|0.4280|0.1530|0.1603|
+|4|0.6700|0.4747|0.4347|
+|5|0.8038|0.7087|0.6031|
+|6|0.8629|0.7936|0.7003|
+
+Use the shortest support at which the first **two** modes both retain at least two thirds of their tracial correlation after one period. Two gives the same feature budget as the local comparison below. The fractional threshold defines a high-memory test, and is conventional. The table picks width five, with speeds 0.36853 and 0.47328. The third speed is 0.53595, with lower memory, motivating the intervening cutoff 0.5 here. Changing the evolution support from seven to eight shifts these twelve estimates by at most 0.00149. This is a truncation check without a rigorous error bound. This prescription makes no claim of completeness at larger widths or of a unique physical cutoff. It selects a low-dimensional model independently of entropy prediction errors.
+
+**Matched states.** I define proximity on the $\xi=0.9$ section by distance to the published orbit crossing, without an orientation restriction. Use the section coordinate $\theta$ in the same chart throughout. For the near group use 13 equally spaced values $\theta_*+[-0.04,0.04]$ with $\theta_*=0.43257743265$ from §2. For the far group use 13 values in $[0.94,1.18]$. Relative to the reported crossing, the Euclidean distance in $(\theta,\phi,\eta)$ is below 0.09 in the near group and above 0.50 in the far group, using wrapped phase differences. These are distances to the section point, without computing the minimum over other phases of the orbit. Both groups use the same branch of the energy constraint and the same sign of $\eta$. No conjugate pairs are used.
+
+At each $\theta$ solve for $\eta>0$ using the entropy in §1. Energy as a function of $\phi$ is $d+a\cos\phi+b\sin\phi$ by the one-spin flip formula. Choose $\phi=\arg(a+ib)-\arccos((0.19-d)/\sqrt{a^2+b^2})$ modulo $2\pi$. All 26 energies agree with 0.19 and all one-cut entropies agree with 0.08035970661 within $10^{-10}$.
+
+**Evolution.** Use infinite TEBD with a two-site cell and symmetric even, odd, even bond steps. Each bond contains half of each on-site field. To initialize, let $U\Lambda V^\dagger$ be the SVD of the endpoint matrix in §1. In a basis labeled by the right endpoint the right recursion is $D^i_{jk}=\delta_{ji} B_{ik}\sqrt{r_k/(\lambda r_i)}$. Rotate it to $V^\dagger D^i V$ and divide on the right by $\Lambda$ to get the Vidal site tensor. This follows by conditioning the right product amplitude on its first spin. The check verifies right normalization and the initial entropy. Record the entropy of the last updated bond every 0.5 units through 3. The largest absolute change over all states and times going from $(dt,\chi)=(0.025,36)$ to $(0.0125,60)$ is $9.46\times10^{-5}$ nats. The maximum sum of local discarded squared singular values over one fine run is below $10^{-12}$. Neither statistic is a certified error bound.
+
+| Group mean in nats | 0.5 | 1 | 1.5 | 2 | 2.5 | 3 |
+|---|---:|---:|---:|---:|---:|---:|
+| Near |0.4154|0.6528|1.0529|1.3607|1.7277|2.1001|
+| Far |0.1196|0.3003|0.7126|1.1134|1.4907|1.9254|
+
+The near group has higher entropy throughout this sampled window. Between times 2 and 3 its mean gain is smaller (0.7394 versus 0.8120). This matched curve therefore does not reproduce a uniform suppression of accumulated entropy near the orbit. It is a different preparation ensemble from Fig. 7.
+
+**Out-of-sample test.** At each time regress $S(t)$ on a constant plus the initial per-site means of the two modes. Compare to the next two modes by speed at the same support, the two local means $X,Z$, and the training mean alone. Use unregularized least squares. Hold out one state of each group at the same grid index, cycling over all indices. In a separate transfer test hold out a whole group and train solely on the other. Pool squared errors over all held-out states and sampled times before taking the square root. Late means the three samples from 2 through 3.
+
+| Features | Pair RMSE | Pair late | Whole group RMSE | Whole group late |
+|---|---:|---:|---:|---:|
+| Constant |0.14325|0.11167|0.28267|0.22232|
+| Two slow means |0.01170|0.01156|3.16649|2.80752|
+| Next two |0.01708|0.01863|0.44630|0.50232|
+| Local $X,Z$ |0.01984|0.02015|0.60718|0.41636|
+
+The selected means are useful for interpolation on this one-dimensional preparation curve. Their linear fit fails to transfer between regions. The error is particularly large when predicting the far group from the narrow near patch (4.4742 nats versus 0.1862 for the reverse). The nearly collinear changes of the two means near the crossing make that extrapolation ill conditioned. The other features also interpolate fairly well. These tests cannot establish that mode relaxation controls growth, or rule out other predictors and wider supports.
+
+Run python -I -B predict.py with NumPy and SciPy for the [calculation](predict.py) and [all data and checks](predict_output.txt). Eigenvector signs can change between builds, leaving the fitted predictions invariant.

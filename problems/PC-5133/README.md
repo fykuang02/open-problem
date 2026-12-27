@@ -1,10 +1,23 @@
 # PC-5133 · A posterior path inequality for noisy circuit outputs
 
-[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-005133/). **Partial result.** For every realized circuit, even with non-Haar gates, I obtain the requested Markov bound at every depth if
+[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-005133/). **Partial result.** For each nearest-neighbor qubit circuit with independent depolarizing resets, a two-copy posterior argument gives an averaged conditional $L^1$ bound with no depth factor. For arbitrary disjoint $A,B,C$, distance $r=\mathrm{dist}(A,C)\ge2$ and any depth, the bound is
 $$
- 3q<1,\qquad q=1-\frac{p^2}{4-3p}.
+ \frac{8\min(|A|,|C|)}{3}\frac{(3q)^{r-1}}{1-3q},
+ \quad q=1-\frac{p^2}{4-3p},\quad
+ 3q<1\ \Longleftrightarrow\ p>\frac{\sqrt{33}-3}{3}\simeq0.914854 .
 $$
-At depth at most two I obtain it for every fixed $p>0$. Both regimes permit polynomial sampling. A path estimate below also covers sparse gate schedules. The weak-noise, unrestricted-depth question remains open.
+For depth at most two it suffices that $p>0$. This regime is quasi-one-dimensional. Weak noise in genuinely two-dimensional circuits of unrestricted depth remains open.
+
+**Comparison.** [Zhang, Lee, Jiang and Gopalakrishnan, Theorems 2 and 4](https://arxiv.org/pdf/2510.06324#page=14) already prove exponential decay of output conditional mutual information at sufficiently high noise for all their local circuits and arbitrary disjoint regions. For natural logarithms, Pinsker applied to the joint distribution and the conditionally independent distribution gives
+$$
+ \|P_{ABC}-P_{AB}P_{C|B}\|_1\le\sqrt{2I(A:C\mid B)} .
+$$
+Thus qualitative high-noise decay of the averaged error was known. Their Appendix A uses $1-p$ as its noise complement, distinct from the path weight $q$ above. With $h=k=2$ and their brickwork degree parameter $2Dk=8$ in $D=2$, their displayed sufficient threshold is
+$$
+ 1-p\le [8(1+7e)(18e)]^{-1},
+ \qquad p\gtrsim0.999872 .
+$$
+Their brickwork CMI estimate includes $d\min(|\partial A|,|\partial C|)$ at depth $d$, giving a square root of that factor after Pinsker. The direct path bound lowers the sufficient noise level for this $L^1$ target and removes the depth factor, at the cost of a region-size prefactor in place of the boundary dependence. It gives no corresponding CMI estimate.
 
 The target here is the averaged conditional $L^1$ error. See [approximate Markovianity](https://arxiv.org/abs/2510.06324), [conditional correlations](https://arxiv.org/abs/2510.06328), [depth-dependent sampling](https://arxiv.org/abs/2610.00548), and [measurement-based unraveling](https://arxiv.org/abs/2306.16455). The argument uses two posterior reset histories. A single sampled history does not justify conditional independence in the mixture.
 
@@ -26,16 +39,20 @@ Consequently the laws of $(A_1,C_1)$ and $(A_2,C_1)$ agree as subprobabilities o
 
 For a fixed simple path of $k$ edges condition on $b$ and copy one's flags. On its $M$ cut edges the other copy must be intact. By successive exposure this costs at most $(1-\mu)^M$. Now average over the first flags **and** $b$. The first flags revert to the independent prior, so the path probability is bounded by $(1-p\mu)^k=q^k$. The two histories need not be independent after averaging.
 
-## 3. Bounds and sampling
+## 3. Decay bounds
 
 If $r$ is the distance between $A$ and $C$, a path from one to the other needs at least $r-1$ edges. Each traversed gate contributes at most one spatial step. For $r\ge2$, the number of simple paths of length $k\ge1$ from $A$ is at most $4|A|3^{k-1}$. This includes multigraphs. Therefore
 $$
  \|P_{ABC}-P_{AB}P_{C|B}\|_1
  \le \frac{8|A|}{3}\frac{(3q)^{r-1}}{1-3q}
 $$
-when $3q<1$. For depth at most two, the graph has degree at most two, replacing the right side by $4|A|q^{r-1}/(1-q)$. In both cases use the trivial bound 2 at smaller distances. Empty supports or a zero-depth circuit give zero error. These estimates are uniform in the conditioning set and need no average over gates.
+when $3q<1$. By symmetry one can start at the smaller of $A,C$. For depth at most two, the graph has degree at most two, replacing the right side by $4\min(|A|,|C|)q^{r-1}/(1-q)$. Indeed each gate touches wires in just one interlayer cut. Even on a 2D lattice the first two brickwork matchings give only separate small blocks or chains, possibly closed into cycles. There is no two-dimensional branching. In both bounds use the trivial estimate 2 at smaller distances. Empty supports or a zero-depth circuit give zero error. These estimates are uniform in the conditioning set and need no average over gates.
 
-For sampling draw a single prior flag history. In the first regime $3(1-p)<1$. Component exploration is dominated after its first generation by a branching process with offspring $\mathrm{Bin}(3,1-p)$, since new vertices require fresh intact wires. The root has at most four trials. A component of size at least $k$ requires at least $k-1$ successes in at most $4+3(k-2)$ independent trials for $k\ge2$, giving an exponential tail. In the second regime use at most $2+(k-2)$ trials. By a union bound over at most $nd$ vertices, aborting on components larger than $O_p(\log(nd/\delta))$ costs at most $\delta$ in total variation. Simulate the components independently by density matrices and measure their outputs. Each costs exponential time only in component size. With efficiently approximable gate and noise entries the polynomially many arithmetic operations on logarithmic-size components can use polynomial precision. For example approximate each gate by a unitary to operator error $O(\delta/(nd))$ and each noise probability to the same order, then use the telescoping channel bound and sample the small output tables to total additional error $O(\delta)$. This suffices for inverse-polynomial accuracy.
+## 4. Known sampling consequences
+
+Reset percolation is an established simulation method, reviewed in [Zhang et al., §I.1.1](https://arxiv.org/html/2510.06324v1#S1.SS1.SSS1). Depth-two circuits even without noise admit classical simulation, as reviewed in [Brod, §III, depth-two simulation](https://arxiv.org/pdf/1412.6788#page=6). The following calculation records the sampling cost in this model. It needs only a single **prior** flag history and does not use conditional decay.
+
+For arbitrary depth suppose $p>2/3$, so $3(1-p)<1$. Component exploration is dominated after its first generation by a branching process with offspring $\mathrm{Bin}(3,1-p)$, since new vertices require fresh intact wires. The root has at most four trials. A component of size at least $k$ requires at least $k-1$ successes in at most $4+3(k-2)$ independent trials for $k\ge2$, giving an exponential tail. At depth at most two use at most $2+(k-2)$ trials, giving an exponential tail for every fixed $p>0$. By a union bound over at most $nd$ vertices, aborting on components larger than $O_p(\log(nd/\delta))$ costs at most $\delta$ in total variation. Simulate the components independently by density matrices and measure their outputs. Each costs exponential time only in component size. With efficiently approximable gate and noise entries the polynomially many arithmetic operations on logarithmic-size components can use polynomial precision. For example approximate each gate by a unitary to operator error $O(\delta/(nd))$ and each noise probability to the same order, then use the telescoping channel bound and sample the small output tables to total additional error $O(\delta)$. This suffices for inverse-polynomial accuracy.
 
 ## Check
 

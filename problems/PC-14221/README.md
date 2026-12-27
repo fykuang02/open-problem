@@ -2,7 +2,7 @@
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-014221/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-The isolated-line inequality survives the linewidth correction. The earlier exclusion at 6S does not. A separate conditional bound on additive exponential rates limits the unsaturated quadratic contribution to about 1.55% of the required extra rate under the nominal lifetime assumptions below. The microscopic cause of the turnover remains open.
+The linewidth inequality and the additive-rate budget are conditional tests. **Neither has been tested against the reported coherence times.** If the plotted times were first normalized field crossings and the external widths applied unchanged, the central 6S and 7S readings would actually fall below the isolated-line floors. The comparison cannot identify an extra light fraction or explain the turnover.
 
 ## 1. What is measured
 
@@ -42,7 +42,19 @@ The script certifies the last inequality with rational Taylor bounds. This prove
 
 ## 3. A doublet example
 
-The corrected inequality by itself requires **zero** other light. The former 11.1% and 31.6% requirements are withdrawn. In particular once the benchmark exceeds the guaranteed contrast-time floor one cannot extend the original lower chord bound out to that benchmark.
+The 22.8 ps reference is too loose to decide compatibility. The former percentages for extra light and the conclusion that none is required are both unsupported for Fig. 4.
+
+**What a direct comparison would imply.** I use the [reviewer's approximate graphical readings](https://github.com/OpenRSI-Foundation/physics-commons/issues/9537#issuecomment-8116326979) of [Fig. 4](https://arxiv.org/pdf/2410.07355#page=5). They are neither fitted data nor independent error estimates.
+
+| State | Approx. plotted $T_2$ at 20 mW (ps) | Conditional comparison (ps) |
+|---|---:|---|
+| 5S | 21.2 | Lorentzian crossing about 11.0 from the comparison width |
+| 6S | 16.8 | floor 18.40, above the plotted center by 1.60 |
+| 7S | 14.8 | floor 19.54, above the center by 4.74 and apparently above the upper error bar |
+
+If the two shorter readings really were first crossings, the inequality would require energy FWHM above 74.44 and 84.50 microelectronvolts respectively. This is a joint consistency check. It cannot distinguish an inapplicable linewidth from a different time convention, a non-log-concave envelope or mixed light. The 5S comparison cautions against transferring the Lorentzian parameters across experiments. A long time alone would be compatible with the one-sided inequality.
+
+The caption identifies a decay time but gives no conversion from the fitted quantity to the normalized first crossing. In Fig. 4(a) the high-power 3S trace labelled 6 ps appears to reach a factor $1/e$ of its peak only after roughly 14–15 ps according to the same review. Without a fit formula, baseline, normalization and delay calibration I cannot identify the plotted quantity with either the crossing used in Section 2 or the exponential time required in Section 4. The linewidth floors and rate budget are untested against these points.
 
 For an illustrative positive mixture of two ideal Lorentzians, take $t_S=\hbar/\Gamma_{R,S}=19.37$ ps and $t_D=9.4$ ps from Table I. At the first destructive phase $t=\pi\hbar/\Delta E$, set $s=e^{-t/t_S}$ and $d=e^{-t/t_D}$. A weight $w=(s-e^{-1})/(s+d)$ on the D component gives $(1-w)s-wd=e^{-1}$. The Table I separation of 230 microelectronvolts gives 8.99 ps and $w=0.25746$. The 390 microelectronvolt scale of the oscillation in Supplement Table S1 gives 5.30 ps and $w=0.29536$ if used as the separation. These are illustrative weights, with no assignment of a particular beat to two optical lines.
 
@@ -50,7 +62,7 @@ If an independently measured prompt fraction is nearly constant in $n$ with negl
 
 ## 4. A separate rate and scaling test
 
-Now assume true isolated exponential rates $r=1/T_2-1/(2T_1)$ with nonnegative additive contributions. For 6S assume the low-power lifetime is 19 ps and the high-power lifetime is no longer, consistent with the heating trend in Fig. S2. At the two thresholds above,
+Now assume true isolated exponential rates $r=1/T_2-1/(2T_1)$ with nonnegative additive contributions. For 6S assume the low-power lifetime is 19 ps and the high-power lifetime is no longer, consistent with the heating trend in Fig. S2. For hypothetical exponential times $T_{2,L}\le22.8$ ps and $T_{2,H}\ge12$ ps,
 
 $$
 r_L\ge 1/22.8-1/38=0.01754\ {\rm ps}^{-1},
@@ -58,7 +70,7 @@ r_L\ge 1/22.8-1/38=0.01754\ {\rm ps}^{-1},
 r_H\le 1/12-1/38=0.05702\ {\rm ps}^{-1}.
 $$
 
-A component increasing at least as $(290/20)^a$ between these measurements accounts for at most $3.25/(14.5)^a$ of $r_L$. This allows at most 22.4% for a linear contribution and 1.55% for a quadratic one. An unsaturated two-photon density proportional to power squared, followed by a collision rate proportional to that density with fixed coefficient, cannot dominate under these assumptions. The bound still gives about 3.1% in the alternative scenario $T_{1,L}=17.5$ ps, $T_{2,L}\le25.2$ ps and $T_{2,H}\ge10$ ps. Saturation, changing densities per pulse, or cancellation by a decreasing channel require separate treatment.
+A component increasing at least as $(290/20)^a$ between the two assumed powers accounts for at most $3.25/(14.5)^a$ of $r_L$. This allows at most 22.4% for a linear contribution and 1.55% for a quadratic one. An unsaturated two-photon density proportional to power squared, followed by a collision rate proportional to that density with fixed coefficient, cannot dominate under these assumptions. The bound still gives about 3.1% in the alternative scenario $T_{1,L}=17.5$ ps, $T_{2,L}\le25.2$ ps and $T_{2,H}\ge10$ ps. Saturation, changing densities per pulse, or cancellation by a decreasing channel require separate treatment.
 
 A single law $r_L(n)=A(n-0.56)^p$ is also restrictive. For example, if 5S reaches at least 90% of its lifetime limit while 6S turns down by the benchmark, the central lifetimes imply
 

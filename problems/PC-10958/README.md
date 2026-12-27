@@ -1,10 +1,12 @@
-# PC-10958 · Indirect transport bound for long density-graded towers in detuned PXP
+# PC-10958 · Thermally weighted polarized doublets and confined transport in two fixed-range PXP deformations
 
 [Physics Commons PC-10958](https://openrsi.foundation/openrsi-physics/commons/p/PC-010958/) · Partial result
 
 As [the reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/8710#issuecomment-8096648500) points out, the direct estimate (2) is general counting. Normalization permits at most $e^{cL}$ eigenstates with polarized squared overlap above $e^{-cL}$. For $c<\log\varphi$ this is a vanishing fraction. The estimate applies to any such set and any bounded local probes. See the vanishing-fraction observation in [Ljubotina et al., Section III](https://arxiv.org/html/2210.01146v2). This alone says nothing about an indirect connection to late-time transport.
 
-Section 2A below instead bounds the change in **the entire dynamics** from deleting every coupling through a family of long polarized density ladders, including off-block couplings. The ladder subspaces need not be spectral subspaces or even approximately invariant. The hypothesis is a quantitative number-grading condition, verified explicitly for the blockade-projected collective spin of the polarized state. It can hold for many towers at once. It does not cover an unrestricted action of short multiplets on the thermal bulk. The intervention is nonlocal. Section 3 retains the separate, finite-range controls over limited times.
+**Main result (§2B).** I keep the blockade and detuning and construct two fixed-range controls, one with exact extensive polarized revivals and one with a frozen vacuum. In the former, exact spin doublets with the same precession frequency occupy at least a quarter of the thermal trace for a chosen even site. They give explicit autocorrelation weights. Both controls have exponentially confined connected energy profiles uniformly for all times. This gives a comparison on spreading scales, with the additional local constraints stated explicitly.
+
+**Correction to §2A.** The spin matrix elements cancel from the grading test. Equation (3a) only counts number-graded chains much longer than $\sqrt L$ for fixed grading. The dynamical estimate before using that count is $C|t|Lr_*/D$ for **any** projector of rank $r_*$. Neither observation alone identifies a polarized-state transport mechanism.
 
 ## 1. Disjoint spectral weights
 
@@ -115,6 +117,37 @@ by the $j+1$ possible deletions. A function of $N$ on the right rescales this to
 
 Thus for fixed positive grading and $m\gg\sqrt{L\log L}$ the comparison vanishes faster than any inverse power at polynomial times, uniformly in position. In particular it vanishes in the prescribed order of limits, first $L\to\infty$ at each time, then long times. For linear-length ladders the time window can even be exponential at sufficiently small rate. This tests the collective and virtual effect of the specified long ladders. A local modification of fixed range could also change the complement directly. I do not claim equality under such a modification or that all manifestations of the proposed approximate algebra satisfy the grading and length conditions.
 
+## 2B. Fixed range, thermally weighted spin doublets and confined energy
+
+Here is a pair of deformations with a late-time result. The original blockade and $\delta N$ are unchanged. Both have period two. On **odd** $j$ replace the flip by
+$$
+ n_{j-2}P_{j-1}X_jP_{j+1}n_{j+2}.
+$$
+On **even** $j$ use $a_jP_{j-1}X_jP_{j+1}$ with $a_j=1$ in model D and $a_j=n_{j+3}$ in model F. Let $h_j$ include $\delta n_j$ and center each probe in its own thermal trace. These are fixed-range Hamiltonians with interacting regions. In particular the odd spins remain dynamical when facilitated. In F the all-empty state is frozen. In D the subspace with empty odd sites is invariant, and the all-empty state has the exact extensive spin return probability in §3. The difference persists at all lengths.
+
+**Claim.** In both models the thermodynamic infinite-temperature connected energy profile satisfies, for either choice of origin,
+$$
+ \sup_{t\in\mathbb R}|C(x,t)|\le C_\delta e^{-c|x|}.
+ \tag{4}
+$$
+Hence every fixed absolute spatial moment is bounded uniformly in time. For any $z>0$ and any nonzero ray $u$, $t^{1/z} C(\lfloor ut^{1/z}\rfloor,t)\to0$. The autocorrelation has a strictly positive time-averaged plateau at nonzero detuning. There is no spreading power-law profile with a nonzero off-center scaling function. The confinement here is produced by exact local constraints. It establishes a limitation on inferring late-time spreading from the polarized collective spin.
+
+**Thermal doublets.** Consecutive empty odd sites remain empty. The projector $W_e=P_{e-1}P_{e+1}$, for $e$ even, commutes with every term since a flip of either odd neighbor requires the other occupied. In D on $W_e=1$, site $e$ is completely independent. No allowed word constraint connects it to the remaining sites and the only term acting on it is $X_e+\delta n_e$. For each eigenstate of the rest there is a spin-$1/2$ doublet split by $\Omega=\sqrt{4+\delta^2}$. These are exact copies of one polarized rotation. The operators $W_e\sigma_e^\mu/2$ satisfy the spin commutation relations, with zero action off the sector. Their commutator with $H$ is the isolated precession. The aggregate doublet weight $w=\tau(W_e)$ stays at least $1/4$ since setting both neighbors empty maps allowed words to this event with at most four preimages.
+
+This doublet has a measurable energy signature. For instance,
+$$
+ \tau(W_e X_e(t) X_e)=w(4+\delta^2\cos\Omega t)/(4+\delta^2).
+$$
+It follows by projecting the Pauli $X$ axis onto the field axis and its perpendicular plane. Moreover $W_e(X_e+\delta(n_e-1/2))$ is a traceless conserved operator. Its squared norm and its inner product with $h_e-\tau h_e$ are both $w(1+\delta^2/4)$. This gives that much zero-frequency weight in the energy autocorrelation of D. In F take $W'_e=W_eP_{e+3}$, again conserved because $e+1$ is empty on this event. The isolated spin now has energy $\delta n_e$, yielding the lower bound $\tau(W'_e)\delta^2/4\ge\delta^2/32$ from the centered spin on the event. At an odd site $j$ in either model take the conserved centered event $P_jP_{j+2}-\tau(P_jP_{j+2})$. Its overlap with $h_j$ tends to $-\delta\rho\,\tau(P_jP_{j+2})\ne0$ since the flip has zero diagonal. The bounds follow by orthogonal projection in the invariant trace, also directly in the infinite-volume tracial Hilbert space by the mean ergodic theorem. In particular this comparison affects a finite fraction of the trace. Counting the vacuum ladder alone would miss these lines and conserved weights.
+
+**Proof of (4).** First work on a large even cycle and take the thermodynamic limit at fixed $x,t$. A barrier consists of ten consecutive empty odd sites, spanning nineteen sites. The indicator is a product of overlapping $W_e$ and is conserved term by term. On that sector the middle odd site is fixed empty. Cutting there factors both the word constraint and the dynamics across the cut. Indeed all odd flips inside the barrier are disabled and every even flip near the cut has all its odd controls fixed, so no surviving term transmits information across it. On a ring use two cuts.
+
+For a radius $\ell\gg1$ around $x$, form $H_{\rm in}$ by keeping terms centered in $[x-\ell,x+\ell]$, including their controls. Search for a barrier strictly inside each of the two outer half-intervals with a margin of four sites from the ends. Let $P$ denote success on both sides. On each simultaneous barrier sector the evolutions of $h_x$ by $H$ and $H_{\rm in}$ agree exactly because the component between cuts has identical terms. This assertion also holds on the union $P$ since the barrier projectors commute with one another and with every term. Partition each search interval into disjoint candidate windows. Conditional even on the entire exterior of one window, the probability of its barrier is at least $2^{-10}$ by erasing the ten odd spins, with the same preimage argument as above. Iterating over windows gives $\tau(1-P)\le C e^{-c\ell}$. The contribution from replacing the evolved observable in a bounded two-point function is at most $2K^2\tau(1-P)$, uniformly in time by unitary invariance.
+
+It remains to bound the static connected trace of the truncated evolved observable against the other probe. The two supports are disjoint at $\ell=\lfloor |x|/3\rfloor$ for large separation. Only diagonal matrix elements of the two operators then contribute in the word basis. These are functions of the indicated intervals, bounded independently of time and interval length since the local evolution also acts on the full spin chain. In the thermodynamic limit their connected correlation is bounded by a constant times $\varphi^{-2g}$ for gap $g$. Indeed the uniform allowed-word measure is the stationary two-state Markov chain obtained by conjugating the adjacency matrix with rows $(1,1),(1,0)$ by its Perron vector and dividing by $\varphi$. Its other eigenvalue is $-\varphi^{-2}$. Conditioning on the two bounding spins gives the estimate also for arbitrary bounded functions of the intervals. The truncated mean equals the original one by trace invariance. Combining the bounds proves (4). Equivalently, the uniform truncation estimate itself proves existence of the thermodynamic two-point function, since every fixed truncation has a transfer-matrix limit.
+
+The result fixes the large-time behavior on spreading scales for these two controls only. They share static barriers absent in the undeformed chain. It does not identify a transport exponent for the original detuned PXP Hamiltonian or imply that changing its approximate algebra alone leaves transport unchanged.
+
 ## 3. Local controls with and without a polarized revival
 
 Keep the density term and blockade unchanged. Multiply the allowed flip at $j$ by the following diagonal factor independent of spin $j$, for an integer $R\ge1$.
@@ -153,6 +186,8 @@ For each fixed $R,t$ the thermodynamic limits exist. The primitive two-state tra
 [Ljubotina et al., Secs. III and VI](https://arxiv.org/html/2210.01146v2) distinguish a small set of scarred levels and a wider family of approximate representations. [Su et al., Figs. 4 and 5](https://arxiv.org/pdf/2201.00821) study the polarized initial state and its overlaps. Equation (1) separates the appreciable polarized spectral weight from infinite-temperature transport at fixed detuning. It leaves open an algebra acting on a thermally extensive set of other levels with exponentially weak individual and collective vacuum overlap outside the window. The new indirect bound in Section 2A applies only to the indicated long density-graded multiplets. I do not infer a transport exponent or the absence of a common microscopic mechanism.
 
 Run `python -B -I -X utf8 check.py` with Python 3.10+, NumPy and SciPy. The [code](check.py) sums absolute contributions of pairs with at least one endpoint in the indicated window, checks the energy variance of the vacuum, and tests both controls and the rare pattern estimate. The short chains in the [output](check_output.txt) do not probe the large-deviation regime. [Work log](log.md)
+
+Run `python -B -I doublets.py` with NumPy for a separate full-basis check of both deformations, their thermal events, exact precession and the polarized return. [Program](doublets.py) · [Output](doublets_output.txt).
 
 ## Related submissions
 

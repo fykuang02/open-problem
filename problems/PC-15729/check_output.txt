@@ -6,3 +6,12 @@ cap test pass
 radial cutoff 0.30 number ratio 0.9834353
 radial cutoff 0.10 number ratio 0.9981289
 radial cutoff 0.03 number ratio 0.9998313
+zero trimer vertex q=0.030 atom weight 0.021962 gamma 0.235237 one-phonon ratio 1.296625
+zero trimer vertex q=0.030 dimer weight 0.342077 gamma 0.235237 one-phonon ratio 1.213285
+zero trimer vertex q=0.030 trimer weight 0.635961 gamma 0.235237 one-phonon ratio 0.869925
+zero trimer vertex q=0.010 atom weight 0.021962 gamma 0.235234 one-phonon ratio 1.100882
+zero trimer vertex q=0.010 dimer weight 0.342073 gamma 0.235234 one-phonon ratio 1.072038
+zero trimer vertex q=0.010 trimer weight 0.635965 gamma 0.235234 one-phonon ratio 0.953833
+zero trimer vertex q=0.003 atom weight 0.021962 gamma 0.235234 one-phonon ratio 1.030436
+zero trimer vertex q=0.003 dimer weight 0.342073 gamma 0.235234 one-phonon ratio 1.021699
+zero trimer vertex q=0.003 trimer weight 0.635966 gamma 0.235234 one-phonon ratio 0.985832

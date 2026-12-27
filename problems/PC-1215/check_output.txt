@@ -1,5 +1,9 @@
 two signed transition filters and endpoint Gauss commutators passed
 l,r 1.0 0.3 start D mean 0.0 variance 0.345055
 l,r 1.0 0.3 start B mean 0.0 variance 0.16
+monitor fraction 0.2 first two raw moment differences < 1e-5 True distribution L1 0.006338
+monitor fraction 0.55 first two raw moment differences < 1e-5 True distribution L1 0.028753
 l,r 0.6 1.8 start D mean 1.0 variance 0.456066
 l,r 0.6 1.8 start B mean 0.0 variance 0.326531
+monitor fraction 0.2 first two raw moment differences < 1e-5 True distribution L1 0.008425
+monitor fraction 0.55 first two raw moment differences < 1e-5 True distribution L1 0.040573

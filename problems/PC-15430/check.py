@@ -7,7 +7,9 @@ threadpool_limits(limits=1)
 ws=np.array([1.125,1.5,2.,2.5,3.])
 weak=False
 seed=504292
-ts=np.r_[0.,np.geomspace(.25,320.,217)]
+prefix=np.geomspace(.25,320.,217)
+ts=np.r_[0.,prefix,320.*(320./.25)**(np.arange(1,175)/216.)]
+print("log grid",len(ts)-1,"positive points, final time",ts[-1],flush=True)
 bs=500
 
 def operators(L):
@@ -125,3 +127,4 @@ else:
         Y=np.log(y[i,:,:,1])
         Y=Y[np.isfinite(Y).all(axis=1)]
         if len(Y):print(L,len(Y),fmt(quant(compare(Y,ws)[1])))
+

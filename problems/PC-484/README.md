@@ -1,6 +1,6 @@
 # PC-484 · How much SQUID noise can conserving spin clusters carry?
 
-**Conditional exclusion and an inverse test.** For exchange dynamics we give a sharp bound using two matrix moment constraints, a spatial bound independent of rates, and a quantitative example. In the example a one-decade signal of unit amplitude needs a cluster diameter of at least about 153 nm in one particular strip model. Geometry and the conservation law matter even when the total spin variance appears ample. No chemical identification follows.
+**Conditional exclusion and an inverse test.** For exchange dynamics we give a sharp bound using two matrix moment constraints, a spatial bound independent of rates, and a quantitative example. At the orientation-averaged variance scale, the common-axis strip model excludes unit amplitude over one decade for **every** cluster diameter at the three tested smoothing lengths. Geometry and the conservation law matter even when the total spin variance appears ample. No chemical identification follows.
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-000484/) · [LaForest and de Sousa, flux vectors and integrated power](https://arxiv.org/abs/1501.03776) · [Braumüller et al., Fig. 3 and Table I](https://arxiv.org/abs/2002.09372) · [Agarwal et al., random Heisenberg dynamics](https://arxiv.org/abs/1506.00643) · [Nava Aquino and de Sousa, disordered spin models](https://arxiv.org/abs/2207.10033). The distinction here is between total variance and the fraction observable in a nonzero band under a conservation law. No diffusion exponent is assumed.
 
@@ -65,25 +65,27 @@ A $1/f$ one-sided density with numerical amplitude $A$ at 1 Hz in micro flux qua
 
 ## Explicit conditional estimate
 
-Use an unfolded straight-strip top face, width $W=2$ micrometers and total length $P=32$ micrometers, with uniform expected density $\sigma=2.6\times10^{17}$ per square meter. The dimensions are from Table I of Braumüller et al., and the density is their model-dependent top-only estimate for a Bohr magneton. The latter is an input for scale, not an independent density measurement. Ignore turns, side and bottom faces, and take the same projected spin axis and sign along the strips. In SI length units choose an illustrative normalized edge profile
+Use an unfolded straight-strip top face, width $W=2$ micrometers and total length $P=32$ micrometers, with uniform expected density $\sigma=2.6\times10^{17}$ per square meter. The dimensions are from Table I of Braumüller et al., and the density is their model-dependent top-only estimate for a Bohr magneton. The latter is an input for scale, not an independent density measurement. Ignore turns, side and bottom faces, and take the same projected spin axis and sign along the strips. Braumüller et al. use $\langle\Phi^2\rangle=(\sigma\mu_B^2/3)\int (B/I_{\rm SQ})^2\,dA$ in [Supplementary Eqs. S13–S14](https://arxiv.org/pdf/2002.09372). The factor $1/3$ is the isotropic mean squared projection. They fit the density using a different, numerically computed field. Here the density and the single-spin variance convention are borrowed, with no refit. Use a **common** longitudinal rms projection $\mu_B/\sqrt{3}$, or equivalently average a common isotropic axis against a fixed field direction. In SI length units set
 
 $$
- g(x)=\frac{10^6\mu_0\mu_B}{2\Phi_0 I}
+ g(x)=\frac{10^6\mu_0\mu_B}{2\sqrt{3}\Phi_0 I}
  \frac1{\sqrt{(x+\ell)(W+\ell-x)}},\quad
  I=2\arcsin\frac{W}{W+2\ell},\quad 0\le x\le W .
 $$
 
-It corresponds to a sheet-current profile of unit integral times the field factor $\mu_0/2$. Here $\ell$ is a smoothing length chosen for a sensitivity check. It is not inferred from a film thickness. For a real device use a computed flux vector, including electromagnetic boundary conditions such as those studied by [Kruti and Riwar](https://arxiv.org/abs/2609.03059). Full vector coupling or a change of sign around a turn can change the budget substantially.
+This convention reproduces the single-spin second moment. It does not describe independent random local pickup directions. For example, with independent centered direction cosines $u_i$ and full couplings $f_i$, the expected support cap per fixed cluster is $(1-1/|C|)\sum_{i\in C} f_i^2/3$ by expanding the squared mean of $g_i=f_i u_i$. Even a constant spatial profile can then have nonzero contrast. The exclusions below require the stated common projection.
+
+The profile corresponds to a sheet-current profile of unit integral times the field factor $\mu_0/2$. Here $\ell$ is a smoothing length chosen for a sensitivity check. It is not inferred from a film thickness. For a real device use a computed flux vector, including electromagnetic boundary conditions such as those studied by [Kruti and Riwar](https://arxiv.org/abs/2609.03059). Full vector coupling or a change of sign around a turn can change the budget substantially.
 
 Use the uniform intensity to replace sums in expectation by $\sigma P\int_0^W dx$ and take $c$ to be the spatial mean. For $x\le W/2$ the continuous oscillation bound is the larger of the differences to $\max(0,x-d)$ and $\min(W/2,x+d)$ by symmetry and monotonicity. This is an upper bound for every arrangement before spatial averaging. The estimates below refer to ensemble-mean power.
 
 | $\ell$ (nm) | Total variance | Global conserved cap | Cap for 10 nm clusters | Minimum $d$ for $A=1$ over one decade (nm) |
 |---:|---:|---:|---:|---:|
-| 20 | 39.675 | 6.642 | 0.0687 | 79.8 |
-| 40 | 37.376 | 4.342 | 0.0192 | 152.7 |
-| 80 | 35.575 | 2.541 | 0.0052 | 293.5 |
+| 20 | 13.225 | 2.214 | 0.02289 | excluded for all $d$ |
+| 40 | 12.459 | 1.447 | 0.00640 | excluded for all $d$ |
+| 80 | 11.858 | 0.847 | 0.00173 | excluded for all $d$ |
 
-The variance columns use squared micro flux quanta. For $\ell=40$ nm the 10 nm cap gives $A\le0.0373$ over six decades. Even without a diameter limit the global cap is below $6\log 10$. These exclusions apply only to this longitudinal single-face model and convention. They do not convert the echo-derived amplitudes in the experiment into broadband observations. Additional surfaces, spin nonconservation, occupation changes or a different electromagnetic kernel can evade the limit. Distinguishing oxygen adsorbates from other defects still requires information such as surface-selective interventions and independent density measurements.
+The variance columns use squared micro flux quanta. All three global caps are smaller than $\log 10=2.302585\ldots$. At $\ell=40$ nm the 10 nm cap gives $A\le0.02152$ over six decades. The previous 153 nm threshold used full alignment, tripling the calibrated per-spin variance. It does not apply here. These exclusions apply only to this longitudinal single-face model and convention. They do not convert the echo-derived amplitudes in the experiment into broadband observations. Additional surfaces, spin nonconservation, occupation changes or a different electromagnetic kernel can evade the limit. Distinguishing oxygen adsorbates from other defects still requires information such as surface-selective interventions and independent density measurements.
 
 [Trace and quadrature code](check.py) · [Output](check_output.txt) · [Research record](log.md). The finite spin checks use exact diagonalization, including diagonal disorder and complex hopping, and test the optimizing witness separately from the physical spectrum.
 

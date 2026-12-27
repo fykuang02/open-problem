@@ -1,8 +1,10 @@
-# PC-11345 · Local tests of the two spectral branches at exact K and M
+# PC-11345 · Bounds on LE and HE spectral weight from finite-width response data
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-011345/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-**Partial result.** The DMRG studies [at the coupling in this question](https://arxiv.org/pdf/2602.14892) and [at a nearby coupling](https://arxiv.org/pdf/2603.08650) report local differences on the measured cylinders, including nearest-neighbor bonds and equal-time structure factors. I have no evidence that $D_p$ vanishes, so the comparison theorem does not currently constrain the actual LE and HE branches. I instead add a width-dependent test of the actual published LE pinning data in Section 5A, including the transverse response required by rotation and the sensitivity of extrapolated 120-degree order to curvature. **If the branches become locally indistinguishable after translation averaging, and both have nonnegative excitation energies in the probed channel, their limiting spin spectra must agree on every fixed positive-frequency window** in the sense of measures. This holds separately at K and at each M. Conversely, a persistent difference at fixed resolution requires a difference in some finite-region density matrix. Equality of the energy densities is far weaker.
+**Partial result.** [Jiang et al., Supplement VII and Fig. S7(c)](https://arxiv.org/pdf/2602.14892#page=17) already extrapolate the width-6 and width-9 moments linearly in $1/W$, conclude that order is absent or very weak, and leave weak order versus a gapped $\mathbb Z_2$ state undecided. My new branch result uses their **dynamical** Fig. 3. Under the spectral and reading assumptions in Section 5B, the LE K probe must see weight below 0.50 at width 6 and below 0.30 at width 9. The HE M average must see positive-frequency weight below 0.90 at width 6 and 0.45 at width 8, even allowing downward transitions. These are finite-window exclusions, with no common even/odd size law imposed.
+
+The DMRG studies [at the coupling in this question](https://arxiv.org/pdf/2602.14892) and [at a nearby coupling](https://arxiv.org/pdf/2603.08650) report local differences on the measured cylinders, including nearest-neighbor bonds and equal-time structure factors. I have no evidence that $D_p$ vanishes, so the comparison theorem does not currently constrain the actual LE and HE branches. Section 5A adds a width-dependent test of the actual published LE pinning data, including the transverse response required by rotation and the sensitivity of extrapolated 120-degree order to curvature. **If the branches become locally indistinguishable after translation averaging, and both have nonnegative excitation energies in the probed channel, their limiting spin spectra must agree on every fixed positive-frequency window** in the sense of measures. This holds separately at K and at each M. Conversely, a persistent difference at fixed resolution requires a difference in some finite-region density matrix. Equality of the energy densities is far weaker.
 
 I give a convergent hierarchy of local equal-time tests for the lower edge of each energy-weighted spectrum, a first-moment identity tying the entire M star to the energy even for a nematic state, and small-torus checks at $J_2/J_1=0.12$. These restrict the extrapolations. They do not determine which limits the LE and HE states actually reach.
 
@@ -127,6 +129,8 @@ The two 18-site shapes change the available M intensity by a factor above five. 
 
 ## 5A. A width test using the measured LE pinning response
 
+Jiang et al. already fit these two moments linearly in $1/W$ in Supplement VII, Fig. S7(c), conclude order is absent or very weak and leave weak order versus a gapped $\mathbb Z_2$ state undecided. The additions here are the rotation constraint and a curvature sensitivity calculation. I have no independent curvature estimate. In particular widths 6 and 9 have different parity and could have different corrections. The branch bounds in Section 5B do not use this interpolation.
+
 I use [Jiang et al., Supplement VII and Fig. S7(a–c)](https://arxiv.org/pdf/2602.14892#page=17), specifically the **LE** branch at $J_2/J_1=0.12$. For width $W=6,9$ and length $2W$ the two ends have in-phase three-sublattice pinning with fields $(0.5,-0.25,-0.25)$ in units $J_1=1$. Let $m_W$ be the reported central magnitude of the local longitudinal moment after extrapolation in truncation error, averaged over XC and YC as in panel (c). I interpret the magnitude as that of the expectation value, since the operator absolute value of $S^z$ is identically $1/2$. These are graphical readings, not raw DMRG data. I use representative values 0.0215 and 0.0149, and vary them over illustrative reading windows $[0.0213,0.0217]$ and $[0.0144,0.0154]$. These are sensitivity ranges. They are not estimates of systematic DMRG errors.
 
 ### An exact rotation constraint
@@ -163,6 +167,37 @@ At the representative readings the linear continuation predicts $0.01160$, and t
 
 [Arithmetic](pinning.py) · [Output](pinning_output.txt). The script uses the graph readings above. It performs no new DMRG runs.
 
+## 5B. Spectral windows on the measured branches
+
+Use [Fig. 3(d,f,g,h), Eq. (2), note 74 and Supplement I](https://arxiv.org/pdf/2602.14892#page=5). The finite probe is the spin sum on the central $W\times W$ patch of an XC$W$-24 cylinder with the specified plane-wave phases. Use the paper's per-site normalization and its M average. For a stationary branch the patch has a **nonnegative measure on the entire real line**, even when some transitions go down in energy. Symmetry averages preserve positivity. The plotted response for broadening $\eta=0.1$ should approximate
+
+$
+S(x)=\int K_\eta(x-u)\,d\mu(u),\qquad
+K_\eta(v)=\frac{\eta}{\pi(v^2+\eta^2)}.
+$
+
+This adapts the window test (5) to resolvent data. For $0<c<b$ there is a direct certificate
+
+$
+\mu\big((c/2,(b+c)/2)\big)\ \ge\
+\pi\eta\, [S(c)-S(0)-S(b)]_+ . \tag{7}
+$
+
+To the left of the interval, the zero-frequency kernel dominates the central one. To the right, the kernel at $b$ dominates it. Inside the interval the difference of the three kernels is at most $1/(\pi\eta)$. Integration proves (7). Thus even a downward line broadened into the positive-frequency range cannot by itself generate a positive certificate. With a singlet reference, any certified weight is triplet weight.
+
+I read the marker centers against the ticks in Fig. 3, in units $J_1=1$. The triples are in the order $0,c,b$. The column $r$ gives a sensitivity allowance per ordinate. The floors below use worst-case shifts within those boxes, decreasing the contrast by $3r$. They are **conditional on the exact broadened values being in the boxes**. The boxes are deliberately wider than a typical marker-center reading uncertainty and do not certify DMRG convergence.
+
+| panel and branch | probe | $c,b$ | $S(0),S(c),S(b)$ | $r$ | open window | weight floor rounded down |
+|---|---|---|---|---:|---|---:|
+| d, LE XC6 | K | 0.4, 0.6 | 0.20, 2.95, 1.75 | 0.12 | (0.20, 0.50) | 0.2010 |
+| f, LE XC9 | K | 0.2, 0.4 | 0.35, 3.05, 1.62 | 0.12 | (0.10, 0.30) | 0.2261 |
+| g, HE XC6 | M | 0.4, 1.4 | 0.14, 0.67, 0.22 | 0.07 | (0.20, 0.90) | 0.0314 |
+| h, HE XC8 | M | 0.3, 0.6 | 0.04, 0.86, 0.31 | 0.07 | (0.15, 0.45) | 0.0942 |
+
+For any additional uniform DMRG or normalization error $s$ subtract $3\pi\eta s$ from each floor before rounding and clip at zero. The HE XC6 floor is the most fragile, disappearing with an additional 0.0334 error per ordinate. A common positive rescaling simply rescales the masses and leaves the positive-window conclusions unchanged. These constraints can be checked with the [authors' data archive](https://doi.org/10.5281/zenodo.18535976). I used the published curves. [Arithmetic](branch.py) · [Output](branch_output.txt). Run `python -B -I branch.py`.
+
+This tests parts (a) and (b) without identifying a peak with an eigenvalue. I excluded the shifted K point of XC8, the shifted HE probe on XC9 and the inaccessible M on XC9. A positive averaged M certificate applies to at least one contributing momentum. Even with a commensurate phase the spatial window mixes momenta, particularly along the finite axis. Thus the upper endpoints bound the **visible positive edge of the patch spectrum**. They give no lower bound on that edge, no ordering of the true gaps across widths and no extrapolation to a fixed momentum of the infinite plane. The LE pinning extrapolation is independent of these statements.
+
 ## Reproducing the local checks
 
 Run the following command in this directory with python 3.14.0, numpy 2.4.3, scipy 1.17.1. Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, MKL_NUM_THREADS and NUMEXPR_NUM_THREADS to 1 for a single-threaded run.
@@ -172,3 +207,4 @@ python -B -I -X utf8 check.py
 ```
 
 Compare standard output with [check_output.txt](check_output.txt). These are author checks. The analytical scope and assumptions are in the text above.
+
