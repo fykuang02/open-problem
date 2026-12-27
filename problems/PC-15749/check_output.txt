@@ -1,0 +1,2 @@
+I(X;Y|M) 0.1504071370  entropy contrast 0.1504071370
+single bit average 0.0501357123  CMI/T 0.0501357123

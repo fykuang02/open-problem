@@ -1,0 +1,5 @@
+p 7 N 6 R 336 kernel dimensions [0, 0, 2, 0]
+p 11 N 10 R 1320 kernel dimensions [2, 4, 2, 6]
+p 13 N 12 R 2184 kernel dimensions [0, 2, 0, 2]
+p 17 N 16 R 4896 kernel dimensions [0, 0, 4, 4]
+p 19 N 18 R 6840 kernel dimensions [2, 2, 6, 2]

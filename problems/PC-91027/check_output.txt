@@ -1,0 +1,5 @@
+3 missing multiplicities (2, 2, 2) exact gap 23537/8709120
+4 missing multiplicities (2, 3, 3) exact gap 54411904/17940234375
+5 missing multiplicities (3, 3, 4) exact gap 136377956373248/62933190930752373
+6 missing multiplicities (4, 4, 4) exact gap 3468615618427/2231254137176064
+integer simplex and strict gaps checked through k=25

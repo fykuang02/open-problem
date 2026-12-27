@@ -1,0 +1,5 @@
+receivers 2  norm 1.5000  fidelity bound 0.7500000
+receivers 3  norm 2.0000  fidelity bound 0.6666667
+receivers 4  norm 2.5000  fidelity bound 0.6250000
+receivers 5  norm 3.0000  fidelity bound 0.6000000
+receivers 6  norm 3.5000  fidelity bound 0.5833333

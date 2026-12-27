@@ -1,0 +1,3 @@
+L1, double connection bound: 0.020802566 1.908530270
+fixed path, upper bound: 0.718928305 0.895397422
+min posterior cut, lower bound: 0.311608671 0.137809187

@@ -1,0 +1,3 @@
+singleton eigenvectors 16
+two-dimensional cluster eigenvectors 2
+coefficient tail inequalities checked 18

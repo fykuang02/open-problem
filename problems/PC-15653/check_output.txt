@@ -1,0 +1,3 @@
+4 16 104 affine maps exact, KL bound verified
+8 64 800 affine maps exact, KL bound verified
+16 256 6272 affine maps exact, KL bound verified
