@@ -1,0 +1,2 @@
+support kernel, endpoint third derivative and dilated layer coefficient OK
+support upper using b < 5.635: 4.143210710

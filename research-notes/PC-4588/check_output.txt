@@ -1,0 +1,7 @@
+epsilon, action, min separation 1.00000000 0.22356834 0.09987551
+epsilon, action, min separation 0.10000000 0.13571625 0.09987551
+epsilon, action, min separation 0.00300000 0.10641397 0.06011677
+epsilon, action, min separation 0.00010000 0.10455978 0.06011677
+width multiple and squared residual bound 5 1.320e+01
+width multiple and squared residual bound 10 6.833e-16
+width multiple and squared residual bound 15 4.911e-43

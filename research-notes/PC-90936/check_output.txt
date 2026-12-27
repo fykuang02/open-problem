@@ -1,0 +1,16 @@
+q, Dq, sqrt coefficient: 0.15 0.33126294 0.38278198
+L=6 kappa, generator, mixed: 0.005 0.386542560 0.386542560
+L=6 kappa, generator, mixed: 0.25 0.581926879 0.581926879
+L=6 kappa, generator, mixed: 20.0 0.781940567 0.781940567
+q, Dq, sqrt coefficient: 0.6 0.83333333 0.08348999
+L=6 kappa, generator, mixed: 0.005 0.844563491 0.844563491
+L=6 kappa, generator, mixed: 0.25 0.866923327 0.866923327
+L=6 kappa, generator, mixed: 20.0 0.898788862 0.898788862
+q, Dq, sqrt coefficient: 0.95 0.98669263 0.00107113
+L=6 kappa, generator, mixed: 0.005 0.986835036 0.986835036
+L=6 kappa, generator, mixed: 0.25 0.987075512 0.987075512
+L=6 kappa, generator, mixed: 20.0 0.987481312 0.987481312
+fast rate, two-raise conditional success 0.0 1.000000000
+fast rate, two-raise conditional success 1.0 0.391215281
+fast rate, two-raise conditional success 20.0 0.166666671
+fast rate, two-raise conditional success 200.0 0.166666667

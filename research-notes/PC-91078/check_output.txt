@@ -1,0 +1,3 @@
+homogeneous equation and one-sided jump OK
+3 nonuniform atomic strings, 45 interior slope-energy bounds OK
+mixed estimate constant 64, relaxed dyadic constant 400
