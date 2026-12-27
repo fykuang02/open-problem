@@ -15,3 +15,5 @@
 27 December 2026, 20:30–20:32 UTC. The problem-number search of Physics Commons issues using the GitHub API returned no matching issue at the final check. From this directory the command `python -B -I -X utf8 check.py` reproduced [the saved output](check_output.txt) after line-ending normalization. The work remains subject to independent review.
 
 20:32–20:33 UTC. Compared the sphere constraint and the delta derivative with [Eqs. (A7)–(A9)](https://arxiv.org/pdf/2109.03063) during a second reading. Added the elementary series and Jacobian conventions to the comparison. The cause of the table discrepancy is not established.
+
+20:34 UTC. Used rational arithmetic to test a common second-order change of variable and independently substituted both pairs of volume coefficients into the direct pressure formulas. The printed coefficients reproduce the first two cell estimates in Table I. Added this comparison, keeping the discrepancy unresolved.

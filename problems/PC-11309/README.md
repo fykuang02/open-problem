@@ -281,6 +281,8 @@ The constant and linear entries agree with the $D_3$ row of [Table II of the acc
 
 The difference also survives a common reparametrization $\epsilon=t+\beta t^2+O(t^3)$. If $a,b$ are the linear and quadratic coefficients of a volume, the new quadratic coefficient is $b+\beta a$. Reading both tabulated entries as second derivatives requires $\beta=0$ from the singleton and $\beta=132509/295232$ from the pair. Reading both entries as quadratic coefficients instead requires $47/30$ and $1592203/590464$, respectively. In particular, a common change of this form and a factorial convention do not suffice.
 
+There is a further check on how the table is used. For $V=c+a\epsilon+b\epsilon^2+\cdots$ the single-cell and **direct** pair conventions of (A2), (A4) and (21) give $\kappa_1=(2b/c-a/c-(a/c)^2)/3$. Using the two entries of Table II as $b$ reproduces the $D_3$ entries of Table I to the printed precision, $587/960=0.61146\ldots$ and $1458018281/659501136=2.21079\ldots$. With the Taylor coefficients above the same calculation gives $211/960=0.21979\ldots$ and $685360159/1319002272=0.51960\ldots$. The second column in this comparison uses a direct pair approximation, distinct from summing recursive pair weights.
+
 One way to check conventions against [Appendix A, Eqs. (A7)–(A9)](https://arxiv.org/pdf/2109.03063) is to put $u=w\cdot z$ and $p=(|z|^2-u^2)/2$ for a unit bond $w$ and relative displacement $z$. Direct expansion gives
 
 $$
