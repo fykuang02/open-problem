@@ -1,0 +1,6 @@
+R, disk, offset 1/8, crossover, offset sqrt(R): 8.1250000 0.0002158 0.8034209 0.7956106 1.9249716
+R, disk, offset 1/8, crossover, offset sqrt(R): 16.1250000 0.0000548 0.7995476 0.7956106 1.7559948
+R, disk, offset 1/8, crossover, offset sqrt(R): 32.1250000 0.0000138 0.7975872 0.7956106 1.8586688
+R, disk, offset 1/8, crossover, offset sqrt(R): 48.1250000 0.0000062 0.7969301 0.7956106 1.9002919
+Ginibre perimeter coefficient 0.1591549431
+lattice lower bound on disk mean square 0.0005200807366
