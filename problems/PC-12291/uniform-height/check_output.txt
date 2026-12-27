@@ -1,0 +1,4 @@
+branching 2 to 2 heights 1 to 96 cells 62172 depth 16 largest center 2
+branching 3 to 3 heights 1 to 72 cells 26635 depth 15 largest center 3
+branching 4 to 4 heights 1 to 64 cells 18736 depth 14 largest center 4
+branching 5 to infinity heights 1 to 36 cells 393905 depth 13 largest center 6142
