@@ -1,0 +1,3 @@
+Conditional Pauli commutators checked 3840
+Two-fold lists including plateaus checked 18128
+Entropy exponent < 0.12 and union-bound tail small
