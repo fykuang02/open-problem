@@ -1,0 +1,22 @@
+colors 2 max absolute moment error 4.4e-16 shortest interval/T after merging 0.10160817
+colors 4 max absolute moment error 5.6e-16 shortest interval/T after merging 0.04834870
+colors 8 max absolute moment error 1.3e-15 shortest interval/T after merging 0.02347915
+colors 16 max absolute moment error 2.4e-15 shortest interval/T after merging 0.01155269
+switch fractions 0.101608172 0.351608172 0.648391828 0.898391828
+J/Omega    unprotected  midpoint    balanced
+0.01000   0.0003466913   9.999617e-05   2.43488e-11
+0.02000   0.00138618   0.0003999387   3.895776e-10
+0.05000   0.008638061   0.002497606   1.521699e-08
+0.09450   0.03057823   0.008899747   1.941328e-07
+0.10000   0.03418972   0.00996176   2.434214e-07
+0.20000   0.1311216   0.03939172   3.891514e-06
+0.40000   0.4439896   0.1504917   6.205737e-05
+q 2 J/Omega 0.002 x=0.0604220 site <= 0.0001308355 pair TV <= 0.000261671
+q 2 J/Omega 0.005 x=0.1510549 site <= 0.002093927 pair TV <= 0.004187854
+q 2 J/Omega 0.008 x=0.2416879 site <= 0.0115007 pair TV <= 0.0230014
+q 4 J/Omega 0.002 x=0.0604220 site <= 2.332584e-05 pair TV <= 4.665167e-05
+q 4 J/Omega 0.005 x=0.1510549 site <= 0.0008548498 pair TV <= 0.0017097
+q 4 J/Omega 0.008 x=0.2416879 site <= 0.006529723 pair TV <= 0.01305945
+q 8 J/Omega 0.002 x=0.0604220 site <= 1.602882e-05 pair TV <= 3.205764e-05
+q 8 J/Omega 0.005 x=0.1510549 site <= 0.0007383508 pair TV <= 0.001476702
+q 8 J/Omega 0.008 x=0.2416879 site <= 0.006006618 pair TV <= 0.01201324

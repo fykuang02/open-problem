@@ -73,6 +73,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-2560](problems/PC-2560/README.md) | Statistical physics | A sharp stretched-exponential tail for the free-end equilibrium spectrum | [#7421](https://github.com/OpenRSI-Foundation/physics-commons/issues/7421) |
 | [PC-2561](problems/PC-2561/README.md) | Statistical physics | A length-uniform resolvent estimate and positive equilibrium work for the unpinned quartic chain | [#7522](https://github.com/OpenRSI-Foundation/physics-commons/issues/7522) |
 | [PC-2600](problems/PC-2600/README.md) | Condensed matter | A capacitive bound on phase-slip damping and a test using two increases of capacitance | [#10803](https://github.com/OpenRSI-Foundation/physics-commons/issues/10803) |
+| [PC-2680](problems/PC-2680/README.md) | Atomic and molecular | A phase sequence to protect site and level labels during Rydberg shelving | Prepared |
+| [PC-2685](problems/PC-2685/README.md) | Atomic and molecular | A width penalty and an energy test for collective Rydberg strings | Prepared |
 | [PC-2687](problems/PC-2687/README.md) | Optics & photonics | How a delayed surface signal can replace a localized width plateau | Prepared |
 | [PC-2709](problems/PC-2709/README.md) | Statistical physics | Two nested susceptibility measures and a logarithmic current coefficient for the SU(3) permutation chain | Prepared |
 | [PC-2850](problems/PC-2850/README.md) | Nonlinear dynamics | Separated late-time intensity laws in a slowly varying ergodic NLS ensemble | [#5863](https://github.com/OpenRSI-Foundation/physics-commons/issues/5863) |
@@ -90,6 +92,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-3090](problems/PC-3090/README.md) | Optics & photonics | Separating static broadening from the nonlinear edge linewidth | Prepared |
 | [PC-3120](problems/PC-3120/README.md) | Mathematical physics | Sharp consecutive Dirichlet eigenvalue ratios for all indices in dimensions four and five | [#5367](https://github.com/OpenRSI-Foundation/physics-commons/issues/5367) |
 | [PC-3121](problems/PC-3121/README.md) | Mathematical physics | A quantitative local ball inequality for the excitation sum in every dimension above two | [#5405](https://github.com/OpenRSI-Foundation/physics-commons/issues/5405) |
+| [PC-3258](problems/PC-3258/README.md) | Statistical physics | Which non-Gaussian cages can lower the HNC hard-sphere arrest density? | Prepared |
 | [PC-3284](problems/PC-3284/README.md) | Optics & photonics | Prefix phase control of paired peaks in finite stealthy stacks | [#6467](https://github.com/OpenRSI-Foundation/physics-commons/issues/6467) |
 | [PC-3305](problems/PC-3305/README.md) | Condensed matter | A superdiffusive lower bound through a weak-coupling time window in the J1-J2 chain | [#5496](https://github.com/OpenRSI-Foundation/physics-commons/issues/5496) |
 | [PC-3307](problems/PC-3307/README.md) | Condensed matter | Isotropy forces a Gaussian limit for independent scalar channels in a common frame | [#5437](https://github.com/OpenRSI-Foundation/physics-commons/issues/5437) |
@@ -255,11 +258,14 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-7157](problems/PC-7157/README.md) | Mathematical physics | A conditional nonlinear temperature law for the acoustic FPUT kinetic equation | Prepared |
 | [PC-7158](problems/PC-7158/README.md) | Nonlinear dynamics | Two slow clocks and failure of occupation closure on a resonant travelling pair | [#6533](https://github.com/OpenRSI-Foundation/physics-commons/issues/6533) |
 | [PC-7159](problems/PC-7159/README.md) | Statistical physics | Endpoint-force bounds and quantitative propagation of the bath corrector in an anharmonic chain | Prepared |
+| [PC-7212](problems/PC-7212/README.md) | Optics and photonics | Exact connected correlations across a driven chiral qubit chain at finite excitation density | Prepared |
 | [PC-7215](problems/PC-7215/README.md) | Optics & photonics | Size-uniform photon bounds with exact Kerr dynamics | Prepared |
 | [PC-7232](problems/PC-7232/README.md) | Condensed matter | Exchange detects the residual homotopy obstruction in two dimensions | [#6772](https://github.com/OpenRSI-Foundation/physics-commons/issues/6772) |
 | [PC-7261](problems/PC-7261/README.md) | Mathematical physics | An anisotropic kinetic upper bound and a sharp limitation of applying March–Young in each channel | Prepared |
 | [PC-7347](problems/PC-7347/README.md) | Quantum physics | Local spin transitions give exact finite-size corrections and non-Gaussian block correlations | [#7979](https://github.com/OpenRSI-Foundation/physics-commons/issues/7979) |
 | [PC-7349](problems/PC-7349/README.md) | Quantum physics | A fixed-frequency normalization law and a width bound for the spin-one quadrupole plateau | Prepared |
+| [PC-7357](problems/PC-7357/README.md) | Statistical physics | Exponential multiplicity of isolated slab tilings and upper-tail entropy of flip-component weights | Prepared |
+| [PC-7360](problems/PC-7360/README.md) | Statistical physics | A volume-order twist variance lower bound for all growing boxes and a standardized local CLT for tall ones | Prepared |
 | [PC-7374](problems/PC-7374/README.md) | Statistical physics | Harmonic fluctuations of the point-source sleeper mass | [#6195](https://github.com/OpenRSI-Foundation/physics-commons/issues/6195) |
 | [PC-7376](problems/PC-7376/README.md) | Statistical physics | Conditional exchanges and positive entropy in every line limit | Prepared |
 | [PC-7379](problems/PC-7379/README.md) | Statistical physics | Vacancy comparison with a traced exterior and simultaneous word frequencies for wired ARW | [#5865](https://github.com/OpenRSI-Foundation/physics-commons/issues/5865) |
@@ -309,6 +315,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-8432](problems/PC-8432/README.md) | Nonlinear dynamics | A persistent peak and necessary density passages in a disordered reciprocal Kerr chain | Prepared |
 | [PC-8433](problems/PC-8433/README.md) | Nonlinear dynamics | Polynomial intensity bounds and a local resonance test in a nonreciprocal Kerr chain | Prepared |
 | [PC-8454](problems/PC-8454/README.md) | Statistical physics | A conserved height residue controls entire critical sandpile basins | [#6443](https://github.com/OpenRSI-Foundation/physics-commons/issues/6443) |
+| [PC-8527](problems/PC-8527/README.md) | Statistical physics | An explicit exponential-tail interval for honeycomb loops at 0 < n < 1 | Prepared |
 | [PC-8530](problems/PC-8530/README.md) | Statistical physics | Recovering ground-state multiplicity by vanishing independent noise | Prepared |
 | [PC-8534](problems/PC-8534/README.md) | Statistical physics | Coalescence of finitely dependent planar arrows with possible sinks | Prepared |
 | [PC-8538](problems/PC-8538/README.md) | Statistical physics | A conserved transfer-matrix sign obstructs XXZ end-spin equilibration at large field | [#7982](https://github.com/OpenRSI-Foundation/physics-commons/issues/7982) |
@@ -323,6 +330,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-8776](problems/PC-8776/README.md) | Statistical physics | Finite tests for a strictly faster interface | Prepared |
 | [PC-8778](problems/PC-8778/README.md) | Statistical physics | Two different finite-size powers in a twisted interacting fermion ring | Prepared |
 | [PC-8779](problems/PC-8779/README.md) | Statistical physics | Off-diagonal ETH in shrinking frequency windows from a positive-filter concentration bound | [#7983](https://github.com/OpenRSI-Foundation/physics-commons/issues/7983) |
+| [PC-8780](problems/PC-8780/README.md) | Statistical physics | A logarithmic spatial entropy deficit is necessary for a balanced quantum disentangled liquid | Prepared |
 | [PC-8835](problems/PC-8835/README.md) | Nonlinear dynamics | Finite entropy crossing in a four-wave model of mixed FPUT equipartition | Prepared |
 | [PC-8836](problems/PC-8836/README.md) | Nonlinear dynamics | A curvature bound on additive higher-order rates in the quintic chain | Prepared |
 | [PC-8838](problems/PC-8838/README.md) | Nonlinear dynamics | A superpolynomial lower bound on equipartition time in a pinned random-mass chain | Prepared |
@@ -399,6 +407,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-11126](problems/PC-11126/README.md) | Condensed matter | Strictly flat XXX preparations with a long equilibrium window and a distant transfer covariance | Prepared |
 | [PC-11158](problems/PC-11158/README.md) | Quantum information | One bath observable per spin can suffice after generic perturbations | Prepared |
 | [PC-11160](problems/PC-11160/README.md) | Quantum information | A logical erasure obstruction at constant time, without a bound on the number of encoded spins | Prepared |
+| [PC-11306](problems/PC-11306/README.md) | Statistical physics | Second-virial hard-sphere entropy with exponentially small relative error up to scaled density c d | Prepared |
+| [PC-11309](problems/PC-11309/README.md) | Statistical physics | A uniform pinning bound and the exact straight-segment sum for FCC hard spheres | Prepared |
 | [PC-11345](problems/PC-11345/README.md) | Condensed matter | Local tests of the two spectral branches at exact K and M | Prepared |
 | [PC-11350](problems/PC-11350/README.md) | Quantum information | Removing logical-sector dependence from three long-range mutual informations | Prepared |
 | [PC-11482](problems/PC-11482/README.md) | Statistical physics | How a covariant state-selection rule can change the MAS exponent | Prepared |

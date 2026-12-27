@@ -1,0 +1,34 @@
+Four distinct levels, adding (1,4): gain/J >= 0.218167846 (rounded down)
+N=3 M=5 w/J=1/6 scale=24 steps=1600
+  (dimension,negative pivots) ++,+-,-+,-- [(39, 1), (36, 0), (24, 0), (26, 0)]
+  z/scale=49/24 Perron/scale=2.103097193132 gap/J lower bound (rounded)=0.0614305265
+  trial infidelity < 1e-20
+  max purity=0.800851247 biseparable overlap<=0.8950000001
+  biseparable energy/J >= -2.096647 (rounded down)
+  P(width>=4)=0.021580086
+  distance P0 P1 P2 P3 P4 mean_square
+  1 0.213055114 0.681089874 0.099863475 0.005821702 0.000169835 1.135656453
+  2 0.318662253 0.520715867 0.149814770 0.010473671 0.000333440 1.219573019
+N=4 M=5 w/J=1/6 scale=216 steps=2600
+  (dimension,negative pivots) ++,+-,-+,-- [(169, 1), (156, 0), (144, 0), (156, 0)]
+  z/scale=425/144 Perron/scale=3.021539801682 gap/J lower bound (rounded)=0.0701509128
+  trial infidelity < 1e-20
+  max purity=0.827717186 biseparable overlap<=0.9100000001
+  biseparable energy/J >= -3.015227 (rounded down)
+  at k_B T/J <= 0.007, Gibbs energy excess/J < 0.002
+  P(width>=4)=0.049593499
+  distance P0 P1 P2 P3 P4 mean_square
+  1 0.224881800 0.669490403 0.099501060 0.005972733 0.000154003 1.123713297
+  2 0.332794136 0.510733679 0.145213587 0.010970546 0.000288052 1.194931775
+  3 0.322521377 0.512267254 0.149104231 0.015581517 0.000525621 1.257327760
+N=4 M=5 w/J=1/3 scale=216 steps=1500
+  (dimension,negative pivots) ++,+-,-+,-- [(169, 1), (156, 0), (144, 0), (156, 0)]
+  z/scale=185/48 Perron/scale=4.026318282792 gap/J lower bound (rounded)=0.1721516161
+  trial infidelity < 1e-20
+  max purity=0.909735085 biseparable overlap<=0.9540000001
+  biseparable energy/J >= -4.018400 (rounded down)
+  P(width>=4)=0.108080238
+  distance P0 P1 P2 P3 P4 mean_square
+  1 0.242577388 0.608803487 0.131729791 0.015965442 0.000923891 1.294193892
+  2 0.310639436 0.492665618 0.170321837 0.024864157 0.001508952 1.421873607
+  3 0.305825376 0.478651376 0.180577832 0.032575750 0.002369666 1.532059110

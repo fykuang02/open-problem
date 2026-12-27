@@ -1,0 +1,7 @@
+n=0.01  through 0.541230  margin > 8290 e-10
+n=0.10  through 0.541537  margin > 52493 e-10
+n=0.25  through 0.542056  margin > 32676 e-10
+n=0.50  through 0.542938  margin > 31901 e-10
+n=0.75  through 0.543843  margin > 18513 e-10
+n=0.99  through 0.544734  margin > 39445 e-10
+polygon interiors, admissible mask/background tests 94 3274
