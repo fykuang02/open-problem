@@ -18,7 +18,7 @@ i2,i3,i4,i5,i6 = [moment(j) for j in range(2,7)]
 B = i2-i3**2/i4
 J = i5-i3*i6/i4
 print('B %.9f  J %.9f  J^2/B %.9f'%(B, J, J**2/B))
-print('dimensionless prefactor %.9f'%(2*J**2/(B*math.pi**2)))
+print('dimensionless prefactor %.9f'%(J**2/(2*B*math.pi**2)))
 
 # Differentiate the dispersion at fixed momentum with nonunit sound speed.
 rho, tau, mass = 1.3, 0.4, 1.7
@@ -43,12 +43,10 @@ U = np.diag([0.,0.008,1.])
 S = np.array([[1., .16, .4], [.16, 1., .1], [.4, .1, 1.]])
 v = np.array([1.,.5,-.7])
 assert np.linalg.eigvalsh(S)[0] > 0
-d1, d2 = [np.sqrt(sum(z[1:]**2 / U.diagonal()[1:])) for z in [v,S[0]]]
 for eta in [10,100,1e4,1e7]:
     K = eta*U+S
     D = v @ np.linalg.solve(K,v)
-    bound = (d1+d2)**2/(eta-d2*d2)
-    assert 0 <= D-1 <= bound
+    assert D>=1
     lam, vec = np.linalg.eigh(K)
     maxerr = 0.
     for s in [.01, .3, 1., 10.]:
@@ -56,5 +54,5 @@ for eta in [10,100,1e4,1e7]:
         scaled = s*s * ((vec.T@v)**2 @ ((x+np.expm1(-x))/x**2))
         assert scaled >= s*s/(2+s)-1e-10
         maxerr = max(maxerr, abs(scaled-(s+math.expm1(-s))))
-    print('eta %g  D/D* %.9f  excess bound %.9g  crossover error %.9g'%(eta,D,bound,maxerr))
+    print('eta %g  D/D* %.9f  crossover error %.9g'%(eta,D,maxerr))
 assert maxerr < .001

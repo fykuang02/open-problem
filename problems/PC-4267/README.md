@@ -1,16 +1,20 @@
-# PC-4267 · A quantitative spin constraint on charge-stripe scaling at one-eighth doping
+# PC-4267 · Sharpening a transverse spin exponent bound for Hubbard stripe tests
 
 [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-004267/)
 
 [Xiao et al., discussion on page 11](https://arxiv.org/pdf/2202.11741#page=11) describe the alternatives of commensurate charge order and an intermediate algebraic phase, and ask whether spin correlations might also be algebraic. Here is a necessary condition on the latter scenario. It applies to the unpinned periodic nearest-neighbor square Hubbard model of the question, $U=8t$, density $7/8$, at every fixed $T>0$. Use the Gibbs trace at fixed total particle number, summing spin sectors, or a spin-symmetric grand-canonical trace.
 
-**Spin exponent bound.** Uniformly in the side and in the separation $r$ measured with torus distance, one has
+[Koma and Tasaki, Eq. (6) and footnote 9](https://arxiv.org/pdf/cond-mat/9709068) already give a two-dimensional transverse spin bound $|x-y|^{-\alpha f(\beta)}$ at every density and finite temperature for sufficiently large distances, with $f(\beta)\sim1/\beta$ at low temperature. Their printed nearest-neighbor $\alpha=1/(2\pi t)$ gives about $0.16\,T/t$ in that limit. Their bound applies to $\langle S^1_xS^1_y+S^2_xS^2_y\rangle$ under the stated field hypothesis, including zero field. In the present spin-symmetric ensemble this equals $\langle S^+_x S^-_y\rangle$. Thus the lower bound on an algebraic spin exponent proportional to temperature was already known. The change here is quantitative.
+
+**Improved coefficient.** Uniformly in the side and in the separation $r$ measured with torus distance, one has
 $$
 |\langle S^+_x S^-_y\rangle|\le C_T(1+r)^{-\gamma},
 \qquad \gamma=0.653\,T/t.
 \tag{1}
 $$
 The same exponent works for a Cartesian spin component by symmetry. It applies to any modulation wave vector. In particular an algebraic spin envelope with nonvanishing peaks requires $\eta_s\ge\gamma$, allowing subpower corrections. We use the [Koma–Tasaki complex rotation method](https://arxiv.org/abs/cond-mat/9709068), with a spatially resolved free-fermion kinetic bound and a noncircular trial profile. The same argument controls the fourth moments needed to test a quadratic description of charge order.
+
+For an intermediate comparison, the bondwise kinetic norm bound in (3) below is $2t\sum_e(\cosh\nabla_e\phi-1)$. Two disjoint circular log profiles with opposite signs and slopes of magnitude $\lambda$ have total squared-gradient sum $4\pi\lambda^2\log r+O_\lambda(1)$. This follows by summing $|\nabla\log|x||^2=|x|^{-2}$ on lattice annuli with bounded inner cutoff. The discretization errors of order $|x|^{-3}$ and fourth powers are summable, and the outer cutoff contributes bounded error. Optimizing $4\lambda-4\pi\beta t\lambda^2$ gives $1/(\pi\beta t)$, about $0.32\,T/t$. This comparison is distinct from the constant printed in their footnote. Section 2 improves the bondwise estimate.
 
 ## Implications for two possible spin-charge relations
 
@@ -25,7 +29,7 @@ Take stripes normal to $x$, charge wave vector $Q=(\pi/4,0)$ and one spin satell
   $$
   Thus if $\langle|C_R|^2\rangle=R^{-\eta_c+o(1)}$ with $\eta_c<2\gamma$, any bounded coefficient times the square of the block spin amplitude is negligible in relative mean-square norm. For example at the clock locking exponent $1/16$ this happens when $T/t>1/(32\cdot0.653)$ in this range. It always happens in true charge order at positive temperature in this range. This tests a relation between **block averages**. It allows a local composite of two nearby spins to order.
 
-These statements leave open a spin sector with faster algebraic decay or finite correlation length. Neither the emergence of the clock theory nor the actual transition temperature is assumed in the bounds. The reported inequality $T_c/t<0.1$ alone cannot decide these tests.
+These statements leave open a spin sector with faster algebraic decay or finite correlation length. Neither the emergence of the clock theory nor the actual transition temperature is assumed in the bounds. The reported inequality $T_c/t<0.1$ alone cannot decide these tests. Any positive spin exponent bound already obstructs a nondecaying spin amplitude in the single-phase hypothesis. The factor $2.612$ and the displayed clock thresholds require the larger coefficient here. The block test uses the additional four-point estimate, which cannot be inferred from a two-point bound alone. Its numerical exclusion range $\eta_c<1.306\,T/t$ uses the improved coefficient, whereas exclusion at $\eta_c=0$ only needs a positive decay exponent in that four-point estimate.
 
 ## 1. Removing the anti-Hermitian term
 

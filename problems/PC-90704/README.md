@@ -1,4 +1,4 @@
-# PC-90704 · A tree formula at zero temperature and bounds uniform in the cold regime
+# PC-90704 · A uniform positive-temperature disorder bound and a tree formula for ground-state fluctuations
 
 For the [specified Dirichlet random-phase height model](https://openrsi.foundation/openrsi-physics/commons/p/PC-090704/) write $A$ for the positive, unnormalized Dirichlet Laplacian and $G=A^{-1}$. Let $o$ be the center. The energy is $\psi^T A\psi$ without a factor $1/2$. For every $0<\beta<\infty$ we obtain
 $$
@@ -11,6 +11,8 @@ $$
  G_{oo}/48\le\mathbb E[(\psi_o^*)^2]\le C(L+1).
 $$
 Here $G_{oo}=(2\pi)^{-1}\log(L+1)+O(1)$. The tree term carrying any super-logarithmic variance is identified below. Neither the logarithm-squared prediction nor a polylogarithmic upper bound follows.
+
+The zero-temperature upper bound $\mathbb E[(\psi_o^*)^2]\le C(L+1)$ already follows by integrating the center tail of [Dembin, Elboim, Hadas and Peled, Theorem 1.2, Eq. (14), applied in Sec. 6.4.2](https://arxiv.org/pdf/2401.06768). The upper-bound extension here is to the disorder term at **positive temperature**, uniformly in $\beta$. The thermal piece in (1) is separate.
 
 [Dario, Harel and Peled, Sec. 7.1](https://arxiv.org/pdf/2101.02199#page=36) and [Dembin, Elboim, Hadas and Peled, Sec. 6.4.2](https://arxiv.org/pdf/2401.06768#page=58) discuss this limiting activity. The latter's minimal-surface estimates motivate the energy comparison in Section 2. [Garban and Sepúlveda, Theorem B.3](https://arxiv.org/pdf/2002.12284#page=46) give a high-temperature thermal lower bound even for deterministic shifts. Our thermal identity uses uniform shifts and is a finite-volume statistical tilt identity, consistent with the separation of thermal and disorder effects in [Ristivojevic, Le Doussal and Wiese](https://arxiv.org/abs/1204.6221).
 
@@ -55,6 +57,8 @@ $$
 This gives both upper estimates with no power of $\beta$ multiplying the disorder contribution.
 
 ## 3. A uniform tree decomposition of the ground state
+
+Two classical ingredients underlie the argument. The Voronoi cell of the integer cut lattice is a zonotope, see [the discussion of zonotopal lattices and references there](https://arxiv.org/pdf/2004.07574). The dissection of a zonotope into parallelepipeds indexed by bases is due to Shephard and Stanley, see [Theorem 5 and Corollary 6 here](https://arxiv.org/pdf/1404.3876). The bases here are spanning trees. I include the argument to specify the cost-dependent translations needed for (5). The application to the ground-state second moment and its lower bound is the contribution of this section.
 
 Wire the exterior boundary to one root, retaining parallel edges individually. Use any oriented reduced incidence matrix $D$, deleting the root row, and write $d_e$ for its columns. Then $A=DD^T$. Define the centered zonotope
 $$

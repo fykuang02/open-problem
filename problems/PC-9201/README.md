@@ -1,10 +1,10 @@
-# Slow-mode expectation values and entropy production in the mixed-field Ising chain
+# PC-9201 · Support and frequency dependence of an initial entropy-slope test
 
 [Physics Commons PC-9201](https://openrsi.foundation/openrsi-physics/commons/p/PC-009201/) · Partial result
 
-For $H=\sum(ZZ+X+0.4Z)$ I test a specific proposal. Use the initial expectation values of slow **translation-invariant eigenmodes of the restricted commutator-norm quadratic form** supported through six sites, plus energy and initial entropy, to predict entanglement growth. The precise mode selection below permits any combination of eigenmodes with root-mean-square frequency at most $0.85$ in flip units.
+For $H=\sum(ZZ+X+0.4 Z)$ I test which initial slopes can be distinguished by the means of translation-invariant commutator eigenmodes together with energy and initial entropy. **This tests only the derivative at zero.** Through width six I obtain an exact exclusion for speeds at most 0.85. At that same cutoff the pair becomes distinguishable at widths seven and eight. With the more restrictive speed 0.5 the numerical obstruction persists through width eight, retaining nontrivial even modes. None of these cutoffs is a fitted relaxation rate.
 
-I find two thermodynamic-limit preparations at energy density $0.19$, with identical half-chain entropy in $(0.080,0.081)$ and identical means for **all** those modes. Their initial entropy derivatives have opposite signs and differ by more than $1.078$ nats per unit time. One preparation is near the quoted orbit section. I also compute how well these modes separate the published slow and fast preparations after matching their energies. The result excludes prediction of the full early growth curves by this list of means across the ensemble. It does not rule out dependence of the later velocity on those same modes.
+The two conjugate preparations have energy density $0.19$ and equal initial entropy in $(0.080,0.081)$. Their slopes differ by more than 1.078 nats per unit time. Opposite signs alone follow from time reversal because the Hamiltonian is real. The calculation identifies which *restricted lists* of initial means fail to see that sign change. I withdraw any conclusion about predicting growth over a finite time window, including the times in Fig. 7 of the source. The [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/8685) reports a reversal of the entropy ordering by time 0.5.
 
 ## 1. The entropy derivative at arbitrary phases
 
@@ -76,6 +76,17 @@ $$
 $$
 
 This implies positive definiteness by the operator-norm bound and forces $D$ invertible. The initial sparse Gram product is safe since there are fewer than $10^5$ rows and each column has absolute sum at most $6(5+2)+7\cdot5$. The dense products have explicit integer overflow checks and the final squares use arbitrary precision. This proves the speed exclusion independent of the displayed numerical eigenvalues. Consequently every mean in the stated spectral subspace agrees on the conjugate pair. Even a nonlinear predictor of the initial slope using only these data must err by more than $0.539$ on at least one of the pair. The result concerns the span of selected eigenmodes. A general trial operator with small average speed could mix a fast odd component into an even slow one.
+
+### Varying support and speed
+
+Width six and $17/20$ specify a finite algebraic test. Six is the last width in this scan with the odd sector above 0.85. The rational cutoff lies just below its measured minimum 0.86177 and makes the integer certificate simple. Neither choice has a claim to physical universality. To separate the effects, I repeated the diagonalization at widths seven and eight and also tested a common tighter cutoff $1/2$. The latter corresponds to a two-time-unit scale for the tracial bound $\|Q(t)-Q\|_*\le |t|\|i[H,Q]\|_*$ by integration, with $\|Q\|_*=1$. This bound controls a tracial norm, without implying thermalization at that time.
+
+| Width | Lowest odd speed | Odd count below 0.85 | Conjugate contrast at 0.85 | Positive even count below 0.5 |
+|---:|---:|---:|---:|---:|
+| 7 | 0.69173 | 5 | 0.13186 | 7 |
+| 8 | 0.56158 | 38 | 0.40524 | 12 |
+
+The contrast is the norm of the difference of the per-site mean vectors in the selected orthonormal subspace. Since all odd means reverse sign it is computed from twice one state's odd projection. The width-seven and width-eight checks use sparse floating-point diagonalization with the full commutator output, expanding the requested eigenvalue count until it passes the cutoff. The residual is checked explicitly. These checks reproduce the reviewer's wider-support diagnosis. At cutoff 0.5 the odd count is zero at both widths, so this tighter selection still fails to predict the initial derivative even with the extra sites. These wide-support statements are numerical, without the integer certificate used above. See [ranges.py](ranges.py) and [output](ranges_output.txt). Run python -I -B -X utf8 ranges.py with NumPy, SciPy and threadpoolctl.
 
 ## 4. Contrast on the slow and fast examples
 

@@ -1,8 +1,8 @@
-# PC-9420 · A finite-coupling ray coefficient and a logarithmic phase from two particles
+# PC-9420 · A two-particle derivation of the connected thermal ray coefficient with bounded remainder
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-009420/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-In the homogeneous thermal case I compute a **connected fugacity coefficient before taking the ray limit**. Besides the leading linear-in-time attenuation it contains a logarithmic phase whose coefficient is the same at every fixed positive interaction. This provides two tests of a proposed finite-density hydrodynamic formula. I do not establish the interchange of low fugacity and long time.
+I compute the connected second thermal activity coefficient of the homogeneous gas at fixed time, then prove an $O(1)$ ray remainder after subtracting the two secular terms. The linear rate is already in Granet. The logarithmic phase is consistent with the low-filling expansion of the power in the long-time formulas discussed in Section 4. The contribution here is a direct two-particle derivation with the opposite order of limits. I do not prove uniformity in filling or infer the full finite-density asymptotics.
 
 Use $\hbar=2m=1$, so the two-particle interaction is $2c\delta(x_1-x_2)$ with $c>0$. Time evolution uses $H$, with the chemical potential entering only the Gibbs weight. Let $z$ be the activity and write $G=zG_1+z^2G_2+\cdots$ for $\langle\Psi^\dagger(x,t)\Psi(0,0)\rangle$, with connected coefficients on the infinite line. Put $w=\beta-it$ and $g_w(x)=(4\pi w)^{-1/2}e^{-x^2/(4w)}$, with principal square roots. For every fixed real $v$ and $\beta>0$,
 
@@ -22,6 +22,8 @@ A(v,c)=-2\int_{\mathbb R}\frac{dk}{2\pi}e^{-\beta k^2}
 |v-2k|\frac{c}{c+i|v/2-k|}.
 \tag{2}
 $$
+
+The coefficient $A(v,c)$ is already the time-linear exponent in [Granet, Eq. (75)](https://arxiv.org/pdf/2010.11184) evaluated at $x=vt$, rapidity $v/2$ and first thermal rapidity density $ze^{-\beta k^2}/(2\pi)$, after stripping $zt$. Indeed for $d=|k-v/2|$ the real and imaginary coefficients multiplying $|v-2k|$ in the two exponential factors are $-2c^2/(c^2+d^2)$ and $2icd/(c^2+d^2)$. They sum to $-2c/(c+id)$.
 
 The ratio is exactly the coefficient of $z$ in $\log[G/(zG_1)]$. Equation (2) uses the first thermal rapidity density $z e^{-\beta k^2}/(2\pi)$ after removing $z$. Its real part is negative. For $c\to\infty$ it gives the dilute impenetrable rate coefficient $-2\int |v-2k|e^{-\beta k^2}dk/(2\pi)$. The linear coefficient tends to zero as $c\downarrow0$ but the logarithmic term is nonuniform there. At $c=0$ there is only the bounded free exchange ratio.
 
@@ -112,7 +114,37 @@ Both sides of $y=0$ contribute. The fixed choice of time unit changes only the b
 
 ## 4. Relation to existing limits and checks
 
-[Granet, Eq. (75)](https://arxiv.org/pdf/2010.11184) gives a leading low-density expression from a form-factor expansion. The collision dependence in (2) has that physical setting. Here I evaluate the full connected second thermal coefficient directly, including the tail term and an $O(1)$ ray remainder after subtraction of the secular terms. [Pâţu and Klümper](https://arxiv.org/abs/1211.4200) treat the static thermal correlation lengths. [Senese and Essler](https://arxiv.org/abs/2508.17908) compute finite-temperature and GGE spectra by sampling. [The hydrodynamics perspective](https://arxiv.org/abs/2311.03438) motivates expressing asymptotics through macroscopic data. The numerical study and equal-time result concern different limits from (1).
+**Operator ordering.** The two ray papers below study $g(x,t)=\langle\Psi(x,t)\Psi^\dagger(0,0)\rangle$. We use $G$ with the creation field at $(x,t)$. With the chemical potential in the trace alone, the thermal relation at real time is
+$$
+ G(x,t)=z\,\overline{g(x,t-i\beta)}.
+$$
+Indeed a transition from $n$ to $n+1$ particles in $g$ has phase $e^{i(E_n-E_{n+1})t}$. The imaginary shift followed by multiplication by $z$ replaces its initial thermal weight by the final one. Conjugation reverses the matrix elements and the phase. If a chemical potential is also included in the generator, remove the resulting elementary phase before making this comparison.
+
+**Infinite coupling.** [Göhmann, Kozlowski, Minin and Weiße, Eqs. (34), (37)–(38)](https://arxiv.org/pdf/2611.08350#page=10) give the small-filling branch in terms of $\omega(k)=-\log(1-2\vartheta(k))/\pi$ and report agreement of the exponents with Its et al. (1992). Write $k_0=v/2$, $b(k)=e^{-\beta k^2}$ and $\vartheta(k)=zb(k)+O(z^2)$. The coefficients for $g$ are
+$$
+ -\alpha=-\int\omega(k)|k-k_0|\,dk=z A(v,\infty)+O(z^2),\qquad
+ \gamma=-\tfrac12(1+i\omega(k_0))^2=-\tfrac12-\tfrac{2i}{\pi}zb(k_0)+O(z^2).
+$$
+Thus complex conjugation matches the sign of our logarithmic term. The free $-1/2$ cancels in our logarithmic ratio.
+
+**Finite coupling and normalization.** For comparison with [Göhmann, Kozlowski and Minin, Sec. 1.5.2](https://arxiv.org/pdf/2611.18316v1#page=11) use their four displays for the shift, asymptotic, phase and power, respectively (1.30)–(1.33) in the review. Take $v>0$ for this comparison in $x$-asymptotics. To zeroth order the dressed saddle is $k_0$ and the shift is $f_0(k)=-1/2-\theta(k-k_0)/(2\pi)$ with $\theta(y)=2\arctan(y/c)$. The $O(z)$ displacement of the saddle does not change the stationary bare phase at order $z$. In the logarithms of the phase use $\sigma=\operatorname{sgn}(k-k_0)$ and
+$$
+ B(k)=\log[1+\vartheta(k)(e^{-2\pi i\sigma f_0(k)}-1)]
+      =-2zb(k)c/(c-i|k-k_0|)+O(z^2).
+$$
+The power formula has $\mathcal T=-1-2izb(k_0)/\pi+O(z^2)$, hence $-\mathcal T^2/2=-1/2-2izb(k_0)/\pi+O(z^2)$. In particular the secular logarithm already occurs in that formula.
+
+A normalization caveat matters for the linear term. In the [v1 source](https://arxiv.org/src/2611.18316v1), the displayed correction to $\Xi$ in Sec. 1.5.2 has the form $+\int \sigma B(k) u_0'(k)\,dk$ after aligning dummy variables, with $u_0(k)=k-k^2/v$. With phase $ix\Xi$ this would give a purely imaginary correction at infinite coupling where $B$ is real. This does not give the real attenuation in (38) of the infinite-coupling paper. The normalization consistent with that check in these conventions is
+$$
+ \delta\Xi=-\frac{1}{2\pi i}\int\sigma B(k)u_0'(k)\,dk,
+ \qquad ix\,\delta\Xi=\frac{t}{2\pi}\int|v-2k|B(k)\,dk
+ =zt\,\overline{A(v,c)}+O(z^2 t).
+$$
+Here $B$ is needed only to first order. This is a consistency prescription for comparing the coefficients, not a claim that the literal introductory display proves this identity. In the notation of their Eqs. (5.1) and (5.7), the signed logarithm is normalized by $1/(2\pi i)$ and enters $\chi$ with a minus sign.
+
+**Order of limits.** In a formal comparison along smooth rays the fixed shift $t\mapsto t-i\beta$ changes a time-linear phase by a bounded term and leaves the logarithmic coefficient unchanged. This explains why the secular coefficients should be compared after conjugation. A real-time fixed-filling asymptotic alone need not allow that continuation, or differentiation of its remainder at $z=0$. Equations (1)–(3) here require neither operation on those asymptotic formulas. They take the connected coefficient first and control its remainder directly for every fixed real ray and positive coupling.
+
+[Pâţu and Klümper](https://arxiv.org/abs/1211.4200) treat the static thermal correlation lengths. [Senese and Essler](https://arxiv.org/abs/2508.17908) compute finite-temperature and GGE spectra by sampling. [The hydrodynamics perspective](https://arxiv.org/abs/2311.03438) motivates expressing asymptotics through macroscopic data. The numerical study and equal-time result concern different limits from (1).
 
 Run `python -B -I -X utf8 check.py` with SciPy. For $r=|s|$, $u=r/\sqrt{8w}$, the expectation in (3) divided by $g_{2w}(s)$ is
 

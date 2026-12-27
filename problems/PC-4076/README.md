@@ -1,6 +1,8 @@
-# PC-4076 · A gap-free chemical-time crossover and a lower bound on phase diffusion
+# PC-4076 · An ordered-limit result for the phase conjugate to fermion number
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004076/) · [Castin, phase spreading, Eqs. 1–2 and 18–30](https://arxiv.org/pdf/1807.10476) · [Phonon number relaxation, Eqs. 45–50](https://arxiv.org/pdf/2604.18298)
+
+**Phase convention.** I use $\hbar\dot{\phi}_0=-\mu$ as in [Castin, Eq. (59) and footnote 51](https://comptes-rendus.academie-sciences.fr/physique/item/10.5802/crphys.244.pdf#page=61). The pair phase in the earlier paper cited above is $\theta=2\phi_0$. For the requested phase the source is halved and every variance, the bound (1) and the coefficient in (2) are one quarter of the pair-phase values.
 
 **Partial kinetic result.** I give a variational bound for the whole collision operator and a convergence theorem on the slow time scale. These use two known inputs, the phase source and the fixed-energy chemical relaxation rate. In the isotropic two-scale kinetic model below the crossover is determined even when fast modes have no spectral gap. Large-angle four-phonon scattering can be retained throughout. I distinguish the kinetic scaling limit from infinite time at fixed temperature and from evolution in an exact finite-volume eigenstate.
 
@@ -13,7 +15,7 @@ $$
 $$
 For Gaussian fluctuations conditioned on energy replace the coefficients by their orthogonal projections $P$ off $\epsilon$. Momentum is odd and decouples from the even radial source in the rest frame. Assume stationary regression with a nonnegative self-adjoint collision operator $K$ on this space. The phase-velocity source and number tangent are
 $$
- A=-\frac{2}{\hbar V} P\partial_\rho\epsilon_q,\qquad w=P1,
+ A=-\frac{1}{\hbar V} P\partial_\rho\epsilon_q,\qquad w=P1,
  \qquad \Gamma=\frac{(w,K w)}{(w,w)}.
 $$
 The derivative holds the box and wavevector fixed. Quadratic expressions in $K$ denote forms. Linearization of a detailed-balance reaction gives its equilibrium one-way event weight times the square of the incoming sum minus the outgoing sum of the test function. Indeed, for $\delta n=n(1+n)f$ the variation of $\log(n/(1+n))$ is $f$. The forward minus reverse rate therefore varies by this difference of sums times the common equilibrium weight. Contracting with the occupation change gives the negative square. Count each reversible channel once, with symmetry factors absorbed into its weight.
@@ -45,7 +47,7 @@ $$
 In the leading radial model the inner product is $M$ times that of $L^2(\mu)$. Start from $\epsilon_q=\hbar cq[1+\gamma(\hbar q/(mc))^2/8+\cdots]$. Subtract $(\partial_\rho\log c)\epsilon_q$ from $\partial_\rho\epsilon_q$ **before** approximating the energy projection by projection off $x$. Indeed the remaining cubic derivative is $\hbar c q(\hbar q)^2\partial_\rho b=\tau^3 x^3(\partial_\rho b)/c^2$. This gives the leading source $A=aP x^3$ with
 $$
  b=\frac{\gamma}{8m^2 c^2},\qquad
- a=-\frac{2\tau^3}{\hbar V c^2}\,\partial_\rho b .
+ a=-\frac{\tau^3}{\hbar V c^2}\,\partial_\rho b .
 $$
 In particular differentiating a cubic term at fixed $x$ would give the wrong density dependence. Let $I_j=j!\zeta(j)$ for $j>1$, by expanding the Bose weight in exponentials. Then $w=1-I_3 x/I_4$ and
 $$
@@ -55,7 +57,7 @@ $$
 Here $C_*$ is the projected phase-velocity variance at fixed energy with phonon number still fluctuating. Write $\Gamma$ for the fixed-energy rate, supplied to leading order by Eq. 48 of the [number-relaxation calculation](https://arxiv.org/pdf/2604.18298) when its five-phonon kernel applies. For nonzero leading rate and $\partial_\rho b\ne0$ the proposed slow contribution is
 $$
  D_*=\frac{C_*}{\Gamma}=
- \frac{2(\partial_\rho b)^2 J^2}{\pi^2 B\hbar^5 c^7}
+ \frac{(\partial_\rho b)^2 J^2}{2\pi^2 B\hbar^5 c^7}
  \frac{\tau^9}{V\Gamma}. \tag{2}
 $$
 With $\Gamma\sim g\tau^9$, $g>0$, this is of order $1/V$. If the derivative vanishes, the leading overlap cancels and this calculation cannot determine the first nonzero coefficient.
@@ -84,21 +86,11 @@ $$
 $$
 Taking $s\to\infty$ **after** this limit gives diffusion with coefficient (2). The number-conserving part of $S$ disappears only upon restriction, with no need to assume that it is absent on the original space.
 
-## A separate test for interchanging limits
+## Infrared limitation
 
-For a quantitative criterion set $v=P x^3$, $e=w/\|w\|$, $\alpha=\langle v,e\rangle$, $z\perp e$ in the energy-constrained common domain. Suppose finite constants $d_1,d_2$ satisfy
-$$
- |\langle v,z\rangle|\le d_1\sqrt{U[z]},\qquad
- |S(e,z)|\le d_2\sqrt{U[z]} .
-$$
-These are two dual norms, weaker requirements than a gap on all fast modes. For $\eta>d_2^2$,
-$$
- 0\le\frac{\Gamma D_{\rm kin}}{Ma^2}-\alpha^2
- \le \frac{(d_1+|\alpha| d_2)^2}{\eta-d_2^2}. \tag{4}
-$$
-Indeed the inverse form is the supremum over $u=r e+z$ of $2\langle v,u\rangle-\eta U[u]-S[u]$, by regularizing with $h>0$ and sending $h$ to zero. Optimizing over $r$ gives $(\alpha-S(e,z))^2+2\langle v,z\rangle-\eta U[z]-S[z]$. The claimed bounds follow by testing $z=0$ and maximizing a scalar quadratic in $\sqrt{U[z]}$. In infrared-sensitive kernels these tests may fail. They are sufficient only.
+I withdraw the previous interchange test for this gas. Here is the obstruction in the small-angle model, following the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/9316). Project $v=P x^3$ additionally off $w$ to get $v_\perp=v-(J/B)w$, with limit $-J/B\ne0$ at the origin. Project the indicator of $(0,\delta)$ off the span of $1,x$ to obtain $z_\delta$. Since $d\mu/dx\to1$, the overlap $\langle v,z_\delta\rangle$ is $-(J/B)\delta+o(\delta)$. The affine subtraction does not change the small-angle collision form. Bounding the squared four-leg difference by four times the sum of squares bounds it by a constant times the integral of the diagonal loss rate over $(0,\delta)$. For a rate $O(x^3)$ at zero phonon chemical potential as in [Eq. (63)](https://arxiv.org/pdf/1807.10476), this gives $U[z_\delta]=O(\delta^4)$. Smooth cutoffs with the same scaling give the same obstruction. Thus no finite constant controls the overlap by $\sqrt{U[z]}$ alone.
 
-Neither a Gaussian regression law for an individual eigenstate nor uniform control of the true infrared collision form follows from the dispersion alone. I have not proved these hypotheses for the gas in the question. The lower bound, crossover theorem and interchange criterion separate these issues from computing the projected prefactor.
+Additional infrared behavior of the form $S$ could matter. Failure of that test does not imply divergent diffusion. I claim the coefficient only in the ordered limit $\eta\to\infty$ followed by $s\to\infty$ of the assumed regression model. Diffusion at fixed low temperature and application to a single microscopic eigenstate remain undetermined.
 
 [Work log](log.md)
 

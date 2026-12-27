@@ -2,7 +2,7 @@
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-014576/) · [Code](check.py) · [Output](check_output.txt) · [Research log](log.md)
 
-I obtain a conditional soft-mode test at **half the usual filling momentum**. For a locally dressed even-charge description it requires additional low-energy momentum sectors on three, four and six legs. Five legs are a commensurability exception. I also resolve the excitation by leg density and current in the actual constrained hopping model on short periodic strips. At four legs the candidate mode becomes especially low at strong repulsion even though onsite pair coherence is suppressed. A small gap here alone would be a poor pairing diagnostic.
+I obtain a conditional soft-mode test at **half the usual filling momentum**. For a locally dressed even-charge description it requires additional low-energy momentum sectors on three, four and six legs. Five legs are a commensurability exception. I also resolve the excitation by leg density and current in the actual constrained hopping model on short periodic strips. At four legs the candidate mode softens between $U=1$ and 8 for the original zero axial twist, while onsite pair coherence decreases. At axial twist $\pi$ the trend reverses. The mean over sixteen evenly spaced twists still decreases. A small gap here alone would be a poor pairing diagnostic.
 
 [Palm et al.](https://arxiv.org/pdf/2407.18873) compare open-strip entropy scaling with [Teo and Kane, Fig. on p. 10](https://arxiv.org/pdf/1111.2617#page=10). The calculation below uses a different observable and closes only the long direction, keeping both transverse edges. This gives exact crystal momentum at the same limiting filling per rung. I do not infer a central charge or a two-dimensional phase from these spectra.
 
@@ -83,7 +83,7 @@ The last bound follows because both commutations must hit a common finite-range 
 
 ## 3. Finite-cylinder tests
 
-The code enumerates sorted occupied-site lists including repeated sites up to the cap. In a translation orbit of period $d$ it uses normalized amplitudes $e^{iKr}/\sqrt d$ for translate $r$, keeping $Kd\in2\pi\mathbb Z$. A hop out of representative $i$ into translate $r$ of representative $j$ has projected matrix element equal to the occupation-weighted hopping amplitude times $\sqrt{d_i/d_j}e^{-iKr}$. Leg reflection followed by complex conjugation relates $K$ and $-K$. All tested ground momenta are zero.
+The code enumerates sorted occupied-site lists including repeated sites up to the cap. In a translation orbit of period $d$ it uses normalized amplitudes $e^{iKr}/\sqrt d$ for translate $r$, keeping $Kd\in2\pi\mathbb Z$. A hop out of representative $i$ into translate $r$ of representative $j$ has projected matrix element equal to the occupation-weighted hopping amplitude times $\sqrt{d_i/d_j}e^{-iKr}$. At zero extra twist, leg reflection followed by complex conjugation relates $K$ and $-K$. The following table and all quoted residues use that twist, with ground momentum zero.
 
 For charge $a=1,2$ define $C^{(a)}_{ij}=\langle(b_i^\dagger)^a b_j^a\rangle$ and $R_a=\|C^{(a)}_{0,L/2}\|_F/(\mathrm{Tr}\,C^{(a)}/L)$ where the numerator uses a whole rung-to-rung block. These measure coherence relative to the corresponding local weight. Pairs separated across sites require additional observables. The table uses four particles. The energies are the lowest gaps at the indicated momenta.
 
@@ -96,7 +96,7 @@ For charge $a=1,2$ define $C^{(a)}_{ij}=\langle(b_i^\dagger)^a b_j^a\rangle$ and
 | $8\times4$ | 4 | 1 | 0.1734 | 0.2591 | 0.846 | 0.630 |
 | $8\times4$ | 4 | 8 | 0.0752 | 0.3289 | 0.525 | 0.198 |
 
-At four legs and cap two the local pair weight falls from 0.04028 to 0.00826 per rung as $U$ rises, and $R_2$ also falls. Yet the half-offset excitation softens by more than a factor two while the ordinary-offset gap rises. Relaxing the cap preserves this trend. At three legs the half-offset gap rises instead. The shorter two-particle controls in the output have $R_2=1$ by the single vacuum intermediate state and translation symmetry, illustrating why even a large normalized pair signal can mislead.
+At this twist, four legs and cap two the local pair weight falls from 0.04028 to 0.00826 per rung as $U$ rises, and $R_2$ also falls. Yet the half-offset excitation softens by more than a factor two while the ordinary-offset gap rises. Relaxing the cap preserves this trend. At three legs the half-offset gap rises instead. The shorter two-particle controls in the output have $R_2=1$ by the single vacuum intermediate state and translation symmetry, illustrating why even a large normalized pair signal can mislead.
 
 For the lowest positive-$\pi\rho$ state $|f\rangle$, define the residue of a local rung observable $O$ as $L|\langle f|O_0|0\rangle|^2$. The code uses $n_y$ and interleg currents $i(b^\dagger_{y+1}b_y-\mathrm{h.c.})$. At $8\times4$, cap two and $U=8$, from low to high leg index, the results are
 
@@ -109,7 +109,13 @@ $$
 
 About 81% of that mode's summed density residue lies on the inner legs. The opposite momentum exchanges the edges. The static leg currents, with the same outgoing convention and the leg phases included, are $(0.0611,0.1558,-0.1558,-0.0611)$. The mode has substantial weight away from the outermost sites and in transverse flow. This is a short-cylinder observation, insufficient to exclude a broad edge profile. It concerns one finite-momentum excitation, with no inference about the location of all low-energy branches.
 
-Run `python -B -I -X utf8 check.py` with NumPy and SciPy. Besides Hermiticity, Lanczos residuals, full diagonalization of the two-particle momentum blocks and the number sum rule, the script checks the complex continuity equation between ground and excited states on each leg. The checks support the finite-size calculation, without proving that the iterative eigenvalues are certified lower bounds.
+### Axial flux and the comparison with open strips
+
+For the cap-two four-boson $8\times4$ system I add $\vartheta/L$ to each forward leg phase and the opposite to the reverse phase. The [flux calculation](flux.py) uses **all** momenta independently, selecting a ground momentum $k_0$ at each twist and taking the lower of the gaps at $k_0\pm\pi\rho$. At zero twist the two results ($U=1,8$) are 0.1750 and 0.0750. At $\vartheta=\pi$ they are **0.02664 and 0.11654**. Over $\vartheta=2\pi j/16$, $0\le j<16$, they average 0.09514 and 0.05245. Only 11 of the 16 twists soften. These are discrete means of gaps relative to the selected ground sector, with residual and flux-reflection checks in the code. See [all twists](flux_output.txt). No twist independence or continuum flux integration is claimed.
+
+[Palm et al., Figs. 1 and 3](https://arxiv.org/pdf/2407.18873) place the isotropic four-leg points $U=1$ and $8$ in the $c\simeq1$ and $c\simeq2$ regions respectively. The loss of onsite pairing coherence at zero twist is compatible with weaker onsite pairing at the latter point. The lower flux-averaged gap there cannot by itself identify a paired phase. A finite gap at one momentum on these short periodic strips counts neither asymptotic branches nor central charge. These data do not identify the carriers in either region, rule out extended pairs or change the assignment from the longer open-strip entanglement study.
+
+Run python -B -I -X utf8 flux.py for the additional scan. Run `python -B -I -X utf8 check.py` with NumPy and SciPy. Besides Hermiticity, Lanczos residuals, full diagonalization of the two-particle momentum blocks and the number sum rule, the script checks the complex continuity equation between ground and excited states on each leg. The checks support the finite-size calculation, without proving that the iterative eigenvalues are certified lower bounds.
 
 A length sequence at fixed width and even charge could now test $L\Delta(\pi\rho)$ against $L\Delta(2\pi\rho)$, follow the density and current residues at both signs of momentum and measure the odd gap and extended-pair coherence. Width extrapolation, matching to the long open strips, and deciding between the bulk and ladder interpretations remain open.
 

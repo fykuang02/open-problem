@@ -1,0 +1,10 @@
+range 7 odd 1 dimension 3088 minimum nonzero 0.6917284555452283
+positive speeds under .5 0
+odd under .85 5 contrast 0.13185847054907343
+range 7 odd 0 dimension 3215 minimum nonzero 0.24445076017489983
+positive speeds under .5 7
+range 8 odd 1 dimension 12288 minimum nonzero 0.5615845581454202
+positive speeds under .5 0
+odd under .85 38 contrast 0.4052396792914763
+range 8 odd 0 dimension 12543 minimum nonzero 0.21022053919358166
+positive speeds under .5 12
