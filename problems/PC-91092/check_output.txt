@@ -1,0 +1,5 @@
+Levi trace and mixed difference agree
+marginal k=0, coefficient=1.0000000000
+marginal k=1, coefficient=0.0000000000
+marginal k=2, coefficient=0.0018674427
+marginal k=3, coefficient=0.0000000000

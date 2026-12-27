@@ -1,0 +1,5 @@
+Scalar intervals 290 15
+Axial boxes 127 endpoint cells each 8192
+Least certified lower bounds (floored to micro-units)
+deficit if |p| <= 0.80 7738
+boundary minus twice J 98253

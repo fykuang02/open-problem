@@ -85,8 +85,10 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-8268](problems/PC-8268/README.md) | A logarithmic energy-current onset and a broad isolated soliton stability bound | Prepared |
 | [PC-8454](problems/PC-8454/README.md) | A conserved height residue controls entire critical sandpile basins | [#6443](https://github.com/OpenRSI-Foundation/physics-commons/issues/6443) |
 | [PC-8530](problems/PC-8530/README.md) | Recovering ground-state multiplicity by vanishing independent noise | Prepared |
+| [PC-8534](problems/PC-8534/README.md) | Coalescence of finitely dependent planar arrows with possible sinks | Prepared |
 | [PC-8538](problems/PC-8538/README.md) | A conserved transfer-matrix sign obstructs XXZ end-spin equilibration at large field | [#7982](https://github.com/OpenRSI-Foundation/physics-commons/issues/7982) |
 | [PC-8678](problems/PC-8678/README.md) | A jointly analytic density harmonic for quantum jellium | [#6823](https://github.com/OpenRSI-Foundation/physics-commons/issues/6823) |
+| [PC-8765](problems/PC-8765/README.md) | The second-order axial time constant near a deterministic law | Prepared |
 | [PC-8770](problems/PC-8770/README.md) | A lower tail bound from disjoint open arms | Prepared |
 | [PC-8772](problems/PC-8772/README.md) | A planar cylinder CLT from unrestricted passage times | Prepared |
 | [PC-8773](problems/PC-8773/README.md) | The highway exponent under the planar fluctuation and disjoint crossing estimates | Prepared |
@@ -103,6 +105,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-9483](problems/PC-9483/README.md) | Classification of local conserved quantities in the spin-one XY scar chain | [#6525](https://github.com/OpenRSI-Foundation/physics-commons/issues/6525) |
 | [PC-9484](problems/PC-9484/README.md) | A permutation-independent obstruction for finite-temperature tensor states | [#6824](https://github.com/OpenRSI-Foundation/physics-commons/issues/6824) |
 | [PC-9491](problems/PC-9491/README.md) | The proposed cubic quotient of the harmonic chain is empty | [#6641](https://github.com/OpenRSI-Foundation/physics-commons/issues/6641) |
+| [PC-10346](problems/PC-10346/README.md) | A volume-independent transfer from stationary blocks to the point-source limit | Prepared |
 | [PC-10347](problems/PC-10347/README.md) | A recursive lower bound for a prescribed wired bulk site | [#6127](https://github.com/OpenRSI-Foundation/physics-commons/issues/6127) |
 | [PC-10370](problems/PC-10370/README.md) | A sharp torus transition and a comparison with percolation of toppled sites | Prepared |
 | [PC-10561](problems/PC-10561/README.md) | A speed obstruction for quartic spin pulses and exact polarized moving trains | [#5376](https://github.com/OpenRSI-Foundation/physics-commons/issues/5376) |
@@ -133,6 +136,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-12470](problems/PC-12470/README.md) | A heat-correlation variational formula and an amplitude test for FPUT Lévy walks | [#5527](https://github.com/OpenRSI-Foundation/physics-commons/issues/5527) |
 | [PC-12566](problems/PC-12566/README.md) | One-step mixing for every supercritical density on the cycle | [#5368](https://github.com/OpenRSI-Foundation/physics-commons/issues/5368) |
 | [PC-12567](problems/PC-12567/README.md) | A face-scale distributional obstruction to uniform hyperuniformity | [#6192](https://github.com/OpenRSI-Foundation/physics-commons/issues/6192) |
+| [PC-12914](problems/PC-12914/README.md) | A separation of typical fluctuation scales within the linear regime | Prepared |
 | [PC-13163](problems/PC-13163/README.md) | A square-root probability law for mixed Ising phases under random planar boundaries | Prepared |
 | [PC-13164](problems/PC-13164/README.md) | A single rational rotation test for critical isotropy | Prepared |
 | [PC-13168](problems/PC-13168/README.md) | A low-temperature bound on the sharp simplex constant and a restricted lower bound | Prepared |
@@ -215,6 +219,11 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90952](problems/PC-90952/README.md) | A squared-survival certificate for Brownian resetting | Prepared |
 | [PC-90953](problems/PC-90953/README.md) | Spatial equilibration and a necessary blow-up for failure of entropy decay | Prepared |
 | [PC-90970](problems/PC-90970/README.md) | Sharp order of the weak-damping power deficit | Prepared |
+| [PC-91075](problems/PC-91075/README.md) | Order-one stability for rate packets of width smaller than N to the power −2/5 | Prepared |
+| [PC-91078](problems/PC-91078/README.md) | A quantitative bound on the reservoir coefficient from finite-scale shape | Prepared |
+| [PC-91079](problems/PC-91079/README.md) | A renewal component and a sharp crossover estimate beyond ratio two | Prepared |
+| [PC-91094](problems/PC-91094/README.md) | The exact disordered tail of every quadratic-neck amplitude | Prepared |
+| [PC-91095](problems/PC-91095/README.md) | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
 
 ## Condensed matter
 
@@ -345,6 +354,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90878](problems/PC-90878/README.md) | A logarithmic loss of static moment uniform in the dilution | Prepared |
 | [PC-90923](problems/PC-90923/README.md) | Existence, uniqueness and a cooling bound for the equal-population tuning | Prepared |
 | [PC-90943](problems/PC-90943/README.md) | An overlap-free resistance estimate and a sharp floor for stationary slopes | Prepared |
+| [PC-91092](problems/PC-91092/README.md) | A growth-preserving Zak frame reduction and a finite Gaussian obstruction | Prepared |
 
 ## Quantum physics
 
@@ -449,6 +459,10 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90930](problems/PC-90930/README.md) | Linear memory cost of band-limited Gaussian echoes under unrestricted controls | Prepared |
 | [PC-90967](problems/PC-90967/README.md) | A uniform no-return theorem for Dicke decay outside a shrinking inversion layer | Prepared |
 | [PC-90974](problems/PC-90974/README.md) | A half-swap bound for repeated backflow of two fermions | Prepared |
+| [PC-91076](problems/PC-91076/README.md) | A bound below 2.493 for the Wigner loss coefficient | Prepared |
+| [PC-91081](problems/PC-91081/README.md) | A first-order capture law for a quantile Dicke receiver | Prepared |
+| [PC-91084](problems/PC-91084/README.md) | A diameter cutoff of 8.5 for the quantum-walk swallowtail | Prepared |
+| [PC-91086](problems/PC-91086/README.md) | Counting Fibonacci carries in the marginal work of a qutrit battery | Prepared |
 
 ## Mathematical physics
 
@@ -548,6 +562,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90907](problems/PC-90907/README.md) | A surface free-energy test for the susceptibility threshold | Prepared |
 | [PC-90909](problems/PC-90909/README.md) | Observation regularity and a rough-data obstruction for Gaussian Zwanzig dynamics | Prepared |
 | [PC-90944](problems/PC-90944/README.md) | Linear propagation for short-range response and a polynomial cone for every listed bath | Prepared |
+| [PC-91082](problems/PC-91082/README.md) | Both barriers lie a logarithmic distance above the circle | Prepared |
 
 ## Quantum information
 
@@ -603,6 +618,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90566](problems/PC-90566/README.md) | A quadratic bulk measurement cost and a volume law up to inverse square root rates | [#5497](https://github.com/OpenRSI-Foundation/physics-commons/issues/5497) |
 | [PC-90630](problems/PC-90630/README.md) | Exact purification entanglement for products of active and passive Gaussian pairs | [#5398](https://github.com/OpenRSI-Foundation/physics-commons/issues/5398) |
 | [PC-90900](problems/PC-90900/README.md) | A diagonal counterexample to the two-dimensional Markov-to-Gibbs conjecture | Prepared |
+| [PC-91077](problems/PC-91077/README.md) | The trace of the square converges with all Fourier columns active | Prepared |
 
 ## Nonlinear dynamics
 
@@ -630,6 +646,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-14347](problems/PC-14347/README.md) | A return-kernel criterion and a logarithmic obstruction to a cubic remainder | Prepared |
 | [PC-90021](problems/PC-90021/README.md) | First-order tests for the full damped-chain optimum, including contact switches | [#6074](https://github.com/OpenRSI-Foundation/physics-commons/issues/6074) |
 | [PC-90364](problems/PC-90364/README.md) | A Poisson law for short windows of winding changes on the phase-lag ring | [#5971](https://github.com/OpenRSI-Foundation/physics-commons/issues/5971) |
+| [PC-91093](problems/PC-91093/README.md) | A power-law exclusion for nearly equal Toda masses | Prepared |
 
 ## Optics and photonics
 
@@ -641,6 +658,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4752](problems/PC-4752/README.md) | A certified sign test and opposite participation-width shifts in a disordered Kerr chain | [#6561](https://github.com/OpenRSI-Foundation/physics-commons/issues/6561) |
 | [PC-7829](problems/PC-7829/README.md) | A disordered stealthy dimer stack with a transparent band and a coherent cavity resonance | [#6753](https://github.com/OpenRSI-Foundation/physics-commons/issues/6753) |
 | [PC-13987](problems/PC-13987/README.md) | Uniform inverse-square drain population in a fixed observation window | [#6437](https://github.com/OpenRSI-Foundation/physics-commons/issues/6437) |
+| [PC-91044](problems/PC-91044/README.md) | A spherical cap bound on two-port photon bunching | Prepared |
 
 ## Atomic and molecular
 
@@ -668,6 +686,8 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-5492](problems/PC-5492/README.md) | A spatial cascade with an overlapping Gaussian fixed point and a uniqueness class | Prepared |
 | [PC-10510](problems/PC-10510/README.md) | A quantitative memory obstruction for finite-cutoff fluctuating hydrodynamics | Prepared |
 | [PC-90955](problems/PC-90955/README.md) | An orbit deficit for periodic molecular tubes with a single prime resonance | Prepared |
+| [PC-91037](problems/PC-91037/README.md) | Every optimal four-bead shadow has both outer axial gaps tight | Prepared |
+| [PC-91066](problems/PC-91066/README.md) | Existence of the long-chain no-slip to RPY efficiency ratio | Prepared |
 
 ## Soft matter
 

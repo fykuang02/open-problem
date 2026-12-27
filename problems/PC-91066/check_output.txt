@@ -1,0 +1,4 @@
+n=8, RPY prediction sum=0.237169, endpoint/mean=1.107945, Schur test passed
+n=21, RPY prediction sum=0.287767, endpoint/mean=1.201730, Schur test passed
+n=80, RPY prediction sum=0.342289, endpoint/mean=1.330806, Schur test passed
+n=150, RPY prediction sum=0.363794, endpoint/mean=1.388958, Schur test passed

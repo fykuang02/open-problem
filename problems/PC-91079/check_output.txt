@@ -1,0 +1,3 @@
+empty renewal series and delayed-exit decomposition OK
+integrated upper envelope eps**(8/3)/a**2
+14 capped sum-maximum identities OK

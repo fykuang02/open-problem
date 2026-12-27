@@ -1,0 +1,5 @@
+m 2 integer costs checksum 188
+m 4 integer costs checksum 388
+m 8 integer costs checksum 734
+m 12 integer costs checksum 1086
+height list bounds 9

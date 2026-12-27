@@ -1,0 +1,6 @@
+renewal kernel, continuous mixture and annihilator signs OK
+integrated log penalty / pi^2 = 1
+6 shifted Mellin multipliers match
+D 24 positive nodes 475 q(1) defect 2.20172e-9
+D 48 positive nodes 1905 q(1) defect 6.90754e-19
+Erlang polynomial degrees, signs and inverse moments m=2,...,9 OK

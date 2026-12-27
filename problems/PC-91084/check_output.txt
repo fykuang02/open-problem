@@ -1,0 +1,2 @@
+trial > 3.93 - 4/60 > 3.86
+worst upper bound 384337 / 100000 at gap indices (81, 24, 28)

@@ -1,0 +1,3 @@
+N 4 mean trace of square -0.0205736360, b 0.2014237613
+N 6 mean trace of square -0.0251869400, b 0.2761675882
+six grids, angular identities within 1e-10

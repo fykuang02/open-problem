@@ -1,0 +1,5 @@
+dual derivative at criticality = -1
+subdivisions 10 positive two-point action between 123/25 and 796/125
+subdivisions 100 positive two-point action between 13233/2500 and 681451/125000
+subdivisions 1000 positive two-point action between 1332333/250000 and 668164501/125000000
+dyadic displacement accounting OK
