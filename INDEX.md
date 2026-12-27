@@ -72,6 +72,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-2559](problems/PC-2559/README.md) | Statistical physics | An all-orders low-temperature expansion of free-end work in the pinned quartic chain | [#5597](https://github.com/OpenRSI-Foundation/physics-commons/issues/5597) |
 | [PC-2560](problems/PC-2560/README.md) | Statistical physics | A sharp stretched-exponential tail for the free-end equilibrium spectrum | [#7421](https://github.com/OpenRSI-Foundation/physics-commons/issues/7421) |
 | [PC-2561](problems/PC-2561/README.md) | Statistical physics | A length-uniform resolvent estimate and positive equilibrium work for the unpinned quartic chain | [#7522](https://github.com/OpenRSI-Foundation/physics-commons/issues/7522) |
+| [PC-2600](problems/PC-2600/README.md) | Condensed matter | A capacitive bound on phase-slip damping and a test using two increases of capacitance | Prepared |
 | [PC-2687](problems/PC-2687/README.md) | Optics & photonics | How a delayed surface signal can replace a localized width plateau | Prepared |
 | [PC-2709](problems/PC-2709/README.md) | Statistical physics | Two nested susceptibility measures and a logarithmic current coefficient for the SU(3) permutation chain | Prepared |
 | [PC-2850](problems/PC-2850/README.md) | Nonlinear dynamics | Separated late-time intensity laws in a slowly varying ergodic NLS ensemble | [#5863](https://github.com/OpenRSI-Foundation/physics-commons/issues/5863) |
@@ -152,6 +153,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Condensed matter | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
 | [PC-4354 H19](problems/PC-4354/H19/README.md) | Condensed matter | Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8 | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Condensed matter | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
+| [PC-4356](problems/PC-4356/README.md) | Condensed matter | Pair addition and removal spectra that distinguish slow transverse singlet powers on eight-leg cylinders | Prepared |
 | [PC-4411](problems/PC-4411/README.md) | Mathematical physics | A weak-coupling obstruction from tangent three-pair excitations | Prepared |
 | [PC-4417](problems/PC-4417/README.md) | Condensed matter | A momentum rule and a dimer response identity across the level-six arc | Prepared |
 | [PC-4418](problems/PC-4418/README.md) | Mathematical physics | A negative defect multiplicity test for rational Haagerup-chain candidates | [#6138](https://github.com/OpenRSI-Foundation/physics-commons/issues/6138) |
@@ -183,6 +185,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-5213](problems/PC-5213/README.md) | Statistical physics | A high-activity uniqueness region for saturated Strauss repulsion | Prepared |
 | [PC-5216](problems/PC-5216/README.md) | Statistical physics | Boundary noise rules out Gumbel scaling at the square root of surface area | Prepared |
 | [PC-5231](problems/PC-5231/README.md) | Condensed matter | Short Hermitian returns isolate the attractive Hatano–Nelson droplet band | [#6442](https://github.com/OpenRSI-Foundation/physics-commons/issues/6442) |
+| [PC-5239](problems/PC-5239/README.md) | Condensed matter | A sign change in the axial trap correction to a centrally pinned ferromagnetic bubble | Prepared |
 | [PC-5299](problems/PC-5299/README.md) | Soft matter | When hidden energy variation preserves a whole barrier-model MSD | Prepared |
 | [PC-5357](problems/PC-5357/README.md) | Statistical physics | A first-sign-change bound and a return-height constraint for the critical three-site chain | [#7424](https://github.com/OpenRSI-Foundation/physics-commons/issues/7424) |
 | [PC-5362](problems/PC-5362/README.md) | Quantum physics | Charge transfer with freely moving spectators at the three-halves threshold | [#5664](https://github.com/OpenRSI-Foundation/physics-commons/issues/5664) |
@@ -662,6 +665,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90760](problems/PC-90760/README.md) | Statistical physics | A linear time obstruction to stationary polar order | Prepared |
 | [PC-90763](problems/PC-90763/README.md) | Mathematical physics | A minimum-gap estimate outside approximate one-site erasure codes | Prepared |
 | [PC-90764](problems/PC-90764/README.md) | Mathematical physics | The mesoscopic current-loss coefficient for exact Gibbs FPU dynamics | Prepared |
+| [PC-90765](problems/PC-90765/README.md) | Statistical physics | Periodic and frozen entropy limits agree for ideal fcc and hcp, with converging finite-volume upper bounds | Prepared |
 | [PC-90766](problems/PC-90766/README.md) | Mathematical physics | The XXZ spin Drude weight vanishes exactly when transfer variance is sublinear | [#6554](https://github.com/OpenRSI-Foundation/physics-commons/issues/6554) |
 | [PC-90772](problems/PC-90772/README.md) | Mathematical physics | Exact transverse stiffness and two infrared cutoffs for dipolar Ising spins | Prepared |
 | [PC-90773](problems/PC-90773/README.md) | Mathematical physics | An inverse-length bound in the excited singlet sector | Prepared |
@@ -741,3 +745,4 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91155](problems/PC-91155/README.md) | Statistical physics | Contact-chain criteria for quadratic confinement from surviving strips | Prepared |
 | [PC-91164](problems/PC-91164/README.md) | Mathematical physics | A quadratic collision tail under a bound on pairwise impulse cancellation | Prepared |
 | [PC-91166](problems/PC-91166/README.md) | Statistical physics | A critical renewal criterion for knot entropy and convergence of normalized unknot counts in every tube | Prepared |
+| [PC-91168](problems/PC-91168/README.md) | Mathematical physics | A reverse variational bound on the singlet–triplet splitting of ferromagnetic spin rings | Prepared |

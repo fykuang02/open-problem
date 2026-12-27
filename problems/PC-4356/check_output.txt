@@ -1,0 +1,8 @@
+t2/J1 =  0.0  M = 40.57317415  T/R = 0.0123234135
+t2/J1 = -0.6  M = 52.00244381  T/R = 0.0096149327
+K = 0.35  2-K = 1.65  I = 0.79287470  I_256 = 0.79287456
+K = 1.64  2-K = 0.36  I = 0.35470745  I_256 = 0.35470679
+K = 1.84  2-K = 0.16  I = 0.31548326  I_256 = 0.31548253
+toy mu = -1.85639784  oriented weights and signs passed  |2C-W| = 0.017600169
+toy mu = 0.00000000  oriented weights and signs passed  |2C-W| = 0.10817738
+100 perturbed sector-resolvent enclosures passed

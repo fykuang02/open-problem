@@ -1,0 +1,12 @@
+period 2, side 12, eight independent pieces of 125 sites
+period 2, side 24, eight independent pieces of 1331 sites
+period 3, side 12, eight independent pieces of 125 sites
+period 3, side 24, eight independent pieces of 1331 sites
+n=      6, individual interval width 110.370721244
+n=     60, individual interval width 17.658011229
+n=    600, individual interval width 2.394895770
+n=   6000, individual interval width 0.301764846
+n=  60000, individual interval width 0.036394831
+n= 600000, individual interval width 0.004261198
+n=6000000, individual interval width 0.000488290
+Widths alone do not compare the two centers.
