@@ -1,0 +1,3 @@
+finite binomial windows tested including both support edges
+shifted dyadic endpoint cases passed
+rooted marked gyration normalization passed

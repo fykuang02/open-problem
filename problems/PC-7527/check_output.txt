@@ -1,0 +1,4 @@
+T=1 error=0.13441383 bound=1.2151542
+T=5 error=0.06182835 bound=0.46986254
+T=15 error=0.00014687714 bound=0.0011161881
+ordered cut pair bounds passed on 12 three-dimensional site sets

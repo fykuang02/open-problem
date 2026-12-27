@@ -1,0 +1,4 @@
+m=0.180, dJ=-0.1334031, action coefficients=-0.0672080, 0.0672080
+m=0.090, dJ=-0.0634915, action coefficients=-0.0318305, 0.0318305
+m=0.045, dJ=-0.0310077, action coefficients=-0.0155208, 0.0155208
+20-site reduction passed

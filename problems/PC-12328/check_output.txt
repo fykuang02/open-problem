@@ -1,0 +1,3 @@
+eta=0.03, passing Schur cutoff=65/65, min mass=0.891980
+eta=0.003, passing Schur cutoff=48/65, min mass=0.726721
+eta=0.0003, passing Schur cutoff=46/65, min mass=0.887964

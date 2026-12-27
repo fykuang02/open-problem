@@ -1,0 +1,3 @@
+capped weight and tangent inequalities passed on grid
+15 Gaussian crossing integrals matched within 1e-9
+60 two-direction edge-curvature checks passed

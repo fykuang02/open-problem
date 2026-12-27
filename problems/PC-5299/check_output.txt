@@ -1,0 +1,6 @@
+w 0.5 g 1 poles 2.227998 10.772 max sampled relative error 0.0105209 bound 72
+w 0.5 g 100 poles 5.954665 403.0453 max sampled relative error 0.000656309 bound 0.72
+w 0.5 g 10000 poles 5.99955 40003 max sampled relative error 8.13727e-06 bound 0.0072
+w 0.05 g 1 poles 1.530693 82.52194 max sampled relative error 0.0518279 bound 136.8
+w 0.05 g 100 poles 5.841404 2162.422 max sampled relative error 0.00264832 bound 1.368
+w 0.05 g 10000 poles 5.998376 210583.3 max sampled relative error 2.97645e-05 bound 0.01368

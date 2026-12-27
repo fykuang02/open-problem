@@ -1,0 +1,2 @@
+finite derivative costs and 200 basis changes passed
+four passband transfer and reflection checks passed

@@ -1,0 +1,3 @@
+local tilt and envelope, 61 values passed
+inverse transpose with seams and beta=L passed for L = 4
+inverse transpose with seams and beta=L passed for L = 6
