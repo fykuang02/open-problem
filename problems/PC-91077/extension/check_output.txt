@@ -1,0 +1,6 @@
+N=2: all 12 coefficient tests, 4 twisted pairings passed
+N=3: all 27 coefficient tests, 9 twisted pairings passed
+N=4: all 48 coefficient tests, 16 twisted pairings passed
+N=5: all 75 coefficient tests, 25 twisted pairings passed
+N=32: 459 long-column comparisons passed through degree 12
+N=64: 459 long-column comparisons passed through degree 12

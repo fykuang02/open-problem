@@ -1,0 +1,5 @@
+thermal parameter bounds passed
+12-term phase average lower, rounded down in millionths -386975
+retained modes 3577 lambda intervals 240
+variance upper in billionths, rounded up 78348882 at interval 144 / 16
+upper fraction strictly below one quarter

@@ -1,0 +1,13 @@
+60 exact row checks passed. Escaping fourth moment = 25/8.
+Discrete polynomial identities passed at 406 sites.
+n=1  marked coefficient / D(v) = E[tau min n] = 1
+n=2  marked coefficient / D(v) = E[tau min n] = 13/8
+n=3  marked coefficient / D(v) = E[tau min n] = 131/64
+n=4  marked coefficient / D(v) = E[tau min n] = 601/256
+n=5  marked coefficient / D(v) = E[tau min n] = 2633/1024
+n=6  marked coefficient / D(v) = E[tau min n] = 44945/16384
+n=7  marked coefficient / D(v) = E[tau min n] = 754735/262144
+n=8  marked coefficient / D(v) = E[tau min n] = 3134099/1048576
+rho=0.0625  factor=1.308033570684  reflection error=1.401e-13
+rho=0.25  factor=1.086374903876  reflection error=1.571e-13
+rho=1  factor=1.003763206633  reflection error=2.738e-14
