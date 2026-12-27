@@ -1,10 +1,16 @@
 # PC-14065 · Research on spin transport in the isotropic Heisenberg chain
 
-**[本轮进展与复现说明 · Latest research](advance/README.md)** · [Existing problem materials](../README.md)
+**[本轮进展与复现说明 · Latest research](deeper/README.md)** · [Existing problem materials](../README.md)
 
 These are partial, AI-assisted research notes by Feng-Yuan Kuang. The latest additions are independent of the existing submission. They do not establish the expected two-thirds law or a numerical microscopic transfer coefficient.
 
-## Current proofs
+## Low-frequency estimates and the transfer
+
+- [Time decay of the sum over doubling scales](deeper/multiscale/README.md) and [the two input frequencies](deeper/charge/README.md)
+- [From four-point concentration to the bond spectrum](deeper/bridge.md) and [constraints on cumulative Lanczos masses](deeper/parity/README.md)
+- [Finite Jacobi returns, a growing time interval and rational enclosures](deeper/return/README.md)
+
+## [Earlier results and definitions](advance/README.md)
 
 - [Connected spectral weight in shrinking momentum and frequency bands](advance/band.md)
 - [Relations between the width and the response at a single cut](advance/spatial/README.md)

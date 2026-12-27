@@ -1,0 +1,6 @@
+small lambda 8/11 m 3/11 clip exponent 0
+small lambda 16/21 m 2/7 clip exponent 0
+small lambda 4/5 m 4/15 clip exponent 1/30
+large lambda 4/5 m 4/15 clip exponent 1/15
+large lambda 1 m 1/6 clip exponent 1/6
+triangular constants, mass bound factor: OK

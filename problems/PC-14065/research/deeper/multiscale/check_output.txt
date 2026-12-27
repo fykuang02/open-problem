@@ -1,0 +1,2 @@
+endpoint f, 2*rho, upper: 4/19 14/57 62/81
+all sampled power balances passed
