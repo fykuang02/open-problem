@@ -1,0 +1,5 @@
+power=1.267949192431, logarithmic loss=0.267949192431
+N=5 l=2: derivative, continuity and 3 increments passed, max residual 1.150e-15
+N=6 l=2: derivative, continuity and 3 increments passed, max residual 1.721e-15
+N=7 l=3: derivative, continuity and 3 increments passed, max residual 2.024e-15
+N=6 l=4: derivative, continuity and 3 increments passed, max residual 1.885e-15

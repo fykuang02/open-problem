@@ -1,0 +1,21 @@
+# PC-14065 · Research on spin transport in the isotropic Heisenberg chain
+
+**[本轮进展与复现说明 · Latest research](advance/README.md)** · [Existing problem materials](../README.md)
+
+These are partial, AI-assisted research notes by Feng-Yuan Kuang. The latest additions are independent of the existing submission. They do not establish the expected two-thirds law or a numerical microscopic transfer coefficient.
+
+## Current proofs
+
+- [Connected spectral weight in shrinking momentum and frequency bands](advance/band.md)
+- [Relations between the width and the response at a single cut](advance/spatial/README.md)
+- [Cumulative Lanczos products, microscopic projections and integer bounds](advance/lanczos/README.md)
+- [Equivalence with the transfer amplitude and limitations of finite moments](advance/inverse.md)
+
+## Supporting arguments in dependency order
+
+1. [Ordered spin charge](yangian/README.md) and [the weak step and its cut response](cut/README.md).
+2. [Total current](next/total/README.md), [covariance criterion](next/endpoint.md), [coherence estimates](next/coherence/README.md) and [reference normalizations](next/normalization/README.md).
+3. [Two endpoints](push/center/README.md), [fourth moment and angular estimates](push/area.md), [packet tails](push/tails/README.md) and [infrared formulas, sections 1–2](push/infrared.md).
+4. [First cancellation](further/symmetry/README.md), [box width lower bound](further/bound.md), [smoothed connected terms](further/connected.md), [single-cut lower bounds](further/cut.md), [finite-frequency enclosures](further/local/README.md) and [the Jacobi reduction](further/jacobi.md).
+
+The supporting drafts are retained to make the current estimates checkable. A statement describing the best bound in an earlier draft refers to its own stage. The current summary distinguishes upper growth exponents, bounds on subsequences and conditional scaling hypotheses.

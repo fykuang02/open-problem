@@ -1,0 +1,6 @@
+window power=1.2, two-scale power=1.267949192431, theta=0.732050807569
+N=5 l=1 gap=2: derivative, continuity and 3 increments passed, max residual 1.314e-15
+N=6 l=2 gap=3: derivative, continuity and 3 increments passed, max residual 2.466e-15
+N=7 l=2 gap=5: derivative, continuity and 3 increments passed, max residual 2.431e-15
+N=6 l=2 gap=7: derivative, continuity and 3 increments passed, max residual 1.759e-15
+11-block rearrangement passed for all sizes and times

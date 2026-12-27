@@ -1,0 +1,9 @@
+cubic root 0.6571131117788859 lambda 0.7430951057689 delta 0.547261734024044
+five rational approaches to the threshold and single-cut exponents passed
+N,u,L 4 2 2 tests 24 max residual 8.882861990337982e-16
+N,u,L 5 2 4 tests 36 max residual 1.9192451982110684e-15
+N,u,L 6 3 4 tests 36 max residual 3.5829665889226145e-15
+33 Jacobi resolvent tests, max residual 2.1316282072803006e-13
+linear mass density test 100 energy 0.7280115141820598 target 0.7290111329472271
+linear mass density test 500 energy 0.7289711335547011 target 0.7290111329472271
+linear mass density test 2500 energy 0.7290095329482438 target 0.7290111329472271

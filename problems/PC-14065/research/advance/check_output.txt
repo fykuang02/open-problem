@@ -1,0 +1,11 @@
+width, height thresholds, conditional mass exponent: 0.657113111779 0.556571297700 0.579978678983 2.448402626637
+theta 0 smaller root 0.653499765918
+theta 1/2 smaller root 0.662304735160
+theta 2/3 smaller root 0.666666666667
+box-only pairing threshold 0.662762314751
+spatial difference moments, orders 1..10: OK
+monic commutator coefficients, depths 1..8: OK
+exact projections 1 x = 1/2 M = 27/11
+exact projections 2 x = 166/211 M = 48155/13023
+exact projections 3 x = 4110119/4202630 M = 4474115045/916555313
+exact projections 4 x = 37611949408764/33348734160505 M = 5291912502310705245/885229821764132837

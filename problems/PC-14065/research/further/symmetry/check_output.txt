@@ -1,0 +1,5 @@
+N=5 u=1: 6 checks, max residual 2.474e-15
+N=5 u=3: 6 checks, max residual 2.834e-15
+N=6 u=4: 6 checks, max residual 4.973e-15
+N=7 u=5: 6 checks, max residual 6.864e-15
+Four exact rational tests passed; threshold 0.655686038013

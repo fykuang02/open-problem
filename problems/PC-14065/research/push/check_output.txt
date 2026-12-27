@@ -1,0 +1,8 @@
+exponent 0.6534997659176544 beta 0.21049929775296292 low-frequency exponent 0.3069995318353086
+geometric crossing, both logarithmic powers and window margins passed
+open N 5 checks 18 max residual 3.98e-15
+open N 6 checks 18 max residual 4.76e-15
+38 triangular kernels passed
+transform constants and word-weight perturbation passed
+predicted cut coefficient 0.22264166 implies two-sided spectral mass prefactor 0.0415540814
+predicted cut coefficient 0.23637813 implies two-sided spectral mass prefactor 0.0441178711
