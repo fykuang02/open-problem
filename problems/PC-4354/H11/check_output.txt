@@ -1,0 +1,57 @@
+--- verify.py
+PASS slopes and path inertia. Edge cost before correlations >= 29753451/6250000
+PASS negative discriminant. Leading 36152/125 constant 140743/5625 minus discriminant 102563744/703125
+PASS finite comparison. Gain 53/200000 target -508/625
+PASS affine H13 input. Edge surplus above 8.405 in millionths 700
+PASS minus discriminant 451317008/48828125 gain 253/200000 target -4059/5000
+PASS direct 2x2 seam diagnostic at U=21. S 44643/150152 moment 3225/274
+--- check_seam.py
+PASS W2 pure U 21 f 592023/300304 g 223215/150152 d 42357/2192 both fields
+PASS W2 spin mixture U 8 f 379/400 g 33/40 d 13/50 both fields
+PASS W2 spin and orbital mixture U 8 f 869/900 g 313/360 d 401/225 both fields
+--- verify_joint.py
+PASS two 8x8 positive matrices, exact inverses and residual
+ceil(1e9 residual) 40640 ceil(1e9 F) 3023876412
+floor(1e9 K) 6774785200
+PASS induced floor(1e9 probability) 851769681 floor(1e9 cubic slack) 2369891 target -81/100
+PASS unique floor(1e9 probability) 935511516 floor(1e9 cubic slack) 197114 target -1619/2000
+--- verify_second.py
+PASS (J5) at 737/250000 floor(10^9 times edge bound) 6803414000
+PASS open array. Seams 60 allowed pairs 1572 transitions [[0, 60, 0], [60, 0, 3144], [0, 3144, 0]]
+PASS degree-two test. Minus discriminant 125279 target -810117/1000000
+--- check_matchings.py
+PASS 3x4 induced: 75 matchings, 143 insertions, min rate floor 891894 ppm at x=7/1000
+PASS 3x4 unique: 397 matchings, 1188 insertions, min rate floor 940911 ppm at x=7/1000
+PASS 4x4 induced: 314 matchings, 780 insertions, min rate floor 881557 ppm at x=7/1000
+PASS 4x4 unique: 3622 matchings, 14632 insertions, min rate floor 941117 ppm at x=7/1000
+--- verify_weighted.py
+PASS cycles 2 6 28 max activity 21/578 floor(1e9 rate slack) 763540917
+PASS weighted positive matrices, ceil(1e9 residual) 11381
+PASS floor(1e9 weighted margin) 54042041
+PASS 512 boxes per side, floor(1e9 per-site slack) 8306
+PASS strict H11 lower bound -809/1000
+PASS weighted positive matrices, ceil(1e9 residual) 177
+PASS floor(1e9 weighted margin) 43175315
+PASS 512 boxes per side, floor(1e9 per-site slack) 4844
+PASS strict H11 lower bound -8089/10000
+PASS exact surplus with 1/25 33061/8499200000
+PASS open array. Seams 40 allowed pairs 654 transitions [[0, 40, 0], [40, 0, 1308], [0, 1308, 0]]
+PASS weighted two-transfer truncation -8099/10000 floor(1e9 minimum surplus) 4043830
+--- verify_obstruction.py
+PASS edge-relaxation example. Slacks in millionths 595742 277590
+PASS ceil(1e9 gain cap) 12792010 required 13065000
+PASS omitted local tests violated, floors in millionths 30615 455590
+Only a point of the relaxed inequalities. No Hubbard state is asserted.
+--- audit_gram.py
+PASS weighted.json 16 positive leading minors, 16 inverse diagonals by cofactors
+Floors in billionths, W5 and per-site slack 54042041 8306 bound -809/1000
+PASS perimeter.json 16 positive leading minors, 16 inverse diagonals by cofactors
+Floors in billionths, W5 and per-site slack 43175315 4844 bound -8089/10000
+--- audit_seam.py
+PASS three boxes, mu -2 f 131/144 g 25/36 d 17/9 cross 0 0 0
+PASS three boxes, mu 10 f 131/144 g 25/36 d 17/9 cross 0 0 0
+--- audit_filter.py
+PASS direct CAR 2x4, 256 mixture components, matchings by degree [1, 10, 23, 8], norm and both energies
+PASS direct CAR 3x3, 512 mixture components, matchings by degree [1, 12, 36, 28], norm and both energies
+PASS direct CAR 2x5, 1024 mixture components, matchings by degree [1, 13, 48, 49, 8], norm and both energies
+PASS all ten finite checks. Analytic proofs and H13 remain separate inputs.

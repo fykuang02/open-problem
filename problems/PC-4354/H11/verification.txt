@@ -1,0 +1,36 @@
+H11 independent replay, 2026-12-27
+
+Fresh directory with the 11 Python files and the two integer input tables.
+The optional H13 source file was also supplied for byte verification.
+Both runs reproduced the 57 lines in check_output.txt after the source line.
+Line endings were normalized to LF.
+
+python -I -B -S verify_all.py Solution.lean
+python -I -B -S -O verify_all.py Solution.lean
+
+H13 input SHA-256
+a82c8aafe172f141a2055c7f58aba2de6e5e276825a862bdf51a088328538559
+
+check_output.txt SHA-256
+4c5e46e1e776177768289055aeadc15fb153235a8687c21a40b8ffb3a8981a38
+
+Two negative controls were performed separately in disposable copies.
+For each JSON file, change the sign of G[0][0] while leaving all other
+entries fixed. The reflection rule also flips the other corner diagonal.
+Both verify_weighted.py and audit_gram.py rejected each altered file
+under -O by a failed positive pivot or failed principal minor.
+
+SHA-256 of finite check inputs
+f2c4fb798128a3e08f456f24a8a4a4fc8a5fcf47eeb8a31a41c25e0fcda97c8d  audit_filter.py
+0200f146162357d968eff8e2ba7dd5598f95916fe7deff8a77b58c4b6f5af73a  audit_gram.py
+0e41a9765b2ea2cfe81f95fbd0f17bf780a9ce1c105f692b9c377ba43afc4180  audit_seam.py
+a5acc9de7965cb3eca2ee81959fb71de822ea0ed134ecabec130ca0eae5a53e1  check_matchings.py
+f89bdbec70fdf15a9fc8b7d83628779dff7b75b8045890d5a073fbd572c75e87  check_seam.py
+9b85fcf73f0aedaf059efc6927a1f15ec33cd527e4418421d49178bf911c8199  perimeter.json
+fc1f2b4112c076bb2392b69bcb71e6074345d782049f314fe32654a472f2aafc  verify.py
+67c5e30829c3c44dd5be01767c1d9c69bb938aa7c2ea5e7889d66ea907b9c2bf  verify_all.py
+f41ee45423891faa04577f4070fafaaf73233f1e967148b6684eeee6c2194a33  verify_joint.py
+34986a107ea4e9c856f13c53db582522e2d61fdfc690663b59684229eb14b9ec  verify_obstruction.py
+3d76a7e8f3dbcdd5d88c13060e172322c899cac6f246a3cc2398588983137752  verify_second.py
+2f8b9c44e88a6cbbd123206ae958be29d39d0a6483e849b44e546521ddd20f26  verify_weighted.py
+bc5d16040690726aff18b842c4d99501b1c4f6bb8097eaa9885b38cda97d19ab  weighted.json
