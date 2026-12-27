@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-27T05:29:40.244Z",
+  "ended": "2026-12-27T10:07:28.369Z",
+  "events": 14,
+  "events_with_time": 14,
+  "complete": false,
+  "omitted": [
+    "Selected timestamped excerpts of public research activity only. Excludes user messages, private content, unrelated topics, account and file management and other parts of the agent sessions.",
+    "The excerpts include draft proof or code fragments. Some wrappers and tool outputs are omitted. Intermediate versions and exploration may differ from the final proofs. Use the standalone programs for verification."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "local call IDs": "sequential labels",
+    "tool wrappers": "selected public content only"
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "name": "H17-public-extract.jsonl",
+      "sha256": "750c51a56fc27227d24251cf045389a8266483d73aa875d266d52d1719ff3931",
+      "records": 14
+    }
+  ]
+}

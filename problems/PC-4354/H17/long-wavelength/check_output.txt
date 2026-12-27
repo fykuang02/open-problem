@@ -1,0 +1,8 @@
+W6 (42+U)L+2p, W3 108+2U, F3 136+2U, both tail bounds OK
+4x4 regions: 65536 prefix cuts: 1114112 largest cut: 10
+prefix path families: 20 OK
+signed two-copy Fock exchanges: 1024 OK
+root occupancy vectors: 21716 OK
+angular boundary thresholds: 1778 OK
+feasible regional roundings: 13560 OK
+partition hop and ground-state factorial recurrence OK

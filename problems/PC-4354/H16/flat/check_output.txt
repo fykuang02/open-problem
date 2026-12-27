@@ -1,0 +1,4 @@
+PASS particle-hole: 8 real basis matrices x 16 Fock columns
+PASS 64 plaquettes, noncommuting links, two nontrivial commuting cycles
+PASS 256 translated rectangles, including seam crossings
+PASS insertion constants at 11.996

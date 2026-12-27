@@ -1,0 +1,21 @@
+== verify_extension.py ==
+Disk |q| <= 3/8, sqrt(W) <= 22832561435/170876895232 < 0.133621
+y <= 0.988 implies a <= 0.226
+e( 23/50 ) >= -29585986232375231037/25690112000000000000 weighted sum -292604117787249613
+If y > 247/250 then mu > 562226426231198986742179/535928355657089024000000 exclusion slack > 2619724225086367074778636977/234468655599976448000000000000
+Contact range 23/50 to 999/1000 a < 1139/5000
+e( 47/100 ) >= -14916648114007911373/12845056000000000000 weighted sum -608881580310849908
+If y > 999/1000 then mu > 151744237422694829970701/140174538401906688000000 exclusion slack > 45784768320094941274782011/107321130963959808000000000000
+Contact range 47/100 to 1 a < 1139/5000
+PASS all H19 scalar checks
+== check_harmonics.py ==
+PASS disk bound 34980849151/139968000000
+PASS harmonic implication, squared slack 7863006649/36864000000
+== audit_integral.py ==
+PASS half-filled Slater upper below -0.465
+PASS disk and field endpoints
+PASS projected density 23/50 nodes 1048576 energy lower in billionths -1151535873
+PASS contact cut 247/250 amplitude upper in billionths 226973235
+PASS projected density 47/100 nodes 1048576 energy lower in billionths -1161162479
+PASS contact cut 999/1000 amplitude upper in billionths 227753134
+PASS independent H19 amplitude bound < 0.2278
