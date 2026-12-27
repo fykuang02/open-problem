@@ -1,0 +1,11 @@
+L= 8  distinct nonzero even-sector bits=  128  maximum nullity at L=12
+L=16  distinct nonzero even-sector bits=  512  maximum nullity at L=24
+L=32  distinct nonzero even-sector bits= 2048  maximum nullity at L=48
+L=64  distinct nonzero even-sector bits= 8192  maximum nullity at L=96
+L=8 D=2016 exceptional=480 counts=13 triangular/D^2=0.017437156
+controlled phase False
+L=4 D=12 exceptional=12 counts=3 triangular/D^2=0.082439675
+L=4 unitary block passed 12 powers  Tr(P^2)=1.50000000
+controlled phase True
+L=4 D=12 exceptional=12 counts=3 triangular/D^2=0.082439675
+L=4 unitary block passed 12 powers  Tr(P^2)=1.50000000
