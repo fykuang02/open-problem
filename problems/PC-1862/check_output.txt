@@ -1,0 +1,4 @@
+pair shear curvature verified
+g -2.0 observed MSE 0.956520 theory 0.956283
+g 0.0 observed MSE 0.773363 theory 0.774464
+g 1.0 observed MSE 0.816308 theory 0.819919

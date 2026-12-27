@@ -1,0 +1,3 @@
+sites 8 bonds 24 minimizers 2 effective J 59.0
+sites 16 bonds 48 minimizers 2 effective J 20.0
+residual lists checked 1201

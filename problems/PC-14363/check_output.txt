@@ -1,0 +1,2 @@
+synthetic gamma 1.480197577, second weight sum 0.509265445
+63 states, 4 transforms, mean and positive expansion OK

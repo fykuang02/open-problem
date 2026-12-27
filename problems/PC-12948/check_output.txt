@@ -1,0 +1,4 @@
+T=1, scaled grazing example=0.9999000, upper=1.9431135
+T=10, scaled grazing example=0.9998182, upper=1.1196831
+T=100, scaled grazing example=0.9998020, upper=1.0120077
+necessary liminf coefficient=0.004031442

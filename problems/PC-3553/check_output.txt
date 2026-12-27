@@ -1,0 +1,6 @@
+bin width 0.5 odd-bin energy gap / h^2 0.2305003
+bin width 0.25 odd-bin energy gap / h^2 0.2448789
+bin width 0.125 odd-bin energy gap / h^2 0.2487038
+bin width 0.0625 odd-bin energy gap / h^2 0.2496753
+fixed vertices 0 translated identities tested over 256 bond vectors
+fixed vertices 3 translated identities tested over 64 bond vectors

@@ -1,0 +1,4 @@
+N 8 threshold 6 pixel resolution 8 curvature 0.068118
+N 20 threshold 12 pixel resolution 9 curvature 0.092887
+N 48 threshold 26 pixel resolution 9 curvature 0.103145
+clipping union bound checked against 16777216 assignments

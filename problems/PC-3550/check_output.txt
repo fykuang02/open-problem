@@ -1,0 +1,9 @@
+exact exchange 0.038812 distinct output piece -0.0420332
+finite-time tangent growth at 120 and 240 [np.float64(0.5529), np.float64(0.5729)]
+steps 80 last count 6 exchange projection 0.02961 replica rms spread 0.0297
+steps 80 last count 19 exchange projection 0.04191 replica rms spread 0.0428
+steps 160 last count 6 exchange projection 0.02961 replica rms spread 0.03
+steps 160 last count 19 exchange projection 0.04179 replica rms spread 0.0434
+x 0.25 scaled encounter term -0.241288
+x 1.0 scaled encounter term -0.163024
+x 3.0 scaled encounter term 0.07119
