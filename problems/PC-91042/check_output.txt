@@ -1,0 +1,4 @@
+scaled triangular mass < 6.01 and energy + A < 1.70
+shear cap 1/2 exclusion margin in thousandths >= 22
+shear cap 1/8 exclusion margin in thousandths >= 23
+orbit inequality, 488 cells, exponential margin in millionths >= 10973

@@ -1,0 +1,5 @@
+cos = 0 classes = 1 contacts = 4 gap squared = 1/2
+cos = 1/100 classes = 2 contacts = 3 gap squared = 51/101
+cos = 1/4 classes = 2 contacts = 3 gap squared = 3/5
+cos = 49/100 classes = 2 contacts = 3 gap squared = 99/149
+cos = 1/2 classes = 2 contacts = 3 gap squared = 2/3

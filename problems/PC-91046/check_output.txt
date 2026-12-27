@@ -1,0 +1,6 @@
+N=2, tangent rank=1, predicted slope=1.367500
+t=1e-04, scaled Schur error < 1e-03, slope=1.367579
+t=1e-06, scaled Schur error < 1e-05, slope=1.367501
+N=3, tangent rank=5, predicted slope=2.031250
+t=1e-04, scaled Schur error < 1e-03, slope=2.031376
+t=1e-06, scaled Schur error < 1e-05, slope=2.031251

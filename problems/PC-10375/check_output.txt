@@ -1,0 +1,4 @@
+diagonal ratio 1.0 row ranks [2, 3]
+diagonal ratio 0.9 row ranks [4, 4]
+multimode total-energy balance < 1e-11
+window 4.0 minimum Gramian eigenvalue 0.01644829

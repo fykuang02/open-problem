@@ -1,0 +1,4 @@
+contact contraction verified, C between 0.0648955518402 and 0.0648955518404
+R 297 occupied sectors 12 largest count 3
+R 1000 occupied sectors 18 largest count 1
+R 10000 occupied sectors 82 largest count 2

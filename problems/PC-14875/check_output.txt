@@ -1,0 +1,2 @@
+rank, site weight and midpoint checks: 57
+resonance window and count checks: 9
