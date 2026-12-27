@@ -1,0 +1,5 @@
+At criticality z=1.5218080146, ell=1.3578422527
+Tail exponents agree. Eight intermediate windows are disjoint at epsilon=1e-5.
+nu=0.6572 limsup=0.655387765 envelope=0.653389867 every=0.651368669
+nu=0.6575 limsup=0.649479253 envelope=0.640320854 every=0.630671035
+nu=0.6580 limsup=0.639796667 envelope=0.617778619 every=0.592893537

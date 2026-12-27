@@ -1,0 +1,10 @@
+R= 2  words=   48  norm^2=9/32  exact tensor match
+R= 3  words=  144  norm^2=5/16  exact tensor match
+R= 5  words=  480  norm^2=27/80  exact tensor match
+R= 9  words= 1728  norm^2=17/48  exact tensor match
+R=16  words= 5760  norm^2=93/256  exact tensor match
+d=  2  max spectator pairs per shift=36  triangle checks passed
+d=  7  max spectator pairs per shift=36  triangle checks passed
+d= 31  max spectator pairs per shift=36  triangle checks passed
+d=128  max spectator pairs per shift=36  triangle checks passed
+Log-scale descent checked at x=10^3 through 10^14.

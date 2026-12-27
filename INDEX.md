@@ -491,7 +491,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-14054](problems/PC-14054/README.md) | Mathematical physics | A triplet-sensitive purity criterion for every integer spin | Prepared |
 | [PC-14055](problems/PC-14055/README.md) | Mathematical physics | Uniform algebraic upper bound without assuming a gap | Prepared |
 | [PC-14056](problems/PC-14056/README.md) | Mathematical physics | An exclusion curve for saturation and a finite-volume spin bound | Prepared |
-| [PC-14065](problems/PC-14065/README.md) · [Research](problems/PC-14065/research/README.md) | Quantum physics | Two equilibrium tests for a sharp weak XXX wall in a joint bias and time limit | Prepared |
+| [PC-14065](problems/PC-14065/README.md) · [Research](problems/PC-14065/research/README.md) · [Current bounds](problems/PC-14065/research/iteration/README.md) | Quantum physics | Two equilibrium tests for a sharp weak XXX wall in a joint bias and time limit | Prepared |
 | [PC-14067](problems/PC-14067/README.md) | Quantum physics | Rigorous weak- and strong-bias time windows for Heisenberg domain-wall transfer | [#7533](https://github.com/OpenRSI-Foundation/physics-commons/issues/7533) |
 | [PC-14070](problems/PC-14070/README.md) | Quantum physics | Dressed scattering on both residual SU(2) rays of the hot SU(3) chain | Prepared |
 | [PC-14071](problems/PC-14071/README.md) | Condensed matter | Matching activated conductivity bounds for a sine-band spinon collision model | Prepared |

@@ -1,0 +1,7 @@
+R= 2   exact squared residual = 7/16
+R= 3   exact squared residual = 77/288
+R= 4   exact squared residual = 1155/5552
+R= 5   exact squared residual = 21945/123968
+R= 8   exact squared residual = 140821065/1049596496
+R=12   exact squared residual = 739958368149/6684283161680
+R=16   exact squared residual = 3710891216267235/37714205155443952
