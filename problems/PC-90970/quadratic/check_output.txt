@@ -1,0 +1,4 @@
+Endpoint stiffness, loss, and signed deduction identities hold on test inputs.
+Central stop: minimum frozen square root 2/15 and positive margin over the quoted action excess.
+A input 0.17667599875005, B 0.126166775106797, dual mass 2.000000000000
+A input 0.17667599875006, B 0.126166775106802, dual mass 2.000000000000
