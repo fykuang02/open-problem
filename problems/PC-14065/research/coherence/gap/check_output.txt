@@ -1,0 +1,3 @@
+ell=1.3578422527  kappa cap=0.1639657618
+kappa=.15  b=2/3  eta=.001  fraction exponent=-0.0471339335
+Triangular weights and telescoping differences checked at four lengths.

@@ -1,0 +1,3 @@
+ell=1.3578422527  z=1.5218080146
+largest loss exponent=0.1124434197
+Slope, spatial averaging, cell count and both frequency tails passed.

@@ -1,8 +1,13 @@
 # PC-14065 · Research on spin transport in the isotropic Heisenberg chain
 
-**[本轮进展与复现说明 · Latest research](iteration/README.md)** · [Existing problem materials](../README.md)
+**[本轮进展与复现说明 · Latest research](coherence/README.md)** · [Existing problem materials](../README.md)
 
 These are partial, AI-assisted research notes by Feng-Yuan Kuang. The latest additions are independent of the existing submission. They do not establish the expected two-thirds law or a numerical microscopic transfer coefficient.
+
+## [Separated momentum cells and power bounds](coherence/README.md)
+
+- [Oscillating weights and contiguous runs](coherence/oscillation.md), [a common set of cells](coherence/cells/README.md) and [gaps in Pauli support](coherence/gap/README.md)
+- [Recursive current replacement](coherence/ratio/README.md) and [constraints on the Lanczos products](coherence/parity.md)
 
 ## [Bounds on spin transport and spectral weights](iteration/README.md)
 
