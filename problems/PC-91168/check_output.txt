@@ -1,0 +1,4 @@
+Singlet projection and all 12 two-spin identities passed.
+128 exact rational frame polynomial tests passed.
+Projection, discrete derivative and odd-harmonic cancellation passed, even L=6..128.
+No energy ordering is inferred by this script.

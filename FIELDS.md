@@ -225,6 +225,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90752](problems/PC-90752/README.md) | From localization of integer heights to strict colour bias | Prepared |
 | [PC-90755](problems/PC-90755/README.md) | A cluster-count criterion for Type I percolation | Prepared |
 | [PC-90760](problems/PC-90760/README.md) | A linear time obstruction to stationary polar order | Prepared |
+| [PC-90765](problems/PC-90765/README.md) | Periodic and frozen entropy limits agree for ideal fcc and hcp, with converging finite-volume upper bounds | Prepared |
 | [PC-90795](problems/PC-90795/README.md) | Height-weighted joining and a Poisson criterion for the polygon amplitude | Prepared |
 | [PC-90851](problems/PC-90851/README.md) | No finite-range charge carries the classical Heisenberg spin current, and a rational bound on ballistic weight | [#7984](https://github.com/OpenRSI-Foundation/physics-commons/issues/7984) |
 | [PC-90870](problems/PC-90870/README.md) | A one-observable criterion for thermalization of harmonically trapped rods | Prepared |
@@ -267,6 +268,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-2230](problems/PC-2230/README.md) | Local plateau lifetimes and two-branch vacancy beats in the quantum East chain | [#5625](https://github.com/OpenRSI-Foundation/physics-commons/issues/5625) |
 | [PC-2496](problems/PC-2496/README.md) | Exponential lower bound on the window-averaged doublon thermalization time after the linear Hubbard ramp | [#7414](https://github.com/OpenRSI-Foundation/physics-commons/issues/7414) |
 | [PC-2499](problems/PC-2499/README.md) | A conditional law for the projected Fock-to-Hartree ratio | Prepared |
+| [PC-2600](problems/PC-2600/README.md) | A capacitive bound on phase-slip damping and a test using two increases of capacitance | Prepared |
 | [PC-3305](problems/PC-3305/README.md) | A superdiffusive lower bound through a weak-coupling time window in the J1-J2 chain | [#5496](https://github.com/OpenRSI-Foundation/physics-commons/issues/5496) |
 | [PC-3307](problems/PC-3307/README.md) | Isotropy forces a Gaussian limit for independent scalar channels in a common frame | [#5437](https://github.com/OpenRSI-Foundation/physics-commons/issues/5437) |
 | [PC-3308](problems/PC-3308/README.md) | A mobility bound for the joint magnetization profile of a polarized XXX wall | [#5438](https://github.com/OpenRSI-Foundation/physics-commons/issues/5438) |
@@ -292,6 +294,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
 | [PC-4354 H19](problems/PC-4354/H19/README.md) | Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8 | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
+| [PC-4356](problems/PC-4356/README.md) | Pair addition and removal spectra that distinguish slow transverse singlet powers on eight-leg cylinders | Prepared |
 | [PC-4417](problems/PC-4417/README.md) | A momentum rule and a dimer response identity across the level-six arc | Prepared |
 | [PC-4542](problems/PC-4542/README.md) | Rare intervals obstruct readable conserved labels on every inverse-polynomial fraction | [#5874](https://github.com/OpenRSI-Foundation/physics-commons/issues/5874) |
 | [PC-4543](problems/PC-4543/README.md) | A two-sided bond-current test for the longest inelastic density modes | [#6034](https://github.com/OpenRSI-Foundation/physics-commons/issues/6034) |
@@ -302,6 +305,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4549](problems/PC-4549/README.md) | A quantitative repetition criterion excluding memory in higher-dimensional correlated hopping | [#5566](https://github.com/OpenRSI-Foundation/physics-commons/issues/5566) |
 | [PC-4550](problems/PC-4550/README.md) | A common marked-pair spectrum and an exact ratio distribution for two disordered chains | [#5965](https://github.com/OpenRSI-Foundation/physics-commons/issues/5965) |
 | [PC-5231](problems/PC-5231/README.md) | Short Hermitian returns isolate the attractive Hatano–Nelson droplet band | [#6442](https://github.com/OpenRSI-Foundation/physics-commons/issues/6442) |
+| [PC-5239](problems/PC-5239/README.md) | A sign change in the axial trap correction to a centrally pinned ferromagnetic bubble | Prepared |
 | [PC-5455](problems/PC-5455/README.md) | The ordered polarization drift limit for the even bosonic SSH chain | [#6447](https://github.com/OpenRSI-Foundation/physics-commons/issues/6447) |
 | [PC-5458](problems/PC-5458/README.md) | A weak-exchange confinement window for the end-injected hole | [#7523](https://github.com/OpenRSI-Foundation/physics-commons/issues/7523) |
 | [PC-5461](problems/PC-5461/README.md) | A positive early excess at every finite pairing cutoff and an Ising comparison through o(α^(−2/3)) | [#7427](https://github.com/OpenRSI-Foundation/physics-commons/issues/7427) |
@@ -627,6 +631,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91067](problems/PC-91067/README.md) | At most one unit translation direction can survive both jamming tests | Prepared |
 | [PC-91074](problems/PC-91074/README.md) | A strict fixed-perimeter inequality for the suppression radius | Prepared |
 | [PC-91082](problems/PC-91082/README.md) | Both barriers lie a logarithmic distance above the circle | Prepared |
+| [PC-91168](problems/PC-91168/README.md) | A reverse variational bound on the singlet–triplet splitting of ferromagnetic spin rings | Prepared |
 
 ## Quantum information
 
