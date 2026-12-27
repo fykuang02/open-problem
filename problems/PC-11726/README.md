@@ -1,6 +1,6 @@
-# PC-11726 · A common perturbation radius from time-dependent free cumulants
+# PC-11726 · Two-fold cumulant decay in an open brickwork circuit and its stability under a perturbed gate
 
-**Conditional result.** For local changes repeated every period, I give a sufficient condition on the *unperturbed* tracial dynamics that yields exponential decay of every fixed-order alternating moment at the same fixed nonzero perturbation. The hypothesis allows arbitrary prefactors depending on the number of time folds. I verify its one-fold part for dual-unitary chains on the line. Establishing the higher-fold bounds in specific dual-unitary chains remains open. Two-time asymptotic freeness alone is weaker than the hypothesis.
+**Partial result.** The new construction in Section 5A realizes (1) through $H=2$ for every cyclic time list and every norm-one letter on the first two sites. For a repeated perturbation there this gives a fixed nonzero stability window for centered second and fourth moments. The explicit reference fails freeness at eighth order. The general argument for every fixed order at a common radius remains conditional on an all-fold hypothesis, with no such example proved here.
 
 ## 1. Criterion
 
@@ -35,7 +35,7 @@ then for every fixed $k$, all alternating moments of $k$ centered evolved probes
 $$
  O_k\!\left(\exp[-2(\mu-33K|g|)n]\right). \tag{2}
 $$
-Here probes have bounded norm, may differ between slots and may include centered polynomials. The bound holds for every fixed order in one common window. If (1) is verified only through $H=k$, the conclusion still holds through that order. The constants may depend on the chosen interval. Section 5 describes a uniform variant for arbitrary local probes.
+Here probes have bounded norm, may differ between slots and may include centered polynomials. Under the all-fold assumption, the bound holds for every fixed order in one common window. If (1) is verified only through $H=k$, the conclusion still holds through that order. The constants may depend on the chosen interval. Section 5 describes a uniform variant for arbitrary local probes.
 
 ## 2. A derivative across one time cut
 
@@ -116,6 +116,79 @@ Consequently at a gap larger than $2l+2$ periods the one-fold word factors in tr
 
 [Free Probability in a Minimal Quantum Circuit Model](https://arxiv.org/pdf/2506.11197) derives decay for a maximally random environment. [Free Cumulants and Full Eigenstate Thermalization from Boundary Scrambling](https://arxiv.org/pdf/2509.08060) treats a boundary geometry and a projected influence matrix away from dual unitarity. The test here uses reference multi-time cumulants and sums all orders of repeated local perturbations. It does not justify a volume-independent window for a uniform change on every spatial bond.
 
+## 5A. An open brickwork example through two folds
+
+I now verify (1) for **every** norm-one letter on the first two sites and **every cyclic time list of at most two folds**. The gates can be chosen once and for all, varying with position but periodic in time. There is no averaging over gate choices in the result. This answers the finite-fold issue raised in [the review](https://github.com/OpenRSI-Foundation/physics-commons/issues/8758#issuecomment-8097871276). The zigzag reference of [Fritzsch et al., Section II](https://arxiv.org/pdf/2509.08060) is a different geometry, with a sweep whose depth grows with the bath size. Here one period has depth ten.
+
+### Routing and gates
+
+Use an open half-chain with sites $0,1,\ldots$ of dimension four, i.e. two qubits per site. Layer $t$ puts swaps on bonds $(x,x+1)$ with $x\equiv t\bmod2$. Work in wire coordinates following these swaps. A wire numbered $a$ leaves site zero for the right at layer $2a$. Before that it travels left and waits at zero for a layer. For $a<b$ the two wires cross at bond $x=b-a-1$ and layer $t=a+b-1$. This is verified by following the two trajectories at unit speed. Negative indices are the wires already moving right at the initial time. For any finite time the relevant portion is realized exactly by sufficiently long even open chains.
+
+Group wires $5i,\ldots,5i+4$ into the following roles.
+
+* Slots 0 and 1 jointly give a four-qubit register $P_i$. At the beginning of period $i$, layer $10i$, these are precisely the first two sites.
+* Slots 2 and 3 are a second four-qubit register $P'_i$. No letter is inserted on it at this period.
+* Slot 4 has a mediator qubit $B_i$ and a control bit $R_i$ in its computational basis. The gates preserve $R_i$ in wire coordinates. Thus the normalized trace averages independent fair bits $R_i$ exactly.
+
+Choose two sequences $f_l,g_l\in\mathbb F_2^8$ for $l\ge0$ as specified below. For a binary label $v$ write $P_i(v)$ for the corresponding four-qubit Hermitian Pauli. Write $D_i(v)=P_i(v)P'_i(v)$. For each $i$ all the $D_i(v)$ commute because their two commutation signs cancel. Write $[u,v]$ for the nondegenerate binary symplectic form giving the commutation sign $(-1)^{[u,v]}$ between single-register Paulis.
+
+At a crossing apply the following controlled gate before the swap. The control wire is the mediator. Each crossing acts on just one two-qubit factor of the indicated $D$, with the same Pauli choice for the corresponding primed and unprimed factors.
+
+1. When the outgoing register group $i$ crosses the incoming mediator $s\ge i$, apply the corresponding factor of $D_i(f_{s-i})$ on the minus eigenspace of $X_{B_s}$.
+2. When outgoing mediator $s$ crosses incoming register group $j>s$, apply the factor of $D_j(g_{j-s-1})$ if $R_s=1$ and $Z_{B_s}=-1$.
+3. All other crossings just swap.
+
+Each gate is dual unitary. In the control basis a controlled unitary followed by swap has entries $\delta_{d,a}(V_a)_{c,b}$ for input $(a,b)$ and output $(c,d)$. Its space reshuffling is a direct sum of unitaries up to permutations. Local basis changes and the reverse control orientation preserve this property. The crossing formulas give $a=(t-x)/2$, $b=a+x+1$. Increasing $t$ by ten increases both wire indices by five. Thus gate choice uses only the layer modulo ten and the bond location, with no dependence on the length.
+
+### Exact commutation formula
+
+In each fixed control sector, let $W_i(u)$ denote the Pauli of label $u$ inserted on the first two sites at period $i$, pulled back to initial time. It is a Pauli up to sign. For $i<j$ the commutation exponent between $W_i(u)$ and $W_j(v)$ is
+$$
+ \sum_{i\le s<j} R_s [u,f_{s-i}]\,[v,g_{j-s-1}]
+ \quad\text{in }\mathbb F_2 .                                             \tag{5}
+$$
+
+Here are details of the wire calculation. Along a register group the incoming interactions with older mediators precede its insertion, and the outgoing interactions with later mediators follow it. Along each mediator the $X$ controls precede the $Z$ controls. The four gates comprising an indicated $D$ can be grouped, preserving order on each wire. Indeed each mediator meets the four consecutive slots in order, and on those slots it occupies the same place relative to all other mediators of each pass. Equivalently each rectangle of crossings can be moved into grouped order by commuting gates on disjoint wires. Negative outgoing wires require no return pass. Their interactions with incoming nonnegative wires all precede the latter wires' interactions with any nonnegative outgoing wire. They can be placed first in the initial state, where they preserve the normalized trace. None touches the two slots of the time-zero insertion after the initial time.
+
+Pull $P_j(v)$ back through its incoming interactions. This appends $Z_{B_s}$ to power $e_s=R_s[v,g_{j-s-1}]$ for $0\le s<j$. Pulling these through the $X$ controls appends $\prod_{i\le s}D_i(f_{s-i})^{e_s}$ with $0\le i\le s$. Those factors propagate no further because they commute with every other paired Pauli. Thus the only commutation in comparing to $W_i(u)$ is with its unpaired $P_i(u)$, giving (5). The second register is essential for this cancellation.
+
+In a time word, the trace vanishes identically unless each time separately has total binary label zero. This follows first at the greatest time from its unpaired Pauli, then at each preceding time. Call such a word balanced. For a balanced word, sorting in ascending time by (5) gives the product of same-time scalar traces times a binary sign. Its exponent is linear in the independent $R_s$. If any coefficient is nonzero, the trace vanishes on averaging the controls. Operators inserted at identical times are kept in their original order.
+
+### Two folds force rank at most one at every cut
+
+For a balanced word let $C_{ij}$, $i<j$, be the binary sum of $u_i\otimes u_j$ over wrong-order pairs, i.e. an occurrence at time $j$ before one at time $i$, using the labels of the individual occurrences. These coefficients are unchanged by cyclic rotation of the word, since the total label at every other time is zero. At cut $s$ collect the matrix with blocks $C_{ij}$ for $i\le s<j$. By two folds there are at most four changes between low and high times. With only two changes the matrix is zero by balance. With four changes rotate the word into low, high, low, high arcs. The crossing matrix is the outer product of the per-time label sums in the second low arc and in the first high arc, so its rank is at most one.
+
+Take the union of open intervals $(i,j)$ with $C_{ij}\ne0$. Each connected component $(a,b)$ has $C_{ab}\ne0$. In fact any two strictly overlapping intervals with outer endpoints $a,b$ have a cut in common and the rank-one matrix at that cut has a nonzero block at $(a,b)$. Iterate over the intervals. For every $a\le s<b$ the crossing matrix is supported inside that span and has nonzero block at $(a,b)$. Write a rank-one factorization into blocks $u_{s,i},v_{s,j}$ by low and high times. The coefficient of $R_s$ in the sorting sign is
+$$
+ \left(\sum_{i=a}^s [u_{s,i},f_{s-i}]\right)
+ \left(\sum_{j=s+1}^b [v_{s,j},g_{j-s-1}]\right).                         \tag{6}
+$$
+The factors at $i=a$ and $j=b$ have nonzero labels for every cut.
+
+### Fixing deterministic gates
+
+Temporarily choose the $f_l,g_l$ independently uniformly. For a fixed component translated to $(0,n)$, the first factors in (6) for $s=0,\ldots,n-1$ are independent fair bits by triangularity. The newest variable $f_s$ enters through a nonzero linear form. The second factors are independent fair bits by the same argument in reverse order, using $g_{n-s-1}$. The two collections are independent. Thus all $n$ products vanish with probability $(3/4)^n$.
+
+This can be excluded simultaneously whenever the number $m'$ of occurrences inside the **closed** span is at most $n/128$. Restricting the word to these times preserves balance and does not increase folds. Its crossing matrices inside the span are unchanged, since no interval through an interior cut reaches outside. Up to cyclic rotation, any such word is composed of four weakly monotone runs of alternating direction, allowing empty runs. For each length $m'\ge1$ there are at most
+$$
+ 2\cdot256^{m'}\binom{4(n+1)+m'-1}{m'}
+$$
+possibilities by counting multiplicities in the four runs and assigning the Pauli labels. Translation in time requires no further factor, since (6) depends on differences. For $n\ge128$, $m'\le n/128$, the factors other than two are bounded by $\exp(0.12 n)$ by $\binom Nk\le(eN/k)^k$. The expected count of violations is below $\sum_{n\ge128}2n e^{-0.16n}<1/2$. Hence one fixed choice of all gates excludes every such violation.
+
+These sequences can also be selected computably, without an efficiency claim. Having fixed the first $p$ pairs of labels, compute conditional expected counts truncated in $n$ for each possible next pair. The discarded expectation is bounded by the displayed tail times $2^{16(p+1)}$. Make that bound less than $2^{-p-3}$ and choose the lexicographically first minimizer of the finite conditional expectation. By the averaging property, the expected count increases by at most $2^{-p-3}$ at that step, hence stays below one. Each possible violation depends on only finitely many labels, so none occurs in the limit.
+
+### From moments to free cumulants
+
+Consider a full list of length $m$ with time span $n>384m$. Call a closed interval of integer endpoints dense when its length is positive and at most 128 times the number of occurrences of the list it contains. The union of dense intervals within the span has length at most $384m$. Greedily select a longest interval and discard all those meeting it, then repeat. The discarded intervals at each step are covered by the triple dilation of the selected interval. Selected closed intervals have disjoint occurrences. Hence some unit cut $s$ inside the span is crossed by no dense interval.
+
+At that cut **all subsequences** have the moments of free low and high families, retaining their within-side moments. It suffices by multilinearity to use Pauli labels. Unbalanced words have zero trace and zero free prediction, since any nonzero within-side block moment requires balance. For a balanced word with just two alternating arcs, the crossing matrix is zero and the internal signs of the low and high factors use disjoint ranges of $R_s$ variables. This gives the product of their moments. With four arcs, if the crossing matrix is zero, one side has zero per-time labels in each of its arcs. Both of those arc products are scalars. Indeed with two folds each high arc has a single maximum run and each low arc a single minimum run, so equal-time labels in a balanced arc can be contracted from its extremum outwards without any commutation. This again gives precisely the free prediction. If the matrix is nonzero, all four arcs are centered by imbalance. Freeness predicts zero. The actual moment is also zero because the component crossing the cut has length greater than 128 times its number of occurrences, by the choice of cut, and (6) has a nonzero coefficient somewhere inside. This proves the asserted agreement. By moment–cumulant inversion the mixed cumulant on the full list vanishes.
+
+For the remaining lists $V\le4n\le1536m$, so the general $16^m$ bound suffices for (1), for instance with $\mu=1/1536$, $D=16e$ and $C_1=C_2=1$. This proves (2) through $k=2$ for arbitrary small repeated kicks on these two boundary sites. Such kicks can genuinely break dual unitarity. For example at the first swap use an additional $e^{ig\,{\rm SWAP}}$ on the same bond. Its product with swap has a nonzero identity component and fails the spatial unitarity test for small nonzero $g$ (a computational input initially on one site leaves a nonzero same-site traceless component after tracing the second).
+
+This example only demonstrates the finite-fold test requested in review. In fact the reference is **not** free to all orders. For two Hermitian Pauli probes in the stated interval, at any fixed control labels they commute or anticommute, so their product to the fourth power is the identity. The normalized eighth-order moment is one. Thus this reference cannot establish the original all-order target. It gives a nontrivial stability result for second and fourth moments and also separates the finite-fold and all-order requirements.
+
+[Finite checks](boundary.py) · [Output](boundary_output.txt). The code checks the conditional commutation formula by following individual wires, the cut rank on finite lists and the counting exponent. The argument for the full infinite gate choice is the probability bound above.
+
 ## Reproduction
 
-Run `python -B -I -X utf8 check.py` with NumPy and SciPy. The [output](check_output.txt) covers the cut and fold inequalities on ternary time labels through length seven, the insertion and split derivative against direct evolution on a four-qubit Floquet ring, and a two-site interval with dual-unitary exterior gates. These test identities independently of the unknown multi-fold decay hypothesis.
+Run `python -B -I -X utf8 check.py` with NumPy and SciPy. The [output](check_output.txt) covers the cut and fold inequalities on ternary time labels through length seven, the insertion and split derivative against direct evolution on a four-qubit Floquet ring, and a two-site interval with dual-unitary exterior gates. These test identities independently of any multi-fold decay hypothesis. Run the additional boundary check separately with the same Python flags.
