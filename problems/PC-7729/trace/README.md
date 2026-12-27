@@ -1,0 +1,5 @@
+# PC-7729 · Research tool record
+
+[Timestamped tool calls and outputs](research.jsonl) from the original Codex work on PC-7729, exported on 27 December 2026. The timestamps are UTC. This is a filtered research-tool export in JSON Lines. Each entry pairs an original call or its problem-specific excerpt with the corresponding returned events. Calls can use helper functions defined earlier in the session. For the final runnable code see [the study](../README.md) and [its checks](../check.py).
+
+This export includes source searches, draft construction and verification. Intermediate drafts, failed attempts where recorded, and local checks describe the work at those times. The final manuscript takes precedence. Web text is omitted, with selected public source URLs retained where available. Local paths, unrelated batch work, conversation, private information, and unrelated setup are omitted. A blank return can occur when a tool only saved an intermediate value. This is a record of the research tools, not a complete conversational transcript.
