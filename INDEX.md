@@ -147,7 +147,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4354 H16](problems/PC-4354/H16/README.md) | Condensed matter | Adjacent charge-sector gaps at U/t ≥ 11.996 on large even square tori | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
 | [PC-4354 H17](problems/PC-4354/H17/submission/README.md) | Condensed matter | Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | [PC-4354 H7](problems/PC-4354/H7/README.md) | Condensed matter | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
-| [PC-4354 H11](problems/PC-4354/H11/README.md) | Condensed matter | Open 8 by 8 ground energy above −0.808900 per site at U/t = 8 | Prepared |
+| [PC-4354 H11](problems/PC-4354/H11/README.md) | Condensed matter | Open 8 by 8 ground energy above −0.808900 per site at U/t = 8 | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Condensed matter | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
 | [PC-4411](problems/PC-4411/README.md) | Mathematical physics | A weak-coupling obstruction from tangent three-pair excitations | Prepared |
 | [PC-4417](problems/PC-4417/README.md) | Condensed matter | A momentum rule and a dimer response identity across the level-six arc | Prepared |

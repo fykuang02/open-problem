@@ -9,7 +9,7 @@ The H3, H6, H7, H11, H16, H17 and H20 results address separate blocks of the [pr
 | H6 · v2 | [Eight-site improvement](../../versions/PC-4354/H6/v2/eight/README.md) | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | H6 · v3 | [Positive spin-polarization window](H6/spin-window/README.md) | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
 | H7 | [Two-particle charge gap at most 9.14 at U/t = 8 and quadratic weak-coupling bound](H7/README.md) | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
-| H11 | [Open 8 by 8 ground energy above −0.808900 per site at U/t = 8](H11/README.md) | Prepared |
+| H11 | [Open 8 by 8 ground energy above −0.808900 per site at U/t = 8](H11/README.md) | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
 | H17 | [Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound](H17/submission/README.md) | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | H20 | [Minimum pseudospin up to U/t = 0.510 for L ≥ 52](H20/spectral/README.md) | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
