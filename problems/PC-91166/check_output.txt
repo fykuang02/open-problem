@@ -1,0 +1,7 @@
+Parity compositions verified for 2 through 6 renewal segments.
+Infinite-mean first returns and tails verified through half-length 128.
+Toy oriented amplitude targets: 8/5 16/25 36/125
+n = 128 ratios 1.60000000 0.61800000 0.26959398
+n = 1024 ratios 1.60000000 0.63725000 0.28566709
+n = 4096 ratios 1.60000000 0.63931250 0.28741591
+Even-length normalization includes the composite term.

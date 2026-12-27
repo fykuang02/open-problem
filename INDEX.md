@@ -200,6 +200,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-5696](problems/PC-5696/README.md) | Statistical physics | Signed negative-overlap corrections and a crossing-order test | Prepared |
 | [PC-5703](problems/PC-5703/README.md) | Statistical physics | An atom at zero excitation energy on the unrearranged degree-six ring | Prepared |
 | [PC-5704](problems/PC-5704/README.md) | Statistical physics | Positive density of trapped starts excludes the proposed stable law | [#6638](https://github.com/OpenRSI-Foundation/physics-commons/issues/6638) |
+| [PC-5708](problems/PC-5708/README.md) | Atomic & molecular | A logarithmic small-hopping shift of the vacuum boundary missed by site mean field | Prepared |
 | [PC-5710](problems/PC-5710/README.md) | Quantum physics | Linear-time end-spin memory with any prescribed simple poles in a fixed disk | [#5872](https://github.com/OpenRSI-Foundation/physics-commons/issues/5872) |
 | [PC-5711](problems/PC-5711/README.md) | Atomic & molecular | Photon leakage and a conditional atomic spectral tail for regular potentials | [#6820](https://github.com/OpenRSI-Foundation/physics-commons/issues/6820) |
 | [PC-5966](problems/PC-5966/README.md) | Optics & photonics | One calibrated threshold for two lossy superradiant pulses | Comparison pending · [#10220](https://github.com/OpenRSI-Foundation/physics-commons/issues/10220) |
@@ -736,3 +737,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91093](problems/PC-91093/README.md) | Nonlinear dynamics | A power-law exclusion for nearly equal Toda masses | Prepared |
 | [PC-91094](problems/PC-91094/README.md) | Statistical physics | The exact disordered tail of every quadratic-neck amplitude | Prepared |
 | [PC-91095](problems/PC-91095/README.md) | Statistical physics | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
+| [PC-91148](problems/PC-91148/README.md) | Nonlinear dynamics | Uniform localization around finitely many cores and optical slaving for bounded-budget FPUT dimers | Prepared |
+| [PC-91155](problems/PC-91155/README.md) | Statistical physics | Contact-chain criteria for quadratic confinement from surviving strips | Prepared |
+| [PC-91164](problems/PC-91164/README.md) | Mathematical physics | A quadratic collision tail under a bound on pairwise impulse cancellation | Prepared |
+| [PC-91166](problems/PC-91166/README.md) | Statistical physics | A critical renewal criterion for knot entropy and convergence of normalized unknot counts in every tube | Prepared |

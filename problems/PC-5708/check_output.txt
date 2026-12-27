@@ -1,0 +1,8 @@
+alpha=0.371009648204 m=0.292529879872 mu=-0.230650957548 v=0.537675606898
+energy coefficient=0.296005511595 boundary coefficient=0.797837773298
+log(1/j)=  8  resonant integral / (j^2 log(1/j))=0.2281234108
+log(1/j)= 16  resonant integral / (j^2 log(1/j))=0.2620643547
+log(1/j)= 32  resonant integral / (j^2 log(1/j))=0.2790349331
+log(1/j)= 64  resonant integral / (j^2 log(1/j))=0.2875202224
+log(1/j)=128  resonant integral / (j^2 log(1/j))=0.2917628670
+log(1/j)=256  resonant integral / (j^2 log(1/j))=0.2938841893

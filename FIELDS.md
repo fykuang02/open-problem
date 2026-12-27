@@ -251,6 +251,8 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91079](problems/PC-91079/README.md) | A renewal component and a sharp crossover estimate beyond ratio two | Prepared |
 | [PC-91094](problems/PC-91094/README.md) | The exact disordered tail of every quadratic-neck amplitude | Prepared |
 | [PC-91095](problems/PC-91095/README.md) | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
+| [PC-91155](problems/PC-91155/README.md) | Contact-chain criteria for quadratic confinement from surviving strips | Prepared |
+| [PC-91166](problems/PC-91166/README.md) | A critical renewal criterion for knot entropy and convergence of normalized unknot counts in every tube | Prepared |
 
 ## Condensed matter
 
@@ -627,6 +629,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91067](problems/PC-91067/README.md) | At most one unit translation direction can survive both jamming tests | Prepared |
 | [PC-91074](problems/PC-91074/README.md) | A strict fixed-perimeter inequality for the suppression radius | Prepared |
 | [PC-91082](problems/PC-91082/README.md) | Both barriers lie a logarithmic distance above the circle | Prepared |
+| [PC-91164](problems/PC-91164/README.md) | A quadratic collision tail under a bound on pairwise impulse cancellation | Prepared |
 
 ## Quantum information
 
@@ -722,6 +725,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90364](problems/PC-90364/README.md) | A Poisson law for short windows of winding changes on the phase-lag ring | [#5971](https://github.com/OpenRSI-Foundation/physics-commons/issues/5971) |
 | [PC-91050](problems/PC-91050/README.md) | A moving zero-spacing law for near-critical restitution | Prepared |
 | [PC-91093](problems/PC-91093/README.md) | A power-law exclusion for nearly equal Toda masses | Prepared |
+| [PC-91148](problems/PC-91148/README.md) | Uniform localization around finitely many cores and optical slaving for bounded-budget FPUT dimers | Prepared |
 
 ## Optics and photonics
 
@@ -752,6 +756,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1295](problems/PC-1295/README.md) | Strict lowering at every finite pair cutoff for finite-range interactions | Prepared |
 | [PC-2339](problems/PC-2339/README.md) | An exact two-body susceptibility bias and a retuned finite-size path | Prepared |
 | [PC-4889](problems/PC-4889/README.md) | A transverse binding obstruction to single molecular rows | [#6590](https://github.com/OpenRSI-Foundation/physics-commons/issues/6590) |
+| [PC-5708](problems/PC-5708/README.md) | A logarithmic small-hopping shift of the vacuum boundary missed by site mean field | Prepared |
 | [PC-5711](problems/PC-5711/README.md) | Photon leakage and a conditional atomic spectral tail for regular potentials | [#6820](https://github.com/OpenRSI-Foundation/physics-commons/issues/6820) |
 | [PC-9393](problems/PC-9393/README.md) | A soft width-changing excitation on a synthetic membrane | Prepared |
 | [PC-9394](problems/PC-9394/README.md) | An energy discontinuity in the large synthetic ring limit | Prepared |

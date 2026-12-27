@@ -1,0 +1,3 @@
+128 rational tests passed: force, potential, oscillator, flux and shift signs.
+176 rational jet tests passed for orders 0 through 10.
+No root finding, profile existence or tail cancellation is inferred.

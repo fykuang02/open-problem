@@ -1,0 +1,4 @@
+L=1 free=0,1 environments=81 death=21/256 direct=21/256 via_one=77/1152
+L=1 free=0,2 environments=81 death=9/128 direct=9/128 via_one=1/18
+L=2 free=0,1 environments=6561 death=10155/65536 direct=18791/131072 via_one=21657257/247726080
+L=2 free=0,2 environments=6561 death=1155/8192 direct=14123/107520 via_one=405733/5160960
