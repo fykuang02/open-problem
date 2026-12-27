@@ -51,6 +51,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4472](problems/PC-4472/README.md) | Two sufficient tests for both latent-heat endpoints to occur in a periodic disorder metastate | Prepared |
 | [PC-5158](problems/PC-5158/README.md) | Finite block contacts for driven chains with arbitrary diagonal nearest-neighbor means | [#6099](https://github.com/OpenRSI-Foundation/physics-commons/issues/6099) |
 | [PC-5162](problems/PC-5162/README.md) | A thermal continuum changes the dephasing exponent of a slow interband charge | [#6115](https://github.com/OpenRSI-Foundation/physics-commons/issues/6115) |
+| [PC-5163](problems/PC-5163/README.md) | Strong sinusoidal driving with band dephasing gives two return laws but reverses their frequency assignment in a scaling test | Prepared |
 | [PC-5213](problems/PC-5213/README.md) | A high-activity uniqueness region for saturated Strauss repulsion | Prepared |
 | [PC-5216](problems/PC-5216/README.md) | Boundary noise rules out Gumbel scaling at the square root of surface area | Prepared |
 | [PC-5357](problems/PC-5357/README.md) | A first-sign-change bound and a return-height constraint for the critical three-site chain | [#7424](https://github.com/OpenRSI-Foundation/physics-commons/issues/7424) |
@@ -254,6 +255,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91095](problems/PC-91095/README.md) | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
 | [PC-91155](problems/PC-91155/README.md) | Contact-chain criteria for quadratic confinement from surviving strips | [#10798](https://github.com/OpenRSI-Foundation/physics-commons/issues/10798) |
 | [PC-91166](problems/PC-91166/README.md) | A critical renewal criterion for knot entropy and convergence of normalized unknot counts in every tube | [#10800](https://github.com/OpenRSI-Foundation/physics-commons/issues/10800) |
+| [PC-91169](problems/PC-91169/README.md) | Unique geometric ergodicity at every fixed step for sequential 3D ABOBA and a friction-independent signed bias source | Prepared |
 
 ## Condensed matter
 
@@ -355,6 +357,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-13159](problems/PC-13159/README.md) | Local equilibrium and a winding crossover near the RK point | Prepared |
 | [PC-13498](problems/PC-13498/README.md) | Identical clean singlet liquids, different dilution laws | Prepared |
 | [PC-13504](problems/PC-13504/README.md) | Charge spreading and a bound on simultaneous droplet resonances at every order | Prepared |
+| [PC-13506](problems/PC-13506/README.md) | Longitudinal strain changes the zero-temperature onset exponent of a screened bubble channel | Prepared |
 | [PC-13745](problems/PC-13745/README.md) | Sound harmonics and their curvature splitting from the finite-volume repulsive Bose gas | [#5463](https://github.com/OpenRSI-Foundation/physics-commons/issues/5463) |
 | [PC-13763](problems/PC-13763/README.md) | Disjoint energy packets and entanglement tests for the periodic PXP defect | [#5504](https://github.com/OpenRSI-Foundation/physics-commons/issues/5504) |
 | [PC-13930](problems/PC-13930/README.md) | A controlled low-temperature spin-wave window and a lower time scale for sustained decay | Prepared |
@@ -759,6 +762,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1292](problems/PC-1292/README.md) | Static impurity sectors, local large deviations and a factorization test | Prepared |
 | [PC-1294](problems/PC-1294/README.md) | A static test for the composite mass bound and a spectral test for applying it to a pole | Prepared |
 | [PC-1295](problems/PC-1295/README.md) | Strict lowering at every finite pair cutoff for finite-range interactions | Prepared |
+| [PC-2337](problems/PC-2337/README.md) | Loss of inter-ring coherence with persistent sliding density order in a three-mode collective cavity model | Prepared |
 | [PC-2339](problems/PC-2339/README.md) | An exact two-body susceptibility bias and a retuned finite-size path | Prepared |
 | [PC-4889](problems/PC-4889/README.md) | A transverse binding obstruction to single molecular rows | [#6590](https://github.com/OpenRSI-Foundation/physics-commons/issues/6590) |
 | [PC-5708](problems/PC-5708/README.md) | A logarithmic small-hopping shift of the vacuum boundary missed by site mean field | [#10801](https://github.com/OpenRSI-Foundation/physics-commons/issues/10801) |
@@ -768,6 +772,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-9395](problems/PC-9395/README.md) | An unrestricted product-state threshold for cubic dipolar synthetic lattices | Prepared |
 | [PC-13343](problems/PC-13343/README.md) | A uniform binding interval and a two-sided logarithmic energy estimate | Prepared |
 | [PC-13989](problems/PC-13989/README.md) | Predicting the second synthetic-spin Bragg curvature from the stationary line | Prepared |
+| [PC-14525](problems/PC-14525/README.md) | A transverse instability test for trapped NaCs droplet rows and a release amplification bound | Prepared |
 | [PC-15729](problems/PC-15729/README.md) | Counting the additional soft phonons conditional on a trimer | Prepared |
 
 ## Fluid dynamics

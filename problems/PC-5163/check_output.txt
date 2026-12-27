@@ -1,0 +1,11 @@
+a=-2  [0.99975, 1.00025]
+a=-1  [0.67586, 0.67609]
+a= 0  [1.12806, 1.12870]
+a= 1  [1.07151, 1.07208]
+a= 4  [0.78616, 0.78647]
+Monotone order of all three sample crossover integrals certified
+Limiting power-law amplitudes (decimal checks): 0.564189584 0.551631326
+Three broadening-kernel checks passed
+Toy averaged transform at omega = 50 : 0.59985014
+Toy averaged transform at omega = 500 : 0.59999850
+Toy averaged transform at omega = 5000 : 0.59999999
