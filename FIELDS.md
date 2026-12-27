@@ -13,6 +13,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627 layer comparison](problems/PC-627/layer-comparison/README.md) | Layer comparisons and a finite zero-field criterion for the critical isotherm | [#9194](https://github.com/OpenRSI-Foundation/physics-commons/issues/9194) |
 | [PC-627 critical comparison](problems/PC-627/critical-comparison/README.md) | Bounded comparisons at matched Ising levels and strict critical-temperature gaps | [#9306](https://github.com/OpenRSI-Foundation/physics-commons/issues/9306) |
 | [PC-627 signed drift](problems/PC-627/signed-drift/README.md) | Spatial scales and reverse transitions in the signed Ising comparison | [#9446](https://github.com/OpenRSI-Foundation/physics-commons/issues/9446) |
+| [PC-627 thermal weight](problems/PC-627/thermal-weight/README.md) | Uniform control of reverse transitions under the original Ising thermal weight | Prepared |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-1326](problems/PC-1326/README.md) | Connectivity of stealthy configurations on the circle | Prepared |
 | [PC-1360](problems/PC-1360/README.md) | An initial-field curvature formula for window-induced Ising energy crossing shifts | [#7974](https://github.com/OpenRSI-Foundation/physics-commons/issues/7974) |

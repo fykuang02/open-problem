@@ -1,0 +1,15 @@
+python -I -B -OO check.py
+two currents: 20 ordered root pairs, full joint tables
+local tilt: 6 exact three-point inequalities
+irregular graph: 30 ordered root pairs
+torus (4, 3) [(5, 3), (9, 7)] 11 nonzero roots, 24 mode tests
+torus (4, 3) [(9, 7), (5, 3)] 11 nonzero roots, 24 mode tests
+torus (2, 2, 3) [(5, 4), (7, 6), (9, 5)] 11 nonzero roots, 36 mode tests
+torus (2, 2, 3) [(9, 5), (7, 6), (5, 4)] 11 nonzero roots, 36 mode tests
+torus (2, 2, 2) [(8, 7), (7, 5), (3, 2)] 7 nonzero roots, 24 mode tests
+torus (2, 2, 2) [(3, 2), (7, 5), (8, 7)] 7 nonzero roots, 24 mode tests
+exact finite tests passed
+python -I -B -OO check_box.py
+high-temperature expansion: 42 ordered root pairs, 2058 joint entries
+centered tilt: 60 exact secant tests
+projection and simultaneous cut: 80 signed tests
