@@ -1,0 +1,4 @@
+side 2 sum of maximal squares 1116
+side 3 sum of maximal squares 12484
+side 4 sum of maximal squares 80544
+16 disorder samples, 16 label vectors each, echo range 0.002427656 to 0.002430043

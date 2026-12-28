@@ -1,0 +1,8 @@
+diffusive ratio lower bound = 308736197360335731/631645577251127296
+quadratic response ratio upper bound = 11/36
+d=1, z=3/2, b=5/3, borderline moment=5/2
+d=2, z=3/2, b=7/3, borderline moment=7/2
+d=3, z=3/2, b=3, borderline moment=9/2
+moment 2 scale factors: 1/2 1/4 1/8 1/16
+moment 3 scale factors: 2 4 8 16
+moment 4 scale factors: 8 64 512 4096

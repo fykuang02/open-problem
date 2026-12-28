@@ -1,0 +1,7 @@
+N=4   growing transitions (spectator masks)=144
+N=8   growing transitions (spectator masks)=8208
+p=1   normalized trace=21   scalar moment=42
+p=2   normalized trace=625   scalar moment=3786
+p=3   normalized trace=23013   scalar moment=549510
+p=4   normalized trace=934081   scalar moment=106715466
+p=5   normalized trace=39460821   scalar moment=23218552422

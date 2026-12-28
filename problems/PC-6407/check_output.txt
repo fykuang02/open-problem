@@ -1,0 +1,13 @@
+Dressing residual below 1e-11. Fermi susceptibility identity passed.
+Five-time interval covariance passed for both wall signs.
+Isotropic iterated limit at scaled lag 1, Fermi gas
+     h         hD      sqrt(h) K(h^(-3/2))
+  0.100   0.40541274   0.09198202
+  0.030   0.35364517   0.08772974
+  0.010   0.32795161   0.08412871
+  0.003   0.31537662   0.08209858
+  0.001   0.31073713   0.08130031
+  limit   0.30768396   0.08075232
+Easy-axis lag, h=0.7 eta=2, normalized covariance
+offset 0.1   0.3120169 0.3021102 0.2998010    limit 0.2990462
+offset 0.6   0.3407461 0.3261781 0.3224807    limit 0.3212434

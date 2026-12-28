@@ -1,0 +1,8 @@
+M = 10..300, exact tests of bond invertibility and variance passed
+72 many-body vs spin-rotation prefix purities agree within 1e-10
+r=0.10 F=0.082238, integral in z and phi=0.082238
+r=0.25 F=0.174905, integral in z and phi=0.174905
+r=0.50 F=0.250000, integral in z and phi=0.250000
+r=0.75 F=0.174905, integral in z and phi=0.174904
+r=0.90 F=0.082238, integral in z and phi=0.082236
+f=1/4, absolute linear coefficient for weights 3/4,1/4 = 0.0108304247

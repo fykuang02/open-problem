@@ -1,0 +1,5 @@
+Fourth-order identity at zero (exact) and 5 complex or real lags passed
+XXZ L=8, zero magnetization, j=2, exact matrix entries checked: 4900
+Conference signs, orthogonality and Fourier modes passed
+Separating family, limiting sixth-order defect at pi = 12/125
+Walsh orthogonality passed at n=2,4,8,16

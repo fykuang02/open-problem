@@ -1,0 +1,3 @@
+L=5, mass 1/8, nonzero commutator, zero self-pairing
+Duhamel variation agrees to 1e-10 in trace norm L2
+Power balance and threshold verified for nu = 3,...,40

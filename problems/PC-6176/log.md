@@ -1,0 +1,8 @@
+# PC-6176 research log
+
+2026-12-28 UTC. Selected technical record, with relative filenames. The problem has expert review.
+
+- 11:40–11:41. Used `Get-Content -Encoding UTF8` on the card, issue search, accepted record, thread map and pinned proof of [#7555](https://github.com/QingyunQian/OpenProblemHunter/blob/8b64c4fbab2d741fb2cf8bf2181eeec51944f73e/problems/PC-006176-result/proof.md). The two logarithmic endpoints were the target. Searched the web for “optimal Frobenius light cone shift qubit 1d Yin lower bound 2611.18829”. The first attempt to display results expected structured content and was retried as text. Checked [2402.07990](https://arxiv.org/pdf/2402.07990), [2105.09960](https://arxiv.org/pdf/2105.09960) and [2611.18829](https://arxiv.org/pdf/2611.18829), particularly the conjecture, rightmost-support estimates and Theorem 1.1 respectively.
+- 11:41–11:42. The upward Pauli transition preserves the old support. Grouping by both largest radii removes the absolute scale sum. Separate scalar moment bounds still cost a full log at two. Combined the squared fields before taking moments, using a positive scalar majorant with nonzero odd moments. The resulting Hilbert kernel has bounded operator norm. Grouped source terms by outer radius separately.
+- 11:43:13. Ran `python -B -I -X utf8 check.py` and recorded stdout in `check_output.txt`. The mask counts were 144 and 8208. The fifth trace moment was 39460821 against a scalar majorant of 23218552422.
+- 11:44. Wrote out the pairing, moment comparison, Gaussian integral, two endpoint sums and final circuit comparison. The square root logarithms remain. No claim of linearity at the endpoints.

@@ -1,0 +1,10 @@
+# PC-6407 research notes
+
+Times are UTC on 2026-12-28. Condensed record of the research and checks.
+
+- 11:39–11:42. Compared the [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6407), accepted and prior-issue snapshots, and [Chen #7520](https://github.com/OpenRSI-Foundation/physics-commons/issues/7520). Reviewed the exact dressing, moving cuts and variance argument. The paper leaves the convergence of the nonlinear wall equation open. In particular the two cuts share the same initial counts and a Poisson cut can encounter an atom.
+- 11:45–11:46. Revisited the equations after finishing the folded-chain work. Checked [Gopalakrishnan et al.](https://arxiv.org/abs/2203.09526), [Kethepalli et al.](https://arxiv.org/abs/2611.33274) and [Krajnik](https://arxiv.org/abs/2612.05902). Searched for finite-bias soliton gas, multitime XXZ and nonlinear tracer results. Inspected the [v1 image equations](https://arxiv.org/html/2611.33274v1) after the v5 HTML was unavailable. These searches cannot certify priority.
+- 11:46–11:47. Used the dressed fixed point to control every bounded root with a single weighted maximum of centered counts. Resolved jumps by graph completion and smoothing. Examined the residual after subtracting the absolute wall displacement. Centering at deterministic ballistic endpoints lets one isolate the local increments from the macroscopic counts. Their overlap gives a conditional covariance on square-root time windows.
+- 11:47–11:48. Derived the long-lag estimates and the small-bias limit of the covariance. Ran the deterministic checks of the matrix inverse, direct overlap integration for both wall signs, scaled-lag integral and periodic coefficient. The latter changes with the fractional part of the dominant species index.
+- 11:48–11:50. Wrote out the existence, joint convergence, weighted tail and time-window arguments. Reviewed the earlier root-selection and convergence limitations. Restricted the claims to the kinetic equations with the stated jump convention and the iterated limits.
+- 11:52. Reproduced the saved check output in an isolated Python process and checked the metadata fields.

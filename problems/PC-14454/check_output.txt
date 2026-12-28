@@ -1,0 +1,4 @@
+Haar plus identity weight 0, 7 CDF cuts, rounded transform 619864990879744/432510009765625
+Haar plus identity weight 1/100, 7 CDF cuts, rounded transform 10876944514105948007/7629394531250000000
+max weighted column for 3,5,7 Haar walls = 16/25
+vacancy factor = 1/3
