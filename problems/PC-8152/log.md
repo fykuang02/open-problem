@@ -1,11 +1,7 @@
-# PC-8152 verification record
+# PC-8152 revision record
 
-Reviewed colorwise tensorization, the local tree results and the extra-color line graph results. I checked that outside components cannot merge earlier two-color components, and that the path encoding repairs both cuts even at length three. A small exact test uses color symmetry to fix the pair of colors on the two triangles.
+28 December 2026 UTC. Edited research and verification record.
 
-Checked the official problem page, the project status and contribution snapshots, and an all-state GitHub search for PC-8152. No earlier exact-number submission was found at preparation. This record summarizes research and validation. There is no supplied checking program. Run `python -I -B -X utf8 check.py` and compare with [the output](check_output.txt).
-
-Reproduction command in the problem directory, with single-threaded numerical libraries
-
-    python -B -I -X utf8 check.py
-
-The isolated run matched the saved standard output after newline normalization. See [output](check_output.txt).
+- 08:35–08:37. Read [Schuture's review](https://github.com/OpenRSI-Foundation/physics-commons/issues/10236#issuecomment-8126418369), the prior issue and the [27 December revision](https://github.com/fykuang02/open-problem/tree/70288e91271bfbc55aa5f2315a840724b22fb541/problems/PC-8152). Checked the two induction steps in [Lemma 4.5](https://arxiv.org/pdf/2607.10119#page=21) and Lemma 4.11. The review is correct about simple cacti. Consulted the abstracts on [line-graph sampling](https://arxiv.org/abs/2609.27440), [local edge dynamics on trees](https://arxiv.org/abs/2610.30625) and [general high-degree coloring](https://arxiv.org/abs/2611.04699).
+- 08:37–08:39. Considered two hubs with a derangement constraint. With two or more subdivisions per edge, the path weights become strictly positive and close in ratio. Derived the terminal injection contraction and the conditional comparison on the event that the first interior edges avoid the chosen color pair. Used weighted path coupling for the interiors. Searched for prior results on subdivisions and Kempe or WSK mixing.
+- 08:40–08:44. Ran `python -B -I -X utf8 subdivision.py` using the standard library. The test checked 760 path counts, 6,144 total variation comparisons and 3,456 clear-event comparisons. All 15,192 states of the four-path test were reached. [Recorded output](subdivision_output.txt). Wrote the replacement proof and attributed the cactus observation to the reviewer. The general problem remains open.

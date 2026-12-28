@@ -1,0 +1,4 @@
+path counts checked 760
+conditional TV cases 6144 max 19/155 bound 1/5
+clean conditional laws by hub symmetry 3456 min probability 1/4
+q=Delta=4 theta coloring states reached 15192 directed moves 164160

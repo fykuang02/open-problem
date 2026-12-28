@@ -1,8 +1,8 @@
-# PC-8346 · Testing single-gap thermal leakage at the C3-f duration jump
+# PC-8346 · Single-gap thermal loss at three C3-f markers near 91 microseconds
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-008346/) · Partial result on interpreting the fast-schedule anomaly.
 
-The [benchmark, Eq. (3), Fig. 1 and accompanying discussion](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.134.160601#page=3) concerns a jump of the best **tested** time and a bend of the optimized median time to tolerance. I invert the measured time-to-tolerance at the long-duration side of the switch. For the 0.5% and 0.75% targets near 590 and 710 spins, the short schedule would need a median single-copy success probability below 0.00055 under the stated graphical and median assumptions. A single thermally accessible losing level in a passive bath cannot produce this from a substantially occupied successful branch. Even allowing arbitrary rates and gaps, the pre-leakage success must already be tiny and improve by at least a factor 159 between schedules in this model. This tests a restricted thermal explanation. Multilevel losses and altered subsequent dynamics remain possible.
+The [benchmark, Eq. (3), Fig. 1 and accompanying discussion](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.134.160601#page=3) concerns a jump of the best **tested** time and a bend of the optimized median time to tolerance. I invert the measured time-to-tolerance at the long-duration side of the switch. I use the three markers near 91 microseconds at 0.50% (around 590 and 710 spins) and 0.75% (around 710). In the stated graphical boxes, assuming a common cost and optimizer, median short-schedule success is below 0.000484. In a passive two-level loss model the long-to-short ratio of median incoming success must then exceed 297. The plotted bootstrap means alone do not enforce joint floors in every resample. Multilevel losses and altered subsequent dynamics remain possible.
 
 ## A finite-size rank floor for successful states
 
@@ -75,35 +75,38 @@ This tests heating and schedule work against an observed long-time failure stati
 
 Use the red C3-f points of [Muñoz-Bauza and Lidar, Fig. 1 and Eq. (3)](https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.134.160601#page=3). The short duration $t_s=0.10$ microseconds appears on the branch just before the jump. I assume this candidate remains available on the long side, as in a common scan. Write $C$ for the winning median time-to-tolerance and $c=3N/(4\cdot1322)$ for the per-copy hardware factor, including both corrections on p. 3. If the three samples are charged jointly per call use $c/3$ instead. The following ceilings remain conservative. With median success denoted by $p$ and the order-statistic convention above (use the complementary order for successes), the observed win implies
 
-$
+$$
 p_s\le 1-\exp(-u t_s),\qquad
 p_l=1-\exp(-u t_l),\qquad u=c\log(100)/C.
-$
+$$
 
 This uses the **winning cost** to bound the unreported short-run success at the same size. It does not identify a measured loser probability. The required ratio $p_l/p_s$ is at least $(1-e^{-ut_l})/(1-e^{-ut_s})$. This decreases with $u$ because $v/(e^v-1)$ decreases for positive $v$, and increases with $t_l$. Thus lower limits on $C,t_l$ and an upper limit on $N$ suffice.
 
-I read the two long-side markers nearest the switch in each of the first two panels. All times below are in microseconds. The intervals for $N$ cover graphical uncertainty and are **not** a claim about all sizes inside the intervals. The cost and duration floors are deliberately rounded down. On the published page rendered at 180 dpi, the upper-panel y ticks for 1 and 100 are at about 298.5 and 251.5 pixels, so $C\simeq10^{(298.5-y)/23.5}$. The lower-panel long markers lie near 91 except for the first 0.75% point, near 55. The script lists all pixel readings.
+I keep only the three long-side C3-f markers near 91 microseconds in the first two panels. As the [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/10274#issuecomment-8130642121) observed, at 0.75% near 590 spins the mean duration is about 55 microseconds, with the error bar extending down to about 10. This cannot support a common 35-microsecond floor. I exclude that point from the table, all ratios and the stress test.
+
+Times below are in microseconds. The intervals for $N$ describe graphical uncertainty only. The cost and duration floors are rounded-down inputs to a sensitivity calculation. On page 3 at 180 dpi, the upper-panel ticks for 1 and 100 lie near 298.5 and 251.5 pixels, so $C\simeq10^{(298.5-y)/23.5}$. The script lists the pixel readings.
 
 | tolerance | $N$ band | $C$ read | $C$ floor | $t_l$ floor | $p_s$ ceiling | $p_l/p_s$ floor |
 |---|---:|---:|---:|---:|---:|---:|
 | 0.50% | 560–620 | 2400 | 1000 | 70 | 0.0001620 | 661 |
 | 0.50% | 680–740 | 3900 | 1500 | 70 | 0.0001289 | 669 |
-| 0.75% | 560–620 | 680 | 300 | 35 | 0.0005398 | 319 |
 | 0.75% | 680–740 | 1100 | 400 | 70 | 0.0004833 | 594 |
 
-These are sensitivity calculations on plotted estimates. Figure 1 reports bootstrapped quantities and the authors cannot certify duration optimality here. Interpreting a marker pair as one cost and its tested optimizer with a common median convention is an assumption. If the displayed estimates mix different winners, the ratio result needs the floors to hold jointly on the resamples in question. The short-run ceiling alone only requires the short cost to be at least the displayed floor. I assign no confidence coverage to these boxes. Even setting $c=1$ and retaining only $C\ge300$, $t_l\ge35$ gives $p_s\le0.001534$ and $p_l/p_s\ge270$.
+These are conditional calculations on plotted estimates. I assume a common candidate scan and a paired winning cost and duration under the same median convention. The paper reports bootstrap summaries and does not certify optimality here. The ratio bound applies separately on each resample satisfying **both** floors. No confidence coverage is assigned.
+
+One way to audit this with bootstrap summaries uses the tested upper limit 91. If $\bar t$ is the mean winning duration, at most $(91-\bar t)/(91-70)$ of resamples have $t_l<70$, by applying Markov's inequality to $91-t_l$. If the fraction below the cost floor is at most $\delta_C$, both floors hold on a fraction at least $1-\delta_C-(91-\bar t)/21$. This needs no independence. A nominal mean near the top of the plot does not determine either input exactly, and the mean cost alone does not bound $\delta_C$ away from one without further information. I do not use this as an empirical confidence claim.
 
 ### What a thermally active lowest gap can do
 
 Model the gap hypothesis by an isolated pair of levels, with the lower one transported to success and the upper one to failure. For each instance let $G_t^{\rm in}$ denote success before this loss (unrelated to the rank $G$). Start that successful population in the lower level. Assume other losses are already accounted for at entry and remain failures, with no subsequent change in which endpoint succeeds. Permit arbitrary schedule-dependent upward and downward rates obeying instantaneous detailed balance, $k_\uparrow/k_\downarrow=\exp(-\beta\Delta)$ with $\beta,\Delta\ge0$. This is a weak-coupling population model of a passive thermal bath. It explicitly includes the worst case of a gap much smaller than temperature. The excitation probability out of a lower-level start satisfies
 
-$
+$$
 \dot x=k_\uparrow(1-x)-k_\downarrow x,\qquad x(0)=0.
-$
+$$
 
 At $x=1/2$ the derivative is nonpositive, so $0\le x\le1/2$. This bound is uniform in the unknown temperature, gap, coupling and dwell time. No numerical lifetime or minimum gap needs to be guessed. Counting the excited level as a failure gives the largest damage for this pair. Assigning both levels to success removes that loss entirely.
 
-For each instance the final success is between $G_t^{\rm in}/2$ and $G_t^{\rm in}$. These inequalities survive the median even when the median instance changes. Consequently the four inferred ceilings on median pre-leakage short success are respectively 0.000324, 0.000258, 0.001080 and 0.000967. The ratios of median pre-leakage success at long and short duration must be at least half the last column, hence **at least 159** even for the weakest of the four boxes. With the stress test $c=1$ the minimum factor remains 135. Thus changing the occupancy of one thermal gap alone at otherwise fixed incoming success cannot produce these costs and the switch. The combined thermal plus diabatic proposal requires a very large schedule effect outside that single pair. The data permit it, as well as many accessible leaking levels, coherent population transfer, correlated device errors or later diabatic changes of the accepted state. They do not identify the cause or verify the size dependence of the gap.
+For each instance the final success lies between $G_t^{\rm in}/2$ and $G_t^{\rm in}$. The same bounds hold for the chosen quantile, even if the median instance changes. The three upper bounds on median short incoming success are 0.000324, 0.000258 and 0.000967. The ratios of median incoming success are bounded below by half the last column before rounding. The three model floors rounded down are 330, 334 and **297**. Even a stress test replacing $c$ by 1 and using only $C\ge400$ and $t_l\ge70$ gives a floor of 240. Under these conditions a varying single thermal gap at fixed incoming success cannot explain the switch. Diabatic dynamics that change the incoming probabilities or leakage into many levels could evade this conclusion. No hardware gap or temperature is inferred.
 
 [Figure arithmetic and model thresholds](kink.py) · [Output](kink_output.txt). Run `python -B -I kink.py`.
 

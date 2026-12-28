@@ -1,0 +1,5 @@
+W=0.8, pivot=34, gap=0.05863389, a(0)=-0.2462173, nearest selection passed
+W=2, pivot=8, gap=0.008112781, a(0)=-0.2008849, nearest selection passed
+W=8, pivot=0, gap=3.2, a(0)=-0.6971423, nearest selection passed
+W=16, pivot=0, gap=6.4, a(0)=-0.4231263, nearest selection passed
+1000 pole checks passed

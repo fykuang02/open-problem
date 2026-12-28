@@ -1,16 +1,8 @@
-y 0.018 range 1.954781 2.046661
-y 0.1 range 1.866248 2.148477
-y 0.56 range 1.730917 2.475777
-y 1.5 range 1.320075 2.629693
-y 5.0 range 1.480782 2.089529
-nonzero mean causes depletion or sign failure in soft cell
-T 1.0 q 1.0 decay 15.450743
-T 0.5 q 2.0 decay 107.605224
-T 3.0 q -1.0 decay 4.134318
-T 3.0 q 8.0 decay 115.172247
-common amplitude 15.450743
-two-sign log coefficient 0.04712120491137924
-y 0.1 two-sign physical excess / c 0.049648279760677316
-y 0.01 two-sign physical excess / c 0.047241291882370064
-y 0.001 two-sign physical excess / c 0.04712678871216325
-y 0.0001 two-sign physical excess / c 0.04712146413326976
+lambda 4/3 H exponent 23/18
+excess powers output=1/18 time term=1/2 low rho=1/10 low exceptional rho=3/2 time inside rho=29/30 second partner=1/162 product inside rho=1/12 high rho=1/2
+lambda 3/2 H exponent 5/4
+excess powers output=1/4 time term=5/12 low rho=1/10 low exceptional rho=7/4 time inside rho=29/30 second partner=1/36 product inside rho=1/12 high rho=7/12
+81 signed partner expansions passed
+lambda 4/3  sqrt(kz) K2 on opposite edges: 0.3183092011 to 0.3183098862
+lambda 3/2  sqrt(kz) K2 on opposite edges: 0.3183069530 to 0.3183098862
+acoustic test moments 1.0000000000 0.0000000000

@@ -1,0 +1,6 @@
+24 12 largest unmollified polynomial coefficient -0.46885794, margin after errors > 0.4
+36 18 largest unmollified polynomial coefficient -0.47237834, margin after errors > 0.4
+48 24 largest unmollified polynomial coefficient -0.47436812, margin after errors > 0.4
+64 32 largest unmollified polynomial coefficient -0.47577708, margin after errors > 0.4
+80 40 largest unmollified polynomial coefficient -0.47662441, margin after errors > 0.4
+96 48 largest unmollified polynomial coefficient -0.47718880, margin after errors > 0.4

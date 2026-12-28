@@ -1,0 +1,4 @@
+D 325 shift 40 operator norm upper 53 scale 1208925819614629174706176
+state error < 1e-12, quadrature error < 3e-5
+scaled floor values (10^9) 6838872 8112418
+certified D/F > 1.17

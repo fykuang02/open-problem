@@ -8,7 +8,7 @@ def success(t,c,tte):
 rows=[
     (.005,560,620,346,219,1000,70),
     (.005,680,740,364,214,1500,70),
-    (.0075,560,620,659,232,300,35),
+    # Exclude 0.75% near N=590: mixed winning times in Fig. 1.
     (.0075,680,740,676,227,400,70),
 ]
 ts=.1
@@ -20,6 +20,7 @@ for eps,lo,hi,x,y,T,tl in rows:
     ps=success(ts,c,T)
     ratio=success(tl,c,T)/ps
     print(eps,lo,hi,x,y,round(read),T,tl,*('%.8g'%v for v in [c,ps,1-ps,2*ps,ratio,ratio/2]))
-print("Stress test over all rows with c=1, T>=300 and tl>=35")
-ps=success(ts,1,300)
-print("ps ceiling",ps,"Gs ceiling",2*ps,"Gl/Gs floor",.5*success(35,1,300)/ps)
+    assert ratio/2>297
+print("Stress test over retained rows with c=1, T>=400 and tl>=70")
+ps=success(ts,1,400)
+print("ps ceiling",ps,"Gs ceiling",2*ps,"Gl/Gs floor",.5*success(70,1,400)/ps)

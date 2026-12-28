@@ -1,6 +1,10 @@
-# PC-15241 · A high-intensity tail bound for the nearest Anderson eigenstate from a one-site minor
+# PC-15241 · A fixed-cutoff lower tail for the nearest Anderson level at the band center
 
-[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-015241/). **Partial result.** For the specified periodic cubic Anderson model with uniform disorder I reduce the disorder-averaged nearest-state moments to a single probability distribution computed from a deleted-site matrix. Each sample needs at most three intervals and one nonreal resolvent evaluation per interval after determining their endpoints. The comparison constants are independent of volume and gaps. I prove a superpolynomial tail estimate near a fixed high-intensity edge at every interior target energy, including an interior critical pair. The usual intensity–moment criterion is background. The dependence of $D_q$ on $q$ remains open.
+[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-015241/). **Partial result.** For the specified periodic cubic Anderson model with uniform disorder I reduce the disorder-averaged nearest-state moments to a single probability distribution computed from a deleted-site matrix. Each sample needs at most three intervals and one nonreal resolvent evaluation per interval after determining their endpoints. The comparison constants are independent of volume and gaps. For every fixed width $W>0$ at the center of the uniform law, **including the band-center critical disorder if it exists**, I prove
+$$
+ \nu_L([0,x])\ \ge\ \exp[-C_W(\log L)^3]\qquad(0<x<3\text{ fixed},\ L\text{ sufficiently large}).
+$$
+In fact the event can be confined to $[0,\log_L M_W]$ with $M_W$ constant. A local pattern of volume of order $(\log L)^3$ suffices, with a positive conditional fraction of all exterior samples, even though the chosen level must be the nearest one on the whole torus. I also give a fixed positive mass estimate at the volume cutoff and a consequence for orders growing faster than $(\log L)^2$. The fixed-$x$ lower bound is smaller than every power. It does not settle the fixed-order dimensions.
 
 See the [problem report](https://ems.press/content/serial-article-files/54363), [finite-size analysis](https://arxiv.org/abs/1107.5736), [Anderson transitions review](https://arxiv.org/abs/0707.4378) and [a different higher-dimensional model](https://arxiv.org/abs/2611.08087). The underlying one-site change of variables is spectral averaging. The steps below handle the nearest-level selection and obtain a uniform comparison despite poles near the selected level.
 
@@ -55,9 +59,9 @@ $$
 $$
 Indeed the same change of variables inserts $\log B(t)$ into the integral for $q=1$. Writing $u=|t-m_i|/d_i$ gives $B(t)\le 2b_i/(1-u)^2$ by the lower distance bound $(1-u)|\mu-m_i|$. The integral average of $-\log(1-u)$ on the interval is one. Use $B(t)\ge b_i/4$ for the other direction.
 
-## 3. A disorder bound at the high-intensity edge
+## 3. An upper bound near the staggered comparison value at the band center
 
-Fix **any** $W>0$ and $E_*$ in the interior of the almost-sure spectrum, including an interior critical pair. Let $D=\max(|a_--E_*|,|a_+-E_*|)>0$. In the infinite cubic lattice with the origin removed let $T$ be the remaining adjacency operator, $h$ the six-neighbor vector and
+From here through Section 3B set $E_*=0$ and $[a_-,a_+]=[-D,D]$, $D=W/2>0$, after a common energy shift. The [reviewer](https://github.com/OpenRSI-Foundation/physics-commons/issues/10360#issuecomment-8130643196) points out that the off-center case lacks two opposite endpoints of equal magnitude. I restrict the edge analysis to the center. Section 3A explains the strict slack off center. In the infinite cubic lattice with the origin removed let $T$ be the remaining adjacency operator, $h$ the six-neighbor vector and
 $$
  u=(D^2+T^2)^{-1}h,\qquad b_*=1+\langle h,u\rangle>1 .
 $$
@@ -84,9 +88,93 @@ The cross term vanishes because $Tv$ and $v$ have opposite parity. The errors us
 
 If any tested $b_i$ or $B(t)$ is at most $b_*+\epsilon$, nonnegativity in the last sum forces $D^2-(a_y-E_*)^2\le C' L^{-\alpha/2}$ at each of these sites. Each constraint costs at most $C'' L^{-\alpha/2}$ in probability by uniformity and $D>0$. Independence gives the stated exponential in $(\log L)^2$. We bound this event unconditionally and add the probability of the bad level count, without assuming independence from the level count. For $\nu_L$ use $\sum_i |J_i|\le W$ by the change of variables and the disjoint potential intervals. For the actual largest intensity use the same real-axis estimate at each possible deleted site and a union bound. Both costs are at most a factor $N$, absorbed by reducing $c$. This proves (2). Finally $P_{1+s}\le(\max_y|\psi_L(y)|^2)^s$ gives the moment bound.
 
+
+## 3A. Why the edge comparison has fixed slack off center
+
+For an off-center interior target put $D=\max |a_\pm-E_*|$ in the old comparison. In the good level-count event of Section 3, suppose a subsequence attained $b_i\to b_*$ or $B(t)\to b_*$. Take a diagonal subsequence of the translated potentials converging locally to a diagonal $V$ relative to $E_*$. The square-completion remainder in Section 3 is
+$$
+ \|(K-z)^{-1}h-(K-\bar z)v\|^2 .
+$$
+It must vanish in the limit, as must the endpoint sum. Multiplication by the uniformly bounded $K-z$ gives $(T+V)^2u=h$ in local coordinates. Wherever $u$ is nonzero, $V$ equals the unique extreme value $\sigma D$ for one common sign $\sigma$. Thus $Vu=\sigma D u$. The even component of that equation says $(V+\sigma D)Tu=0$. Since the opposite extreme is unavailable this forces $Tu=0$, hence $u=h/D^2$, contradicting $Th\ne0$. Compactness gives a fixed positive gap for large $L$ on that event. No probabilistic gain from the odd-site estimate is claimed there.
+
+## 3B. A lower bound at every fixed positive exponent
+
+**Claim.** At the center, constants $M,C<\infty$ depending only on the disorder width give
+$$
+ \nu_L([0,\log_L M])\ge e^{-C(\log L)^3},
+ \qquad
+ \Pr\{\max_y|\psi_L(y)|^2\ge 1/M\}\ge e^{-C(\log L)^3}. \tag{3}
+$$
+Enlarge $M$ if needed. It need not be close to $b_*$. The point is to guarantee strong concentration on an event requiring restrictions on only logarithmically many layers. Prescribing the disorder on the entire torus would have an extensive cost in the negative logarithm. See [Mirlin's review](https://arxiv.org/abs/cond-mat/9907126) for background on atypically concentrated states. The estimate here uses a specific lattice construction and the nearest-level rule.
+
+**A finite defect for every disorder width.** Fix $0<w<D$. Give odd sites potential $-w$, even sites $w$. At energy zero eliminate the odd sites. If $A$ maps odd sites to their adjacent even sites by summation, the even Schur complement is
+$$
+ S_0=w I+AA^*/w\ \ge w I.
+$$
+Changing a finite set of even potentials to values near $-w$ makes the bottom of the Schur complement negative for a large enough set. Indeed take the restriction to even sites of the plane wave with wavevector $(\pi/2,\pi/2,\pi/2)$ cut to a cube of side $m$. Its squared norm is of order $m^3$, while the squared norm after applying $A^*$ is $O(m^2)$ since the interior sums vanish. Fix such a cube once for this $W$.
+
+Make the changes one site at a time. Choose final values in the open support near $-w$ avoiding zero eigenvalues at the finitely many stages. Each stage's invertibility reduces to a finite determinant by factoring out $S_0$, and each determinant is a polynomial nonzero at the initial configuration. At the first step introducing a negative eigenvalue call the changed site 0. Immediately before the step the Schur complement is strictly positive with a gap, since the perturbation is finite rank. Its compression deleting 0 is unchanged in this step and still strictly positive. The scalar Schur complement at 0 therefore changes sign from positive to negative. Equivalently the required central potential $F(0)$ lies strictly between the two chosen values. This constructs an interior crossing even for weak disorder.
+
+**Stability in a cube.** Take the Dirichlet cube of radius $R$ about this site, with the origin deleted, and denote its matrix by $K_R$. There are constants $g,b>0$ such that for all large $R$
+$$
+ {\rm dist}(0,\sigma(K_R))>2g,\qquad
+ |\langle h,K_R^{-1}h\rangle|<D-2b .
+$$
+Here are details concerning the cut bonds. The unmodified even complement in the cube, also compressed off 0, has spectrum in $[w,w+36/w]$. Its inverse converges locally to the corresponding infinite inverse, by uniform polynomial approximation of the reciprocal and agreement of finite powers away from the boundary. The even changes away from 0 subtract a fixed finite diagonal $U U^*$, so uniform positivity after the changes follows from convergence of the finite matrices $I-U^*S_{0,R}^{-1}U$ to a strictly positive matrix. Here $S_{0,R}$ denotes that unmodified compressed complement. The odd block is $-wI$, so bounded block inversion gives a uniform inverse bound for $K_R$. Local convergence of its inverse follows again by polynomial approximation on the gapped spectrum, which proves the second assertion.
+
+Permit **fixed** open intervals about all these potential values inside the cube except at 0. By the resolvent identity they may be chosen uniformly narrow so that the bounds hold with $g,b$ in place of $2g,2b$, independently of $R$. Call this the inner event. Its probability is at least $\exp(-C R^3)$. For $|t|<g/2$, $(K_R-t)^{-1}h$ has norm bounded by a constant and norm on the inner boundary at most $C e^{-cR}$. Indeed expand the inverse square in powers of $I-(K_R-t)^2/H^2$ with fixed $H$ above the norm, and multiply by $K_R-t$. The series has a uniform geometric ratio below one and the first terms cannot reach the boundary.
+
+**The uncontrolled exterior and selection.** Fix the inner event pointwise. Every normalized eigenvector of the full minor $K$ with eigenvalue in $[-g/2,g/2]$ has squared mass at least $\rho=(1+144/g^2)^{-1}$ outside the cube. This follows by solving for its inner component, with boundary coupling norm at most 6. For an interval $I$ in that gap, averaging the local spectral projection at each exterior site over its own uniform potential gives
+$$
+ \Pr\{\sigma(K)\cap I\ne\varnothing\mid \text{inner values}\}
+ \le \frac{N |I|}{\rho W}.
+$$
+Indeed sum those exterior projections and divide by $\rho$. For the [rank-one averaging step](https://web.ma.utexas.edu/mp_arc/c/06/06-225.pdf#page=39), at a fixed upper-half-plane argument the diagonal Green function is $1/(a-z_{\rm eff})$ with $\Im z_{\rm eff}>0$ independent of $a$. Integrating its imaginary part over all real $a$ gives $\pi$. Spectral inversion on a slightly enlarged interval yields the bound $|I|/W$ on the averaged site projection.
+
+Choose $\ell=c_0/N$ with $4c_0/(\rho W)<1/2$. Conditional probability at least one half thus leaves no minor level in $[-2\ell,2\ell]$. Throughout $[-\ell,\ell]$ the full minor inverse has norm at most $1/\ell$. Extending the inner solution by zero creates a residual at most $C e^{-cR}$ on the exterior. Consequently
+$$
+ \|(K-t)^{-1}h-{\rm ext}_0 (K_R-t)^{-1}h\|
+ \le C e^{-cR}/\ell .
+$$
+Fix $R=\lceil C_1\log L\rceil$ with $C_1$ large enough to make this error vanish. It is less than $L/4$ in radius for large $L$, including on odd tori. Thus $B(t)\le M_0$ uniformly and the whole image $F([-\ell,\ell])$ is inside the potential support by the fixed margin $b$ and continuity with bounded derivative.
+
+Interlacing puts every competing eigenvalue outside $[-2\ell,2\ell]$ when one lies in $[-\ell,\ell]$. Hence a single selected interval contains the latter window. Its $b_i$ is at most $4B(0)\le4M_0$ by Section 2, even if that selected interval extends farther. The weight in $\nu_L$ on this event is at least $2N\ell/W$ before expectation. For the actual eigenvector also choose the independent origin potential in this image, of length at least $2\ell$ since $F'\ge1$. The extra probability factor $2\ell/W$ is absorbed into (3). This proves (3) with $M=4M_0$.
+
+**Consequences and limitations.** For every fixed $x>0$ the entire contribution (3) eventually belongs to $[0,x]$. For any $q>1$ the same construction gives
+$$
+ 0\le \frac{-\log\mathbb E P_q}{(q-1)\log L}
+ \le \frac{C(\log L)^2}{q-1}+
+      \frac{q\log M}{(q-1)\log L}.
+$$
+This forces convergence to zero for $q=q_L$ with $q_L/(\log L)^2\to\infty$. It does not justify interchanging this regime with a limit at fixed $q$. In particular the high-order conclusion is compatible with a flat spectrum of positive dimensions at every fixed order.
+
+## 3C. Positive mass at the volume scale
+
+A complementary bound is $\nu_L([0,\log_L((1-\epsilon)N)])\ge\epsilon$ for a constant $\epsilon>0$ depending only on $W$ for large $L$. In particular $\nu_L([0,3])$ is bounded below by a constant. This is a fixed factor in intensity, not a fixed improvement of dimension. Here is a proof.
+
+For a real eigenvector set $r_y=\sqrt N|\psi(y)|$ and take its sign arbitrarily at zeros. The eigen-equation gives
+$$
+ {\rm dist}(a_y-E,\{-6,-4,\ldots,6\})
+ \le |a_y-E|\,|r_y-1|+\sum_{v\sim y}|r_v-1|.
+$$
+With probability tending to one the site average on the left is bounded below uniformly in $E\in[-D-6,D+6]$. The single-site expectation has a strictly positive minimum by continuity and the continuous disorder law. Use the law of large numbers on a fixed fine net and the unit Lipschitz bound. Since $|r_y-1|\le|r_y^2-1|$, averaging shows $\sum_y||\psi(y)|^2-1/N|\ge c_W>0$ on this event. Almost sure simplicity permits real vectors.
+
+Choose a minor interval with the weights of Section 2, then $t$ uniformly in it. Denote expectation under this joint probability by $\mathcal E$, and put $Y=B(t)/N$, $Z=b_i/N$. The change of variables gives $\mathcal E Y=1$ and
+$$
+ \mathcal E(1-Y)_+=\mathbb E\sum_y(|\psi(y)|^2-1/N)_+\ge c_W/4
+$$
+for large $L$. Write $\bar Y$ for the conditional interval average. For a pole at distance $r>d_i$ from the midpoint the average of the squared inverse distance is $1/(r^2-d_i^2)$ and its midpoint surrogate is $1/(r^2+d_i^2)$. In particular $\bar Y\ge Z$. The pointwise shortfall from the surrogate divided by the surrogate is at most $2d_i/r$, while the relative excess of the average over it is $2d_i^2/(r^2-d_i^2)$. Thus Cauchy–Schwarz on pole contributions gives
+$$
+ (Z-Y)_+\le\sqrt{2 Z(\bar Y-Z)} .
+$$
+For $a=\mathcal E(1-Z)_+$ we have $\mathcal E(\bar Y-Z)=1-\mathcal E Z\le a$. It follows that $c_W/4\le a+\sqrt{2a}$. This forces $a$ and hence the claimed left-tail mass away from zero by choosing $\epsilon$ sufficiently small.
+
+
+[Defect check](defect.py) · [Output](defect_output.txt). Run with Python 3.14 and NumPy. The small examples check the signs in the defect construction, the nearest selection and the pole inequality. They are deterministic tests of the argument.
+
 ## 4. Relation to the standard moment test
 
-The following equivalence is the usual intensity–moment transform argument, see [Evers and Mirlin, Eqs. (33)–(34)](https://arxiv.org/pdf/0707.4378). Indeed for the disorder-averaged law of $-\log_L|\psi_L(y)|^2$ weighted by $|\psi_L(y)|^2$, its transform is exactly $\mathbb E P_{1+s}$. The same reasoning works for $\nu_L$ by (1). The additional information from the minor is the disorder estimate (2), independent of this transform argument.
+The following equivalence is the usual intensity–moment transform argument, see [Evers and Mirlin, Eqs. (33)–(34)](https://arxiv.org/pdf/0707.4378). Indeed for the disorder-averaged law of $-\log_L|\psi_L(y)|^2$ weighted by $|\psi_L(y)|^2$, its transform is exactly $\mathbb E P_{1+s}$. The same reasoning works for $\nu_L$ by (1). The rare-event bounds instead use the distribution of the potentials and the nearest-level geometry.
 
 For $0\le D\le3$, the existence of all the averaged dimensions $D_q$ with common value $D$ is equivalent to the following two properties, for every $\delta>0$.
 
@@ -95,7 +183,7 @@ For $0\le D\le3$, the existence of all the averaged dimensions $D_q$ with common
 
 In fact the common-dimension hypothesis means the transform in (1) equals $L^{-sD+o(1)}$ for every fixed $s>0$. The first mass is at most $L^{-s\delta+o(1)}$, and $s$ can be taken arbitrarily large. The second is at least $L^{-sD+o(1)}-L^{-s(D+\delta)}$, and $s$ can be taken arbitrarily small. Conversely split the transform at $D-\delta$ for an upper bound and restrict to $[0,D+\delta]$ for a lower bound, then send $\delta$ to zero.
 
-In particular, suppose for some $0\le a<b$ and $c,C>0$ one has $\nu_L([0,a])\ge L^{-C}$ and $\nu_L([0,b])\le L^{-c}$ eventually. Any limiting dimensions at orders $1+s$ lie between $\min(b,c/s)$ and $a+C/s$ (the respective liminf and limsup bounds hold separately). Thus widely separated orders already force a strict difference if their limits exist. The required estimates at fixed positive exponents remain open. The moving edge in (2) controls a smaller interval.
+In particular, suppose for some $0\le a<b$ and $c,C>0$ one has $\nu_L([0,a])\ge L^{-C}$ and $\nu_L([0,b])\le L^{-c}$ eventually. Any limiting dimensions at orders $1+s$ lie between $\min(b,c/s)$ and $a+C/s$ (the respective liminf and limsup bounds hold separately). Thus widely separated orders already force a strict difference if their limits exist. The polynomial-scale estimates for this implication remain open.
 
 [Finite check](check.py) · [Output](check_output.txt) · [Record](log.md). The computation compares integration over the original single-site disorder to the minor formula and bounds, keeping the nearest-level rule at each potential. It also checks the odd-site inequality and staggered saturation on two even tori.
 
