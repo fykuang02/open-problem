@@ -1,0 +1,4 @@
+PASS  20 normalized covariance transforms vs spectral integral (abs < 1e-8)
+PASS  5 circular cones, analytic score, curvature and conditional variance bound
+PASS  11 monomials in the time change and exact bandwidth exponents
+PASS  35 centered moving-average covariances across both signs and zero (abs < 1e-9)

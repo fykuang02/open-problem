@@ -1,0 +1,7 @@
+L 5 n 0 nonzero seam corrections 0 checks passed
+L 6 n 1 nonzero seam corrections 6 checks passed
+L 7 n 2 nonzero seam corrections 14 checks passed
+L 9 n 3 nonzero seam corrections 30 checks passed
+L 10 n 4 nonzero seam corrections 25 checks passed
+L 11 n 5 nonzero seam corrections 11 checks passed
+L 7 n 2 nonzero seam corrections 0 checks passed

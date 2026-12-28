@@ -1,0 +1,5 @@
+PASS  R=5, 1680 differences, 203 distinct squared distances, max multiplicity 24
+PASS  R=13, 11024 differences, 1152 distinct squared distances, max multiplicity 32
+PASS  R=34, 74528 differences, 6972 distinct squared distances, max multiplicity 48
+PASS  51 exact tangent Jacobians and radius shifts, with angle checks
+PASS  32 multiplier bounds and radial pairing coefficient pi/8

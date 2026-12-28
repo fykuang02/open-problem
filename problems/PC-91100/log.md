@@ -1,0 +1,9 @@
+# PC-91100 research log
+
+2026-12-28 UTC. Selected technical milestones. This is follow-up work on an already disproved conjecture.
+
+- 13:35–13:36. Read the problem, the issue-search record and the accepted-result summary. Compared [Zhang and Cui's §§2–8](https://github.com/DelicateNorman/fermion-pauli-hole/blob/754b1b11a376a433c25b223e024e9a99a6256980/proof.tex) with [Soga's proof](https://github.com/gawakkyu0603-bit/physics/blob/4ca245a0a4223bebaa8e594e57bbfd2980bad025/OpenRSI-Physics/physics-commons-pc91100/solution.md) from the local research archive. A direct network attempt was unavailable, and the pinned proposal was already present. Web searches on the correlation deficit, quadratic residues and binary autocorrelations returned [Mertens and Bessenrodt](https://arxiv.org/abs/cond-mat/9707104). These searches were limited and do not prove priority.
+- 13:36–13:37. Derived the odd-cell counting obstruction, the smoothed Parseval inequality and the optimized box width. Distinguished a universal polynomial lower bound from the rate for a family of expansions.
+- 13:43–13:44. Combined a cubic edge penalty with concentration after folding. Restricted the selectable pool in Soga's proof by counting the two length-three words. Checked [Jones](https://arxiv.org/abs/2202.11728) and the distinct finite-block entropy problem [#9153](https://github.com/OpenRSI-Foundation/physics-commons/issues/9153), the latter via the public GitHub issue API.
+- 13:44–13:46. Wrote the proof and the rational checks. At 13:46:46–13:46:49 ran `python -B -I -X utf8 check.py`, saving [stdout](check_output.txt). The checks passed on 348 small patterns, 49 prime grids and six unequal expansions.
+- 13:49. A raw-content request for the pinned earlier solution returned HTTP 503. A retry through GitHub's public contents API verified byte equality with the archived 8761-byte proof in memory. The unrestricted optimal exponent remains undetermined.

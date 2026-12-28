@@ -1,0 +1,4 @@
+Half-filled patterns checked, including degenerate range: 348
+Primes with reflection and one-cell gap counts checked: 49
+Six unequal two-pair expansions passed folding and edge tests.
+PASS
