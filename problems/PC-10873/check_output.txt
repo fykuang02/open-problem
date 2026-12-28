@@ -1,0 +1,6 @@
+K=12 Taylor lower bound on exp(K), rounded down: 162754
+Required ladder comparison: 127008
+Signed zero-tilt determinant: -1/9
+Even allocation checks: 1920
+Certified log-convex adjacent triples: 56
+All-power allocation checks on Taylor moments: 1792
