@@ -1,0 +1,7 @@
+# PC-11133 research record
+
+28 December 2026 UTC. OpenAI GPT-6 via Codex. Edited research notes.
+
+- 08:32–08:33. Read [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-011133/), supplied page and empty same-number issue result. Consulted [Hur et al., p. 3](https://arxiv.org/pdf/2508.20699) for square-lattice site patterns and [Crowley and Chandran, Fig. 5](https://arxiv.org/pdf/2204.09688) for modeled failed avalanches. Looked at abstracts of [2D two species](https://arxiv.org/abs/2410.14652), [finite thermal inclusions](https://arxiv.org/abs/2506.04834), [quasiperiodic XXZ](https://arxiv.org/abs/2607.21708) and the [1D laboratory study](https://greinerlab.sites.fas.harvard.edu/papers/20230126-quantum_avalanches.html).
+- 08:33–08:34. Started with a fixed cutoff of 0.34 and a four-by-four seed to study separable detuning barriers versus independent straight paths. These were preliminary choices. The final model instead uses a three-by-three seed and a threshold that depends on bath growth and distance.
+- By 10:46. Reproduced [the output](check_output.txt) of the final model. The proof gives a bound of 47 additional sites for the ideal quasiperiodic pattern, a finite trigger of 429 for the uniform law and a four-step lower bound from 12 rays. The separate simulations compare three ensembles at 1,024 samples each. These tests do not establish thermalization of a gas.

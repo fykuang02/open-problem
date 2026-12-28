@@ -1,0 +1,31 @@
+Dy a_dd (um, approximate) 0.006900470830175119 Fig.2a nominal edge/Hz 1022.84
+cross 1000*k*a_dd  k/(1/um)  Dy/Hz   Er/Hz  Dy first u node/um (j<=3)
+1 1.0050 0.1456 25.20 98.30 10.785
+2 1.6146 0.2340 54.35 211.97 13.426
+3 2.0536 0.2976 90.58 353.27 5.278
+4 2.5709 0.3726 132.33 516.10 -
+5 3.0011 0.4349 178.41 695.82 -
+6 3.4940 0.5063 228.44 890.90 -
+7 3.9260 0.5689 280.82 1095.18 -
+8 4.3963 0.6371 335.56 1308.70 -
+D, beta, 2*beta 1.35 0.006847493284289521 0.013694986568579042
+ordinary centered Hann factor at boundary, worst four-pulse L1 perturbation 0.0652413 0.0117806
+j center d T_Dy/ms T_Er/ms Qcenter A sufficient core fraction at 2% error
+1 25 14 96.43 24.73 0.999971 0.933159 0.057122
+2 54 14 96.43 24.73 0.999996 0.933159 0.057122
+3 91 20 67.50 17.31 0.999999 0.966864 0.055145
+6 228 24 56.25 14.42 1.000000 0.976910 0.054582
+7 281 24 56.25 14.42 1.000000 0.976910 0.054582
+8 336 24 56.25 14.42 1.000000 0.976910 0.054582
+synthetic four normalized works 0.029943957 0.029976634 0.000045873 0.000060046
+combination, exact-filter sum, lower bound with error 0.119629344 0.119629344 0.099629344
+one-line angular bound at normalized eigenvalue 0.4 and error 0.02 (degrees) 4.8322
+Dy recoil Hz, drift Hz at 10 um/s for q=0.64/um 0.00012622 1.01859
+panel c right-wing grid um 11.4039 19.3992
+peak samples um 17.3309 17.3309 17.6182
+sigma/um cosine(1,3) angle/deg residual optimal half-angle relative error
+0 0.993899 6.33247 0.11030 0.05523
+0.5 0.995134 5.65446 0.09853 0.04932
+1 0.996554 4.75822 0.08295 0.04151
+2 0.998451 3.18975 0.05564 0.02783
+equal displayed scales are not assumed across modes

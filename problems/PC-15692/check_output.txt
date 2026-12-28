@@ -1,0 +1,10 @@
+alpha=0.01 g=0.00333332 target=0.00333333 pcrit=300.000000
+alpha=0.25 g=0.08333296 target=0.08333333 pcrit=12.000000
+alpha=0.50 g=0.16666595 target=0.16666667 pcrit=6.000000
+alpha=0.75 g=0.24999899 target=0.25000000 pcrit=4.000000
+alpha=0.99 g=0.32999874 target=0.33000000 pcrit=3.030303
+packing cases=22 counted drops=90 max m*Pr(drop)=0.002747
+advection = derivative of signed S3 divided by 6: 4 tests passed
+alpha=0.25 Kr=32 finite sums 1.8286892 1.8570257 1.8629869 full integral 1.8757867
+alpha=0.50 Kr=32 finite sums 2.3193745 2.4373586 2.4790772 full integral 2.5066283
+alpha=0.75 Kr=32 finite sums 3.2475037 3.7407311 4.0340105 full integral 4.4661690

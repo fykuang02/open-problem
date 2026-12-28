@@ -1,0 +1,10 @@
+-j1' factor upper            boxes    1   min coefficient 0.670275901
+j3' factor lower             boxes    1   min coefficient 0.0772600833
+sixth moment residual        boxes    1   min coefficient 0.154285714
+axial A                      boxes    4   min coefficient 0.00324206074
+axial B                      boxes    1   min coefficient 5.66869903
+axial determinant            boxes   16   min coefficient 0.00567179036
+variance at s^2=0            boxes    4   min coefficient 0.04561313
+variance at s^2=9/100        boxes    1   min coefficient 0.0839041336
+threshold contradiction      boxes    4   min coefficient 0.00498076428
+All rational checks passed. Decimals above are rounded for display.

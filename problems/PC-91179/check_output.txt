@@ -1,0 +1,6 @@
+triangular, N, abs(mean), diagonal error 1024 3.79e-17 2.00e-06
+triangular, N, abs(mean), diagonal error 4096 3.92e-17 1.25e-07
+bands, lift, lambda, perimeter excess over visible mode, lower bound 1 0 2.60258057 0.15193898 0.08132571
+bands, lift, lambda, perimeter excess over visible mode, lower bound 2 -1 1.07802417 0.09531090 0.05140541
+bands, lift, lambda, perimeter excess over visible mode, lower bound 3 -1 1.52455640 0.06381051 0.04936371
+bands, lift, lambda, perimeter excess over visible mode, lower bound 5 -2 0.44653223 0.03871037 0.01522084

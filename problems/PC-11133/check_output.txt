@@ -1,0 +1,10 @@
+max eligible detuning with k<=47 0.3304838639423589
+beta 0.721 width cutoff 0.54 edge detuning >= 0.332821 required widths 0.558 0.558 0.558 0.652
+beta 0.693 width cutoff 0.5 edge detuning >= 0.335475 required widths 0.614 0.386 0.386 0.684
+q, trigger radius, new-site trigger, diamond exterior 405 13 429 468
+q, trigger radius, new-site trigger, diamond exterior 452 14 478 532
+four-step words 5024550720 out of 62500000000 one lane 0.08039281152 twelve lanes 0.6342129808746989 time upper 35.54900312222534
+clock slope 83.58308408049535
+uniform 1024 range 1 567 counts [(48, 1003), (120, 1002), (429, 1002), (478, 1002), (567, 1002)]
+matched 1024 range 2 567 counts [(48, 1014), (120, 1013), (429, 1013), (478, 1013), (567, 1013)]
+qp 1024 range 6 27 counts [(48, 0), (120, 0), (429, 0), (478, 0), (567, 0)]

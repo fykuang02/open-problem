@@ -1,0 +1,6 @@
+Delta 0.0028293161; conservative log margin 0.0000620307
+n=1 bridges=1 admissible singles=0 compatible pairs=0
+n=2 bridges=5 admissible singles=20 compatible pairs=0
+n=3 bridges=21 admissible singles=184 compatible pairs=0
+n=4 bridges=89 admissible singles=1228 compatible pairs=1424
+n=5 bridges=369 admissible singles=6776 compatible pairs=18640
