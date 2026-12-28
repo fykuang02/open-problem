@@ -1,0 +1,9 @@
+# Research record (28 December 2026, UTC)
+
+- 16:41–16:47. Read [#5777](https://github.com/OpenRSI-Foundation/physics-commons/issues/5777), [#6457](https://github.com/OpenRSI-Foundation/physics-commons/issues/6457) and [Bai's fixed proof](https://github.com/wwwbxy123/physics-commons-solutions/blob/e97d51f19518a910549e234435b53a62764407c0/pc-90778/PROOF.md). Reviewed the distinction between a logarithmic heat average and a pointwise statement. Reviewed the references to [Zhitomirsky](https://arxiv.org/pdf/0805.0676) and [Chalker, Holdsworth and Shender](https://pubmed.ncbi.nlm.nih.gov/10046010/). Literature search was selective.
+- 16:54–16:56. Worked out a weighted transfer estimate for large local folds. Checked the near-degenerate branch separately, retaining the preceding angular constraint. Recorded the order of limits required for tightness.
+- 16:56–16:59. Derived the rescaled conditional law and a soft-mode variance test using a three-face witness and integration by parts. At 16:59 ran `python -B -I -X utf8 check.py`. The [output](check_output.txt) covers local geometry and the cubic polynomial bound.
+- 16:59–17:02. Wrote up the marked transfer estimates, the two-replica conditioning argument and the uniform control of the projected quartic variance. The result gives an unspecified positive contribution above the harmonic count. Neither the value of that contribution nor the requested heat-capacity limit is established.
+- 17:03. Checked the [publication record for the 1992 article](https://pubmed.ncbi.nlm.nih.gov/10046010/) and the mode-count summary in [Zhitomirsky, §§II–III](https://arxiv.org/pdf/0805.0676). The historical comparison uses the latter summary and the indexed abstract of the former. Confirmed the pinned prior proof and checked formula rendering.
+
+This is a summary of sources and verification steps.

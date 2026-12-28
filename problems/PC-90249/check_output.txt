@@ -1,0 +1,7 @@
+m, counts 01 and 10, max exterior conflicts per sample block
+10 57 57 1
+20 113 113 1
+40 39 39 1
+80 78 78 1
+160 129 129 1
+binary entropy comparisons 145844

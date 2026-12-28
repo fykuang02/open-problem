@@ -1,0 +1,6 @@
+512 Pauli triples. Fixed-site commutator = -1.
+4096 twisted identities passed in both gauges.
+Missing the twist fails on 1304 quadruples in the second gauge.
+4096 rational cut shifts balanced on both sides.
+Truncated commutator norm = 0.6128895292, lower estimate = 0.6128895292
+59 finite permutations. The defect stays at k while [-k,k-1] reflects about a bond.
