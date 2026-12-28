@@ -1,0 +1,8 @@
+3 3 masks 512 blocked 343
+3 4 masks 4096 blocked 3207
+4 3 masks 4096 blocked 2401
+row profile, energy, Fourier covariance and diagonal increment passed 3
+row profile, energy, Fourier covariance and diagonal increment passed 4
+row profile, energy, Fourier covariance and diagonal increment passed 7
+row profile, energy, Fourier covariance and diagonal increment passed 12
+row profile, energy, Fourier covariance and diagonal increment passed 21

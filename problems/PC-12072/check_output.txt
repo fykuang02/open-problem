@@ -1,0 +1,8 @@
+q=3: T=4, 16 fast labels, Kagome BFS count=95
+q=5: T=6, 36 fast labels, Kagome BFS count=249
+q=8: T=9, 81 fast labels, Kagome BFS count=615
+triangular: dim=20, synthetic duplicate=False, dim minus distinct energies=0, dressed cubic residual=0
+kagome: dim=12, synthetic duplicate=False, dim minus distinct energies=0, dressed cubic residual=0
+triangular: dim=22, synthetic duplicate=True, dim minus distinct energies=2, dressed cubic residual=0
+kagome: dim=14, synthetic duplicate=True, dim minus distinct energies=2, dressed cubic residual=0
+PASS

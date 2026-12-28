@@ -1,0 +1,9 @@
+Hard: K/N separation > 0.01500000 increasing, > 0.03000000 decreasing
+Hard f=0, i=-0.115: minimum step amplitude <= 0.15829319
+Soft: K/N separation >= 0.03592461 at worst corner
+Diagonal tail lower bound on e = 0.37324800, B = 11.94393600
+4x4: bond identity on 65536 strings, 743 independent sets
+4x4 pure: e = 0.00000000, trial E/N = -0.57500000
+4x4 V2: e = 0.37324800, trial E/N = -0.48168800
+4x4 full: e = 0.39803400, trial E/N = -0.47549150
+PASS

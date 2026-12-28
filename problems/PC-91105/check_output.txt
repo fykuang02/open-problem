@@ -1,0 +1,9 @@
+C on [0,1]: 73 leaves, max dyadic level 3, lower bound 13310383571/17592186044416
+C on [1,17/10]: 260 leaves, max dyadic level 4, lower bound 29065128832/17592186044416
+-C at 7/2: 124 leaves, max dyadic level 6, lower bound 109523506178/17592186044416
+slope sign for t >= 17/10: 224 leaves, max dyadic level 5, lower bound 2013184892/17592186044416
+C at 5/2, s=1: 1 leaves, max dyadic level 0, lower bound 700525534421/17592186044416
+-C at 5/2, s=0: 3 leaves, max dyadic level 2, lower bound 4613198140887/17592186044416
+example at gamma=1/100: C in [-1900870723837,-1900862518244]/17592186044416
+example at gamma=1/10: C in [6397886187635,6397887083348]/17592186044416
+example at gamma=1/1: C in [-11170095950648,-11170095649009]/17592186044416

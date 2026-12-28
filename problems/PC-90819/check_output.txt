@@ -1,0 +1,5 @@
+Checked 768 words with span <= 5 and 6528 Pauli moves.
+Unique raised outputs and 385 matching competitors passed.
+Only the transverse field raises the flip count at each tested cut.
+Verified the raising-operator commutator on 3279 words at fixed occupied sites.
+Finite identities only. No numerical inference of relaxation.
