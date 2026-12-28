@@ -1,0 +1,14 @@
+df signs by ascending u powers: ++++++++++++---
+dj signs by ascending u powers: +++++++++++++++++++---+++
+dk signs by ascending u powers: +++++++++++++++++++++++++---+++---
+k signs by ascending u powers: ++++++++++++++++++++++---+++
+Size bounds by coefficient positivity: passed
+Tail upper = 1117/1053696
+n <= 1, sum upper in units 1e-20 = 6666340710066244, steps = 125, worst residual bound in units 1e-24 = 1995546318
+n <= 10, sum upper in units 1e-20 = 57890995625495913, steps = 1250, worst residual bound in units 1e-24 = 1995546318
+n <= 100, sum upper in units 1e-20 = 310911434557318293, steps = 14913, worst residual bound in units 1e-24 = 208827560070
+n <= 300, sum upper in units 1e-20 = 359967903588703317, steps = 69127, worst residual bound in units 1e-24 = 208827560070
+n <= 500, sum upper in units 1e-20 = 361328739635039111, steps = 158145, worst residual bound in units 1e-24 = 208827560070
+n <= 1200, sum upper in units 1e-20 = 362272974174031373, steps = 750105, worst residual bound in units 1e-24 = 208827560070
+Total upper = 51931860921675078282817/102900000000000000000000
+PASS: asymptotic coefficient < 0.5048

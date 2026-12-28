@@ -1,0 +1,3 @@
+12 integer spins: annihilation, traces, 48 overlaps and 36 clock counts passed
+homoclinic integral at pi/2: -1.365138901
+8 Floquet samples: determinant and mode dependence passed

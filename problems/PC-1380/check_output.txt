@@ -1,0 +1,10 @@
+direct bracket and period-four checks on 322 configurations
+input words 1869 output labels before cancellation 15701
+support (0, 1, 2) word counts 1869 619 232 83 69 57 55 55 23 12 9 8
+final rank 359 verified coefficient equalities 8
+support (0, 1) word counts 1869 445 206 127 117 117 24 7
+final rank 201 verified coefficient equalities 6
+support (0, 2) word counts 1869 289 76 28 19 8 5 4 4
+final rank 121 verified coefficient equalities 4
+support (0,) word counts 1869 989 605 330 288 288 3 2
+final rank 28 verified coefficient equalities 2
