@@ -1,0 +1,4 @@
+tile index and seam offsets through side 40, all perimeter side patterns through 10
+side feasible_sets matched_terms 1 4 4
+side feasible_sets matched_terms 2 52 84
+side feasible_sets matched_terms 3 744 5376

@@ -1,0 +1,4 @@
+All six relabelings are unimodular.
+Closed six-step colorings with dual stress verified: 66
+Shared edge and the third hexagon witness: (1, 0, 2)
+Minimum squared integral of a monic cubic on [0,1]: 1/2800

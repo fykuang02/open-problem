@@ -1,0 +1,7 @@
+Endpoint factorization passed for all five splits of four insertions.
+Partial transpose equals restricted swap divided by Schmidt rank for d=2, n=1,2,3.
+19608 Taylor words through degree five decomposed uniquely with disjoint reorderings.
+5 sites with 4 translated flips. Z = 1.9480891923
+Projected numerator = 0.01593140768, two-insertion lower bound = 7.948830286e-05
+Qubit example with mu=0.05, gamma=0.1, eta=0.25, E=8, epsilon=0.0001
+Lower slope estimate = 0.23126379, log negativity lower bound at n=1000 = 191.482424

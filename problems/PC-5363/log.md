@@ -1,0 +1,8 @@
+# Research record (28 December 2026, UTC)
+
+- 16:41–16:46. Compared [PC-5363](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5363), [Titov's issue #283](https://github.com/OpenRSI-Foundation/physics-commons/issues/283) and the [corresponding proof](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md). Checked scope against [#8285](https://github.com/OpenRSI-Foundation/physics-commons/issues/8285) and [#5736](https://github.com/OpenRSI-Foundation/physics-commons/issues/5736). Identified the tracial near-inclusion step and verified the hypotheses and constants of [Ranard, Walter and Witteveen, Theorem 2.6](https://arxiv.org/pdf/2012.00741#page=12).
+- 16:52–16:54. Compared [Kapustin and Sopenko, Lemma 2.1](https://arxiv.org/pdf/2401.02533#page=6) and [Yao and Kobayashi](https://arxiv.org/abs/2611.15857). Derived the rate-preserving passage from weakly closed approximants to the norm algebra and its converse. Literature comparison was selective.
+- 16:54–16:56. Wrote out ratio transport through the complement, the application of #283, the compactness argument for paths, and the examples with logarithmic leakage and an escaping defect.
+- 16:56–16:57. Ran `python -B -I -X utf8 check.py`. All Pauli identities in both gauges, rational size shifts, commutator estimates and finite permutation tests passed. [Code](check.py) · [Output](check_output.txt).
+
+These tests verify finite conventions only. The chain-level proof uses the cited near-inclusion theorem and the local-gap split implication in #283. This is a technical record prepared with AI assistance, pending external review.

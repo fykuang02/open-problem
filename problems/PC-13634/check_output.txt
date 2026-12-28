@@ -1,0 +1,3 @@
+Rational test coefficients, unique frequencies 6561
+entropy mesh passed 500
+bias and scaling checks 351

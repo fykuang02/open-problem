@@ -1,0 +1,187 @@
+# Reflection anomalies with vanishing leakage across one cut
+
+[PC-5363](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5363) · Partial extension · Feng-Yuan Kuang (Huazhong University of Science and Technology)
+
+[Titov, #283](https://github.com/OpenRSI-Foundation/physics-commons/issues/283) gives a twisted anomaly for the strict locality condition in the question. Here I allow arbitrarily slow decay of a norm across one cut, with no metric locality condition inside the halves. I prove quantitative reduction to a balanced cut and stability along paths with a common decay bound. An explicit path shows why pointwise continuity of the action alone does not ensure stability.
+
+## 1. Statement
+
+Write $\mathcal A=\bigotimes_{i\in\mathbb Z}M_{d_i}$ for the quasi-local observable algebra, with each $d_i$ finite. Fix a cut with half algebras $A_L,A_R$. Let $W_n$ consist of the nearest $n$ sites on each side. Write $T_s(n)$ for the algebra of the remainder of side $s$ after removing $W_n$. Let a finite group $G$ act by complex-linear $*$-automorphisms $\alpha_g$. A specified homomorphism $\epsilon:G\to\{\pm1\}$ permutes the sides, denoted by $s\mapsto gs$, interchanging them at sign $-1$.
+
+Assume only
+
+$$
+f(n)=\max_{g,s}\ \sup_{x\in T_s(n),\ \|x\|\le1}
+        \operatorname{dist}(\alpha_g(x),A_{gs})\longrightarrow0 .
+\tag{1}
+$$
+
+The distance is operator norm. Uniformity over the entire tail unit ball matters. A uniform estimate for arbitrary finite interval observables in the tail suffices by density. This includes bounded enlargement over identity or reflection, and their versions with vanishing uniform interval tails. It even permits permutations of unbounded displacement within each half.
+
+**Theorem.** After tensoring with two finite pointwise fixed matrix factors, one per side at the cut, there exist unitaries $w_g$ in the enlarged quasi-local algebra such that
+
+$$
+\beta_g=\operatorname{Ad}(w_g)\alpha_g,\qquad
+\beta_g(A_s)=A_{gs},\qquad
+\inf_{v\ \mathrm{unitary\ in}\ W_n\ \mathrm{and\ pads}}\|w_g-v\|
+\le C f(n)
+\tag{2}
+$$
+
+for all sufficiently large $n$. In (2) the half algebras include their pads. Conversely, a bound $h(n)$ in (2) implies $f(n)\le 2h(n)$ for those $n$. Thus no summability of (1) is needed.
+
+The construction gives the class of [#283, Sections 2–4](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md) on this larger domain,
+
+$$
+\mathfrak a(\alpha)\in H^3(G,U(1)_\epsilon),\qquad g\cdot z=z^{\epsilon_g}.
+$$
+
+It is independent of the cut, padding and choices, and vanishes for an invariant pure split state. Hence the same obstructions to invariant short-range-entangled and locally unique gapped ground states hold. It is constant along point-norm continuous paths with fixed sign and a common bound in (1) tending to zero. Section 6 exhibits a nonzero example with $f(n)$ of order $1/\log n$ and a path on which the uniform hypothesis fails and the class changes.
+
+**Background.** [Kapustin and Sopenko, Lemma 2.1](https://arxiv.org/pdf/2401.02533#page=6) decompose index-zero locality-preserving automorphisms for the internal setting. [Yao and Kobayashi](https://arxiv.org/abs/2611.15857) discuss the spatial twist. I use the cohomological argument of #283 and the dimension-independent perturbation theorem of [Ranard, Walter and Witteveen, Theorem 2.6(i)](https://arxiv.org/pdf/2012.00741#page=12), abbreviated RWW. The main issue here is producing corrections in the norm algebra at the original decay rate from (1) alone.
+
+## 2. Straightening the image of a half
+
+Call a factor on side $s$ of the form $T_s(n)\otimes B$ a **window factor**, where $B\subset\mathcal A_{W_n}$ is a unital full matrix factor, with multiplicity allowed. A larger window absorbs a finite piece of the tail. I show that each $\alpha_g(A_s)$ is the conjugate of a window factor on side $gs$ by a quasi-local unitary $U$ approximable by local unitaries in $W_n$ with error $O(f(n))$.
+
+**First work in the tracial weak closure.** The unique normalized trace on $\mathcal A$ is invariant, so the action extends normally to its tracial von Neumann algebra $\mathcal R$. In this paragraph denote the weakly closed tails by $T_L,T_R$ at depth $n$. Label the two half-images in the weak closure by their target ends, $P$ on the left, $Q$ on the right. They are hyperfinite factors and each is the other's relative commutant in $\mathcal R$, by the original tensor product splitting. Applying (1) to the inverse group element gives
+
+$$
+T_L\subset_\delta P,\qquad T_R\subset_\delta Q,\qquad \delta=f(n).
+$$
+
+Here $\subset_\delta$ means that every contraction in the first algebra is within $\delta$ of the second. The estimate passes to weak closures by Kaplansky density and weak compactness of the bounded approximants, using weak lower semicontinuity of norm.
+
+For $\delta$ sufficiently small, RWW provides a unitary $u$ in the von Neumann algebra generated by $T_L,P$ with $\|1-u\|\le12\delta$ and $u^*T_Lu\subset P$. Thus $P_1=uPu^*$ contains $T_L$, and $T_R\subset_{25\delta} Q_1=uQu^*$ by comparing contractions before and after conjugation (apply $u^*(\cdot)u$ to the tail contraction). Use RWW a second time with $T_R,Q_1$ to obtain $v$ with $\|1-v\|\le 300\delta$ and $T_R\subset vQ_1v^*$. It commutes with $T_L$ since both generating algebras do. We can take $25\delta<1/64$ to meet the RWW hypothesis. We obtain
+
+$$
+T_L\subset S_n=vP_1v^*\subset T_L\ \bar\otimes\ \mathcal A_{W_n}.
+$$
+
+Averaging over the unitaries of finite initial segments exhausting $T_L$ converges on bounded elements in trace $L^2$ to the tail trace slice. This follows first on finite tensors and then by $L^2$ contraction and density. Applied to $t x$ for $t\in T_L,\ x\in S_n$, the slices belong to $B_n=S_n\cap\mathcal A_{W_n}$ by weak closedness. They span the window coefficients of $x$ since the window is finite dimensional and the trace pairing separates tail elements. Thus $S_n=T_L\bar\otimes B_n$ and its trivial center forces $B_n$ to be a matrix factor. If $d_{\rm KK}$ denotes the norm Hausdorff distance of unit balls, then
+
+$$
+d_{\rm KK}(P,S_n)\le 624 f(n).
+\tag{3}
+$$
+
+The two perturbing unitaries so far are only in $\mathcal R$.
+
+**Return to the norm algebra.** For two such exact window factors $S_n,S_m$ on the same side, pass to the larger window and common tail. Tracing out the common tail shows that the finite matrix subalgebras in that window are within $d_{\rm KK}(S_n,S_m)$ of each other in both directions. When this is less than $1/64$, RWW in the finite window gives an embedding each way by unitary conjugation. Their dimensions agree, so one of the conjugations is onto, by a local unitary within $12d_{\rm KK}(S_n,S_m)$ of identity.
+
+Choose $n_0$ so that $1248f(n_0)<1/64$. Starting there choose the first later depth $n_{j+1}$ with $f(n_{j+1})\le f(n_j)/2$, stopping if a value is zero. Successively conjugate $S_{n_j}$ onto $S_{n_{j+1}}$ by the local unitaries just obtained. By (3) their distances to identity are summable, so the products converge in norm to a quasi-local unitary $U$. We have $P=U S_{n_0}U^*$ by (3). For $n_j\le n<n_{j+1}$ the product through depth $n_j$ is supported in $W_n$ and differs from $U$ by at most $C f(n_j)\le 2C f(n)$. If the construction terminates the error is zero from then on.
+
+Intersect with $\mathcal A$. The weak half-chain algebra intersects it in precisely the original half-chain algebra, by the trace conditional expectation onto that half, which preserves $\mathcal A$. The same argument works for window factors and their conjugates by $U$ and for the half-images by normal extension of the action. This proves the assertion in the norm algebra. The complementary side is straightened by the same $U$.
+
+The condition of vanishing leakage also holds at any other fixed cut. Moving the source cut gives a finite change of depth. If the target half shrinks by a finite matrix algebra $D$, then a deep image commutes with its unit ball up to $o(1)$ uniformly, since $\alpha_g^{-1}(D)$ has compact unit ball approximable on a finite region. Average over $D$ to remove those sites in a half-algebra approximant. This proves (1) there, without requiring identical rates at different cuts.
+
+## 3. The size ratio survives transport
+
+For two factors $P,Q$ on the same end, each conjugate by a quasi-local unitary to a window factor, choose window representatives at a common depth. Define
+
+$$
+[P:Q]=d(B_P)/d(B_Q),\qquad d(M_k)=k.
+$$
+
+This compares sizes and does not require containment. Enlarging the common window multiplies both sizes by the same number. If two window representatives are conjugate by a quasi-local unitary, approximate it in norm by local unitaries (local approximation followed by polar decomposition). Local conjugation preserves the size in a sufficiently large common window. The resulting window factors are arbitrarily close to the other representative, so the finite-window comparison of Section 2 implies equality of sizes. Thus choices are immaterial. Ratios multiply along triples, and taking complementary factors inverts the ratio because the two matrix sizes multiply to the full window size.
+
+To see that simultaneous transport by $\alpha_g$ preserves ratios, first drop inner conjugations. For a common tail $T$ and a window algebra $B$, the image of $T$ can be straightened by Section 2 at its own endpoint. After this conjugation the image of $B$ is a finite matrix algebra $D$ inside the complementary factor, which is itself a matrix algebra times a tail. Inside that complement there is a quasi-local unitary moving $D$ into a finite stage. Here is a justification that keeps the unitary in the norm algebra.
+
+By compactness of the unit ball of $D$, for every small $\delta$ it is $\delta$-contained in a finite stage. RWW between these two finite algebras produces a unital embedding $\psi$ of $D$ into that stage with $\|\psi(x)-x\|\le24\delta$ for contractions, even if its implementing unitary initially lies in the weak closure. In the norm algebra of the complement form the intertwiner
+
+$$
+b=\int_{\mathcal U(D)}\psi(v)v^*\,dv.
+$$
+
+It is within $24\delta$ of identity and satisfies $\psi(v)b=bv$. Its polar unitary therefore implements $\psi$ and fixes the straightened image of $T$ by conjugation. Hence transporting $T\otimes B$ enlarges the transported tail's matrix size by exactly $d(B)$, since the two commuting matrix factors generate their tensor product. This proves transport invariance by comparing both factors to $T$.
+
+Now follow the balancing argument in [#283, Section 2](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md). For $r_g=[\alpha_g(A_L):A_{gL}]$ we obtain
+
+$$
+r_{gh}=r_h r_g^{\epsilon_h}.
+$$
+
+Indeed insert $\alpha_g(A_{hL})$ as the intermediate factor. The ratios on the preserving subgroup are one by finiteness. All reversing elements therefore share a single ratio $r$. Choose pointwise fixed pad sizes $a,b$ on left and right with $a/b=1/r$ when there are reversals. This multiplies every reversing ratio by $a/b$. For the preserving case alone take $a=b=1$. In the enlarged chain, for each $g$ the straightened window factor and the target half have equal matrix size and multiplicity. They are conjugate by a unitary in the initial window including the pads. Composing it with $U^*$ from Section 2 gives (2), with $w_e=1$.
+
+Conversely, for $x$ a contraction deep in the target tail, (2) with error $h(n)$ gives $\|\operatorname{Ad}(w_g)x-x\|\le2h(n)$. Hence $\alpha_g^{-1}(x)$ is within $2h(n)$ of $\beta_g^{-1}(x)$ in the source half with pads. Taking the trace expectation over the pads and using all inverse group elements gives the asserted converse.
+
+## 4. The cocycle and obstructions
+
+Here I detail the passage from (2) to the invariant to specify where quasi-locality enters. The finite-cut formulas follow [#283, Sections 3–6](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md). Put
+
+$$
+u(g,h)=w_g\alpha_g(w_h)w_{gh}^*.
+$$
+
+It normalizes both halves individually. Any such unitary in the quasi-local tensor product factors as $u_Lu_R$. Indeed write $\gamma$ for its conjugation on the left. Taking a nonzero right-leg slice $b$ of $u$ gives $b x=\gamma(x)b$ on the left. Both $b^*b$ and $bb^*$ are scalar since $\gamma$ is onto and the center is trivial. Normalizing $b$ gives a left unitary and the remainder lies in the right algebra. The two factors have opposite phase ambiguity. Choose normalized factors, with identities for a trivial argument.
+
+Define $F_s$ by
+
+$$
+\beta_g(u_{g^{-1}s}(h,k))u_s(g,hk)
+  = F_s(g,h,k)\,u_s(g,h)u_s(gh,k).
+\tag{4}
+$$
+
+The exact identity $\beta_g(u(h,k))u(g,hk)=u(g,h)u(gh,k)$ makes the two discrepancies reciprocal scalars. Associating four group elements in the two orders gives, for $F=F_R$,
+
+$$
+F(h,k,l)^{\epsilon_g} F(g,hk,l) F(g,h,k)
+  =F(g,h,kl) F(gh,k,l).
+$$
+
+Indeed the first multiplier is the discrepancy on side $g^{-1}R$, and the other association uses $\beta_g\beta_h=\operatorname{Ad}(u(g,h))\beta_{gh}$. Rephasing $u_R$ by $z$ multiplies $F$ by the twisted coboundary of $z$. Changing the corrections to $v_g w_g$ gives half factors $v_{g,s}$ by the same slice argument. Substitution of
+$v_{g,s}\beta_g(v_{h,g^{-1}s})u_s(g,h)v_{gh,s}^*$ in (4) cancels the conjugations and preserves the phases.
+
+For completeness, adding equal pads on both sides leaves $F$ unchanged by including their swap in $w_g$ exactly at reversals. If two original left algebras at different cuts have ratio $t$ (second relative to first), the new reversing ratio is $t^2r$ by transport and complementation. Thus the two balanced total pad sizes have rational-square ratio, since the first is $b^2/r$ and the second is $b'^2/(t^2r)$. Equal additions on both sides by tensoring make the totals identical. Identifying the pads, balance forces the new left ratio to square to one, hence to equal one. In the absence of reversals one can first equalize totals with arbitrary fixed factors. Then for current left ratio $m/n$ add factors $(m,n)$ on the first cut and $(n,m)$ on the second. The multiplier $n/m$ cancels this ratio and the totals remain equal. The resulting cuts are conjugate by a local unitary $v$. Taking $v w_g\alpha_g(v^*)$ as corrections conjugates all half factors by $v$ and preserves (4). This proves independence.
+
+In an invariant pure split representation the two halves generate the two full operator factors on $\mathcal H_L\otimes\mathcal H_R$. The state can be padded with pure product vectors. If $U_g$ are the canonical GNS implementers, $V_g=\pi(w_g)U_g$ permutes these factors. Thus $V_g$ is given by maps $V_{g,s}:\mathcal H_{g^{-1}s}\to\mathcal H_s$ with input legs permuted accordingly, since full operator factor isomorphisms are spatial and the remaining scalar can be absorbed into one map. The products $V_{g,s}V_{h,g^{-1}s}V_{gh,s}^*$ agree with $\pi(u_s(g,h))$ up to opposite phases by $V_gV_h=\pi(u(g,h))V_{gh}$. Associativity gives (4) with multiplier one for those products. Consequently $[F]=0$.
+
+For a short-range-entangled state, deletion of terms crossing the cut leaves two separate evolutions. The deleted generator has integrable norm over the finite time by uniform almost-local decay, so the original state differs from a product of pure half states by a quasi-local inner automorphism and is split. For the locally gapped conclusion I use the gap-to-split result of [#283, Section 5](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md). In detail, the hypotheses used here are bounded body order,
+
+$$
+\sup_i\sum_{X\ni i,\ \mathrm{diam}(X)=r}\|h_X\|\le C(1+r)^{-p},
+\qquad p>2,
+$$
+
+and a ground state with $\omega(D^*[H,D])\ge\Delta\omega(D^*D)$ for centered local $D$, $\Delta>0$. The crossing norm is bounded by $C\sum_{r\ge1} r(1+r)^{-p}$. The cited split argument uses the gap, the interaction and its cut decomposition independently of any symmetry locality. Thus replacing strict enlargement by (1) leaves its application unchanged. The disputed catalogue attribution in [#8285](https://github.com/OpenRSI-Foundation/physics-commons/issues/8285) is not used. The two-dimensional time-reversal question in [#5736](https://github.com/OpenRSI-Foundation/physics-commons/issues/5736) lies outside this result.
+
+## 5. Stability along paths
+
+Let $\alpha^t$ be a point-norm continuous path of actions, with the same sign and $f_t(n)\le h(n)\to0$ uniformly. Take $t_j\to t_0$. For all $j$ and $g$ one initial depth $n_0$ works in Section 2. There are only finitely many possible matrix sizes there, hence finitely many reversing ratios. Pass to a subsequence with a common ratio. Use a fixed choice of pads for that ratio. By (2) the chosen $w_g^{t_j}$ are totally bounded in norm, since for every precision a single finite-dimensional unitary group approximates them uniformly. Extract a subsequence converging simultaneously to $w_g^0$.
+
+These limits satisfy the exact permutation property at $t_0$. Both the corrected maps and their inverses converge pointwise in norm, since the inverse actions are indexed by $g^{-1}$. Thus inclusions hold in both directions. In particular the fixed pads work at $t_0$. The products $u^{t_j}(g,h)$ converge in norm to their counterparts at $t_0$. For each pair choose one fixed slice nonzero at the limit and use its normalization as in Section 4. This chooses half factors converging in norm, so (4) gives convergence of cocycles.
+
+Two sufficiently close such cocycles represent the same class. The principal arguments of their ratios form a small real twisted three-cocycle $a$ because the five-term identity cannot wrap by $2\pi$ when each argument has modulus below $2\pi/5$. Averaging the identity over the last variable gives $a=\delta_\epsilon b$ with $b(g,h)=-|G|^{-1}\sum_k a(g,h,k)$ in additive notation. Exponentiating proves equality of classes. Every sequence approaching $t_0$ therefore has a subsequence eventually carrying the class at $t_0$. This implies local constancy by contradiction, and constancy on the path.
+
+## 6. Two tests of the tail hypothesis
+
+**An obstruction at logarithmic decay.** Take a qubit chain with site reflection $r:i\mapsto-i$, and $K=\mathbb Z_2^2$ acting by the Pauli generators $X,Z$ at site 0 alone. Write $v_gv_h=c(g,h)v_{gh}$ there for $g,h\in K$. For the ordinary action choose $0$ on the right, a pointwise fixed qubit on the left and the swap of that pair as $w$ for reversing elements. Then $u(g,r)=v_{g,L}^* v_{g,R}$ for $g\in K$. Equation (4) yields $F(g,h,r)=c(g,h)$, $F(r,g,h)=F(g,r,h)=1$ and $F|_{K^3}=1$. If $F=\delta_\epsilon z$, cancellation in this triple ratio would give
+
+$$
+c(g,h)=\frac{b(g)b(h)}{b(gh)}z(g,h)^{-2},
+\qquad b(g)=z(g,r)/z(r,g).
+$$
+
+Here $z|_{K^2}$ is a two-cocycle. Its commutator bicharacter squares to one, whereas the Pauli commutator is $-1$. This is the fixed-site obstruction in [#283, Section 6](https://github.com/DTitovAI/physics-commons-research/blob/2352395b801aaaf93d6b7358a042d4500877d69d/pc-5363/proof.md) and gives a nonzero class. For a general commuting on-site internal group the same ratio requires divisibility of the fixed-site class by two, as in [Ogata, Tachikawa and Tasaki](https://arxiv.org/abs/2004.06458).
+
+Now conjugate the entire action by $\operatorname{Ad}(U_t)$ for $0\le t\le1$, with
+
+$$
+U_t=\exp\left(i t Z_0\sum_{k\ge1}c_k Z_{-k}\right),
+\qquad c_k=\frac{1}{k\log^2(k+1)}.
+$$
+
+The sum converges in norm. Truncating at $k=n-1$ gives an $O(1/\log n)$ error uniformly in $t$. At this truncation the conjugated action maps deep tails into their prescribed halves, so (1) holds with that uniform bound. The previous section proves nonvanishing along the entire path.
+
+For the reverse estimate, the conjugated internal $X$ is implemented by $U_t^2 X_0$. The image of the tail word $\prod_{k=n+1}^m X_{-k}$ is the same word left-multiplied by $\exp(4it Z_0\sum_{k=n+1}^m c_k Z_{-k})$. Its commutator with $X_0$ has norm at least $2|\sin(4t\sum_{k=n+1}^m c_k)|$. The distance to the left algebra is at least half this norm. Taking large $m$ shows that for every fixed $t>0$ the leakage is of order $1/\log n$. Consequently even after balancing, no choice of correcting unitaries can have a faster common local approximation rate, by the converse to (2).
+
+**An obstruction escaping to infinity.** Begin again with the ordinary Pauli action. For $k\ge0$, conjugate the entire action by the permutation sending $0$ to $k$, $j$ to $j-1$ for $1\le j\le k$, and fixing the other sites. Connect consecutive actions by continuously conjugating by a fractional swap on $(k,k+1)$, since that output swap advances the permutation by one step. Use successive times $t_k=1-2^{-k}$. At each $t<1$ there is strict bounded enlargement, with a bound depending on $t$, and the class remains nonzero by stability on compact subpaths away from 1.
+
+For every fixed local observable, the internal actions are eventually trivial and the reflection is eventually the bond reflection $i\mapsto-i-1$. This holds on the interpolations too, since their swaps are eventually disjoint from the fixed support and its limiting reflected support. Thus the path extends pointwise in norm to $t=1$ by density. Both halves already match at the endpoint and $w_g=1$ gives zero class. Uniform leakage fails since at time $t_k$ the reflection fixes site $k$ on the right, at distance tending to infinity, although its prescribed target is the left half. This establishes that point-norm continuity alone permits a change of anomaly.
+
+## Checks and scope
+
+Run `python -B -I -X utf8 check.py` here with the standard library. The [tests](check.py) check the finite Pauli multipliers and twisted identities, a phase change, cut balancing, the slow-tail commutator and the escaping permutation. [Output](check_output.txt) · [Research record](log.md).
+
+These conclusions concern a necessary obstruction for finite groups on the infinite observable chain. They leave the sufficiency of vanishing, weaker single-site estimates without a tail-ball bound, and finite-size gap rates unresolved.

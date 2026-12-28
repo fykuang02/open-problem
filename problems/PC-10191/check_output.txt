@@ -1,0 +1,12 @@
+c, T, cos2, sin2, x*, tau*, cubic derivative 0.2 3.6172126 0.1263322 0.5228267 -0.1583923 -1.0859255 -3.216996
+c, T, cos2, sin2, x*, tau*, cubic derivative 0.5 3.5847983 0.1229176 0.5003569 -0.1609427 -1.0405363 -3.0812673
+c, T, cos2, sin2, x*, tau*, cubic derivative 1.0 3.5638911 0.1118539 0.4909235 -0.1496271 -1.0155078 -3.0124837
+c, T, cos2, sin2, x*, tau*, cubic derivative 2.0 3.5506417 0.084972 0.5011724 -0.1120839 -1.0214528 -3.0451301
+c, T, cos2, sin2, x*, tau*, cubic derivative 5.0 3.4598301 0.0409989 0.4828969 -0.0564809 -0.9704289 -2.9066442
+c, T, cos2, sin2, x*, tau*, cubic derivative 20.0 3.2420902 0.0092454 0.418471 -0.0147267 -0.8372143 -2.5113704
+c, T, cos2, sin2, x*, tau*, cubic derivative 200.0 3.1516218 0.0008569 0.3952106 -0.0014455 -0.7904237 -2.3712687
+c, T, cos2, sin2, x*, tau*, cubic derivative 2000.0 3.142593 8.5e-05 0.3929492 -0.0001441 -0.7858984 -2.3576953
+rescaled cubic integral 80 1.5385709 target 1.5466859
+rescaled cubic integral 640 1.5461625 target 1.5466859
+rescaled cubic integral 5120 1.5466529 target 1.5466859
+rescaled cubic integral 40960 1.5466838 target 1.5466859
