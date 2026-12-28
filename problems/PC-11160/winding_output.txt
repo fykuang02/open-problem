@@ -1,0 +1,4 @@
+L, w, disjoint copies per generator 20 4 4
+L, w, disjoint copies per generator 31 5 6
+L, w, disjoint copies per generator 62 9 12
+two commuting bits give complete logical dephasing

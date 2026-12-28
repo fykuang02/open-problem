@@ -1,0 +1,4 @@
+joint specifications by number of arcs [(1, 1942), (2, 2066), (3, 490), (4, 16)]
+strict bounds in (3) 2717
+FK endpoint-pair tests 147456
+All finite checks passed.

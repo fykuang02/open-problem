@@ -1,12 +1,15 @@
-# PC-3537 · A connected, frustrated finite-range model with one free-boundary limit and diffuse pure-state labels
+# PC-3537 · A symmetry correction for the decorated planar example
 
-**Construction and scope.** On $\mathbb Z^3$ I give a stationary finite-range disordered classical model, with three Ising variables per site, frustrated triangles and a mixed interaction involving spins in adjacent planes. For almost every sample and each $\beta\ge2$ the free-box laws converge to one Gibbs state $\Gamma$. Its extremal decomposition is atomless even modulo fixed-sample symmetries preserving finite changes and their energy differences. For a cube of side $W$, in nats,
-$$
- K_\Gamma(W)=W\log 2+o(W)
-$$
-also after disorder averaging. This realizes $\zeta'=2$ for a specific class of finite-range interactions.
+[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-003537/) · [Original manuscript and checks](https://github.com/fykuang02/open-problem/tree/a30be852b0e8e7394e9ef87cacd01eda7c6fb433/problems/PC-3537) · [Review by Schuture](https://github.com/OpenRSI-Foundation/physics-commons/issues/8751#issuecomment-8098401706)
 
-The model has a special exact marginal on planes. It is not the independent-bond Edwards–Anderson model. I do not infer stability under general perturbations, or claim that every notion of glass phase includes this example. In particular an operation allowed to integrate a configuration-dependent sign along an entire line could relate the labels, but need not preserve even the relation of differing on finitely many sites. Section 4 makes the distinction precise.
+**Correction.** Schuture identified a symmetry that changes the answer to the stated question. I agree. Requiring preservation of finite spin changes in the original coordinates was too restrictive. The local bond variables of Section 4 expose ordinary plane reversals. They identify every orientation sequence with every other one. Thus this example fails the symmetry-inequivalence requirement and supplies no example of the proposed phase.
+
+What survives is a distinction between information about the full extremal label and information about its symmetry orbit. At each fixed $\beta\ge2$ the free-box metastate of this three-dimensional finite-range model is a point mass at a Gibbs state $\Gamma$. In nats, for almost every disorder sample and also in disorder average,
+$$
+I_\Gamma(L;\text{spins in a cube of side }W)=W\log2+o(W),\qquad
+I_\Gamma([L];\text{same spins})=0 .
+$$
+Here $L$ labels the original extremal components and $[L]$ identifies symmetry-related components. The unquotiented result is the behavior of an ordered stack, as in the comparison with Fisher–White examples in [van Enter, Netočný and Schaap, Section 4](https://arxiv.org/pdf/math-ph/0502031). I retain the details of the free limit and raw information below so the scope of the correction can be checked.
 
 ## 1. Local energies
 
@@ -66,26 +69,40 @@ for large $W$, with $H_2$ in nats. For the upper bound, the observed spins depen
 
 There is an overlap diagnostic as well. For the physical spins, $\Gamma_L(s_i)=\eta_i L_z m_i^+$ with $m_i^+\ge0.96$. The spatial mean of $\Gamma_L(s_i)^2$ in a cube tends almost surely to $\mathbb E_{\rm dis}(m_0^+)^2>0$ (expectation of the square), whereas the mean of $\Gamma_L(s_i)\Gamma_{L'}(s_i)$ for independent labels tends to zero. Indeed group the bounded summands into plane averages, independent across heights under the joint law and having the indicated expectations by translation covariance. The bounded-variable exponential inequality gives summable deviations in $W$. For any fixed local bounded observable, the same argument on residue classes of heights applies since its conditional expectation uses only the planes it meets and the adjacent upper planes. The difference of limiting self and mutual overlaps then equals the disorder average of the variance over labels of that observable's pure-state expectation.
 
-## 4. Why ordinary plane symmetries cannot identify these states
 
-Consider any fixed-sample symmetry $T$ that maps finitely differing configurations to finitely differing configurations and preserves their finite energy differences. This includes on-site symmetries, disorder-preserving lattice symmetries and local invertible rules preserving the energy cocycle. Almost surely all the independent continuous coefficients in (1) are rationally independent in every finite subset. Hence for any finite change, the increment of **each** sign observable multiplying an individual coefficient is preserved by $T$. Each observable takes both values within every finite-change class. Comparing to a configuration with the opposite sign shows the observable itself is preserved pointwise. The same argument works modulo a Gibbs null set by removing also its countably many finite-spin translates, which are null by finite positive conditional probabilities.
+## 4. The fixed-sample symmetry and the quotient
 
-The $J$ observables force $a'_i=e_z a_i$ in each plane, where primes indicate the transformed variables. The factor $e_z$ is unchanged under finite changes because a change of this factor would alter infinitely many transformed spins. Write $d_i=u'_i u_i$. The $C$ observables give
+Use the following finite-range map on a horizontal row, the key point of the review,
 $$
- d_i d_{i+e_1}=g(a_i,a_{i+e_3})g(e_z a_i,e_{z+1} a_{i+e_3}).
+t_i=u_i u_{i+e_1} g(a_i,a_{i+e_3}).
 $$
-Flip just $a_i$ in the input and compare the two versions of this equation along its horizontal row. On the left the product of the ratios over the row is one, since changed $d$'s have finite support. On the right only one factor changes, with ratio $e_{z+1}$ by the truth table of $g$. Thus $e_{z+1}=1$ for every plane. No such symmetry changes even a single plane label.
+For fixed $a$, the row is reconstructed from its $t$ values and one sign at a designated site, recursively in both directions. In a free box keep an extra fair sign on each component of the retained row bonds. This handles the open ends and the top plane where a term of (1) may be absent. The map is a bijection after adding these signs, and preserves the counting measure.
 
-There is also a locality obstruction without assuming preservation of finite changes. Fix any source Gibbs state. Suppose a transformation preserves each individual sign observable in (1), and along each row the output $u'$ coordinates are approximable in $L^1$ by bounded local functions around their respective sites with radius uniform along the row at each accuracy. This includes fixed-radius rules. To exclude plane flips, set $E=\{e_z=p,e_{z+1}=q\}$ for a fixed pair other than $(+,+)$. With $P=(1-p)/2$ and $Q=(1-q)/2$, let $R_i=(-1)^{PQ}a_i^Q a_{i+e_3}^P$. On $E$ this is exactly the right side in the equation for $d_i d_{i+e_1}$. Thus
+In the infinite-volume free limit, all $t_i$ are independent with
 $$
- \Pr(E)=\mathbb E\left[\mathbf 1_E d_i d_{i+ne_1}\prod_{j=0}^{n-1}R_{i+je_1}\right].
+\Pr(t_i=b)=\frac{e^{\beta C_i b}}{2\cosh(\beta C_i)},\qquad b=\pm1.
 $$
-Approximate $\mathbf1_E d_i$ by one fixed cylinder function and $d_{i+ne_1}$ by a cylinder of fixed radius at the far endpoint, with arbitrarily small uniform expectation error and both bounded by one. For a positive fraction of widely separated interior indices select one $a$ appearing to the first power in each $R$. Given all remaining spins those selected variables are independent by finite range and have conditional means of magnitude at most $1-c_\beta$ with $c_\beta>0$ by bounded energies. Thus the approximating expectation tends to zero. Sending the error to zero gives $\Pr(E)=0$.
+They are independent of the row starting signs and the entire planar $(a,b_i)$ system. Indeed in a finite open segment this follows by the bijection, and Section 3 gives the same finite-segment laws in the limit. The $C_i$ part of (1) becomes just $-\sum_i C_i t_i$. The other terms use only $a,b_i$ in their own plane.
 
-Conversely fix any deterministic plane flips and integrate the $d$ equation in both directions from an origin in each row, setting $d=1$ there. Flip each $b_i$ along with its plane. This gives a continuous involution for the product topology preserving each potential and mapping the conditional states to those with flipped labels, since the conditional bond variables are preserved and the row origin remains fair. The required radius is unbounded, and for any nontrivial plane flip this map fails to preserve finite changes. If one identifies states by arbitrary nonlocal probability-space isomorphisms or requires a generic, independently perturbed interaction law, this argument does not establish the requested phase under that convention. The exact planar marginal is a restriction of the result.
+Now choose any deterministic sequence $\varepsilon_z=\pm1$. Multiply both $a_i$ and $b_i$ by $\varepsilon_z$ in plane $z$, preserving all $t_i$ and all initial row signs. Every individual Hamiltonian term is unchanged at the fixed disorder. In the original coordinates write $u'_i=d_i u_i$, with $d_i=1$ at each row origin and
+$$
+d_i d_{i+e_1}=g(a_i,a_{i+e_3})
+ g(\varepsilon_z a_i,\varepsilon_{z+1} a_{i+e_3}).
+$$
+This is an involution. For any fixed coordinate, only a finite product is needed, although its length is unbounded over the lattice. It preserves the uniform product measure since conditional on $a$ it multiplies the $u$ spins by deterministic signs. It preserves the free limiting law, acting on its labels by $L_z\mapsto \varepsilon_z L_z$. Given any two label sequences their coordinatewise product supplies the required transformation. The explicit oriented laws realize this correspondence, whether or not the labels have positive singleton probability. In the local bond description the action is simply an ordinary planar flip.
 
-## Context and checks
+The old finite-change observation has a restricted meaning. Flipping just one input $a_i$ where $\varepsilon_{z+1}=-1$ changes one factor on the right on the row through $i$. Reconstructing $d$ can therefore alter infinitely many output $u$ coordinates. Preservation of finite changes in that representation would exclude this transformation. It would also exclude the image of a manifest symmetry in the local bond variables. That restriction cannot justify the original conclusion about the quotient.
 
-[Read](https://arxiv.org/abs/2108.11849) describes the mutual-information complexity, and [Höller and Read](https://arxiv.org/abs/1909.03284) and [Read](https://arxiv.org/abs/2406.13071) discuss the frozen-state question and structural assumptions. Here the mixed interactions have correlated coefficients after polynomial expansion. I make no inference for the generic mixed-spin perturbations of the latter work.
+### Information cost of the decoration
 
-Run `python -B -I -X utf8 check.py` using the standard library. It tests the sign obstruction, the two contour sums, the traced decoration and the conditional row law by full enumeration. [Output](check_output.txt).
+One can bound the information difference for these cubes without a general boundary-area bound. Let $Y$ be the $a,b$ spins in the cube and $U$ its $u$ spins. Giving the $t$ variables instead of $U$ would add no information about $L$ to $Y$. Moreover
+$$
+0\le I(L;Y,U)-I(L;Y)\le\log2 .
+$$
+Indeed, conditional on $Y$, row-segment starting signs are fair and the transitions internal to a segment are determined by the observed $a$ values, fresh randomness and the $a$ values in the single adjacent plane above the cube. This last plane is independent of the covered planes given its own label, and contributes at most one further bit. The chain rule gives the bound. The leading raw information survives the change of variables, whereas **all** the orbit information vanishes. This is consistent with a point-mass free metastate but insufficient for [the question about distinct pure states](https://arxiv.org/pdf/2108.11849).
+
+## 5. Limits of the calculation
+
+The model is correlated after expanding the local terms. Its free limit admits an exact description by independent ordered planes, auxiliary site spins and independent biased bond bits. There is no demonstrated robustness of the claimed orbit complexity to generic perturbations. The overlap calculation in Section 3 uses the raw labels and cannot distinguish the required symmetry classes. A construction with diffuse inequivalent labels, or a general obstruction to that phenomenon, remains open here.
+
+The [original standard-library tests](https://github.com/fykuang02/open-problem/blob/a30be852b0e8e7394e9ef87cacd01eda7c6fb433/problems/PC-3537/check.py) check the planar sums, traced weights, row laws and the local truth table. They do not certify inequivalence. The symmetry and the information bound above follow from the direct change of variables.

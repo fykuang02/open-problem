@@ -1,0 +1,5 @@
+[27, 9, 3, 1] all levels match
+[48, 12, 4, 1] all levels match
+0 0.06224739 0.06278146 truncation interval (rounded)
+4 0.059579399 0.06011347 truncation interval (rounded)
+10 0.050441383 0.050975454 truncation interval (rounded)

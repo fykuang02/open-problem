@@ -1,6 +1,17 @@
-# PC-6101 · Formal longitudinal inversion at a replicon-unstable finite-step saddle
+# PC-6101 · A pinned-box susceptibility with all fluctuation sectors checked at finite depth
 
-**Result.** The positive-field half-step saddle is **unstable at $p=0$ for every finite depth**. Its replicon eigenvalue is $p^2-uh^2/3$. I withdraw the periodic-box prediction, including the putative $L^{d_{\rm space}/6}$ law. The positive longitudinal block admits a formal inverse with $wh\chi(0)\to\sqrt{3/2}$ as depth increases. No stabilizing correction is needed to invert that block alone. This calculation leaves full stability, the physical cutoff and the microscopic susceptibility exponent open. See the [review of #8821](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821).
+[Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-006101/) · [Review by Schuture](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821#issuecomment-8127937923) · [Previous calculation](https://github.com/OpenRSI-Foundation/physics-commons/issues/8821)
+
+**Correction of priority.** The finite-step instability is known. At $w=u=1$ the half-step saddle and negative replicon mass reduce near criticality to [Janiš and Klíč, Eqs. (23) and (31)](https://arxiv.org/pdf/cond-mat/0512450#page=7), with $R=K$ and $h=2\theta/(2K+1)$ to leading order. Neither the instability nor the continuum $1/|p|$ behavior is claimed here as a new finding.
+
+**New conditional result.** In the stated tree-level replica functional fix the overlap field at the boundary of the **whole box** to its sector saddle value. Fluctuations then have Dirichlet data. Write $D$ for the spatial dimension. Let $L,R\to\infty$ with $Lh\to\gamma$ and $u\gamma^2/3<D\pi^2$. All replica fluctuation branches are positive for sufficiently large $L$. In the normalization of the connected longitudinal source the volume-averaged response satisfies
+$$
+ \lim\frac{\chi_{\rm box}}{L}=\frac{\sqrt u}{w}
+ \sum_{\substack{n\in\mathbb N^D\\ n_i\ {\rm odd}}}
+ \frac{\prod_i \big(8/(\pi^2n_i^2)\big)}
+ {\sqrt{\pi^2|n|^2+2u\gamma^2/3}}. \tag{A}
+$$
+Here the numerator denotes the product of the full factors $8/(\pi^2n_i^2)$. This gives a positive finite coefficient and linear growth for the growing part of $|\chi_3|$ under the source identification below. This boundary prescription differs from [#7504](https://github.com/OpenRSI-Foundation/physics-commons/issues/7504), which uses a window in an infinite state or a periodic box in a field. It is an explicit assumption on the overlap field. I do not identify it with a proved microscopic spin boundary condition.
 
 [Moore](https://arxiv.org/pdf/2103.02973) discusses the competing estimates. [De Dominicis et al.](https://arxiv.org/pdf/cond-mat/0408088) and [#7504](https://github.com/OpenRSI-Foundation/physics-commons/issues/7504) address the continuum inversion. I start from the finite-step spacing prescription of [De Dominicis and Di Francesco, Eqs. (2.5)–(2.7)](https://arxiv.org/pdf/cond-mat/0301066). I compute the response **after** taking the selecting field to zero at fixed depth, holding the hierarchy fixed when differentiating the fluctuation equations.
 
@@ -85,3 +96,54 @@ At $b=0$ use continuity. For $b\ge-1/3$ one has $|\lambda|<1$ and $|\kappa|<1$, 
 At zero momentum this proves the positive limit $\sqrt{3/2}$. For $s\ll p^2\ll1$ with $p\to0$, $R/\sqrt b\to\infty$, so the result approaches $\sqrt u/(w|p|)$. As a formal longitudinal inversion about this unstable saddle, $\chi(0)$ is of order $R$. Plugging in $R\asymp L^{d_{\rm space}/6}$ would give the corresponding power algebraically. Neither is a periodic-box prediction. Evaluating the formal expression at nonzero momentum $p\asymp L^{-1}$ with $R\gg L$ gives order $L$ but cannot remove the negative mode at $p=0$. Restoring stability could also change the saddle and its longitudinal block. The $L^4$ argument from a metastate correlation uses a different replica observable with averaging before squaring, as in [Read](https://arxiv.org/pdf/1407.4136). It does not set the response of this longitudinal combination.
 
 [The new check](check.py) follows both field roots, differentiates the finite system by complex steps, evaluates the replicon branch by the discrete transform at every level, tests the longitudinal lower spectral bound and compares direct solves with the formula through $R=64$. Run python -I -B -X utf8 check.py with NumPy and SciPy. [Output](check_output.txt).
+
+## 5. Dirichlet stability including the anomalous channels
+
+The bulk Euler equation stays unchanged for the constant saddle, because we fix its value at the walls. Take a spatial mode with Laplacian eigenvalue $p^2$. The Hessian on off-diagonal symmetric arrays $Y$ is
+$$
+ (M Y)_{ab}=(p^2-2\tau-2u q_r^2)Y_{ab}-w(QY+YQ)_{ab},
+ \quad r=r(a,b),\quad Q_{ab}=q_r,\quad Q_{aa}=Y_{aa}=0 .
+$$
+This is the usual pair Hessian of the truncated functional in Section 1. I use the replica decomposition into longitudinal, anomalous and replicon sectors of [De Dominicis and Di Francesco, Sections 3–4](https://arxiv.org/pdf/cond-mat/0301066#page=4). The continuation in the replica number is part of this model. Positivity here refers to the continued block eigenvalues.
+
+All replicon eigenvalues are at least $p^2-s/3$, since for $j>r+1$ the transformed eigenvalues obey $\widehat q_j\le\widehat q_{r+1}$ by the nonnegative successive spacings. Equality is attained. To see the sign in the other sectors directly, use a one-index mode $\eta$ constant on children at depth $k$, summing to zero within each parent at depth $k-1$, $1\le k\le R+1$. Set $Y_{ab}=f_r(\eta_a+\eta_b)$. Define
+$$
+ t_j=m_j+x_k{\bf1}_{j=k-1}+m_j{\bf1}_{j\ge k}.
+$$
+The induced anomalous matrix on $f$ has rows
+$$
+ (M_k f)_r=
+ (p^2-2\tau-2u q_r^2-w\widehat q_{r+1}-w\widehat q_{\max(k,r+1)})f_r
+ +w\sum_j t_j\min(q_r,q_j)f_j. \tag{B}
+$$
+
+First sum over an integer hierarchy with block sizes $x_0=n_{\rm rep},\ldots,x_{R+1}=1$, then continue the polynomial counts to $x_0=0$ and the increasing breakpoints of Section 2. For radial $F_{ab}=f_r$, $F_{aa}=0$, the terms with external labels $\eta_a,\eta_b$ in $QY+YQ$ contribute $(\eta_a+\eta_b)(QF)_{ab}$. Classifying a third label by first split gives
+$$
+ (QF)_{ab}=\widehat q_{r+1} f_r-\sum_j m_j\min(q_r,q_j)f_j .
+$$
+The two child blocks give sums over $j>r$, the rest of the common parent gives $(x_r-2x_{r+1})q_rf_r$, and earlier shells have sizes $-m_j$. For terms with the internal label, if $r<k$ the child contributions and zero-sum constraint give the factor $\widehat q_k f_r+q_r\widehat f_k$, where $\widehat f_k=-x_k f_{k-1}-\sum_{j\ge k}m_j f_j$. This includes $r=k-1$, since the other children sum to $-x_k(\eta_a+\eta_b)$ in site weights. For $r\ge k$ both labels are in the same child. All inner shells have the common value of $\eta$ and the siblings sum to its negative in block units. The resulting factor is
+$$
+ \widehat q_{r+1} f_r-\sum_{j\ge k}m_j\min(q_r,q_j)f_j-x_k q_{k-1}f_{k-1}.
+$$
+In both cases the factor multiplies $\eta_a+\eta_b$. Combining gives (B). For the constant mode both radial products agree, giving the longitudinal block of Section 3.
+
+After continuation each $t_j>0$. Conjugation by $\operatorname{diag}(\sqrt{t_j})$ makes the last term of (B) positive semidefinite by the minimum-kernel factorization. Its diagonal term outside that kernel is at least $p^2-s/3$. Hence the precise strict stability test in this pinned box is
+$$
+ D\pi^2/L^2>u h^2/3.
+$$
+Sufficiency uses every sector and necessity uses the lowest replicon. This does not repair the periodic zero mode.
+
+## 6. Projection of the uniform source
+
+Expand the constant function of norm one on the box in Dirichlet sine products. Even harmonics have zero overlap, and the squared coefficients at odd indices are the weights in (A), summing to one. The source and readout are both uniform. Therefore the projected response is the weighted sum of $\chi(p)$ at $p=\pi|n|/L$, with no zero mode.
+
+For large $L$ all these modes have $b>0$. Section 4 gives
+$$
+ \frac{\chi(p)}{L}=\frac{\sqrt u/w}{\sqrt{\pi^2 |n|^2+2u(Lh)^2/3}}\,
+ \frac{1-\kappa\lambda^{2R}}{1+\kappa\lambda^{2R}}.
+$$
+Writing $\lambda=(\sqrt{1+b}-1)/(\sqrt{1+b}+1)$ gives $\lambda^{2R}\le e^{-4R/\sqrt{1+b}}$. At fixed $n$, $R/\sqrt{1+b}$ grows at least linearly with $L$, even if $\gamma=0$, since $Rh\to Q_\infty>0$. For all modes with $p\le1$ the same ratio is bounded below by a positive constant, so $\chi(p)/L\le C/|n|$. For $p>1$, Section 3 gives $\chi(p)\le1/p^2$. Dominated convergence with respect to the sine weights proves (A). The coefficient strictly decreases as $\gamma$ increases within the stability range. The limiting power is unchanged.
+
+A temperature-dependent microscopic boundary layer, loop corrections or an unpinned overlap mode could invalidate this calculation for the spin model. No microscopic equivalence, stability beyond the stated Hessian or periodic-box prediction is asserted.
+
+[Direct checks of (B) and sine weights](pinned.py) · [Output](pinned_output.txt). The calculation tests the shell algebra on ordinary finite trees before continuation and the coefficient sum by positive partial sums with a tail estimate.

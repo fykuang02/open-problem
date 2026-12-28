@@ -1,160 +1,160 @@
-# PC-13163 · A square-root window law for random Ising boundaries in two dimensions
+# PC-13163 · Square-root window probabilities throughout the ordered phase in the plane
 
-Let $m(\eta)=\langle\sigma_0\rangle_N^\eta$ in $[-N,N]^2$ at fixed finite inverse temperature $\beta$, with unit nearest-neighbor coupling and independent fair boundary signs. Write $m_*=\mu_+(\sigma_0)$ and $n=8N+4$ for the number of exterior signs interacting with the square.
+## Priority and scope
 
-**Two-dimensional result.** At all sufficiently large fixed $\beta$, for each nonempty open interval $I$ with closure inside $(-m_*,m_*)$ there are $0<c_I<C_I<\infty$ such that for all sufficiently large $N$,
-$$
-  c_I n^{-1/2}\ \le\ \mathbb P\{m(\eta)\in I\}\ \le\ C_I n^{-1/2}. \tag{1}
-$$
-Consequently, with one fixed random field, the full almost-sure set of subsequential local limits is exactly
-$$
- \{\alpha\mu_++(1-\alpha)\mu_-:0\le\alpha\le1\}.
-$$
-This concerns the spin expectation in the quenched finite-volume law. Constants need not be uniform as the interval shrinks. This local research argument leaves the **three-dimensional** question open.
+[Schuture's review of #8769](https://github.com/OpenRSI-Foundation/physics-commons/issues/8769#issuecomment-8098767281) correctly identifies earlier work that I missed in the [original note](https://github.com/fykuang02/open-problem/blob/a7d32fe0aff4f6ea870a573303f600122dcf2b5c/problems/PC-13163/README.md). Seth Douglas and Nidhal Mghirbi (DM), *Every phase mixture recurs*, [v1.0.0](https://doi.org/10.5281/zenodo.24385705) and [v2.1.0](https://doi.org/10.5281/zenodo.24454765), have priority for the recurrence theorem. Their v2.1.0 covers all $\beta>\beta_c$ for recurrence, and its Theorem D already gives the two-sided fixed-window law for $\beta>\log 2$, including the regime in my earlier note. I correct the novelty claim accordingly.
 
-[Van Enter, Netočný and Schaap, Proposition 3.5 and Remark 3.6](https://arxiv.org/pdf/math-ph/0408024) discuss an upper estimate with exponent loss, the sparse-sequence theorem and the difficulty of a lower bound. The route here uses a direct geometric estimate at a *fixed depth*, propagation of positive spin covariances, wetting along uniform boundary runs, and counting on the boundary cube. It does not require the conditioned characteristic-function expansion of that paper.
+**Proposed extension.** I prove the missing upper bound for $\beta_c<\beta\le\log 2$, including both parities of the side length. The step that changes the temperature range is a joint estimate on arc diameters. It retains the even-subgraph partition functions on the successive graphs left after deletion. I also give the lower-bound argument for both parities to make the resulting window statement explicit. This is a partial result for [PC-13163](https://openrsi.foundation/openrsi-physics/commons/p/PC-013163/).
 
-## 1. Single flips, pure endpoints and small moves
+[Jacob Damböck’s submission #10438](https://github.com/OpenRSI-Foundation/physics-commons/issues/10438) cites #8769 and proposes a higher-dimensional extension at sufficiently large inverse temperature. Here I use the planar dual model to extend the temperature range. I make no assessment of the higher-dimensional argument.
 
-The [Aizenman–Higuchi theorem, e.g. Coquille and Velenik, Corollary 1.1](https://arxiv.org/pdf/1003.6034) identifies every plane Gibbs state as a mixture of the two pure states. By the DLR equations and compactness this applies to all subsequential limits, even with arbitrarily selected boundary conditions. The center expectation determines the mixture.
+Let $V$ be either $[-N,N]^2$ or $[-N+1,N]^2$ on the square lattice, with side length $L=2N+1$ or $2N$. The $n=4L$ exterior nearest neighbours have independent fair spins $\eta$. All bonds meeting $V$ have unit coupling, including bonds to the exterior. There is no bulk field. Write $\mu^\eta$ for the finite-volume law, $m(\eta)=\mu^\eta(\sigma_0)$, and $m_*=\mu^+(\sigma_0)>0$ for the infinite-volume plus expectation. Fix any finite $\beta>\beta_c=\tfrac12\log(1+\sqrt2)$.
 
-Fix $t\in(-m_*,m_*)$ and $f=1_{\{m\ge t\}}$. Write $\eta^i$ for the configuration with exterior sign $i$ flipped. If $f(\eta)\ne f(\eta^i)$ then **both** expectations are in a fixed compact subinterval $K_t\subset(-m_*,m_*)$ for all large $N$. Otherwise along a subsequence one endpoint would tend locally to a pure state. The laws on interior spins have likelihood ratio between $e^{-4\beta}$ and $e^{4\beta}$, since only one interior bond is involved. Joint subsequential limits inherit this domination on every cylinder. A Gibbs state dominated by a constant times an extremal Gibbs state equals it, by convex decomposition using their positive difference after scaling. Both endpoints would then tend to the same pure state, which cannot straddle $t$.
+**Claim.** For each nonempty open interval $I$ with closure in $(-m_*,m_*)$ there are $0<c_I<C_I<\infty$ such that eventually
+$$
+ c_I n^{-1/2}\le {\mathbb P}\{m(\eta)\in I\}\le C_I n^{-1/2}. \tag{1}
+$$
+Thus every fixed interior interval for $(1+m/m_*)/2$ has the same order. The bounds concern the distribution over boundaries of the thermal expectation. No uniformity in $\beta$ or a shrinking window is asserted.
 
-Let $x_i$ denote the interior neighbor of sign $i$. With $\tau=\tanh(2\beta)$, reweighting by $\exp(-2\beta\eta_i\sigma_{x_i})$ gives
-$$
- b_i(\eta):=|m(\eta^i)-m(\eta)|
-  =\frac{\tau\,\operatorname{Cov}(\sigma_0,\sigma_{x_i})}
-              {1-\eta_i\tau\langle\sigma_{x_i}\rangle}. \tag{2}
-$$
-All covariances below are thermal at fixed boundary. They are nonnegative by ferromagnetic association, even with mixed external fields. For neighbors $x,y$ and any $z\ne y$,
-$$
- \operatorname{Cov}(\sigma_z,\sigma_y)\ge
- u\,\operatorname{Cov}(\sigma_z,\sigma_x) \tag{3}
-$$
-for a constant $0<u<1$ depending only on temperature. Indeed couple the laws conditioned on $\sigma_z=+$ and $-$ in increasing order. The conditional mean at $y$ given its neighbors is the hyperbolic tangent of $\beta$ times their sum. If the neighbor at $x$ differs, this mean increases by a uniformly positive amount. Take half the minimum such increment over the other three signs for $u$. The difference of the two expectations of a spin equals twice its covariance with $\sigma_z$ divided by $1-\langle\sigma_z\rangle^2$. This proves (3).
+## 1. Collar representation and the cost of a single arc after arbitrary deletions
 
-For every $h>0$ there is a fixed odd length $\ell$ such that flipping the middle sign in a uniform run of length $\ell$ on a straight side changes $m$ by less than $h$, uniformly in all other signs for all large $N$. Use runs at least $\ell$ sites from the corners. Indeed the half-plane with a uniform wall of strength one has a unique Gibbs state by complete wetting, see [Pfister and Velenik, §3, (3.17) and (3.22)–(3.26)](https://www.unige.ch/~velenik/papers/PV96.pdf) and spin reversal. In a growing half-square against such a wall the two extreme boundary conditions on the three other sides thus give expectations at the site just inside its midpoint differing by $o(1)$, by compactness. They bound the expectations there conditional on either sign at the box center, outside the half-square. If the extreme-wall expectation gap is $g$, the conditioning identity above bounds the covariance by $g/2$, hence $b_i\le\tau g/[2(1-\tau)]$. No rate for the wetting limit is needed.
+I use the physical collar and deterministic pairing in DM v2.1.0, section *Dual lines and exact conditioning*, especially the lemmas *Collar sources*, *Deleting an arc* and *Conditioning on the open arcs*. Here are the details needed below. Distances and diameters are in the sup norm.
 
-## 2. Control of the interfaces that reach a fixed depth
+Let $G$ be the square dual grid of side $L$ in edge units. Its edges cross the bonds meeting $V$ one for one. Its perimeter vertices are the gaps of the cyclic collar, including the gap between the two exterior neighbours of each corner. Let $S$ be the gaps at which $\eta$ changes sign. For an edge-deleted graph $H\subseteq G$ with all vertices retained, put
+$$
+ w=e^{-2\beta},\qquad
+ Z_H(Y)=\sum_{F\subseteq E(H),\ \partial F=Y}w^{|F|},
+$$
+where $\partial F$ is the odd-degree set. Disagreement edges in $G$ have this weight at $Y=S$, normalized by $Z_G(S)$. The physical partition function is $e^{\beta |E(G)|}Z_G(S)$. Indeed the parity constraints express consistency around each face and between consecutive collar spins. Propagating from a collar spin then recovers the spins uniquely.
 
-I use $\varepsilon=1/16$. There exists an integer $r$, independent of $N$, such that outside a set of boundary assignments of probability at most $C e^{-cN}$ the following holds. The thermal probability that open contours of length at least $r$ have total length at least $\varepsilon N$ is at most $C e^{-cN}$. Here and below positive constants in exponential estimates may change between formulas.
+Pair west with south and north with east at degree four. At degree three pair the available such pair, at degree two pair the two edges, and terminate all unpaired ends. This gives edge-disjoint trails, with one open end at each source. Vertices may be revisited. For an open trail $\gamma$ that can occur, let $\Delta_\gamma$ be its edges and their designated mates at both ends, restricted to the available graph. If its endpoints $a,b$ are sources, occurrence requires precisely the edges of $\gamma$ present and all other edges of $\Delta_\gamma$ absent. This rule still works on a graph with edges removed since missing edges are simply vacant. At a non-mate passage both unused directions are forbidden. At a terminal the mate is forbidden and parity forces either both or neither of the opposite pair.
 
-**Cuts and endpoints.** Draw a dual edge across each disagreeing bond between two spins inside the square. The interior dual vertices correspond to unit faces and have even degree. The $8N$ perimeter bonds have distinct terminal stubs on their exterior side. Resolve the edges deterministically into edge-disjoint simple closed polygons and simple paths between stubs, splitting off loops at repeated vertices. Intersections at vertices are harmless.
+Define
+$$
+ q_H(\gamma)=w^{|\gamma|}\frac{Z_{H\setminus\Delta_\gamma}(\varnothing)}{Z_H(\varnothing)} .
+$$
+For fixed distinct $a,b$ and any integer $d\ge1$,
+$$
+ \sum_{\gamma:a\to b,\ \operatorname{diam}\gamma\ge d}q_H(\gamma)
+ \ \le\ C e^{-cd} . \tag{2}
+$$
+Only allowable trails are summed. The constants are independent of the deleted edges. Here is a proof that also avoids any splitting at a self-contact.
 
-Any selected subfamily of total length $k$ is a cut on the primal graph. Its indicator has even sum around every unit face and hence around every cycle. Integrating modulo two gives the set of spins to flip, up to complement. Restricted to the perimeter, the flip bit changes precisely at the selected terminal edges. The induced subset $A$ of exterior signs to reverse is therefore determined up to complement by those endpoints. Both exterior neighbors of an interior corner are reversed together if its vertex is flipped. The partition functions for $A$ and its complement agree by spin reversal. For a fixed prescribed subfamily the injection that flips the cut, comparing to boundary $\eta^A$, gives
+In the ensemble with sources exactly $a,b$ there is a unique open trail. The left side of (2) is its diameter-event weight divided by the **even** partition function, by the deletion rule. Enlarge $F$ to $D$ by adding each vacant edge independently with probability $w$. Before normalization each admissible $F\subseteq D$ contributes
 $$
- \mathbb P_N^\eta\{\text{prescribed subfamily is present}\}
- \le e^{-2\beta k}\,\frac{Z_N(\eta^A)}{Z_N(\eta)}. \tag{4}
+ w^{|D|}(1-w)^{|E(H)|-|D|}.
 $$
-All its crossed bonds become satisfied, other interior bonds are unchanged in energy and the exterior energy is preserved. The map is injective because the cut is fixed. For closed polygons alone the ratio is exactly one.
+For empty sources the number of such $F$ is $2^{|D|-|V(H)|+k(D)}$, by the dimension of the cycle space with $k(D)$ connected components counting isolated vertices. For sources $a,b$ it is the same if $a,b$ are connected in $D$, and zero otherwise, by toggling a connecting path. Consequently after division by $Z_H(\varnothing)$ the empty-source law of $D$ is the free random-cluster law with $q=2$, $p=2w/(1+w)$. The two-source mass is this law restricted to $a\leftrightarrow b$, **without** conditioning or further normalization.
 
-**Few long paths.** For any fixed $A$ the log of the ratio has mean zero over the signs and changes by at most $4\beta$ on flipping one sign. The bounded-differences inequality gives
-$$
- \mathbb P\{\log[Z_N(\eta^A)/Z_N(\eta)]>\beta\varepsilon N\}
- \le \exp(-\varepsilon^2 N/96)
-$$
-using $n\le12N$. Choose $r$ so large that, for $m_0=\lfloor\varepsilon N/r\rfloor+1$ and all sufficiently large $N$,
-$$
- \sum_{j\le 2m_0}\binom{8N}{j}\le e^{\varepsilon^2 N/192}.
-$$
-Such an $r$ exists by the elementary binomial entropy bound. Outside an exponentially small exceptional set we have the log bound simultaneously for all selections with at most $m_0$ paths.
+If the open trail has diameter at least $d$, the enlarged cluster of $a$ reaches distance $\lceil d/2\rceil$. For each point $z$ at that distance its connection probability is $Z_H(\{a,z\})/Z_H(\varnothing)$ by the same counting. This is the zero-field two-point function at $\beta^*=\operatorname{artanh} w<\beta_c$ by high-temperature expansion. Griffiths monotonicity bounds it by the infinite-lattice value. [Duminil-Copin and Tassion, the finite-range Ising sharpness theorem](https://arxiv.org/pdf/1502.03050) gives exponential decay. Summing over the $O(d)$ points proves (2). This also covers disconnected $H$ directly.
 
-If the total long length reaches $\varepsilon N$, take long paths one by one just until the sum reaches this threshold. At most $m_0$ paths were selected. For $m$ paths totaling $k$ the count is at most $\binom{8N}{m} 2^k4^k$, by choosing one starting stub per path, ordering the starts, encoding lengths by a composition, then taking walks. Sum (4) with $k\ge\varepsilon N$ and $m\le m_0$. The resulting bound
-$$
- e^{\varepsilon^2N/192+\beta\varepsilon N}
- \sum_{k\ge\varepsilon N}8^k e^{-2\beta k}
-$$
-is exponentially small at all sufficiently large $\beta$. This proves the stated estimate. Importantly, the ratio bound paid for subsets of endpoints, not for the shapes of the paths.
+## 2. A joint bound without counting walks by length
 
-**Closed polygons.** For a central square $R$ of odd side $B$ put $\lambda=1/B$. For a horizontal segment $R$ put $\lambda=1$. Let $c_\gamma$ count sites of $R$ inside polygon $\gamma$ of length $k$, and $I_\gamma$ indicate its presence in the decomposition. Then $\lambda c_\gamma\le k$, using $c_\gamma\le\min(B^2,k^2)$ on the square or $c_\gamma\le k$ on the segment. Also $\sum_{|\gamma|=k} c_\gamma\le |R|C k4^k$ by counting loops enclosing a given site via a crossing of its rightward ray within distance $k$. Expand the exponential as a product of $1+(e^{\lambda c_\gamma}-1)I_\gamma$. Simultaneously present loops have joint bound (4) with ratio one. Incompatible families have probability zero. Hence
+Take distinct prescribed endpoint pairs $(a_j,b_j)$ with all $2k$ endpoints distinct and let $B$ be their union. For any tuple of jointly possible trails joining the pairs set $G_1=G$ and $G_{j+1}=G_j\setminus\Delta_{\gamma_j}$. No trail uses a mate deleted by another, since occupied mates are paired. Assume $B\subseteq S$, as otherwise the event is empty. The deletion rule gives the exact probability
 $$
- \mathbb E_N^\eta e^{\lambda\sum_\gamma c_\gamma I_\gamma}
- \le\exp\left(\lambda |R|\sum_{k\ge4} C k4^k e^{-(2\beta-1)k}\right)
- \le e^{\lambda|R|/16}
+ w^{\sum_j|\gamma_j|}\frac{Z_{G_{k+1}}(S\setminus B)}{Z_G(S)}
+ \ \le\ \frac{Z_G(S\setminus B)}{Z_G(S)}
+ \prod_{j=1}^k q_{G_j}(\gamma_j). \tag{3}
 $$
-for a sufficiently large fixed $\beta$, uniformly in the boundary. Coverage counting multiplicity is thus below $|R|/8$ except with probability at most $e^{-\lambda|R|/16}$.
+Indeed $Z_H(S\setminus B)/Z_H(\varnothing)$ is a spin product expectation in the dual zero-field ferromagnet. The second Griffiths inequality makes it nondecreasing under restoration of edges. Apply this once from $G_{k+1}$ to $G$, then telescope the even partition functions. Each $\gamma_j$ is still allowable on $G_j$, as its edges alone reproduce its pairings. One cannot simply replace all the $G_j$ in the product by $G$.
 
-## 3. An interior center expectation forces many responsive signs
+For integer $d_j\ge\|a_j-b_j\|_\infty$ let $T$ require each pair to be joined by a trail of diameter at least $d_j$, and put $D_*=\sum_j d_j$. For each prefix of trails the next graph is fixed. Sum (3) **last trail first**, dropping any further compatibility restrictions for an upper bound and applying (2) on the actual remaining graph. The sum of products is at most $C^k e^{-cD_*}$.
 
-Let $K$ be any compact subinterval of $(-m_*,m_*)$. Write $X$ for the empirical spin average on the central square of side $B$, $Y=\operatorname{sign}X$, and $L$ for the average along the segment at height $N-r$ with $|x_1|\le\lfloor N/2\rfloor$. Its length is at least $N$. First choose $B$ large but fixed and then $N$ large. Outside the exceptional disorder set of §2 we have
+To compare collars use the procedure of DM, *Joint annealed price for specified arcs*. For each pair take a shortest perimeter interval and let $U$ be the symmetric difference of these intervals of collar spins. Then $|U|\le2D_*$ since on the same or adjacent sides perimeter distance is at most twice sup distance, and on opposite sides the sup distance is $L$. Flipping $U$ toggles precisely $B$ in $S$. Put
 $$
- \mathbb P_N^\eta\{YL<1/2\}\le e^{-B/16}+e^{-N/16}+C e^{-cN}. \tag{5}
+ F_U=\log Z_G(S\mathbin{\triangle}B)-\log Z_G(S).
 $$
-Indeed undo the closed polygons by flipping their interiors modulo two. Only the open paths remain as disagreements. A short open path cannot reach the central square, the relevant portion of the horizontal center line or the vertical lines from there up to height $N-r$. A long path reaching the central region or that center line portion would require length at least $N/2-O(B)$, excluded by the total-length bound. Thus after undoing polygons the central square and center line portion agree. At most $\varepsilon N$ vertical lines to the segment can cross a remaining open path, since each such crossing costs an edge. Reinstating the closed polygons can spoil at most one eighth of either region on the coverage event. This proves (5).
+This is defined for every collar, irrespective of $B\subseteq S$. Thus $\mu^\eta(T)\le \min(1,e^{F_U}C^ke^{-cD_*})$. Given the bits off $U$, reversal negates $F_U$, and changing one bit alters it by at most $4\beta$. Bounded differences gives
+$$
+ {\mathbb P}(F_U>t)\le e^{-t^2/(8\beta^2|U|)}
+$$
+for $t>0$ and nonempty $U$. For $U$ empty the log ratio is zero. Taking $t=cD_*/4$ and all $d_j\ge r_0$ large enough that $k\log C\le cD_*/4$ proves
+$$
+ {\mathbb E}\mu^\eta(T)\le 2e^{-aD_*},\qquad
+ a=\min\{c/2,c^2/(256\beta^2)\}>0. \tag{4}
+$$
+This replaces the walk count $4^\ell e^{-2\beta\ell}$ in DM's joint estimate. A diameter price for a single arc alone would not justify (4).
 
-For any $\zeta>0$ we can choose $B$, then $N$, so that uniformly in the boundary
+Fix $\varepsilon>0$. Let $\mathcal B_r$ be the event that the **sum of diameters** of all open trails of diameter at least $r$ is at least $\varepsilon N$. Select all such trails on this event and record their actual integer diameters. Give the perimeter a fixed linear ordering. Choose the smaller endpoint of each pair and sort these starts. There are at most $\binom nk$ choices of starts and at most $(2d_j+1)^2$ choices of the corresponding other endpoint for a recorded diameter $d_j$. Apply (4) to each valid specification, discarding half the exponential for the threshold. This gives
 $$
- \langle|X-m_*Y|\rangle\le\zeta,\qquad
- |\langle X\rangle-m(\eta)|\le\zeta .
+ {\mathbb E}\mu^\eta(\mathcal B_r)
+ \le 2e^{-a\varepsilon N/2}(1+A_r)^n,\qquad
+ A_r=\sum_{d\ge r}(2d+1)^2e^{-ad/2}.
 $$
-In the two pure phases the first bound follows in the limit $B\to\infty$ by translation ergodicity. For fixed $B$ both statements pass to all sufficiently large boxes by compactness and the mixture theorem of §1, since the pure phases are translation invariant. If $m\in K$, take $d_K$ to be the distance to the pure endpoints and $\delta=d_K/(4m_*)$. For $\zeta<d_K/4$ both signs of $Y$ have probability at least $\delta$. Take the right hand side of (5) below $\delta/12$. The conditional means of $L$ given the two signs are then respectively at least $3/8$ and at most $-3/8$. Therefore
-$$
- \operatorname{Cov}(X,L)\ge m_*\operatorname{Cov}(Y,L)-2\zeta
- \ge (3/2)m_*\delta^2-2\zeta>0
-$$
-by taking $\zeta$ small enough.
+Taking $r\ge r_0$ sufficiently large gives exponential decay since $n\le12N$. Markov's inequality gives $\mu^\eta(\mathcal B_r)\le e^{-bN}$ off a set of collars of probability at most $e^{-bN}$, for some $b>0$ and large $N$.
 
-Apply (3) first from each central site toward the origin with the segment site fixed, and then from each segment site to the top row with the origin fixed. The cost is at most a fixed factor $u^{-(2B+r)}$. Averaging and using (2) gives a constant $a_K>0$ such that for **every** nonexceptional assignment with $m\in K$,
+## 3. A positive covariance at fixed depth
+
+Let $K\subset(-m_*,m_*)$ be a compact interval. I show that a collar outside the exceptional set with $m\in K$ forces many large responses. Condition on **all** open trails $\Gamma$. By the DM conditioning lemma cited above, sites incident to primal bonds crossed by $\bigcup\Delta_\gamma$ are fixed. Each remaining connected component has a constant boundary sign and the conditional law is a product of these Ising laws. The fixed sites lie within distance two of some open trail. In particular conditional covariances between spins are nonnegative. Closed curves remain thermally distributed.
+
+Fix a tolerance $\delta>0$ and take a radius $h$ large enough that the plus-boundary expectation at the centre of a radius-$h$ square differs from $m_*$ by at most $\delta$. By monotonicity this holds in any larger plus-boundary domain containing that square, and with reversed sign for minus. Take $\varepsilon<1/8$ small, then $r\ge2h+8$ as in Section 2. Put $D=r+h+4$ and let $Y$ be the spin average on the row at height $N-D$ over $|x_1|\le\lfloor N/2\rfloor$.
+
+On $\mathcal B_r^c$ every open trail is within $\max(r,\varepsilon N)$ of the dual perimeter since it starts there. The centre, its radius-$h$ square and the horizontal segment at height zero under the selected columns therefore lie in one free component for large $N$. Call its boundary sign $s$. For each long trail of diameter $d\ge r$, omit columns in its horizontal projection enlarged by $h+2$ on both sides. This removes at most $d+2h+6\le 2d$ columns per trail. In each remaining column the vertical path up to the selected row and the radius-$h$ square about the row site avoid all fixed sites. Short trails cannot reach these sets even from the north side, by the choice of $D$. Their sites thus belong to the same component as the centre. Since the row has at least $N$ sites, at most a fraction $2\varepsilon$ was omitted.
+
+Write $A=\mu^\eta(\sigma_0\mid\Gamma)$ and $B'=\mu^\eta(Y\mid\Gamma)$. On the good event,
 $$
- \sum_{i\ \text{on top side}} b_i(\eta)\ge a_K n . \tag{6}
+ |A-m_*s|\le\delta,\qquad |B'-m_*s|\le\delta+4\varepsilon .
 $$
-In particular at least $\kappa n$ top signs have $b_i\ge\kappa$ for a fixed $\kappa>0$, since $b_i\le2$.
-
-Monotonicity under increasing a sign and fairness give
+The law of total covariance and the conditional association above give, for the nonexceptional collars,
 $$
- \mathbb E_\eta\sum_i b_i(\eta)
- =2\mathbb E_\eta\left[m(\eta)\sum_i\eta_i\right]\le2\sqrt n .
+ \begin{aligned}
+ \operatorname{Cov}_{\mu^\eta}(\sigma_0,Y)
+ &\ge \operatorname{Cov}_{\mu^\eta}(A,B')\\
+ &\ge m_*^2-m(\eta)^2-4\delta-8\varepsilon-4e^{-bN}.
+ \end{aligned} \tag{5}
 $$
-Together with (6) this proves the upper half of (1) for any such $K$.
+Indeed $AB'$ differs from $m_*^2$ by at most $2\delta+4\varepsilon$ on the good event, and $|B'-A|$ has the same bound. Each error is at most two on the bad event. Choosing $\delta,\varepsilon$ sufficiently small in terms of $K$ gives a uniform positive lower bound in (5).
 
-## 4. From a coarse threshold to a prescribed interval
+## 4. Influence bound and fixed windows
 
-Take $I=(t-h,t+h)$ and enlarge $K_t$ within the interior to a compact interval $K$ also containing $\overline I$. Let $P$ count signs pivotal for $f$. By symmetry and the upper bound of §3, $\operatorname{Var}(f)$ tends to $1/4$. For any Boolean function on the fair cube,
+Retain the single-spin argument from the original note. With $x_i$ the interior neighbour of bit $i$, $\eta^i$ the flipped word and $\tau=\tanh(2\beta)$, reweighting by $e^{-2\beta\eta_i\sigma_{x_i}}$ gives
 $$
- \operatorname{Var}(f)\le\frac{\pi}{4}\mathbb E\sqrt{P} . \tag{7}
+ b_i:=|m(\eta^i)-m(\eta)|
+ =\frac{\tau\operatorname{Cov}_{\mu^\eta}(\sigma_0,\sigma_{x_i})}
+ {1-\eta_i\tau\mu^\eta(\sigma_{x_i})}. \tag{6}
 $$
-For completeness let $D_i^0g=(g(\eta)-g(\eta^i))/2$ and $T_sg$ average over conditionally independent signs $\xi_i$ with mean $s\eta_i$. Integrating the nonconstant Walsh monomials gives
+For adjacent sites $x,y$ away from the origin, the covariance with $\sigma_0$ at $y$ is at least $u$ times that at $x$, where
 $$
- \operatorname{Var}(f)=\int_0^1\sum_i\mathbb E[D_i^0 f\,D_i^0 T_s f]\,\frac{ds}{s}.
+ u=\tfrac12\min_{j\in\{-3,-1,1,3\}}
+ \{\tanh(\beta(j+1))-\tanh(\beta(j-1))\}>0 .
 $$
-At fixed $\eta$, $D_i^0T_sf$ equals $s/\sqrt{1-s^2}$ times the conditional inner product of $f(\xi)$ with $(\eta_i\xi_i-s)/\sqrt{1-s^2}$. These latter variables are orthonormal. Apply Bessel, Cauchy–Schwarz and $\|D^0 f\|_2=\sqrt P/2$ pointwise. This proves (7).
+Indeed couple the spin laws conditional on $\sigma_0=+$ and $-$ in increasing order. If $x$ differs the one-site conditional means at $y$ differ by at least $2u$, and otherwise by at least zero. The difference of expectations of any spin in these two laws is twice its covariance with $\sigma_0$ divided by $1-m^2$.
 
-Since $P\le n$ and every pivotal endpoint belongs to $K$, (7) implies
+Propagate (5) up $D$ steps column by column and sum (6). Thus for some $\alpha>0$, whenever $m\in K$ off the exceptional set, $\sum_{\rm north} b_i\ge\alpha n$. Since $b_i\le 2$, at least $\kappa n$ north bits have $b_i\ge\kappa$ for a fixed $\kappa>0$. But monotonicity and fairness imply
 $$
- \mathbb P\{m\in K\}\ge\mathbb P\{P>0\}\ge c n^{-1/2}. \tag{8}
+ {\mathbb E}\sum_i b_i=2{\mathbb E}\left[m(\eta)\sum_i\eta_i\right]\le 2\sqrt n .
 $$
+This proves the claimed upper bound for every such $K$.
 
-Choose $\ell$ as in §1 for $h$ and divide the top side away from the corners into disjoint blocks of length $\ell$. Fix $R$ sufficiently large but independent of $N$. Except with probability $C e^{-cN}$, all but at most $\kappa n/2$ top signs have **both** a completely positive block and a completely negative block within distance $R$ of their position, measuring distance to the midpoint. Indeed the probability of missing either type away from the ends is at most $2(1-2^{-\ell})^{\lfloor R/(2\ell)\rfloor}$ for large $R$. Choose this below $\kappa/8$ and ignore $O(R+\ell)$ end positions. The number of failures has bounded differences of at most $2R+1$ under one sign change, so the stated estimate follows. All constants are allowed to depend on $I,\beta$.
+For completeness here are the lower-bound details for either parity. Write $I=(t-\lambda,t+\lambda)$ and use the increasing event $f=1_{\{m\ge t\}}$. Both ends of every boundary-cube edge crossing this threshold lie in a common compact interior interval $K$ for large $N$. Take simultaneous subsequential local limits. Each is a Gibbs state, hence a mixture by [Aizenman–Higuchi, as stated in Coquille and Velenik, Corollary 1.1](https://arxiv.org/pdf/1003.6034). The single-flip likelihood ratio is in $[e^{-4\beta},e^{4\beta}]$ and domination passes to cylinder limits. A Gibbs state dominated by a constant times an extremal one must equal it, since the scaled difference gives a convex decomposition. Thus if one endpoint tended to a pure phase so would the other with the same sign, impossible at this threshold. Enlarge $K$ to contain $\overline I$. Spin reversal and the upper bound on compact intervals give $\operatorname{Var} f\to1/4$.
 
-Let $\mathcal E$ combine the failure events of this block property and §2. At a configuration outside $\mathcal E$ with $m\in K\setminus I$, take the at least $\kappa n/2$ responsive positions of §3 having both blocks nearby. If $m<t$ use negative blocks, and if $m>t$ use positive blocks. Each distinct midpoint can account for at most $2R+1$ positions. By (2)–(3) and the small move estimate, there are at least $\rho n$ distinct single-sign flips toward $t$ with
+If $P$ counts pivotal bits then $\operatorname{Var} f\le(\pi/4)\mathbb E\sqrt P$. Indeed, put $D_i f=(f(\eta)-f(\eta^i))/2$ and let $T_s$ average $f(\xi)$ over independent signs given $\eta$ with means $s\eta_i$. Walsh expansion gives
 $$
- 0<s:=\kappa u^R\frac{1-\tau}{1+\tau}\le b_j<h,\qquad
- \rho=\frac{\kappa}{2(2R+1)} .
+ \operatorname{Var} f=\int_0^1 \sum_i {\mathbb E}[D_i f\,D_i T_s f]\,\frac{ds}{s}.
 $$
-Thus each such flip stays in $K$ and reduces the distance to $t$ by at least $s$ until $I$ is reached. The uniform block need not survive the move.
+Conditionally the variables $(\eta_i\xi_i-s)/\sqrt{1-s^2}$ are orthonormal. Their inner products with $f(\xi)$ are $\sqrt{1-s^2}\,D_i T_s f/s$, so Bessel and $\|D f\|_2=\sqrt P/2$ pointwise give the inequality. Hence $\mathbb P(m\in K)\ge\mathbb P(P>0)\ge c/\sqrt n$.
 
-For clarity one can now simply double count edges. Write $T_j=\{\eta:m\in K,\ |m-t|<h+js\}$ for $j\ge0$. Each point of $(T_{j+1}\setminus T_j)\setminus\mathcal E$ has at least $\rho n$ neighbors in $T_j$. Any target has at most $n$ incoming edges. Therefore
+A uniform north run of sufficiently large fixed odd length $\ell$ ensures $b_i<\lambda$ at its midpoint. This uses the unique half-plane Gibbs state at uniform wall strength one, [Pfister and Velenik, (3.17) and (3.25)](https://www.unige.ch/~velenik/papers/PV96.pdf), as also used by DM. Inside a half-box under the run, the extreme assignments on the other three sides bracket the midpoint-neighbour means under either sign of the distant centre spin. Their gap tends to zero with $\ell$ by compactness and half-plane uniqueness. Apply the conditioning identity above and (6).
+
+Partition the north side into disjoint $\ell$-blocks, ignoring the remainder. Except with exponentially small probability all but at most $\kappa n/2$ north positions have both a uniform plus and a uniform minus block with midpoint within a fixed distance $R$. Indeed for an interior position the failure probability is at most $2(1-2^{-\ell})^{\lfloor R/(2\ell)\rfloor}$ for large $R$. Choose $R$ large and ignore $O(R+\ell)$ end positions. A single bit changes at most $2R+1$ failure indicators, so bounded differences applies.
+
+For $m\in K\setminus I$ outside both exceptional sets, use nearby negative blocks when $m<t$ and positive ones when $m>t$. Propagation along the top row and (6) give at least $\rho n$ distinct midpoint flips toward $t$, each of size in $[s_0,\lambda)$, where
 $$
- \mathbb P(T_{j+1})\le (1+\rho^{-1})\mathbb P(T_j)+\mathbb P(\mathcal E).
+ s_0=\kappa u^R(1-\tau)/(1+\tau),\qquad
+ \rho=\kappa/[2(2R+1)] .
 $$
-Here $T_0=\{m\in I\}$. A fixed number of iterations greater than $2/s$ covers all of $K$. Since the cost of the exceptional sets is exponentially small, (8) proves the other half of (1).
+Let $T_j=\{m\in K,\ |m-t|<\lambda+js_0\}$ for $j\ge0$. Each nonexceptional point of $T_{j+1}\setminus T_j$ has at least $\rho n$ neighbours in $T_j$, whereas each target has at most $n$ incoming edges. Thus
+$$
+ {\mathbb P}(T_{j+1})\le(1+\rho^{-1}){\mathbb P}(T_j)+O(e^{-cN}).
+$$
+A fixed number of steps covers $K$, yielding the lower bound for $T_0$.
 
-## 5. One random field and the limits of the argument
+## 5. Consequences
 
-The exterior signs that actually interact with successive squares lie in disjoint shells. Hence the events of (1) are independent under one fixed field. Their probabilities have divergent sum. Apply the second Borel–Cantelli lemma to a countable interval basis. Almost surely every interior expectation and, by closedness, both endpoints occur as subsequential limits. Compactness and §1 identify the corresponding local limits simultaneously on all finite sets. Frequencies of visits to a fixed interior interval can vanish despite recurrence, consistent with the sparse-sequence results.
+For every fixed finite spin set $X$, the distance of the marginal from the mixture with clipped weight $(1+m/m_*)/2$ tends to zero uniformly in the boundary by compactness and the plane mixture theorem. Here clipping projects onto $[0,1]$. In total variation, writing $\Delta_X$ for the distance of the two pure marginals, the probability of distance at least $\epsilon$ from **both** is therefore $O(N^{-1/2})$ for fixed $\epsilon>0$, and of exact order $N^{-1/2}$ when $0<\epsilon<\Delta_X/2$, by taking a small fixed window around weight $1/2$ for the lower bound. The argument does not give a matching lower bound at equality.
 
-The parameters $r,B,\ell,R$ are chosen before sending $N$ to infinity. The two-dimensional mixture theorem and the complete-wetting fact are separate inputs. In three dimensions the identification of all limits by one scalar is not available by this argument, and the planar counting used here is specific to lines of disagreement. The proof also does not address criticality, nonuniform boundary coupling, or windows shrinking with $N$.
+For odd sides, successive physical collars are disjoint under a single random field. Applying Borel–Cantelli to a countable interval basis in (1) recovers DM's recurrence statement. Neither that statement nor the older low-temperature window bound is claimed as new. Planarity enters through both the dual line representation and the identification of all Gibbs states. This proof gives no three-dimensional recurrence conclusion.
 
-## Reproduction
+## Finite checks
 
-Run `python -B -I -X utf8 check.py` with the standard library. It enumerates all boundary conditions of a small square, verifies reweighting, covariance propagation, the Boolean estimate, the cut injection and endpoint dependence, and the elementary counting bound for moves. The tests concern finite identities only. The large fixed lengths from wetting and concentration are not estimated numerically. [Output](check_output.txt).
-
-## Reproducing the local checks
-
-Run the following command in this directory with python 3.14.0. Set OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, MKL_NUM_THREADS and NUMEXPR_NUM_THREADS to 1 for a single-threaded run.
-
-```text
-python -B -I -X utf8 check.py
-```
-
-Compare standard output with [check_output.txt](check_output.txt). These are author checks. The analytical scope and assumptions are in the text above.
+Run `python -B -I -X utf8 check_joint.py` with the standard library. The [program](check_joint.py) enumerates the dual grid of a two-by-two square at $w=1/3$, inside the additional temperature range. It checks 4,514 arc specifications for the joint probability, the telescoping identity and (3), and 147,456 endpoint-pair counts in the cluster coupling. [Output](check_joint_output.txt). These checks test finite identities only. The old tests in the linked original directory concern the earlier proof.

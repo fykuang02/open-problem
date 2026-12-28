@@ -1,0 +1,99 @@
+N R sector gap 9 3 630 0.0003630605045219504
+probes 15 maxres 1.2423395645555502e-13
+probes 15 maxres 1.2295719997723609e-13
+max absolute weight change 2.248201624865942e-15
+shell size count>3 count>5 all-radii>3 157 2 0 1
+first six controls only count>3 count>5 max 5 0 3.8387879551233968
+rows: rank E Q Q/control Q/shell Qnormalized/controlnormalized for radii 5,10,20; trace distances 1,2; eigen-residual
+21 levels energy endpoints -0.17605156906655875 -0.05295587482509788 six-controls score 3.8138207864592815
+313 -0.115489604 0.00481468491 8.43983072 3.4857009 9.55997219 3.81382079 8.989626 5.09476587 15.2343824 0.0499259969 0.0864578855 2.74700326e-15
+frame 0 number >3 x own shell 14 max 4.54369
+frame 1 number >3 x own shell 13 max 8.14589
+frame 2 number >3 x own shell 12 max 8.36184
+frame 3 number >3 x own shell 12 max 8.49678
+frame 4 number >3 x own shell 11 max 8.59586
+frame 5 number >3 x own shell 11 max 8.64736
+frame 6 number >3 x own shell 12 max 8.68190
+frame 7 number >3 x own shell 9 max 6.71494
+frame 8 number >3 x own shell 10 max 7.00334
+frame 9 number >3 x own shell 9 max 7.45535
+frame 10 number >3 x own shell 10 max 7.84210
+frame 11 number >3 x own shell 11 max 6.06852
+frame 12 number >3 x own shell 12 max 6.16089
+frame 13 number >3 x own shell 12 max 6.28756
+frame 14 number >3 x own shell 10 max 5.86259
+
+N R sector gap 10 3 1652 0.0001399433177882159
+probes 15 maxres 7.80486786311485e-14
+probes 15 maxres 8.431172426881517e-14
+max absolute weight change 2.8796409701215e-16
+shell size count>3 count>5 all-radii>3 392 8 2 3
+first six controls only count>3 count>5 max 13 4 6.035008609581743
+rows: rank E Q Q/control Q/shell Qnormalized/controlnormalized for radii 5,10,20; trace distances 1,2; eigen-residual
+21 levels energy endpoints -0.27302424348972126 -0.22542738256973047 six-controls score 5.487167189589681
+775 -0.249220193 0.00314467087 15.8362158 4.6009735 5.91495738 5.48716719 8.9488388 7.24872737 14.476819 0.0250579164 0.0590979182 3.60735825e-15
+frame 0 number >3 x own shell 24 max 6.03501
+frame 1 number >3 x own shell 28 max 8.10657
+frame 2 number >3 x own shell 27 max 7.99117
+frame 3 number >3 x own shell 26 max 8.03418
+frame 4 number >3 x own shell 28 max 8.24313
+frame 5 number >3 x own shell 27 max 8.29065
+frame 6 number >3 x own shell 27 max 8.33050
+frame 7 number >3 x own shell 24 max 7.56915
+frame 8 number >3 x own shell 25 max 7.94230
+frame 9 number >3 x own shell 25 max 8.17527
+frame 10 number >3 x own shell 24 max 8.33057
+frame 11 number >3 x own shell 20 max 6.31836
+frame 12 number >3 x own shell 22 max 6.90323
+frame 13 number >3 x own shell 22 max 7.14070
+frame 14 number >3 x own shell 21 max 6.47781
+
+N R sector gap 11 3 4270 1.413208924927467e-05
+probes 15 maxres 8.432143872028064e-14
+probes 15 maxres 1.492694856608523e-13
+max absolute weight change 6.768164154125067e-12
+shell size count>3 count>5 all-radii>3 989 27 3 13
+first six controls only count>3 count>5 max 44 6 6.9694325887958435
+rows: rank E Q Q/control Q/shell Qnormalized/controlnormalized for radii 5,10,20; trace distances 1,2; eigen-residual
+21 levels energy endpoints 0.478835935035834 0.5015964294753334 six-controls score 6.9694325887958435
+2731 0.490578739 0.0018460097 12.768401 5.76174516 4.63776404 6.96943259 8.29488717 8.50646621 10.6405156 0.0097188139 0.0268196639 5.58474533e-15
+frame 0 number >3 x own shell 69 max 8.11807
+frame 1 number >3 x own shell 75 max 8.43648
+frame 2 number >3 x own shell 71 max 8.34328
+frame 3 number >3 x own shell 67 max 8.16455
+frame 4 number >3 x own shell 74 max 8.33355
+frame 5 number >3 x own shell 73 max 8.26970
+frame 6 number >3 x own shell 73 max 8.17260
+frame 7 number >3 x own shell 65 max 6.70145
+frame 8 number >3 x own shell 69 max 6.82493
+frame 9 number >3 x own shell 70 max 6.97582
+frame 10 number >3 x own shell 66 max 7.35916
+frame 11 number >3 x own shell 48 max 6.79726
+frame 12 number >3 x own shell 50 max 6.74375
+frame 13 number >3 x own shell 51 max 6.75984
+frame 14 number >3 x own shell 45 max 6.65331
+
+N R sector gap 11 4 4270 1.4057188034266588e-05
+probes 15 maxres 1.0708101072509635e-13
+probes 15 maxres 6.938893903907228e-14
+max absolute weight change 3.686287386450715e-16
+shell size count>3 count>5 all-radii>3 1031 18 4 12
+first six controls only count>3 count>5 max 31 8 8.637204078364935
+rows: rank E Q Q/control Q/shell Qnormalized/controlnormalized for radii 5,10,20; trace distances 1,2; eigen-residual
+21 levels energy endpoints 0.19214817119019617 0.21252904534656847 six-controls score 6.48599689479929
+2496 0.202380625 0.000775236679 6.66703858 4.7363623 6.67583346 6.48599689 8.68402149 6.62308959 12.4935733 0.00200377227 0.0226857008 5.25711462e-15
+frame 0 number >3 x own shell 65 max 8.63720
+frame 1 number >3 x own shell 77 max 8.19897
+frame 2 number >3 x own shell 78 max 8.09945
+frame 3 number >3 x own shell 77 max 7.99848
+frame 4 number >3 x own shell 76 max 7.99730
+frame 5 number >3 x own shell 76 max 7.96843
+frame 6 number >3 x own shell 76 max 7.93438
+frame 7 number >3 x own shell 75 max 7.37496
+frame 8 number >3 x own shell 73 max 7.61079
+frame 9 number >3 x own shell 74 max 7.81411
+frame 10 number >3 x own shell 73 max 7.90173
+frame 11 number >3 x own shell 66 max 6.87103
+frame 12 number >3 x own shell 69 max 7.28097
+frame 13 number >3 x own shell 72 max 7.42709
+frame 14 number >3 x own shell 68 max 6.54307

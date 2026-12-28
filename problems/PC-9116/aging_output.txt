@@ -1,0 +1,4 @@
+T 0.55, initial drift -1.8743488109, C1 lower 1.556402e-10
+T 0.80, initial drift -1.8686490674, C1 lower 3.233258e-10
+T 1.00, initial drift -1.8575763395, C1 lower 4.874993e-10
+249 moment tests passed

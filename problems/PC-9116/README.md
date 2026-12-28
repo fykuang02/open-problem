@@ -1,6 +1,53 @@
-# PC-9116 · A multiscale replica budget for measuring the aging exponent
+# PC-9116 · Bounds on the integral aging exponent from early dissipation and spatial moments
 
-For the [three-dimensional aging problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-009116/) we obtain a bound on the number of independent dynamical histories needed to measure the mean correlation at a chosen distance and age. It allows very broad disorder fluctuations. At fixed confidence and relative accuracy the cost grows at most as the inverse mean times **two logarithms**, with a matching lower power for a pair-observation protocol. The result does not decide whether the limiting exponent is positive.
+[Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-009116/) · [Review by Schuture](https://github.com/OpenRSI-Foundation/physics-commons/issues/9051#issuecomment-8105447481)
+
+**Scope correction.** The earlier history count concerns one spin pair. It establishes neither an end-to-end computational gain nor a measured limiting exponent. I retain it as a separate appendix and give a dynamical bound for the three-dimensional $\pm1$ model.
+
+Use zero field, an independent unbiased initial state, iid fair bonds, and continuous-time single-site Metropolis proposals of rate one at fixed $0<T<T_c$. At each finite age take infinite volume first. For the axial correlation $C_r=C_4(r,t_w)$ define the lattice sums
+$$
+ I_j=\sum_{r\ge1}r^j C_r,\qquad \xi=I_2/I_1 .
+$$
+This is the discrete version of the [Janus integral convention, Fig. 8 and Appendix B](https://arxiv.org/pdf/1803.02264#page=7). If $\xi$ diverges at fixed temperature, then for all sufficiently late times
+$$
+ c(T)\xi\le I_2\le C\xi^3 .
+$$
+Consequently any limit of $3-\log I_2/\log\xi$ lies in $[0,2]$. This also bounds a limiting effective exponent defined by $3-d\log I_2/d\log\xi$ along an eventually differentiable single-valued curve by integrating in log length. The Josephson length at fixed $T$ is constant, so this is the $x\to0$ regime if the length diverges. Under the regular single-scale assumptions below the power is strictly below 2. These bounds allow both zero and a positive limit near 0.3.
+
+## A. Uniform dynamical lower bound at one lattice spacing
+
+Work on a periodic cubic box with side at least five, volume $V$ and Hamiltonian $H=-\sum_{\langle ij\rangle}J_{ij}S_iS_j$. Fix the bonds. Write $F(t)=\mathbb E H-T\,{\cal S}(t)$ with Shannon entropy in nats. Conditional on the spins off $i$, let $a,b$ be the conditional probabilities of $+,-$ multiplied by their respective outward flip rates. Set $h_i=\sum_{j\sim i}J_{ij} S_j$ and $e_i=2\mathbb E[h_i(a-b)]$, the site contribution to the time derivative of expected energy.
+
+Detailed balance, pairing forward and reverse fluxes in the master equation, gives
+$$
+ -F'=T\sum_i\mathbb E[(a-b)\log(a/b)]\ge 2T\sum_i\mathbb E[(a-b)^2]
+ \ge (T/72)\sum_i e_i^2 ,
+$$
+using $a+b\le1$, $|h_i|\le6$. At time zero $e_i=-b_T$ where
+$$
+ b_T=\mathbb E[|Z|(1-e^{-2|Z|/T})]>0
+$$
+and $Z$ is a sum of six fair signs. This follows by conditioning on the local field and averaging the central spin. The observable $2 S_i h_i\min(1,e^{-2 S_i h_i/T})$ has expectation $e_i$, absolute bound 12 and depends on just seven spins. Its generator has absolute bound $7\cdot24=168$, so $e_i\le-b_T/2$ until $t_0=b_T/336$. The free energy decreases by at least $V\delta_T$ by then and never increases, where $\delta_T=T b_T^2t_0/288$. Its initial value is $-TV\log 2$. Since entropy cannot exceed $V\log 2$, at every later age $\mathbb E H\le -V\delta_T$.
+
+Average over the bonds and use cubic symmetry. Each bond then has $\mathbb E[J_{ij}\langle S_i S_j\rangle]\ge\delta_T/3$. Cauchy–Schwarz and conditional independence of replicas imply
+$$
+ C_1=\mathbb E_J[\langle S_iS_j\rangle^2]\ge(\delta_T/3)^2 .
+$$
+The bound is volume independent. The finite-speed estimate in the appendix justifies passing to infinite volume at each fixed age. Disjoint backward buffers also give a factorial large-distance tail at fixed age, since the single-site means vanish under spin flip. Thus these sums are finite.
+
+## B. What follows for the exponent
+
+The lower bound is $I_2=\xi I_1\ge\xi C_1$. For $r>2\xi$, the tail of $I_1$ costs at most $I_2/(2\xi)=I_1/2$. On the remainder use $C_r\le1$, giving $I_1\le2\sum_{r\le2\xi}r\le6\xi^2$.
+
+For the pointwise scaling interpretation assume two-sided bounds by constant multiples of $r^{-\theta}$ for $r_0\le r\le\xi$, and $C_r\le C r^{-\theta}(r/\xi)^{-4}$ for $r>\xi$. These are additional uniformity assumptions. A negative $\theta$ contradicts $C_r\le1$. At $\theta=2$ we would have $I_1\gtrsim\log\xi$ but $I_2=O(\xi)$, impossible. At $\theta>2$ we would have $I_2=o(\xi)$, also impossible. For $0\le\theta<2$ direct summation gives $I_2\asymp\xi^{3-\theta}$, agreeing with the integral definition. This excludes marginal pure-power scaling at 2. It does not exclude a limiting slope of 2 with running amplitudes.
+
+## C. Cost correction
+
+For $H$ independent histories run in cubes of side $L$ through age $t_w$, expected attempted flips cost $H L^3 t_w$ at the stated rate. A spatial average over $V$ sites of a translation-stationary estimator $Z_i$ on the torus has variance $V^{-1}\sum_y{\rm Cov}(Z_0,Z_y)$ including shared disorder. Reusing replicas across pairs or distances adds covariances to any fitted slope. The single-pair bound below controls none of these gains automatically. The Janus benchmark uses 256 replicas on each of 16 disorder samples with main side 160. Its cost cannot be compared by counting histories alone. As the reviewer notes, even for a single pair the earlier conservative examples can require more histories than the independent two-replica variance benchmark $2(1-\mu^2)/{\rm sd}^2$. No speedup is claimed.
+
+[Algebra checks](aging.py) · [Output](aging_output.txt). These check the initial local dissipation and integral bounds. There are no simulated aging data at larger lengths or extrapolated estimates here.
+
+## Appendix. Earlier single-pair analysis
 
 [The Janus aging analysis](https://arxiv.org/pdf/1803.02264#page=3) extracts an effective exponent from an integral of the correlation. [The multifractality study, Eqs. (12)–(15) and Fig. 15](https://arxiv.org/pdf/2306.04591) examines individual pairs and uses unbiased replica combinations. We use that estimator as a baseline. The change here is to assign fresh disorder samples and different numbers of histories at different thresholds, using independent data for screening and for measuring a contribution.
 
