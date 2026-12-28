@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-28T11:54:34.239Z",
+  "ended": "2026-12-28T12:49:19.198Z",
+  "events": 43,
+  "events_with_time": 43,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected timestamped H15 research excerpts from the main session. Excludes user messages, private information, unrelated work, account management and other session content. Parallel work is described in the work log.",
+    "Code and proof drafts are excerpts. Some calls, wrappers and results are omitted, including asynchronous starts or finishes. Early numerical exploration and provisional bounds may differ from the final ones. Use the published proof and checkers for verification."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "call IDs": "local sequence",
+    "tool wrappers": "selected research fragments only"
+  },
+  "sources": [
+    {
+      "name": "H15-public-extract.jsonl",
+      "sha256": "ebffef35e4c04d30279651eba082b4f4ebc14ebeb01780620d2c189f8aff56ef",
+      "records": 43
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+PASS Wang 32x4 strip input 7541407 35f19ed177f2c44cbe21c47e81b0d25dc371d05c65f2ba64d00a35dbb2af7266
+PASS Gram ratio <= 10001/10000, maximum block width 182
+32 sites contracted
+64 sites contracted
+96 sites contracted
+128 sites contracted
+Upper estimate in trillionths -662601009030
+PASS e(7/8) < -0.66260
