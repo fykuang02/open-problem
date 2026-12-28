@@ -1,0 +1,9 @@
+2 32 residue total minus first two terms 0.21706 scaled energy remainder 0.49913
+2 96 residue total minus first two terms 0.21341 scaled energy remainder 0.45437
+2 192 residue total minus first two terms 0.21173 scaled energy remainder 0.46255
+3 48 residue total minus first two terms 0.17561 0.17561 scaled energy remainder 0.76262
+3 144 residue total minus first two terms 0.17366 0.17366 scaled energy remainder 0.66366
+3 288 residue total minus first two terms 0.17274 0.17274 scaled energy remainder 0.65452
+4 64 residue total minus first two terms 0.12423 0.12423 0.12423 scaled energy remainder 0.99443
+4 192 residue total minus first two terms 0.12328 0.12328 0.12328 scaled energy remainder 0.83955
+4 384 residue total minus first two terms 0.12281 0.12281 0.12281 scaled energy remainder 0.81156

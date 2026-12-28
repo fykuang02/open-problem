@@ -1,0 +1,5 @@
+exact Schur tests 216
+one-site log slopes at r=1/4 0.63661977 0.56418958
+secants 16 0.63661970 0.56418961
+secants 32 0.63661977 0.56418958
+secants 64 0.63661977 0.56418958

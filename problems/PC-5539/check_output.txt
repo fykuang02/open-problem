@@ -1,0 +1,5 @@
+paths, directed edges, encodings 32 224 2048
+max splice ratio and conditional comparison 1679616 1297/2
+length-three route bound on congestion 34528734/395
+fixed-endpoint squares equal periodic sums for 64 entries
+16 exact Gram estimates, largest second moment 1/2

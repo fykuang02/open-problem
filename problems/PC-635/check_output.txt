@@ -1,0 +1,2 @@
+Bond contractions and quartic correction: 625
+Variance and magnetization identities: dimensions 3 through 100

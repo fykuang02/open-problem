@@ -1,0 +1,7 @@
+t 0.037037037037037035 triple matrices checked 4960
+t 0.008 triple matrices checked 4960
+t 0.001 triple matrices checked 4960
+physical trial 40 swap, ZZ 0.000638686 -0.477506343
+physical trial 70 swap, ZZ 0.000214943 -0.463859268
+physical trial 100 swap, ZZ 0.000106604 -0.458180467
+window inequalities exact for lengths 3 to 200

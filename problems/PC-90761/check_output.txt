@@ -1,0 +1,3 @@
+Endpoint contractions with signed finite kernel: 9
+Product-of-differences expansion with 1 to 4 spectators passed.
+Shell offset counts tested: 18
