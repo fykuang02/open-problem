@@ -1,0 +1,39 @@
+$ python -I -B check_uniform.py
+PASS  76 triangular differences, interval and tail bounds
+PASS  9 cancelling projections as boundary cases
+PASS  9 nonzero rectangle Gram identities, filter losses and dual averages
+
+$ python -I -B -OO check_uniform.py
+PASS  76 triangular differences, interval and tail bounds
+PASS  9 cancelling projections as boundary cases
+PASS  9 nonzero rectangle Gram identities, filter losses and dual averages
+
+$ python -I -B check_currents.py
+PASS  2048 rooted induced subsets, 12 offset masses, 11 disconnection probabilities, 121 conditional kernel entries
+
+$ python -I -B -OO check_currents.py
+PASS  2048 rooted induced subsets, 12 offset masses, 11 disconnection probabilities, 121 conditional kernel entries
+
+$ python -I -B check_spatial.py
+PASS  12 signed moment extensions
+PASS  C3 x C2 x C2, 2048 spin-flip pairs, 144 covariances
+PASS  363 ordered-set checks at steps 2, 3 and 4
+PASS  signed energy, susceptibility derivative, minimum and thermal return
+PASS  Duhamel at n=6, free orientations through 12, 121 weighted and free middle-time pairs
+
+$ python -I -B -OO check_spatial.py
+PASS  12 signed moment extensions
+PASS  C3 x C2 x C2, 2048 spin-flip pairs, 144 covariances
+PASS  363 ordered-set checks at steps 2, 3 and 4
+PASS  signed energy, susceptibility derivative, minimum and thermal return
+PASS  Duhamel at n=6, free orientations through 12, 121 weighted and free middle-time pairs
+
+$ python -I -B check_four.py
+PASS  11 four-step loops and independent two-step meetings
+PASS  weighted Gram centering for three rational weights
+PASS  49 finite dyadic tail comparisons
+
+$ python -I -B -OO check_four.py
+PASS  11 four-step loops and independent two-step meetings
+PASS  weighted Gram centering for three rational weights
+PASS  49 finite dyadic tail comparisons
