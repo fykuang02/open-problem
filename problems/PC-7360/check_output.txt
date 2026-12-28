@@ -1,0 +1,9 @@
+3x3x2 tilings 229 twist counts [(-1, 1), (0, 227), (1, 1)]
+fixed trit ring, number of exteriors 1 signed changes [1]
+variance 2/229
+two independent trit choices [(0, 1), (1, 2), (2, 1)]
+2x3 balanced plugs 20 two-step diameter 2
+3x3 balanced plugs 126 two-step diameter 2
+3x4 balanced plugs 924 two-step diameter 3
+2x3 v=0.0008295753 variance slope (128 to 256 floors)=0.0008295753
+3x3 v=0.0037349055 variance slope (128 to 256 floors)=0.0037349055

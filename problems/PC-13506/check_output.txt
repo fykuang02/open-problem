@@ -1,0 +1,8 @@
+72 transverse sums and 729 homogeneous strain tests passed
+720 cyclic gap tests passed
+36 pointwise Sutherland energy checks passed
+rho     fixed-b lower/upper   wide-b lower/upper
+1e-02    1 2.97624632      3.91136583 5.10243330
+1e-04    1 1.03023994      3.99911366 4.09481649
+1e-06    1 1.00041283      3.99999114 4.00934798
+1e-08    1 1.00000523      3.99999991 4.00093348

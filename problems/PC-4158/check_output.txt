@@ -1,0 +1,9 @@
+N 24 samples 2500 attempts 48318 tested S < 1e-16
+  attempts/sample: reference=19.637249 mean=19.327200 SE=0.379914
+  second harmonic: reference=1.021270 mean=1.045048 SE=0.020876
+  designated cos2: reference=0.000925 mean=0.003322 SE=0.008171
+N 101 samples 1000 attempts 33335 tested S < 1e-16
+  attempts/sample: reference=33.634066 mean=33.335000 SE=1.104729
+  second harmonic: reference=1.004975 mean=1.003449 SE=0.030145
+  designated cos2: reference=0.000050 mean=-0.005623 SE=0.013111
+N 100000 samples 1 attempts 72 tested S < 1e-16

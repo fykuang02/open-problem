@@ -1,0 +1,3 @@
+Strong-pair volume and root-grid tests passed for epsilon=1/100.
+Nonsymmetric 5-site sweep: 10 exact covariance recursions passed.
+Scaled defect at h=1/1024: 0.1376079, cubic limit 0.1376396

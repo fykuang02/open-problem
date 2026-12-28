@@ -1,0 +1,8 @@
+Coherent energy gain at g=41 exceeds 0.000126559
+Strong coupling constants passed.
+80 rational energy decompositions passed.
+M=  16  projected off-site coherence 0.02131643
+M=  64  projected off-site coherence 0.02582469
+M= 256  projected off-site coherence 0.03503634
+M=1024  projected off-site coherence 0.03847791
+Limiting product prediction 0.03943898

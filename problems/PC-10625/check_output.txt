@@ -1,0 +1,15 @@
+N=  32  Kbar=(-0.0005726,-0.0178911)  Kmid=(-0.0009068,-0.0198528)  dark rms 0.0068402
+N=  64  Kbar=(+0.0020280,-0.0215804)  Kmid=(+0.0021143,-0.0238064)  dark rms 0.0067337
+N= 128  Kbar=(+0.0054465,-0.0229233)  Kmid=(+0.0066686,-0.0257752)  dark rms 0.0060823
+N= 257  Kbar=(+0.0066078,-0.0222368)  Kmid=(+0.0096269,-0.0224097)  dark rms 0.0045702
+N= 362  Kbar=(+0.0069317,-0.0224490)  Kmid=(+0.0079485,-0.0209146)  dark rms 0.0039144
+N= 512  Kbar=(+0.0071369,-0.0223375)  Kmid=(+0.0066785,-0.0226253)  dark rms 0.0033244
+N=1024  Kbar=(+0.0074178,-0.0223603)  Kmid=(+0.0073192,-0.0227189)  dark rms 0.0023824
+N=63  theta_in=68.577768 mrad
+L=1e+50  N_eff=63.000000  peak s=62  output=791.534750 mrad  |D|=0.00410851573  coefficient=1.68799015e-05  err<1e-12
+L=12  N_eff=10.887581  peak s=62  output=791.534750 mrad  |D|=0.00112266465  coefficient=1.26037592e-06  err<1e-12
+N=64  theta_in=55.713785 mrad
+L=1e+50  N_eff=64.000000  peak s=63  output=790.515723 mrad  |D|=0.00400040508  coefficient=1.60032408e-05  err<1e-12
+norm cap=0.06762923  t=1 dark/initial bright 5.94445183e-06  dark/current bright 1.62589814e-05
+L=12  N_eff=10.905392  peak s=63  output=790.515723 mrad  |D|=0.00110165082  coefficient=1.21363453e-06  err<1e-12
+arbitrary complex coefficients passed

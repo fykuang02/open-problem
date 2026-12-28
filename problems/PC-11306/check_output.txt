@@ -1,0 +1,7 @@
+65 exact marked-activity tests on 29 independent sets
+void cost 0.60923521, mean 0.50928382, triangle 0.23236074
+activity exponent 0.1534264097; two margins 0.3862943611 0.0286473108
+d 256 log(T/(t*rho)^2) upper if gamma >= .999: -2.799018
+d 512 log(T/(t*rho)^2) upper if gamma >= .999: -10.045214
+d 1024 log(T/(t*rho)^2) upper if gamma >= .999: -24.476754
+d 2048 log(T/(t*rho)^2) upper if gamma >= .999: -53.339803

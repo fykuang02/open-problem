@@ -1,0 +1,44 @@
+cuts 0.50 0.75 D_G cap None bound, e_cross, D_H low/high 0.3389997248 0.5096554827 0.0 0.0
+glass coefficient upper 0.813019234208817
+cuts 0.50 0.75 D_G cap 0.19 bound, e_cross, D_H low/high 0.0987643801 0.323383714 0.0 0.0
+cuts 0.50 0.80 D_G cap None bound, e_cross, D_H low/high 0.2719455357 1.0 0.0 0.0
+glass coefficient upper 0.8532610763112516
+cuts 0.50 0.80 D_G cap 0.19 bound, e_cross, D_H low/high 0.0613965341 1.0 0.0 0.0
+cuts 0.69 0.69 D_G cap None bound, e_cross, D_H low/high 0.4281154619 0.8160362401 0.0 0.0
+glass coefficient upper 0.7562304794875632
+cuts 0.69 0.69 D_G cap 0.19 bound, e_cross, D_H low/high 0.1416543942 0.0 0.8536345174 0.8536345174
+local fraction sensitivity with cap None
+corner 0.4 0.8 0.265801129
+corner 0.4 0.95 0.31140059
+corner 0.6 0.8 0.226691698
+corner 0.6 0.95 0.31140059
+max eG 0.8793794982867215
+local fraction sensitivity with cap 0.19
+corner 0.4 0.8 0.041984377
+corner 0.4 0.95 0.097887332
+corner 0.6 0.8 0.016667382
+corner 0.6 0.95 0.097887332
+min error 0.016667382487017376
+Table I comparison with theoretical column
+0.8553847 0.86
+0.7557532 0.76
+0.7220111 0.72
+0.9145783 0.91
+steel 0.5 0.9087736 0.8430231 0.867294 0.8419413
+steel 0.875 0.9226368 0.7950417 0.9111614 0.9467952
+self-only inverse eGG or implied D_H 0.19333468261250922 -0.729937938375417
+inverse at central equimolar, eG=.9 eH=.8
+e_cross, gamma(.75), gamma(.875) 0.4782567189408907 0.8744359673909414 1.0227375012311204
+brass 0.5 0.8878993 0.8187585 0.8463885 0.8117633
+brass 0.875 0.9031875 0.7662517 0.8914717 0.9206167
+self-only inverse eGG or implied D_H 0.5077570962912777 -0.4901155788040038
+inverse at central equimolar, eG=.9 eH=.8
+e_cross, gamma(.75), gamma(.875) 0.5869257336638486 0.8460376798428453 0.9511994152227858
+central targets witness eGG, eBB, eSS 0.7363718142307759 0.7504353532424426 0.7549589358972605
+pure-collision conversion factor and eGG,eBB 0.6666666666666666 0.8631338250816034 0.6442049363362562
+pure-collision conversion factor and eGG,eBB 0.4 0.758287544405155 0.15811388300841903
+grid excess 1.3268419865042347e-06
+grid excess 1.2756319393014692e-06
+36 Gaussian moment identities passed
+conditional transverse rms at unit hit rate and velocity rms 0.028962769039408975
+PASS

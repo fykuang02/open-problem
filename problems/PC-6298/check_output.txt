@@ -1,0 +1,7 @@
+s 0.0 h 0.900000 X 0.200000 Y 0.156250
+s 0.7 h 0.900000 X 1.950000 Y 0.265625
+s 1.9 h 0.900000 X 4.950000 Y 0.453125
+wall, escape, flip, speed 0.08 0.4 0.26 1.6
+1.6 longitudinal 3.059389 transverse 1.185661
+0.25 sheet edge
+300 synthetic inversions passed, including unused wavenumber and Laplace rate

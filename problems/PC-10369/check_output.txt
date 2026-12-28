@@ -1,0 +1,4 @@
+rho 2447/1000 lower(tree, raw), upper(diff, stable), lower(gap) in 1e-8
+116624262 181876024 199268938 99160102 71247
+rho 263/100 lower(tree, raw), upper(diff, stable), lower(gap) in 1e-8
+116624262 185893093 221997732 79330835 1188790

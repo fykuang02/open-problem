@@ -1,0 +1,9 @@
+frozen words 28 ordered face tests 138
+N and base-two log of certified singleton count [(28, 0), (30, 113), (32, 108), (36, 486), (48, 1152), (60, 2250), (120, 18000)]
+singleton entropy lower bound 0.0072202831
+N 2 tilings 3 components 1, p = 1 entropy per voxel 0.1373265361
+N 4 tilings 44913 components 1, p = 1 entropy per voxel 0.1673825401
+collision rate upper bound 0.2145410642
+planar branch bound 319695613507/320000000000 0.999048792209375
+planar subsets 65536 OK
+improved collision rate bound 0.2120472934

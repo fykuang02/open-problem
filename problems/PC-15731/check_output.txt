@@ -1,0 +1,30 @@
+C = 2.07577955, no-beam trial = 1.90827773, half period = 26.31578947
+height  7, A=0.63324252, Y(0)<=4.30770981, bound=217.5529861
+ speed 1.36: half-period sum bound at 2250 ms = 0.30140215
+ speed 1.46: half-period sum bound at 2250 ms = 0.26118042
+ speed 1.85: half-period sum bound at 2250 ms = 0.16204975
+ speed 3.01: half-period sum bound at 2250 ms = 0.06088038
+height 10, A=0.90463218, Y(0)<=4.44641804, bound=395.0580135
+ speed 1.36: half-period sum bound at 2250 ms = 0.78188725
+ speed 1.46: half-period sum bound at 2250 ms = 0.67754541
+ speed 1.85: half-period sum bound at 2250 ms = 0.42038397
+ speed 3.01: half-period sum bound at 2250 ms = 0.15793383
+first encounter times from 19.5 um 10.5405 6.4784 5.5714
+height 15, A=1.35694827, Y(0)<=4.67759842, bound=891.6545842
+ speed 1.36: half-period sum bound at 2250 ms = 2.64710496
+ speed 1.46: half-period sum bound at 2250 ms = 2.29385225
+ speed 1.85: half-period sum bound at 2250 ms = 1.42322373
+ speed 3.01: half-period sum bound at 2250 ms = 0.53469015
+v  odd/COM  even/COM  stationary odd/COM  stationary even/COM
+1.36   6.6432277e-06   0.00096062129   2.2687417e-09   1.6133324e-08
+1.46   4.5947981e-06   0.00076571543   1.3615824e-09   9.6823893e-09
+1.85   1.4655507e-06   0.00039213857   2.7048256e-10   1.9234348e-09
+3.01   1.7416465e-07   0.00012336395   1.2142485e-11   8.6346612e-11
+3.50   9.2689403e-08   8.876902e-05   4.7794103e-12   3.3986934e-11
+6.00   1.0204342e-08   2.8719889e-05   1.790451e-13   1.2732098e-12
+illustrative outer Gaussian eighth-moment radius = 7.567347
+illustrative missing launch norm <= 6.051e-28
+illustrative first weighted missing norm <= 1.634e-26
+12 synthetic sweep transforms verified within 1e-12
+9 synthetic log-slope tests verified within 1e-11
+PASS

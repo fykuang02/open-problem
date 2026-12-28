@@ -1,0 +1,9 @@
+pulse band conditional lower bounds gate fraction 0.4843668 central intensity 0.24290995 mean in interval 0.22749479
+two-site Fock identities on 16 basis vectors passed
+cosine gate quadrature error 6.63e-09
+Dicke benchmark delta 0 P 3.24082416 penalty 297.16666667 low 2.54308258 window 0.16008951 null 0.08333333
+Dicke benchmark delta 0.002 P 3.24082416 penalty 297.16666667 low 1.95469258 window 0.11105701 null 0.08333333
+L 6 dim 400 E -1.768098755 residual 8.7e-12
+equilibrium d R reconstructed_R Ppi K 0.03292737 -0.01584448 -0.01584448 0.0 2.3195304
+pump 7 0.4 dt 0.02 norm drift -9.80e-04 weighted d R reconstructed_R Ppi K 0.20879068 0.03695287 0.03695287 0.50156591 1.64641443
+pump 7 0.4 dt 0.01 norm drift -3.10e-05 weighted d R reconstructed_R Ppi K 0.2088221 0.03695593 0.03695593 0.50162996 1.6463267

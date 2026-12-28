@@ -1,0 +1,25 @@
+Ideal 164 u, d=3 um, free T=35 ms, 36 Hz axial frequency
+alpha=0.664035427 q=0.221345142/um fringe=28.386371 um
+pulse=0.555486229 ms effective B=35.278109096 ms
+chirp speed at outer peak=128.571429 um/s
+chirp / axial trap potential energy=0.015955087
+pulse error=-10 us q_res=0.0039637250/um bound at 3.5 um=0.01387304
+pulse error=+0 us q_res=0.0000000000/um bound at 3.5 um=0.00000000
+pulse error=+10 us q_res=-0.0039637250/um bound at 3.5 um=0.01387304
+h/u      ideal 4F/3       phase I        phase II
+  0    0.4935660642    0.8583410785    0.8583410785
+  1    0.7433806181    0.9802070061    0.9553659761
+  2    0.8193486465    0.9973097601    0.9794180997
+  4    0.8533053181    0.9999506940    0.9931183241
+  6    0.8576640898    0.9999990969    0.9974786742
+  8    0.8582495413    0.9999999835    0.9990724646
+ 10    0.8583286918    0.9999999997    0.9996587695
+dimensionless log slopes, h/u in [9,10] 1.0000331 1.9999996 0.4999913
+cosine packet half width=0.5 um, autocorrelation factor=0.9991998782
+max pixel difference / peak=1.6e-15, free and focused lag errors=3.33e-16, 1.11e-16
+lag window [1.85,4.15] um, pooled phase=0.7939325546+0.0064537735j, direct error=1.11e-15
+path eigenvalue=0.585786438, phase e-fold in r_phi units [0.500000,0.572046], example=0.552143
+point model b/a=3.1257666, gaps (outer,inner)=3.210799,3.020838 um
+mean=3.147478 um, target/prediction fifth power=0.786670
+undamped frequency=80.498447 Hz, period=12.422600 ms
+PASS

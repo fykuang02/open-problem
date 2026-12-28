@@ -1,0 +1,48 @@
+B-free coefficient, h_min, ratio at 1, H allowance 1.541046626984127 1.2010698494856078 1.0750831212367056 0.018097519011769748
+a, h endpoints and active pairs, ratio at h=1 8.79 (1.2479295217200725, 2.2205389789476198, ('882', 'comb'), ('883', '881')) 1.0933763241903356
+a, h endpoints and active pairs, ratio at h=1 8.92 (1.2449084553921037, 2.2638443655853733, ('882', 'comb'), ('883', '881')) 1.0921876215160617
+a, h endpoints and active pairs, ratio at h=1 9.05 (1.2421421702625248, 2.3022919836679656, ('882', 'comb'), ('883', '881')) 1.0911003013990377
+a=8.92 h=4/3 R ranges
+881 13.656168 33.705515
+882 18.163491 31.269534
+883 14.017513 34.980949
+Y4212 15.970377 31.095971
+comb 9.947262 18.751096
+common R 18.163491273818714 18.75109603531486
+F1, F2, terminal ratio box 0.5627535662871352 0.38686459739091317 1.9743589743589745 4.0625
+alpha, h, J ratio 1 1 0.8618490551046384
+BoB arm-only ratio, backbone fraction 3.303959 6.489919 0 0.802328
+  bare tau_e interval in ms 0.0 13.068209115652692
+  common PS R at reference (empty if reversed) 11.07589 14.26336
+loss arm-only ratio, backbone fraction 6.360121 10.221623 0.417881 0.881139
+  bare tau_e interval in ms 5.584720700716405 14.351869452342454
+  common PS R at reference (empty if reversed) 24.36696 16.30098
+  loss clock h floor at reference 1.5363367089682427
+stress arm-only ratio, backbone fraction 3.691142 3.691142 0 0.606789
+  bare tau_e interval in ms 0.0 9.883286477526234
+  common PS R at reference (empty if reversed) 7.61467 8.77745
+alpha, h, J ratio 1 1.3333333333333333 0.8618490551046384
+BoB arm-only ratio, backbone fraction 2.573525 5.055139 0 0.734693
+  bare tau_e interval in ms 0.0 11.96657146136311
+  common PS R at reference (empty if reversed) 16.24924 26.86473
+loss arm-only ratio, backbone fraction 4.954036 7.961844 0.217863 0.843308
+  bare tau_e interval in ms 2.911607539218519 13.735685559450982
+  common PS R at reference (empty if reversed) 35.74833 30.70255
+  loss clock h floor at reference 1.5363367089682427
+stress arm-only ratio, backbone fraction 2.87511 2.87511 0 0.447409
+  bare tau_e interval in ms 0.0 7.287334861132477
+  common PS R at reference (empty if reversed) 11.17135 13.7619
+alpha, h, J ratio 1.3333333333333333 1.3333333333333333 0.7959136649412405
+BoB arm-only ratio, backbone fraction 2.376639 4.668398 0 0.695688
+  bare tau_e interval in ms 0.0 12.179170621537274
+  common PS R at reference (empty if reversed) 17.53822 31.32065
+loss arm-only ratio, backbone fraction 4.57503 7.352727 0.135622 0.820272
+  bare tau_e interval in ms 1.9481294665923088 14.360223541910704
+  common PS R at reference (empty if reversed) 38.58407 35.79503
+  loss clock h floor at reference 1.4334361089825087
+stress arm-only ratio, backbone fraction 2.655151 2.655151 0 0.366167
+  bare tau_e interval in ms 0.0 6.410372179943292
+  common PS R at reference (empty if reversed) 12.05752 14.84192
+spacing threshold at b=0 0.5627535662871352 0.3974267189266576
+spacing threshold at b=0 0.38686459739091317 1.0611190207196772
+PASS

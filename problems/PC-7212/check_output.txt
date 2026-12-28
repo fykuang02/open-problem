@@ -1,0 +1,12 @@
+30 dark vectors passed. 6 chirality, connected X and decoded Y tests passed.
+M, p=.9 cumulant 1 -0.9
+M, p=.9 cumulant 2 0.729
+M, p=.9 cumulant 3 0.6561
+M, p=.9 cumulant 4 -0.531441
+M, p=.9 cumulant 5 -0.4782969
+p=.9, bulk raw chi, connected chi, connected X
+1.215 1.1826 0.15273506473629428
+N=42, p=.9, long cumulant, biseparable defect threshold
+-0.038152042447694615 0.053485722512706224
+N=42, p=.99, Bell expression 2.290256266139916
+p=.9, bulk visibility threshold 0.9371474058908325

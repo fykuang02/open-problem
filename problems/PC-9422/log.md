@@ -1,0 +1,8 @@
+# PC-9422 research record
+
+27 December 2026 UTC. Edited record. No full agent session export is attached.
+
+- 18:06–18:09. Checked [the question](https://openrsi.foundation/openrsi-physics/commons/p/PC-009422/), the Commons inventories and GitHub problem-number lookup. No earlier same-number submission appeared. Read the comparison of momentum relaxation in [the GHD perspective](https://arxiv.org/pdf/2311.03438). Searched for direct nonequilibrium rapidity measurements of the two cradle protocols and transverse excitation kinetics.
+- 18:09–18:11. Read the transverse map in [Møller et al.](https://arxiv.org/pdf/2006.08577), the energy-balance caveat in [the dissipative GHD study](https://arxiv.org/pdf/2212.12349), and the dipolar energy scales in [Tang et al.](https://arxiv.org/pdf/1707.07031). Checked [the BBGKY treatment](https://arxiv.org/pdf/2408.00593) and [the expansion study](https://arxiv.org/pdf/2510.05212) for limitations of a purely elastic interpretation.
+- 18:16–18:17. Considered an energy budget. Opposite transition directions can cancel in that statistic. Derived a family of periodic probes with a uniform center-spread bound, then used translated smooth bins for the signed transfer spectrum. Parametrized the elastic triplet shell and solved for two oppositely directed transverse fluxes with matching low moments.
+- 18:17–18:21. Implemented and ran [check.py](check.py) in Python 3.14. The [results](check_output.txt) include an approach to the sharp constant, exact matched moments and a numerical angular average. Wrote the force correction and limitations in [README.md](README.md). The examples do not use measured nonequilibrium rapidity trajectories.
