@@ -1,0 +1,4 @@
+rational edge identities 2888
+charge pairs checked 3968
+endpoint A 0 max 129343889/167225472 attained at (-1, 1)
+endpoint A 1 max 60941/40000 attained at (-1, 0)

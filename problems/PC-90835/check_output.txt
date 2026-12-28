@@ -1,0 +1,2 @@
+rational bounds passed
+shapes 258 flips 2064 mergers 30

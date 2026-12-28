@@ -50,6 +50,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-1541](problems/PC-1541/README.md) | Statistical physics | Positive association in three-coloring blocks with four observed sites and in arbitrary trees of such blocks | [#7410](https://github.com/OpenRSI-Foundation/physics-commons/issues/7410) |
 | [PC-1547](problems/PC-1547/README.md) | Statistical physics | Two shell tests for the metastate and zero-overlap exponent relation | Prepared |
 | [PC-1568](problems/PC-1568/README.md) | Nonlinear dynamics | Finite-time moment propagation for discretized periodic focusing NLS | [#5648](https://github.com/OpenRSI-Foundation/physics-commons/issues/5648) |
+| [PC-1609](problems/PC-1609/README.md) | Statistical physics | Distinct eigenstate cycles at every fixed order in quenched Haar circuits | Prepared |
 | [PC-1612](problems/PC-1612/README.md) | Mathematical physics | An effective positive lower bound for each Lieb–Oxford increment | Prepared |
 | [PC-1662](problems/PC-1662/README.md) | Fluid dynamics | Uniform backward Euler variation for several interacting incident contact fields | [#5766](https://github.com/OpenRSI-Foundation/physics-commons/issues/5766) |
 | [PC-1862](problems/PC-1862/README.md) | Soft matter | A pair of static shear statistics that identifies every rate in a reversible-base flow model | Prepared |
@@ -225,6 +226,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-5560](problems/PC-5560/README.md) | Quantum information | A periodic minor test and logical dephasing bound for matrix biclique products | Prepared |
 | [PC-5576](problems/PC-5576/README.md) | Mathematical physics | A particle-number cutoff for every quantum Coulomb minimizer | Prepared |
 | [PC-5590](problems/PC-5590/README.md) | Mathematical physics | What radial symmetry would force for two electrons | Prepared |
+| [PC-5594](problems/PC-5594/README.md) | Mathematical physics | A single driven qubit can fail the GKSL test at fourth order | Prepared |
 | [PC-5611](problems/PC-5611/README.md) | Mathematical physics | Mesoscopic correlation comparison without matching third moments | Prepared |
 | [PC-5632](problems/PC-5632/README.md) | Condensed matter | All local cage annihilators and a closed parent dimension for separated holes | Prepared |
 | [PC-5660](problems/PC-5660/README.md) | Condensed matter | A uniform fidelity gap for nontrivial momentum on bosonic spin rings | [#6093](https://github.com/OpenRSI-Foundation/physics-commons/issues/6093) |
@@ -729,6 +731,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90714](problems/PC-90714/README.md) | Statistical physics | A finite-volume limit and a lower time scale for polar order | Prepared |
 | [PC-90722](problems/PC-90722/README.md) | Statistical physics | A sparse sampling theorem for square-lattice avoidance | Prepared |
 | [PC-90733](problems/PC-90733/README.md) | Mathematical physics | A volume-uniform pointwise lower bound for attractive Hubbard pairs | Prepared |
+| [PC-90736](problems/PC-90736/README.md) | Mathematical physics | A positive thermodynamic charge gap forces stretched-exponential one-body decay | Prepared |
 | [PC-90747](problems/PC-90747/README.md) | Statistical physics | A quantitative deficit from full contact at the cubic bridge binding transition | [#12041](https://github.com/OpenRSI-Foundation/physics-commons/issues/12041) |
 | [PC-90750](problems/PC-90750/README.md) | Statistical physics | A two-sublattice pressure bound for Lebwohl–Lasher order | Prepared |
 | [PC-90751](problems/PC-90751/README.md) | Mathematical physics | A strict interacting upper bound on magnetization transfer across XXZ domain-wall rays | Prepared |
@@ -740,13 +743,17 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90764](problems/PC-90764/README.md) | Mathematical physics | The mesoscopic current-loss coefficient for exact Gibbs FPU dynamics | Prepared |
 | [PC-90765](problems/PC-90765/README.md) | Statistical physics | Periodic and frozen entropy limits agree for ideal fcc and hcp, with converging finite-volume upper bounds | [#10807](https://github.com/OpenRSI-Foundation/physics-commons/issues/10807) |
 | [PC-90766](problems/PC-90766/README.md) | Mathematical physics | The XXZ spin Drude weight vanishes exactly when transfer variance is sublinear | [#6554](https://github.com/OpenRSI-Foundation/physics-commons/issues/6554) |
+| [PC-90769](problems/PC-90769/README.md) | Statistical physics | An exponential slow-mode count and retained information in critical Kawasaki dynamics | Prepared |
 | [PC-90772](problems/PC-90772/README.md) | Mathematical physics | Exact transverse stiffness and two infrared cutoffs for dipolar Ising spins | Prepared |
 | [PC-90773](problems/PC-90773/README.md) | Mathematical physics | An inverse-length bound in the excited singlet sector | Prepared |
 | [PC-90777](problems/PC-90777/README.md) | Mathematical physics | Uniform exclusion of extreme densities and stripe sectors | Prepared |
 | [PC-90782](problems/PC-90782/README.md) | Mathematical physics | Quenched pressure and a Gaussian overlap limit in high-temperature quantum Heisenberg exchange | Prepared |
+| [PC-90794](problems/PC-90794/README.md) | Mathematical physics | Triple coincidence after the condensate quench with the time mean taken first | Prepared |
 | [PC-90795](problems/PC-90795/README.md) | Statistical physics | Height-weighted joining and a Poisson criterion for the polygon amplitude | Prepared |
 | [PC-90819](problems/PC-90819/README.md) | Mathematical physics | A conserved operator must flip arbitrarily many distant spins | Prepared |
 | [PC-90823](problems/PC-90823/README.md) | Condensed matter | A quadratic pressure envelope for the doped Hirsch sign | Prepared |
+| [PC-90834](problems/PC-90834/README.md) | Statistical physics | Disorder below the pure critical temperature with a positive density of reciprocal bonds | Prepared |
+| [PC-90835](problems/PC-90835/README.md) | Statistical physics | A uniform droplet-scale plateau and Poisson defect marks for weak relative nonreciprocity | Prepared |
 | [PC-90836](problems/PC-90836/README.md) | Condensed matter | Density and coherence near saturation with signed finite-range interactions | Prepared |
 | [PC-90841](problems/PC-90841/README.md) | Mathematical physics | Energy and stationarity obstructions to product states | Prepared |
 | [PC-90842](problems/PC-90842/README.md) | Mathematical physics | A weak-coupling bound on the Mott gap and the spectral weight in shrinking windows | Prepared |
@@ -757,6 +764,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90859](problems/PC-90859/README.md) | Mathematical physics | An explicit hard-sphere interval excluding saturation | Prepared |
 | [PC-90860](problems/PC-90860/README.md) | Condensed matter | No charge plateau for the connected Gaussian rotor array | Prepared |
 | [PC-90870](problems/PC-90870/README.md) | Statistical physics | A one-observable criterion for thermalization of harmonically trapped rods | Prepared |
+| [PC-90872](problems/PC-90872/README.md) | Statistical physics | A weak-activity order bound, Fourier contraction and nonlinear spin waves on polynomial times | Prepared |
 | [PC-90878](problems/PC-90878/README.md) | Condensed matter | A logarithmic loss of static moment uniform in the dilution | Prepared |
 | [PC-90887](problems/PC-90887/README.md) | Mathematical physics | One-sided Hilbert–Schmidt localization through density zeros | Prepared |
 | [PC-90889](problems/PC-90889/README.md) | Statistical physics | A polynomial relaxation bound for the harmonic-chain self-repellent walk without refreshment | Research note |
@@ -782,7 +790,9 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90972](problems/PC-90972/README.md) | Statistical physics | Inverse-height tail ratios and a conditional row profile for blocked Gaussian free field winding | Prepared |
 | [PC-90974](problems/PC-90974/README.md) | Quantum physics | A half-swap bound for repeated backflow of two fermions | Prepared |
 | [PC-90978](problems/PC-90978/README.md) | Statistical physics | Fast-switching detection of hidden currents and finite exceptional sets for three blurred frames | Prepared |
+| [PC-90979](problems/PC-90979/README.md) | Condensed matter | Uniform inverse moments for magnetic networks with sufficiently long connecting chains | Prepared |
 | [PC-90988](problems/PC-90988/README.md) | Statistical physics | A density obstruction for multicycles in a reciprocal hysteron ring | Prepared |
+| [PC-90995](problems/PC-90995/README.md) | Statistical physics | Two-minimum bound for a Maxwell spectrum with rate ratio up to 5/4 | Prepared |
 | [PC-90997](problems/PC-90997/README.md) | Quantum information | A two-sided finite-cycle certificate for loss-optimal readout times | Prepared |
 | [PC-91006](problems/PC-91006/README.md) | Quantum physics | A monotone Ising sweep with scaled kink density below 0.5048 | Prepared |
 | [PC-91008](problems/PC-91008/README.md) | Statistical physics | First interruption at the final hold and an all-orders survival expansion on the early ascent | Prepared |

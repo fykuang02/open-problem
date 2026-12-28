@@ -1,0 +1,6 @@
+sign and reserve checks 10527
+radius 1 sum of squared adjacent weight differences 12.0
+radius 2 sum of squared adjacent weight differences 12.0
+radius 5 sum of squared adjacent weight differences 12.0
+radius 11 sum of squared adjacent weight differences 12.0
+states 70 Tr B, Tr(P B), row cap, Tr(H B), D 1 0.28244894 0.33171079 0.44940213 0.81630154

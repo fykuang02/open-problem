@@ -1,0 +1,7 @@
+a,b,h 1 1 1 xy determinant coefficient 1/32 small eigenvalue coefficient 1/64
+a,b,h 1 2 1 xy determinant coefficient -767/8 small eigenvalue coefficient -767/40
+a,b,h 1 2 40 xy determinant coefficient 166400 small eigenvalue coefficient 33280
+a,b,h 2 1 1 xy determinant coefficient 193/8 small eigenvalue coefficient 193/40
+27 exact gauge and determinant tests passed.
+boundary power coefficients 0 33536/3 -27904 22784 -19712/3 512 0 0 0
+Sixth-order boundary identity proved by exact interpolation.

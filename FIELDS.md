@@ -23,6 +23,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1538](problems/PC-1538/README.md) | Sharp exponential decay in every periodic limit of the triangular Ising antiferromagnet | [#5062](https://github.com/OpenRSI-Foundation/physics-commons/issues/5062) |
 | [PC-1541](problems/PC-1541/README.md) | Positive association in three-coloring blocks with four observed sites and in arbitrary trees of such blocks | [#7410](https://github.com/OpenRSI-Foundation/physics-commons/issues/7410) |
 | [PC-1547](problems/PC-1547/README.md) | Two shell tests for the metastate and zero-overlap exponent relation | Prepared |
+| [PC-1609](problems/PC-1609/README.md) | Distinct eigenstate cycles at every fixed order in quenched Haar circuits | Prepared |
 | [PC-2225](problems/PC-2225/README.md) | Thermal short windows with a hidden ordered-spin distribution at fixed species counts | [#6028](https://github.com/OpenRSI-Foundation/physics-commons/issues/6028) |
 | [PC-2231](problems/PC-2231/README.md) | Conserved inputs for two restricted split Lieb–Liniger preparations | [#6825](https://github.com/OpenRSI-Foundation/physics-commons/issues/6825) |
 | [PC-2263](problems/PC-2263/README.md) | A logarithmic lower bound on XXX end-driven diffusivity and bulk spin-spreading lower bounds | [#5068](https://github.com/OpenRSI-Foundation/physics-commons/issues/5068) |
@@ -246,9 +247,13 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90755](problems/PC-90755/README.md) | A cluster-count criterion for Type I percolation | Prepared |
 | [PC-90760](problems/PC-90760/README.md) | A linear time obstruction to stationary polar order | Prepared |
 | [PC-90765](problems/PC-90765/README.md) | Periodic and frozen entropy limits agree for ideal fcc and hcp, with converging finite-volume upper bounds | [#10807](https://github.com/OpenRSI-Foundation/physics-commons/issues/10807) |
+| [PC-90769](problems/PC-90769/README.md) | An exponential slow-mode count and retained information in critical Kawasaki dynamics | Prepared |
 | [PC-90795](problems/PC-90795/README.md) | Height-weighted joining and a Poisson criterion for the polygon amplitude | Prepared |
+| [PC-90834](problems/PC-90834/README.md) | Disorder below the pure critical temperature with a positive density of reciprocal bonds | Prepared |
+| [PC-90835](problems/PC-90835/README.md) | A uniform droplet-scale plateau and Poisson defect marks for weak relative nonreciprocity | Prepared |
 | [PC-90851](problems/PC-90851/README.md) | No finite-range charge carries the classical Heisenberg spin current, and a rational bound on ballistic weight | [#7984](https://github.com/OpenRSI-Foundation/physics-commons/issues/7984) |
 | [PC-90870](problems/PC-90870/README.md) | A one-observable criterion for thermalization of harmonically trapped rods | Prepared |
+| [PC-90872](problems/PC-90872/README.md) | A weak-activity order bound, Fourier contraction and nonlinear spin waves on polynomial times | Prepared |
 | [PC-90889](problems/PC-90889/README.md) | A polynomial relaxation bound for the harmonic-chain self-repellent walk without refreshment | Research note |
 | [PC-90898](problems/PC-90898/README.md) | A linear lower scale for directional facilitation on even tori | Prepared |
 | [PC-90913](problems/PC-90913/README.md) | A linear lower time scale for destruction of the Langevin polaron | Prepared |
@@ -259,6 +264,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90972](problems/PC-90972/README.md) | Inverse-height tail ratios and a conditional row profile for blocked Gaussian free field winding | Prepared |
 | [PC-90978](problems/PC-90978/README.md) | Fast-switching detection of hidden currents and finite exceptional sets for three blurred frames | Prepared |
 | [PC-90988](problems/PC-90988/README.md) | A density obstruction for multicycles in a reciprocal hysteron ring | Prepared |
+| [PC-90995](problems/PC-90995/README.md) | Two-minimum bound for a Maxwell spectrum with rate ratio up to 5/4 | Prepared |
 | [PC-91008](problems/PC-91008/README.md) | First interruption at the final hold and an all-orders survival expansion on the early ascent | Prepared |
 | [PC-91017](problems/PC-91017/README.md) | A uniform slow-bond concavity window of order inverse size to the three halves | Prepared |
 | [PC-91019](problems/PC-91019/README.md) | A capped crossing test for binary clocks | Prepared |
@@ -442,6 +448,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90878](problems/PC-90878/README.md) | A logarithmic loss of static moment uniform in the dilution | Prepared |
 | [PC-90923](problems/PC-90923/README.md) | Existence, uniqueness and a cooling bound for the equal-population tuning | Prepared |
 | [PC-90943](problems/PC-90943/README.md) | An overlap-free resistance estimate and a sharp floor for stationary slopes | Prepared |
+| [PC-90979](problems/PC-90979/README.md) | Uniform inverse moments for magnetic networks with sufficiently long connecting chains | Prepared |
 | [PC-91025](problems/PC-91025/README.md) | Sharp entropy and uniqueness for all four-site fermion blocks | Prepared |
 | [PC-91092](problems/PC-91092/README.md) | A growth-preserving Zak frame reduction and a finite Gaussian obstruction | Prepared |
 | [PC-91100](problems/PC-91100/README.md) | A polynomial lower bound for the half-filled correlation deficit | Prepared |
@@ -606,6 +613,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-5161](problems/PC-5161/README.md) | Two charges and a weighted interval count for Floquet heating | [#6112](https://github.com/OpenRSI-Foundation/physics-commons/issues/6112) |
 | [PC-5576](problems/PC-5576/README.md) | A particle-number cutoff for every quantum Coulomb minimizer | Prepared |
 | [PC-5590](problems/PC-5590/README.md) | What radial symmetry would force for two electrons | Prepared |
+| [PC-5594](problems/PC-5594/README.md) | A single driven qubit can fail the GKSL test at fourth order | Prepared |
 | [PC-5611](problems/PC-5611/README.md) | Mesoscopic correlation comparison without matching third moments | Prepared |
 | [PC-6507](problems/PC-6507/README.md) | All periodic Mie cells, with an exact density threshold for attainment | [#6650](https://github.com/OpenRSI-Foundation/physics-commons/issues/6650) |
 | [PC-6785](problems/PC-6785/README.md) | A necessary change of confinement on heating two electrons | Prepared |
@@ -677,6 +685,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90705](problems/PC-90705/README.md) | A logarithmic entanglement lower bound from smoothed charge fluctuations | Prepared |
 | [PC-90711](problems/PC-90711/README.md) | A logarithmic displacement lower bound at fixed disk density | Prepared |
 | [PC-90733](problems/PC-90733/README.md) | A volume-uniform pointwise lower bound for attractive Hubbard pairs | Prepared |
+| [PC-90736](problems/PC-90736/README.md) | A positive thermodynamic charge gap forces stretched-exponential one-body decay | Prepared |
 | [PC-90751](problems/PC-90751/README.md) | A strict interacting upper bound on magnetization transfer across XXZ domain-wall rays | Prepared |
 | [PC-90757](problems/PC-90757/README.md) | A controlled scaling limit of the ANNNI domain walls | Prepared |
 | [PC-90763](problems/PC-90763/README.md) | A minimum-gap estimate outside approximate one-site erasure codes | Prepared |
@@ -686,6 +695,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90773](problems/PC-90773/README.md) | An inverse-length bound in the excited singlet sector | Prepared |
 | [PC-90777](problems/PC-90777/README.md) | Uniform exclusion of extreme densities and stripe sectors | Prepared |
 | [PC-90782](problems/PC-90782/README.md) | Quenched pressure and a Gaussian overlap limit in high-temperature quantum Heisenberg exchange | Prepared |
+| [PC-90794](problems/PC-90794/README.md) | Triple coincidence after the condensate quench with the time mean taken first | Prepared |
 | [PC-90819](problems/PC-90819/README.md) | A conserved operator must flip arbitrarily many distant spins | Prepared |
 | [PC-90841](problems/PC-90841/README.md) | Energy and stationarity obstructions to product states | Prepared |
 | [PC-90842](problems/PC-90842/README.md) | A weak-coupling bound on the Mott gap and the spectral weight in shrinking windows | Prepared |

@@ -1,0 +1,3 @@
+joint nested TV checks: 270 coupled pairs: 46695
+d 2 upper weight 4453023104847/549755813870000 time exponent 5/6
+d 3 upper weight 35019990702445630959/1441151880758558630000 time exponent 7/8
