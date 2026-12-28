@@ -1,0 +1,17 @@
+N paths runs 4 28 24
+N paths runs 4 42 20
+N paths runs 7 91 84
+N paths runs 7 145 102
+N paths runs 7 243 110
+N paths runs 10 190 180
+N paths runs 10 312 248
+N paths runs 10 534 332
+W p sufficient length 0.5 1.0 1446717
+W p sufficient length 0.5 1.5 6619395
+W p sufficient length 0.5 1.9 56210500
+W p sufficient length 1.0 1.0 289067
+W p sufficient length 1.0 1.5 1341195
+W p sufficient length 1.0 1.9 11816148
+W p sufficient length 4.0 1.0 289067
+W p sufficient length 4.0 1.5 1341195
+W p sufficient length 4.0 1.9 11816148

@@ -1,0 +1,16 @@
+rational determinant check 3 c 1/2 passed
+rational determinant check 3 c 8/3 passed
+rational determinant check 4 c 1/2 passed
+rational determinant check 4 c 8/3 passed
+rational determinant check 5 c 1/2 passed
+rational determinant check 5 c 8/3 passed
+closing x left poles 2 variables left []
+closing x left poles 3 variables left ['y']
+closing y left poles 4 variables left []
+closing x left poles 4 variables left ['y']
+closing y left poles 4 variables left []
+closing x left poles 4 variables left ['y', 'z']
+closing y left poles 6 variables left ['z']
+closing z left poles 6 variables left []
+A H B 16/135 -416/675 -32/675
+coefficients 32/15 -512/45
