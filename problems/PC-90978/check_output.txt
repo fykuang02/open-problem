@@ -1,0 +1,4 @@
+order 3 odd cubic coefficient 35/2
+order 5 odd cubic coefficient 8475/4
+order 7 odd cubic coefficient 37583
+Centered moments through order 23 and 190 frequency pairs passed.

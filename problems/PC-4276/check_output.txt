@@ -1,0 +1,14 @@
+N=3 L=1 b=1 overlap=1 increment^2=1 c^2=1.000000000
+N=3 L=2 b=7/9 overlap=7/9 increment^2=2/9 c^2=0.777777778
+N=3 L=3 b=57/64 overlap=49/64 increment^2=79/576 c^2=0.658168860
+N=3 L=4 b=53/63 overlap=421/567 increment^2=1903/36288 c^2=0.655334080
+N=3 L=5 b=6863/7920 overlap=23437/31680 increment^2=3743/110880 c^2=0.631604007
+N=4 L=1 b=1 overlap=1 increment^2=1 c^2=1.000000000
+N=4 L=2 b=7/8 overlap=7/8 increment^2=1/8 c^2=0.875000000
+N=4 L=3 b=211/225 overlap=196/225 increment^2=127/1800 c^2=0.809183781
+N=4 L=4 b=3305/3584 overlap=3095/3584 increment^2=13019/806400 c^2=0.808689570
+N=3 sufficient L=45 uniform cost=96.250423 max delta+(8s^2+2s)|eps|=5.19478e-06
+N=4 sufficient L=25 uniform cost=35.337743 max delta+(8s^2+2s)|eps|=1.41492e-05
+N=5 sufficient L=19 uniform cost=21.849573 max delta+(8s^2+2s)|eps|=2.28837e-05
+N=10 sufficient L=10 uniform cost=9.350608 max delta+(8s^2+2s)|eps|=5.34725e-05
+Conservative combined mass lower bound=0.60544040

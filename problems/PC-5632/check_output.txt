@@ -1,0 +1,26 @@
+Range 2 compressed dimension including scalar 1
+Range 3 compressed dimension including scalar 2
+Range 4 compressed dimension including scalar 5
+Range 5 compressed dimension including scalar 8
+Range 6 compressed dimension including scalar 13
+Range 7 compressed dimension including scalar 18
+Range 8 compressed dimension including scalar 25
+((0, 0), 'S') nearest hop
+((0, 0), 'S') 1*--0/-0- 1*-+0/-0+ -1*-00/0-0 1*+-0/+0- 1*++0/+0+ -1*+00/0+0
+((0, 0), 'S') 2*--0/--0 -1*-+0/-+0 -1*-0-/-0- -1*-0+/-0+ -2*+-0/-+0 1*++0/++0 -1*0+0/0+0
+((0, 1), 'C') 1*+-0/0-- -1*++0/0+- -1*0-+/--0 1*0++/-+0
+((0, 0), 'A') second hop
+((0, 0), 'A') spin current
+((0, 0), 'A') 1*--0/0-- -1*-+0/0+-
+((0, 0), 'A') 1*--0/-0- -1*-0-/0-- -1*-0+/0-+ 1*+-0/+0- 1*+00/0+0 -1*0+0/00+
+((2, 0), 'C') 1*000/-0-
+((2, -1), 'C') 1*000/-0+
+((2, -1), 'C') 1*0-0/--+ -1*0-0/+--
+((2, -1), 'C') 1*0+0/-++ -1*0+0/++-
+((2, -1), 'C') 1*0-0/--+ 1*0-0/-+- 1*0+0/-++ 1*0+0/+-+
+((2, -2), 'C') 1*000/+0+
+r 2 local plus telescopes 220 other annihilators 21
+((0, 0), 'S') nearest hop
+((0, 0), 'A') second hop
+((0, 0), 'A') spin current
+r 3 local plus telescopes 272 other annihilators 3

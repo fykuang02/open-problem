@@ -1,0 +1,18 @@
+Exact cut identity, projected basis vectors: 169
+Max squared one-sided ratio through a,b=16: 1.200648388
+C=1.257567886, alpha=2.257567886, lambda=2.414213562
+Restricted trace n=2 rank=2 T=1
+L= 2 edge Mazur=0.3333333333
+Restricted trace n=4 rank=7 T=246/49
+L= 4 edge Mazur=0.4113378685
+Restricted trace n=6 rank=29 T=8489/384
+L= 6 edge Mazur=0.4505878261
+L= 8 edge Mazur=0.4752959494
+L=10 edge Mazur=0.4921922918
+L=60 edge Mazur=0.5587730495
+Limiting edge Mazur=0.5758180787
+h= 5, dim K=3543, Haar purity=0.01305518337
+h=10, dim K=57959535, Haar purity=7.094204422e-05
+h=30, dim K=18572165552209575045630543, Haar purity=5.580154156e-14
+Pair transport checked on words: 2187
+TL upper=0.8329910614, PF mean=1.0397207708

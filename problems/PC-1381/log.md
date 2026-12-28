@@ -1,0 +1,9 @@
+# PC-1381 research log
+
+Selected technical record, 2026-12-28 UTC.
+
+- 12:39–12:40. Read the problem, issue search, accepted summary and [pinned proof of #7376](https://github.com/QingyunQian/OpenProblemHunter/blob/40538184e8e9409ecc31b2a40db83fee0bc55b40/problems/PC-001381-result/proof.md). Identified the two separate questions of continuation and comparison to the odd-pulse Néel return.
+- 12:50–12:51. Used a preliminary sparse exponential sweep at twelve sites to locate time windows for a drive with five equal intervals and variable sublattice contrast. The opposite peak displacements were visible. The sweep used SciPy. The certificate uses only standard Python. Searched for “PXP staggered Floquet automaton half step interpolation period three revivals 2026” and [2312.16288](https://arxiv.org/abs/2312.16288). Checked the automaton and driving context in [2006.06556](https://arxiv.org/abs/2006.06556) and [2602.02673](https://arxiv.org/abs/2602.02673). This was a targeted search.
+- 12:52:56. Started the exploratory Bernstein bounds calculation on the selected rectangles. Checked the divided-difference and derivative norm estimates with rational arithmetic. At 12:54:31 started the version with explicit interpolation errors and endpoint assertions.
+- 12:55:31. Enumerated single active and passive insertions at multiples of six through 60. The six-site exception in the period-three mixed product was retained. The proof uses the support radius and the counts only through 24 sites.
+- 12:55:53–12:59:35. Ran the final `python -B -I -X utf8 check.py`, including the insertion tests and all sixteen rectangles, and saved its stdout to `check_output.txt`. During the run checked [supplement S5](https://arxiv.org/pdf/2312.16288#page=16) and wrote the derivation of the local tangent and the validated interpolation. The endpoint signs and all rectangle tests passed. No full continuation above twelve sites or individual eigenstate assignment was tested.

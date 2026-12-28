@@ -1,0 +1,10 @@
+# PC-3065 research log
+
+2026-12-28 UTC. Selected technical record for expert review.
+
+- 12:39–12:40. Read the problem, accepted record, prior-issue search and [pinned solution](https://github.com/Schuture/physics-commons-solutions/blob/f316fd2bc9ee90700830684c425c101e9220a588/swarm/PC-003065/solution.md) for [#7401](https://github.com/OpenRSI-Foundation/physics-commons/issues/7401). Its §5 left the commutant part of the bipartite entropy uncontrolled.
+- 12:40–12:44. Searched for “Temperley Lieb spin 1 fragmentation pair flip model quantum dynamics quench entanglement saturation Page entropy bounds 2026” and local pair-flip control. Checked [2108.10324](https://arxiv.org/abs/2108.10324), [2305.06918](https://arxiv.org/abs/2305.06918), [2406.08567](https://arxiv.org/abs/2406.08567), [2604.06461](https://arxiv.org/abs/2604.06461) and [2604.18425](https://arxiv.org/abs/2604.18425) for model and scope. The numerical check of the constants gave a triangular growth factor 2.257567886 below the empty-word growth base 2.414213562.
+- 12:44–12:48. Wrote the contraction recurrence, weighted error estimate, Schmidt rank bound, driven comparison and symmetry control. The first attempt to save the draft failed on a template delimiter and was retried in sections.
+- 12:48:21. Ran `python -B -I -X utf8 check.py` and saved `check_output.txt`. The cut identity agreed on 169 projected basis vectors. Counts agreed through 60 sites and pair transport passed on all 2187 seven-letter words. These tests do not address static pair-flip thermalization.
+- 12:53–12:54. Added the restricted edge trace recurrence and a conventional symmetry control using even cyclic shifts. Repeated the same command at 12:54:41. Direct projected traces at 2, 4 and 6 sites were 1, 246/49 and 8489/384. The resulting edge values up to length 10 agree with the earlier table. The saved output includes both sets of checks.
+- 12:55–12:56. Recorded the pointwise consequence of a projection weight above one half, checked the distinction from the sector decomposition in [2604.05218](https://arxiv.org/html/2604.05218v1), and reproduced the saved test output.

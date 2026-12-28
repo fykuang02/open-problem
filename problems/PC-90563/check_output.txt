@@ -1,0 +1,7 @@
+Exact shell and tile tests, L=2,4,...,18
+States per chain [3, 8, 21, 55, 144, 377, 987, 2584, 6765]
+M=80 last residual squared 0.1017372181, limit 0.1018667636
+M=80 penultimate residual squared 0.3044006888, limit 0.3212008042
+M=800 last residual squared 0.1018537942, limit 0.1018667636
+M=800 penultimate residual squared 0.3194799253, limit 0.3212008042
+M=8000 last residual squared 0.1018654665, limit 0.1018667636

@@ -1,0 +1,7 @@
+L=2..6, all positive harmonics r<L, J=1
+Commutators through k^5: 90
+Two-spin remainder matrices and norms: 15
+Resolvent moments through k^6: 315
+Fillings p=0.50, 0.25, 0.84
+Errors below 1e-10 (order n scaled by pi^n)
+Two-slot Fourier restriction checks: 35
