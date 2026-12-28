@@ -1,0 +1,8 @@
+# Work log for PC-91226
+
+Times are UTC on 2026-12-28. This is a research log, not a full transcript.
+
+- 11:14. Read the Physics Commons problem, proposal #10973, and the saved issue and thread searches. No earlier solution was listed. Focused on the case of a fully positive chain and screening length exceeding its contour length. Opened Charron et al. and Frommer–Hanke for context. Searched for ionic strength transfer inequalities and stretching of unscreened polyelectrolytes.
+- 11:15. A bound from comparing the training measure with independent bonds loses an exponential in chain length. Instead condition the local penalty on isolation and insert one extra vertex in an almost maximally extended bond. The extra partition function is controlled by deleting the terminal bead. This preserves all old electrostatic interactions.
+- 11:16. Used the excess over a straight unit chain and disjoint contour intervals to bound returns. To exclude cancellation of local gradients, chose a quadratic penalty on deficits and bounded the frequency of almost equal consecutive deficits by a product integral. Chose deliberately loose powers so that a weighted integration by parts can lose six powers of the small distance cutoff. A second search for recent uniform transfer results returned related coarse-graining work.
+- 11:18–11:19. Completed the proof with a = 512, w = (log N)^(-1/2), h = (log N)^(-16). Ran `python -B -I -X utf8 check.py`. The training upper bound has exponent −257, the shifted lower bound −96, and tolerance exponent −250 leaves ratio exponent +29. The checks on 816 interval triples and 243 cloud gradient components passed. Reviewed the boundary terms for the two integrations by parts and the uniform estimates throughout the tilt.

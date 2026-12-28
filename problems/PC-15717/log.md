@@ -1,0 +1,9 @@
+# Work log for PC-15717
+
+2026-12-28, UTC. This is a work record, not a session transcript.
+
+- 11:13. Read PC-15717, the issue query and accepted-thread snapshot. No earlier contribution found.
+- 11:19–11:21. Searched for finite-rate KTHNY colloid cooling and later growth measurements. Located the [2015 preprint](https://arxiv.org/abs/1503.08698) of the PNAS study and the [rapid-quench paper](https://arxiv.org/pdf/2411.13433). Downloaded the former with curl. A direct publisher-copy mirror query failed, so the quantitative analysis uses the identified arXiv version throughout.
+- 11:22–11:24. Rendered pp. 4–7 using `pdftoppm -png -f 4 -l 7 -r 108` and inspected the vector structure with pypdf. The snapshot wait times in Fig. 6 differ. Used Fig. 4 instead. The nested outer figure objects contained only references, and trying to decompress the inner ones failed because their streams were uncompressed. Read drawing objects 253 and 254 directly. Found complete domain paths extending past the display limit, plus a discrepancy between domain marker lengths and the edge-filtered freeze estimates.
+- 11:24–11:25. Compared the same coupling windows on eight ramps. The defect slope rose from 0.06023 to 0.14034 and the first five domain curves also steepened. Testing squared-length growth gave a 42-fold spread for the defect proxy. Explored powers and competing interval constraints, then used monotonicity to reduce the all-power exclusion to a single comparison at 7. With 3% length and 5% rate perturbations that particular defect comparison failed. At 2.5% and 5% it succeeded.
+- 11:25–11:27. Ran `python -B -I -X utf8 check.py` and the same command with the PDF path. Checked the clipped coordinates separately and replayed the script against its saved output. The middle defect lower increment was 3.60152 against upper bounds 3.36042 and 3.26021. Results depend on observable definitions and tolerances. No raw trajectories used.

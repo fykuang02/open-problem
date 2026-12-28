@@ -1,0 +1,6 @@
+2j=7, i=4: exact identities passed for I=0,2,4,6,8
+  positive-I moment lower bounds (rounded, '-' if fourth moment zero): 1.368288 0.479680 0.639432 0.445761
+2j=11, i=4: exact identities passed for I=0,2,4,6,8
+  positive-I moment lower bounds (rounded, '-' if fourth moment zero): 0.532123 0.668553 0.835878 0.427118
+2j=15, i=4: exact identities passed for I=0,2,4,6,8
+  positive-I moment lower bounds (rounded, '-' if fourth moment zero): 0.687457 0.802553 0.878942 0.432090

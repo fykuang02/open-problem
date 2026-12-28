@@ -1,0 +1,8 @@
+# Research log (UTC, 2026-12-28)
+
+- 11:26. Read PC-91207, issue #10810, its pinned proof and the empty prior issue and accepted-thread snapshots. Checked Kaiser's arXiv text and Kalinin's Hexagon text. Considered optimizing the two geometric truncations, then focused on the exact lattice trace.
+- 11:27. Applied integer comparison to the uncorrected first vertical difference. A zero on a height-three site would propagate up to the boundary. This bounds the axial second difference of the corrected potential by one.
+- 11:28. A local exploratory NumPy fixed-point iteration on the quadrant, including half-sizes 5 through 46 and selected larger values, suggested at most one skipped increment after onset. An integer slope supporting the trace between two skips would give an interior maximum against an all-threes comparator.
+- 11:29. Used burning on the level set in a whole square to identify the first increment exactly, including the case of an initially dropping diagonal. Checked the boundary sentinel and the short central seam separately. Searched for finite midline formulas. Kalinin's earlier public text explicitly disclaims exact finite-size results. The later HAL text was inaccessible via the web reader.
+- 11:30. Ran `python -B -I -X utf8 check.py`. All full-grid class, burning, axis and square tests passed for half-sizes one through 32. Seventeen had one skipped increment. For example half-size 27 gave central value 499, half-side 11 and a skip at index 12.
+- 11:31. Wrote the exact center inversion and linear error transfer. Checked that on the truncated wedge the sloping left boundary lies on the adjacent diagonal. Used the proposal's potential estimate only for the conditional rate comparison.

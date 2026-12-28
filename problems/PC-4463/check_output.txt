@@ -1,0 +1,17 @@
+window in t | no shift | paired log | horizontal log | paired algebraic  (rms dex)
+ 0.5 2 0.08591 0.01717 0.21824 0.01720
+   0 2 0.08641 0.02375 0.21955 0.02435
+ 0.5 3 0.07886 0.02580 0.20853 0.02570
+   0 3 0.07984 0.02795 0.21102 0.02824
+-0.375 2 0.08326 0.02529 0.22455 0.02558
+N | logarithmic | algebraic | ratio of predicted crossover gaps
+256 0.345757 0.353872 1.03233
+1024 0.103482 0.108958 1.02170
+4096 -0.094471 -0.097802 0.98703
+16384 -0.261838 -0.255741 1.02419
+262144 -0.534700 -0.428984 1.51356
+1048576 -0.649093 -0.465999 2.04998
+16777216 -0.847046 -0.495990 3.96037
+max absolute shift difference over all integer sizes in observed range 0.009975
+log exponents for the rank scale (horizontal-only, paired with linear core)
+4.256696 1.756696

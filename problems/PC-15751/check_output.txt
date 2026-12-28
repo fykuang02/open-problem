@@ -1,0 +1,5 @@
+Reached all 24 corner placements and all 6 cylinder orders.
+No three distinct grid points are pairwise unit neighbors.
+Rows and rings balanced for 3 through 40 disks. Width 9r/2 passed.
+Three-disk and channel tests agree on 500 rational widths.
+Critical diagonal, non-roomy square and both square resonances checked.

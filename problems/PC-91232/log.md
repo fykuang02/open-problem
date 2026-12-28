@@ -1,0 +1,11 @@
+# Work log for PC-91232
+
+Times are UTC on 2026-12-28. This is a research log, not a full transcript.
+
+- 11:14. Read the problem, the proposal #10828 and the saved prior result and thread summaries. No earlier accepted solution was listed. The proposal itself already has a lower bound of order K^(-6).
+- 11:15–11:16. The web tool could not access the linked Zenodo DOI or the raw GitHub proof. Retrieved the pinned public proof.md via urllib from the source URL cited in the README. Started checking the equatorial layer construction and its exact differential identities.
+- 11:19. Reviewed the energy balance of the Zhang–Cui proof §§6–21. A linear interpolation in angle pays bend throughout the central arc. Interpolating its sine instead would cancel that bend on the arc, but would leave a large cost during the earlier rise.
+- 11:20. Allowed different trajectories to leave a pure azimuthal region at different radii. Set x equal to time since departure in logarithmic radial coordinates. A slope mismatch at departure is harmless precisely at a pure azimuthal director. Tried a transition density decaying as exp(−x/2), which gives a costly splay tail. Choosing exp(−x) balances the splay and twist logarithms. Matching the outer slope across t = 0 requires a small jump in the derivative of H.
+- 11:21–11:22. Searched recent work on radial hedgehog minimality and twist thresholds. Opened the Bousquet–Lamy and Nguyen abstracts. Retrieved Rubtsov's public PDF from Zenodo using urllib. The default Python environment lacked pypdf. Opened the paper with the bundled Python and pypdf, checking pp. 1–2, 6–9 and 32 against the proposal and the normalization.
+- 11:22–11:24. Wrote the full field, with the taper ending one unit after the angle vanishes. Verified square integrability at the quadratic zero of the transition density, the reversal of the integration order and the dependence on both small prefactors. The normalized recovery cost is O(gamma), the transition costs O(beta), and the limiting core has a negative margin independent of both.
+- 11:25. Ran `python -B -I -X utf8 check.py`. The rational core upper bound is −4055/4096. The weighted arc derivative integral divided by log(1/c) was 4 for all four cases. 404 arc checks and six independent finite difference checks of transport passed. The program does not certify the asymptotic estimates.

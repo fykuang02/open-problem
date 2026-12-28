@@ -1,0 +1,24 @@
+N 256 1024 4096 16384
+h 0.05 UC/OC 0.574 0.783 0.756 0.393
+h 0.1 UC/OC 0.691 0.777 0.784 0.578
+h 0.2 UC/OC 0.820 0.836 0.805 0.708
+h 0.4 UC/OC 0.916 0.857 0.863 0.641
+h 10 UC/OC 1.009 0.956 0.992 0.929
+h UC secant exponent 0.951 0.945 0.939 1.231
+N=16384 vertices 5 best linear multiplicative factor 1.20426
+h OC secant exponent 0.693 0.898 0.894 0.806
+N=16384 vertices 15 best linear multiplicative factor 1.08695
+f 0.05 UC/OC 1.080 1.403 1.418 2.814
+f 0.1 UC/OC 1.013 1.259 1.198 2.818
+f 0.2 UC/OC 0.952 1.181 1.307 2.132
+f 0.4 UC/OC 0.952 1.120 1.173 1.566
+f 10 UC/OC 0.959 0.954 0.998 0.999
+f UC secant exponent 1.222 1.221 1.004 1.126
+N=16384 vertices 6 best linear multiplicative factor 1.07586
+f OC secant exponent 1.314 1.345 1.063 1.326
+N=16384 vertices 18 best linear multiplicative factor 1.46086
+weight 0.4231149
+N=16384 x=0.1 | e | h lower upper | f lower upper | product lower | min residual factor
+0 0.39508 0.63235 2.15224 3.24310 1.45291 1.14025
+0.01 0.37729 0.82747 2.05537 3.39594 1.36075 1.11430
+0.02 0.36031 0.86646 1.74442 4.65929 1.13260 1.04472

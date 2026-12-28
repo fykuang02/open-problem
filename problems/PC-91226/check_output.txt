@@ -1,0 +1,7 @@
+powers of log N: training upper -257, shifted lower -96
+tolerance exponent -250, ratio exponent +29
+disjoint-pair entropy margin 7/8
+inserted length interval 93/200 21/40 clearance lower bound 91/200
+interval triples checked 816
+cloud gradient components checked 243
+PASS (diagnostics only)

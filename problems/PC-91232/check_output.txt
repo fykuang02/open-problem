@@ -1,0 +1,9 @@
+ideal core limsup bound -4055/4096
+c          ramp splay     arc+flux    int psi'^2/m   int exp(2s)psi'^2/m
+ 0.1250000   2.00001066   -2.99242785     1.00372705         4.00000000
+ 0.0156250   2.00000000   -2.99987799     1.00002935         4.00000000
+ 0.0019531   2.00000000   -2.99999809     1.00000031         4.00000000
+ 0.0002441   2.00000000   -2.99999997     1.00000000         4.00000000
+404 arc bend and flux identity checks passed
+switch and 6 transported-coordinate checks passed
+PASS (diagnostics only)
