@@ -115,7 +115,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-3552](problems/PC-3552/README.md) | Statistical physics | A uniform transfer between bond resampling and Gaussian chaos | Prepared |
 | [PC-3553](problems/PC-3553/README.md) | Statistical physics | A logarithm-free upper bound with exponential tails for macroscopic flips | Prepared |
 | [PC-3554](problems/PC-3554/README.md) | Statistical physics | The number of ground-state patterns within a small disorder ball | Prepared |
-| [PC-3569](problems/PC-3569/README.md) | Soft matter | Hard-ball rigidity and a spectral gap on branching rod networks of noninteger volume dimension | Prepared |
+| [PC-3569](problems/PC-3569/README.md) | Soft matter | Hard-ball rigidity and a spectral gap on branching rod networks of noninteger volume dimension | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
 | [PC-3590](problems/PC-3590/README.md) | Condensed matter | A certified missing weight for nearest-neighbor dimers on 36 kagome sites | Prepared |
 | [PC-3627](problems/PC-3627/README.md) | Condensed matter | Sharp local persistence with uncorrelated perturbing terms in an embedded spin chain | [#6026](https://github.com/OpenRSI-Foundation/physics-commons/issues/6026) |
 | [PC-3629](problems/PC-3629/README.md) | Condensed matter | Vanishing spectral weight of the free Ising kink-pair space at fixed longitudinal field | [#5550](https://github.com/OpenRSI-Foundation/physics-commons/issues/5550) |
@@ -170,8 +170,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4420](problems/PC-4420/README.md) | Mathematical physics | Momentum-resolved vacuum counting for the five-color Haagerup–Izumi chain | Prepared |
 | [PC-4422](problems/PC-4422/README.md) | Mathematical physics | A range-three boost obstruction for the literal five-state projector labels | Prepared |
 | [PC-4423](problems/PC-4423/README.md) | Mathematical physics | Exchange parity selects reflected and twisted sectors of the level-eight spin-one chain | Prepared |
-| [PC-4463](problems/PC-4463/README.md) | Statistical physics | An algebraic correction reproduces the two-dimensional gap collapse | Prepared |
-| [PC-4464](problems/PC-4464/README.md) | Statistical physics | Opposite protocol differences in the small-force and small-gap tails | Prepared |
+| [PC-4463](problems/PC-4463/README.md) | Statistical physics | An algebraic correction reproduces the two-dimensional gap collapse | [#12064](https://github.com/OpenRSI-Foundation/physics-commons/issues/12064) |
+| [PC-4464](problems/PC-4464/README.md) | Statistical physics | Opposite protocol differences in the small-force and small-gap tails | [#12065](https://github.com/OpenRSI-Foundation/physics-commons/issues/12065) |
 | [PC-4472](problems/PC-4472/README.md) | Statistical physics | Two sufficient tests for both latent-heat endpoints to occur in a periodic disorder metastate | Prepared |
 | [PC-4542](problems/PC-4542/README.md) | Condensed matter | Rare intervals obstruct readable conserved labels on every inverse-polynomial fraction | [#5874](https://github.com/OpenRSI-Foundation/physics-commons/issues/5874) |
 | [PC-4543](problems/PC-4543/README.md) | Condensed matter | A two-sided bond-current test for the longest inelastic density modes | [#6034](https://github.com/OpenRSI-Foundation/physics-commons/issues/6034) |
@@ -611,13 +611,13 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-15657](problems/PC-15657/README.md) | Mathematical physics | Spectral-window delocalization beyond the uniform local-law regime | Prepared |
 | [PC-15675](problems/PC-15675/README.md) | Quantum physics | Parity protects spin memory in a structured noncommuting bath | Prepared |
 | [PC-15692](problems/PC-15692/README.md) | Fluid dynamics | Bifractal Burgers exponents and macroscopic drops when viscosity vanishes well ahead of the forcing cutoff | [#12040](https://github.com/OpenRSI-Foundation/physics-commons/issues/12040) |
-| [PC-15717](problems/PC-15717/README.md) | Soft matter | Cooling-rate dependence strengthens after freeze-out in colloidal monolayers | Prepared |
+| [PC-15717](problems/PC-15717/README.md) | Soft matter | Cooling-rate dependence strengthens after freeze-out in colloidal monolayers | [#12066](https://github.com/OpenRSI-Foundation/physics-commons/issues/12066) |
 | [PC-15720](problems/PC-15720/README.md) | Soft matter | Lower bounds on collective overlap relaxation in a randomly pinned liquid | [#12046](https://github.com/OpenRSI-Foundation/physics-commons/issues/12046) |
 | [PC-15729](problems/PC-15729/README.md) | Atomic & molecular | Counting the additional soft phonons conditional on a trimer | Prepared |
 | [PC-15731](problems/PC-15731/README.md) | Atomic and molecular | A finite-time center-of-mass test and low-frequency resonance bounds for swept droplet chains | [#12003](https://github.com/OpenRSI-Foundation/physics-commons/issues/12003) |
 | [PC-15749](problems/PC-15749/README.md) | Quantum information | Extracting the dissipative boundary dimension from posterior correlations of two phase records | Prepared |
 | [PC-15750](problems/PC-15750/README.md) | Statistical physics | Random hard disks with polylogarithmic transverse excursions | Prepared |
-| [PC-15751](problems/PC-15751/README.md) | Statistical physics | Sharp geometric tests for three hard disks in a rectangle and many disks in a long channel | Prepared |
+| [PC-15751](problems/PC-15751/README.md) | Statistical physics | Sharp geometric tests for three hard disks in a rectangle and many disks in a long channel | [#12060](https://github.com/OpenRSI-Foundation/physics-commons/issues/12060) |
 | [PC-15756](problems/PC-15756/README.md) | Statistical physics | A slab obstruction and a conditional route to flow rates | Prepared |
 | [PC-15757](problems/PC-15757/README.md) | Statistical physics | The flight immediately following a long flight and its covariance contribution | Prepared |
 | [PC-15758](problems/PC-15758/README.md) | Statistical physics | Aligned-field obstruction and a logarithmic one-collision law at transverse fields | Prepared |
@@ -796,8 +796,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91169](problems/PC-91169/README.md) | Statistical physics | Unique geometric ergodicity at every fixed step for sequential 3D ABOBA and a friction-independent signed bias source | [#12049](https://github.com/OpenRSI-Foundation/physics-commons/issues/12049) |
 | [PC-91179](problems/PC-91179/README.md) | Condensed matter | A sharp diffraction bound for winding bands with variable width | [#12045](https://github.com/OpenRSI-Foundation/physics-commons/issues/12045) |
 | [PC-91181](problems/PC-91181/README.md) | Condensed matter | Parity and saturation bounds for a magnetic sphere at first coexistence | [#12044](https://github.com/OpenRSI-Foundation/physics-commons/issues/12044) |
-| [PC-91196](problems/PC-91196/README.md) | Quantum physics | Spin-zero ground-state probability tends to one for four fermions in a single shell | Prepared |
-| [PC-91207](problems/PC-91207/README.md) | Statistical physics | One central potential value determines the exact sandpile square | Prepared |
-| [PC-91226](problems/PC-91226/README.md) | Biophysics | A counterexample to uniform salt transfer for local protein force fields | Prepared |
-| [PC-91232](problems/PC-91232/README.md) | Soft matter | A larger lower bound on the twist threshold of the radial hedgehog | Prepared |
-| [PC-91238](problems/PC-91238/README.md) | Condensed matter | Uniform ordering of Frenkel–Kontorova locking widths for K ≥ 24 | Prepared |
+| [PC-91196](problems/PC-91196/README.md) | Quantum physics | Spin-zero ground-state probability tends to one for four fermions in a single shell | [#12059](https://github.com/OpenRSI-Foundation/physics-commons/issues/12059) |
+| [PC-91207](problems/PC-91207/README.md) | Statistical physics | One central potential value determines the exact sandpile square | [#12063](https://github.com/OpenRSI-Foundation/physics-commons/issues/12063) |
+| [PC-91226](problems/PC-91226/README.md) | Biophysics | A counterexample to uniform salt transfer for local protein force fields | [#12061](https://github.com/OpenRSI-Foundation/physics-commons/issues/12061) |
+| [PC-91232](problems/PC-91232/README.md) | Soft matter | A larger lower bound on the twist threshold of the radial hedgehog | [#12062](https://github.com/OpenRSI-Foundation/physics-commons/issues/12062) |
+| [PC-91238](problems/PC-91238/README.md) | Condensed matter | Uniform ordering of Frenkel–Kontorova locking widths for K ≥ 24 | [#12057](https://github.com/OpenRSI-Foundation/physics-commons/issues/12057) |
