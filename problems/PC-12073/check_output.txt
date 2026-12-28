@@ -1,0 +1,6 @@
+p=6, k=24, R=288, m=249697, disjoint pair sites=5184
+patterns=108, selected pairs per pattern=24
+single-edge change <= 9/4194304, relative norm <= 0.00600364
+Two-pattern OR: max diagonal=7/16, 256 columns, both dark inputs cancel
+lower bound alpha=1/2, required Y drop=0.04628667
+PASS

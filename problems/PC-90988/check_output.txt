@@ -1,0 +1,13 @@
+local score cases: 5060
+same forbidden color updates, strict drops: 67584 22528
+opposite forbidden colors updates, strict drops: 67584 22528
+wall position checks: 4 through 512
+N, allowed labeled words, least F: 3 26 1
+N, allowed labeled words, least F: 4 80 1
+N, allowed labeled words, least F: 5 232 2
+N, allowed labeled words, least F: 6 704 2
+N, allowed labeled words, least F: 7 2102 2
+N, allowed labeled words, least F: 8 6272 2
+N, allowed labeled words, least F: 9 18710 2
+N, allowed labeled words, least F: 10 55818 2
+N, allowed labeled words, least F: 11 166498 3

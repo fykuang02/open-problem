@@ -218,6 +218,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-16122](problems/PC-16122/README.md) | Hard-rod current generating function across multiple velocity relaxation rates | [#7436](https://github.com/OpenRSI-Foundation/physics-commons/issues/7436) |
 | [PC-16125](problems/PC-16125/README.md) | An explicit second covariance coefficient for smoothly rank-polarized Hubbard particles | Prepared |
 | [PC-16126](problems/PC-16126/README.md) | A resolution-dependent Bragg onset bracket with surviving correlations between distant cells | Prepared |
+| [PC-90008](problems/PC-90008/README.md) | Linear time is necessary and sufficient for extensive feedback gain in the integrable Ising chain | Prepared |
 | [PC-90018](problems/PC-90018/README.md) | Order at coupling 27/20 by recovering interactions across multiple walls | [#6078](https://github.com/OpenRSI-Foundation/physics-commons/issues/6078) |
 | [PC-90064](problems/PC-90064/README.md) | Equilibrium reconstruction by factored generator blocks with quadratic state cost | [#6089](https://github.com/OpenRSI-Foundation/physics-commons/issues/6089) |
 | [PC-90126](problems/PC-90126/README.md) | Elementary positivity on transverse honeycomb slices and a uniform large-step criterion | [#5078](https://github.com/OpenRSI-Foundation/physics-commons/issues/5078) |
@@ -255,6 +256,8 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90952](problems/PC-90952/README.md) | A squared-survival certificate for Brownian resetting | Prepared |
 | [PC-90953](problems/PC-90953/README.md) | Spatial equilibration and a necessary blow-up for failure of entropy decay | Prepared |
 | [PC-90970](problems/PC-90970/README.md) | Sharp order of the weak-damping power deficit | Prepared |
+| [PC-90972](problems/PC-90972/README.md) | Inverse-height tail ratios and a conditional row profile for blocked Gaussian free field winding | Prepared |
+| [PC-90988](problems/PC-90988/README.md) | A density obstruction for multicycles in a reciprocal hysteron ring | Prepared |
 | [PC-91017](problems/PC-91017/README.md) | A uniform slow-bond concavity window of order inverse size to the three halves | Prepared |
 | [PC-91019](problems/PC-91019/README.md) | A capped crossing test for binary clocks | Prepared |
 | [PC-91029](problems/PC-91029/README.md) | An explicit linear box for all finite Ising ring optima | Prepared |
@@ -271,10 +274,12 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91079](problems/PC-91079/README.md) | A renewal component and a sharp crossover estimate beyond ratio two | Prepared |
 | [PC-91094](problems/PC-91094/README.md) | The exact disordered tail of every quadratic-neck amplitude | Prepared |
 | [PC-91095](problems/PC-91095/README.md) | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
+| [PC-91105](problems/PC-91105/README.md) | One switch in spring strength and reentrance in friction | Prepared |
 | [PC-91155](problems/PC-91155/README.md) | Contact-chain criteria for quadratic confinement from surviving strips | [#10798](https://github.com/OpenRSI-Foundation/physics-commons/issues/10798) |
 | [PC-91166](problems/PC-91166/README.md) | A critical renewal criterion for knot entropy and convergence of normalized unknot counts in every tube | [#10800](https://github.com/OpenRSI-Foundation/physics-commons/issues/10800) |
 | [PC-91169](problems/PC-91169/README.md) | Unique geometric ergodicity at every fixed step for sequential 3D ABOBA and a friction-independent signed bias source | [#12049](https://github.com/OpenRSI-Foundation/physics-commons/issues/12049) |
 | [PC-91207](problems/PC-91207/README.md) | One central potential value determines the exact sandpile square | [#12063](https://github.com/OpenRSI-Foundation/physics-commons/issues/12063) |
+| [PC-91251](problems/PC-91251/README.md) | Exact optimal loss and central-well depths for symmetric k-body Gaussian force matching | Prepared |
 
 ## Condensed matter
 
@@ -431,6 +436,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90943](problems/PC-90943/README.md) | An overlap-free resistance estimate and a sharp floor for stationary slopes | Prepared |
 | [PC-91025](problems/PC-91025/README.md) | Sharp entropy and uniqueness for all four-site fermion blocks | Prepared |
 | [PC-91092](problems/PC-91092/README.md) | A growth-preserving Zak frame reduction and a finite Gaussian obstruction | Prepared |
+| [PC-91119](problems/PC-91119/README.md) | A positive, size-uniform leading coefficient for the thin-torus dipole gap error | Prepared |
 | [PC-91179](problems/PC-91179/README.md) | A sharp diffraction bound for winding bands with variable width | [#12045](https://github.com/OpenRSI-Foundation/physics-commons/issues/12045) |
 | [PC-91181](problems/PC-91181/README.md) | Parity and saturation bounds for a magnetic sphere at first coexistence | [#12044](https://github.com/OpenRSI-Foundation/physics-commons/issues/12044) |
 | [PC-91238](problems/PC-91238/README.md) | Uniform ordering of Frenkel–Kontorova locking widths for K ≥ 24 | [#12057](https://github.com/OpenRSI-Foundation/physics-commons/issues/12057) |
@@ -513,6 +519,9 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-11835](problems/PC-11835/README.md) | A sector-exact energy projection and a cancellation test for XXZ cactus factorization | [#7433](https://github.com/OpenRSI-Foundation/physics-commons/issues/7433) |
 | [PC-12054](problems/PC-12054/README.md) | Completeness for the full one-band hopping hierarchy and the bilocal quotient | [#6468](https://github.com/OpenRSI-Foundation/physics-commons/issues/6468) |
 | [PC-12055](problems/PC-12055/README.md) | The bare-charge coefficient need not decay with a purely multispin perturbation | [#6483](https://github.com/OpenRSI-Foundation/physics-commons/issues/6483) |
+| [PC-12072](problems/PC-12072/README.md) | Patterned blockade oscillations beyond the second-order time scale | Prepared |
+| [PC-12073](problems/PC-12073/README.md) | A triangular revival tower retaining every allowed PXP flip | Prepared |
+| [PC-12074](problems/PC-12074/README.md) | Exponential separation of checkerboard spectral weight from critical low energies | Prepared |
 | [PC-12393](problems/PC-12393/README.md) | Every fixed-width exact PXP energy packet loses its entire forward-scattering projection | Prepared |
 | [PC-12395](problems/PC-12395/README.md) | A local return criterion for persistent Ising overlap towers | Prepared |
 | [PC-12899](problems/PC-12899/README.md) | A two-moment obstruction for all higher symmetric powers of SU(d) | [#6585](https://github.com/OpenRSI-Foundation/physics-commons/issues/6585) |
@@ -659,6 +668,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90773](problems/PC-90773/README.md) | An inverse-length bound in the excited singlet sector | Prepared |
 | [PC-90777](problems/PC-90777/README.md) | Uniform exclusion of extreme densities and stripe sectors | Prepared |
 | [PC-90782](problems/PC-90782/README.md) | Quenched pressure and a Gaussian overlap limit in high-temperature quantum Heisenberg exchange | Prepared |
+| [PC-90819](problems/PC-90819/README.md) | A conserved operator must flip arbitrarily many distant spins | Prepared |
 | [PC-90841](problems/PC-90841/README.md) | Energy and stationarity obstructions to product states | Prepared |
 | [PC-90842](problems/PC-90842/README.md) | A weak-coupling bound on the Mott gap and the spectral weight in shrinking windows | Prepared |
 | [PC-90846](problems/PC-90846/README.md) | An exponential lower bound on the free-electron survival time | Prepared |

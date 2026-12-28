@@ -1,0 +1,5 @@
+Rotation elimination and two spin sublayers passed for 24 even dimensions through 48.
+Entropy balancing passed for all 3239 size pairs with 2 <= m <= 80.
+Exact transfer averages passed for 30 orthogonal matrices, k=1,2,3 and L=1,...,6.
+Zero-probability records omitted before inversion: 131.
+Finite checks only. The asymptotic estimates are analytic.

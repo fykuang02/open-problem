@@ -463,6 +463,9 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-11835](problems/PC-11835/README.md) | Quantum physics | A sector-exact energy projection and a cancellation test for XXZ cactus factorization | [#7433](https://github.com/OpenRSI-Foundation/physics-commons/issues/7433) |
 | [PC-12054](problems/PC-12054/README.md) | Quantum physics | Completeness for the full one-band hopping hierarchy and the bilocal quotient | [#6468](https://github.com/OpenRSI-Foundation/physics-commons/issues/6468) |
 | [PC-12055](problems/PC-12055/README.md) | Quantum physics | The bare-charge coefficient need not decay with a purely multispin perturbation | [#6483](https://github.com/OpenRSI-Foundation/physics-commons/issues/6483) |
+| [PC-12072](problems/PC-12072/README.md) | Quantum physics | Patterned blockade oscillations beyond the second-order time scale | Prepared |
+| [PC-12073](problems/PC-12073/README.md) | Quantum physics | A triangular revival tower retaining every allowed PXP flip | Prepared |
+| [PC-12074](problems/PC-12074/README.md) | Quantum physics | Exponential separation of checkerboard spectral weight from critical low energies | Prepared |
 | [PC-12289](problems/PC-12289/README.md) | Statistical physics | A density coexistence criterion at length scale $\gamma^{-2}$ | Prepared |
 | [PC-12291](problems/PC-12291/README.md) | Statistical physics | A height-dependent chromatic annulus for leaf-joined trees and an integer proof through binary height 64 | Prepared |
 | [PC-12292](problems/PC-12292/README.md) | Statistical physics | Energy universality at weak coupling in Ising rectangles with free or fixed boundaries | [#5067](https://github.com/OpenRSI-Foundation/physics-commons/issues/5067) |
@@ -646,6 +649,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-16126](problems/PC-16126/README.md) | Statistical physics | A resolution-dependent Bragg onset bracket with surviving correlations between distant cells | Prepared |
 | [PC-16182](problems/PC-16182/README.md) | Optics & photonics | Exact refill branching through four Moore–Read quasiholes | Prepared |
 | [PC-90007](problems/PC-90007/README.md) | Quantum information | Uniform weak-interaction entropy bounds, logarithmic regimes and an exponential time ceiling | [#5077](https://github.com/OpenRSI-Foundation/physics-commons/issues/5077) |
+| [PC-90008](problems/PC-90008/README.md) | Statistical physics | Linear time is necessary and sufficient for extensive feedback gain in the integrable Ising chain | Prepared |
 | [PC-90009](problems/PC-90009/README.md) | Condensed matter | The stability threshold of a three-mode near-optimal amplifier | [#6071](https://github.com/OpenRSI-Foundation/physics-commons/issues/6071) |
 | [PC-90011](problems/PC-90011/README.md) | Quantum information | Improving both history-list and single-record costs in the monitored Haar chain | [#5959](https://github.com/OpenRSI-Foundation/physics-commons/issues/5959) |
 | [PC-90018](problems/PC-90018/README.md) | Statistical physics | Order at coupling 27/20 by recovering interactions across multiple walls | [#6078](https://github.com/OpenRSI-Foundation/physics-commons/issues/6078) |
@@ -730,6 +734,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90777](problems/PC-90777/README.md) | Mathematical physics | Uniform exclusion of extreme densities and stripe sectors | Prepared |
 | [PC-90782](problems/PC-90782/README.md) | Mathematical physics | Quenched pressure and a Gaussian overlap limit in high-temperature quantum Heisenberg exchange | Prepared |
 | [PC-90795](problems/PC-90795/README.md) | Statistical physics | Height-weighted joining and a Poisson criterion for the polygon amplitude | Prepared |
+| [PC-90819](problems/PC-90819/README.md) | Mathematical physics | A conserved operator must flip arbitrarily many distant spins | Prepared |
 | [PC-90823](problems/PC-90823/README.md) | Condensed matter | A quadratic pressure envelope for the doped Hirsch sign | Prepared |
 | [PC-90836](problems/PC-90836/README.md) | Condensed matter | Density and coherence near saturation with signed finite-range interactions | Prepared |
 | [PC-90841](problems/PC-90841/README.md) | Mathematical physics | Energy and stationarity obstructions to product states | Prepared |
@@ -763,7 +768,9 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90955](problems/PC-90955/README.md) | Fluid dynamics | An orbit deficit for periodic molecular tubes with a single prime resonance | Prepared |
 | [PC-90967](problems/PC-90967/README.md) | Quantum physics | A uniform no-return theorem for Dicke decay outside a shrinking inversion layer | Prepared |
 | [PC-90970](problems/PC-90970/README.md) | Statistical physics | Sharp order of the weak-damping power deficit | Prepared |
+| [PC-90972](problems/PC-90972/README.md) | Statistical physics | Inverse-height tail ratios and a conditional row profile for blocked Gaussian free field winding | Prepared |
 | [PC-90974](problems/PC-90974/README.md) | Quantum physics | A half-swap bound for repeated backflow of two fermions | Prepared |
+| [PC-90988](problems/PC-90988/README.md) | Statistical physics | A density obstruction for multicycles in a reciprocal hysteron ring | Prepared |
 | [PC-91017](problems/PC-91017/README.md) | Statistical physics | A uniform slow-bond concavity window of order inverse size to the three halves | Prepared |
 | [PC-91019](problems/PC-91019/README.md) | Statistical physics | A capped crossing test for binary clocks | Prepared |
 | [PC-91023](problems/PC-91023/README.md) | Mathematical physics | A finite chain of exponential tapers with excess O(log a log log a) | Research note · [#10111](https://github.com/OpenRSI-Foundation/physics-commons/issues/10111) |
@@ -799,6 +806,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91093](problems/PC-91093/README.md) | Nonlinear dynamics | A power-law exclusion for nearly equal Toda masses | Prepared |
 | [PC-91094](problems/PC-91094/README.md) | Statistical physics | The exact disordered tail of every quadratic-neck amplitude | Prepared |
 | [PC-91095](problems/PC-91095/README.md) | Statistical physics | Logarithmic correction for every Erlang order and rigidity of the rates | Prepared |
+| [PC-91105](problems/PC-91105/README.md) | Statistical physics | One switch in spring strength and reentrance in friction | Prepared |
+| [PC-91119](problems/PC-91119/README.md) | Condensed matter | A positive, size-uniform leading coefficient for the thin-torus dipole gap error | Prepared |
 | [PC-91148](problems/PC-91148/README.md) | Nonlinear dynamics | Uniform localization around finitely many cores and optical slaving for bounded-budget FPUT dimers | [#10797](https://github.com/OpenRSI-Foundation/physics-commons/issues/10797) |
 | [PC-91155](problems/PC-91155/README.md) | Statistical physics | Contact-chain criteria for quadratic confinement from surviving strips | [#10798](https://github.com/OpenRSI-Foundation/physics-commons/issues/10798) |
 | [PC-91164](problems/PC-91164/README.md) | Mathematical physics | A quadratic collision tail under a bound on pairwise impulse cancellation | [#10799](https://github.com/OpenRSI-Foundation/physics-commons/issues/10799) |
@@ -812,3 +821,4 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91226](problems/PC-91226/README.md) | Biophysics | A counterexample to uniform salt transfer for local protein force fields | [#12061](https://github.com/OpenRSI-Foundation/physics-commons/issues/12061) |
 | [PC-91232](problems/PC-91232/README.md) | Soft matter | A larger lower bound on the twist threshold of the radial hedgehog | [#12062](https://github.com/OpenRSI-Foundation/physics-commons/issues/12062) |
 | [PC-91238](problems/PC-91238/README.md) | Condensed matter | Uniform ordering of Frenkel–Kontorova locking widths for K ≥ 24 | [#12057](https://github.com/OpenRSI-Foundation/physics-commons/issues/12057) |
+| [PC-91251](problems/PC-91251/README.md) | Statistical physics | Exact optimal loss and central-well depths for symmetric k-body Gaussian force matching | Prepared |

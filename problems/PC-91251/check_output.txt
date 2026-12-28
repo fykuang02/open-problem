@@ -1,0 +1,9 @@
+36 (N,k) combinatorial and conditional Gaussian rates passed
+N k 3 2 largest mixed norm squared 1 strictly below 3
+N k 4 3 largest mixed norm squared 4/3 strictly below 4
+N k 5 3 largest mixed norm squared 10/3 strictly below 5
+N k 6 2 largest mixed norm squared 118/25 strictly below 6
+three product-law positivity tests passed
+k 2 ratios [0.86332, 0.95795, 0.988762, 0.997139, 0.999281]
+k 3 ratios [0.900954, 0.971154, 0.992448, 0.998089, 0.999521]
+k 5 ratios [0.935866, 0.982271, 0.995439, 0.998851, 0.999712]
