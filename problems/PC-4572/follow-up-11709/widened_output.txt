@@ -1,0 +1,83 @@
+N R dim shell 9 3 630 157
+probes 15 maxres 1.2295719997723609e-13
+additional moment residual 1.02e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 1.2423395645555502e-13
+additional moment residual 1.24e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 9.25370891025068e-14
+additional moment residual 1.97e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+max absolute quadrature difference 1.26672e-06
+grid 64 weight diff original+reviewer 4.9627884e-07 all 1.2667218e-06 indices >1e-8 [15, 24, 25, 26, 27]
+counts over five original, reviewer-added, symmetric 0 0 0
+grid 128 weight diff original+reviewer 0 all 0 indices >1e-8 []
+counts over five original, reviewer-added, symmetric 0 0 0
+grid 256 weight diff original+reviewer 1.148035e-08 all 1.0062614e-07 indices >1e-8 [15, 24]
+counts over five original, reviewer-added, symmetric 0 0 0
+128 nodes
+original 14 controls, count >5 0 best rank 313 max 3.81382079 max min over radii 3.4857009
+reviewer-added 15 controls, count >5 0 best rank 313 max 3.01074363 max min over radii 2.45737312
+reviewer-as-target 14 controls, count >5 0 best rank 404 max 2.13249173 max min over radii 1.9357929
+symmetric 27 controls, count >5 0 best rank 344 max 2.42305575 max min over radii 1.95876156
+
+N R dim shell 10 3 1652 392
+probes 15 maxres 8.431172426881517e-14
+additional moment residual 8.43e-14 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 7.80486786311485e-14
+additional moment residual 7.91e-14 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 9.25370891025068e-14
+additional moment residual 1.17e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+max absolute quadrature difference 6.50256e-07
+grid 64 weight diff original+reviewer 3.4348016e-07 all 6.5025553e-07 indices >1e-8 [15, 24, 25, 26]
+counts over five original, reviewer-added, symmetric 2 0 0
+grid 128 weight diff original+reviewer 0 all 0 indices >1e-8 []
+counts over five original, reviewer-added, symmetric 2 0 0
+grid 256 weight diff original+reviewer 3.6234096e-09 all 2.0007058e-08 indices >1e-8 [24]
+counts over five original, reviewer-added, symmetric 2 0 0
+128 nodes
+original 14 controls, count >5 2 best rank 775 max 5.48716719 max min over radii 4.6009735
+reviewer-added 15 controls, count >5 0 best rank 1056 max 2.87653284 max min over radii 2.87653284
+reviewer-as-target 14 controls, count >5 0 best rank 882 max 3.05880921 max min over radii 2.65684165
+symmetric 27 controls, count >5 0 best rank 1056 max 2.87653284 max min over radii 2.87653284
+
+N R dim shell 11 3 4270 989
+probes 15 maxres 1.492694856608523e-13
+additional moment residual 9.75e-14 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 8.432143872028064e-14
+additional moment residual 8.4e-14 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+probes 15 maxres 9.784684110927053e-14
+additional moment residual 1.32e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2)]
+max absolute quadrature difference 5.1183e-07
+grid 64 weight diff original+reviewer 1.5771097e-07 all 5.118299e-07 indices >1e-8 [15, 24, 25]
+counts over five original, reviewer-added, symmetric 3 0 0
+grid 128 weight diff original+reviewer 0 all 0 indices >1e-8 []
+counts over five original, reviewer-added, symmetric 3 0 0
+grid 256 weight diff original+reviewer 2.563387e-09 all 7.8165053e-09 indices >1e-8 []
+counts over five original, reviewer-added, symmetric 3 0 0
+128 nodes
+original 14 controls, count >5 3 best rank 2731 max 6.96943259 max min over radii 4.63776404
+reviewer-added 15 controls, count >5 0 best rank 2671 max 4.53569048 max min over radii 3.47788284
+reviewer-as-target 14 controls, count >5 0 best rank 1905 max 3.63532841 max min over radii 2.81414685
+symmetric 27 controls, count >5 0 best rank 2671 max 3.6274456 max min over radii 3.20672554
+
+N R dim shell 11 4 4270 1031
+probes 15 maxres 6.938893903907228e-14
+additional moment residual 3.15e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2), (0.17, -0.3)]
+probes 15 maxres 1.0708101072509635e-13
+additional moment residual 2.37e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2), (0.17, -0.3)]
+probes 15 maxres 9.389458907352574e-14
+additional moment residual 1e-13 second seed [(0.19, -0.1), (0.2, -0.1), (0.21, -0.1), (0.18, -0.2), (0.2, -0.2), (0.22, -0.2), (0.24, -0.2), (0.17, -0.3)]
+max absolute quadrature difference 3.78597e-06
+grid 64 weight diff original+reviewer 3.7859693e-06 all 3.7859693e-06 indices >1e-8 [15, 25, 26, 27]
+counts over five original, reviewer-added, symmetric 4 0 0
+grid 128 weight diff original+reviewer 0 all 0 indices >1e-8 []
+counts over five original, reviewer-added, symmetric 4 0 0
+grid 256 weight diff original+reviewer 3.5428529e-07 all 3.5428529e-07 indices >1e-8 [15, 25, 26]
+counts over five original, reviewer-added, symmetric 4 0 0
+128 nodes
+original 14 controls, count >5 4 best rank 2496 max 6.48599689 max min over radii 4.7363623
+rank2496 6.48599689
+reviewer-added 15 controls, count >5 0 best rank 2514 max 3.69141526 max min over radii 3.4767581
+rank2496 2.16331737
+reviewer-as-target 14 controls, count >5 1 best rank 1826 max 5.00301222 max min over radii 3.86581814
+rank2496 2.99817169
+symmetric 27 controls, count >5 0 best rank 2573 max 3.19477682 max min over radii 3.19477682
+rank2496 1.58846163
