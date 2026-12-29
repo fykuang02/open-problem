@@ -344,6 +344,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | [PC-4354 H11](problems/PC-4354/H11/README.md) | Open 8 by 8 ground energy above −0.808900 per site at U/t = 8 | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
+| [PC-4354 H5](problems/PC-4354/H5/README.md) | H5 d-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes | Prepared |
 | [PC-4354 H15](problems/PC-4354/H15/README.md) | H15 d-wave pair amplitudes A(0,0) &lt; 0.37820 and A(0,π) &lt; 0.16173 at t' = -0.2 | [#13479](https://github.com/OpenRSI-Foundation/physics-commons/issues/13479) |
 | [PC-4354 H19](problems/PC-4354/H19/README.md) | Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8 | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |

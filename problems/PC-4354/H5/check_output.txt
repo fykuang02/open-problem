@@ -1,0 +1,40 @@
+2026-12-29  |  Python 3.14.0
+Cell enclosures and auxiliary finite checks. All six commands exited with code 0.
+
+$ python -IBS verify_cell.py
+-35483922951465 < 10000000000000 * E2 < -35483922951464
+-25612745572427 < 10000000000000 * E4 < -25612745572426
+9871177379037 < 20000000000000 * mu < 9871177379039
+-45355100330504 < 10000000000000 * e < -45355100330501
+25 spin blocks, 256 states. Gap lower bounds times 10^8 (453551003, 204195116, 154839229, 1954657, 20242653, 166713281, 329517247, 698470988, 1112585499)
+1954657 < 10^8 * gap < 1954658
+1892170490 < 10^9 * |<g2|B|g4>| < 1892170494
+PASS
+
+$ python -IBS audit_cell.py
+PASS: 25 real-rooted characteristic polynomials, 256 states.
+PASS: ground rays, all charge thresholds and spin-separated singlet.
+
+$ python -IBS check_identities.py
+PASS: filter remainder, opposite signs, next-step drift.
+PASS: 3 rows/columns, side 7, all 48 nontrivial shifts.
+PASS: 17 rows/columns, side 35, all 1224 nontrivial shifts.
+
+$ python -IBSO verify_cell.py
+-35483922951465 < 10000000000000 * E2 < -35483922951464
+-25612745572427 < 10000000000000 * E4 < -25612745572426
+9871177379037 < 20000000000000 * mu < 9871177379039
+-45355100330504 < 10000000000000 * e < -45355100330501
+25 spin blocks, 256 states. Gap lower bounds times 10^8 (453551003, 204195116, 154839229, 1954657, 20242653, 166713281, 329517247, 698470988, 1112585499)
+1954657 < 10^8 * gap < 1954658
+1892170490 < 10^9 * |<g2|B|g4>| < 1892170494
+PASS
+
+$ python -IBSO audit_cell.py
+PASS: 25 real-rooted characteristic polynomials, 256 states.
+PASS: ground rays, all charge thresholds and spin-separated singlet.
+
+$ python -IBSO check_identities.py
+PASS: filter remainder, opposite signs, next-step drift.
+PASS: 3 rows/columns, side 7, all 48 nontrivial shifts.
+PASS: 17 rows/columns, side 35, all 1224 nontrivial shifts.
