@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-29T13:09:01.546Z",
+  "ended": "2026-12-29T13:41:41.835Z",
+  "events": 41,
+  "events_with_time": 41,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected progress, computation, search and proof excerpts from the primary session. Excludes user messages, private information, parallel sessions, publication steps and unrelated work.",
+    "Some calls and outputs are omitted. See the final materials for the proof and the final certificate."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "call IDs": "local sequence",
+    "tool wrappers": "research excerpts only"
+  },
+  "sources": [
+    {
+      "name": "H13-public-extract.jsonl",
+      "sha256": "ac7e5cdee67603dcac36005a20dd4a13bb1ae0f53a42d561e3954288f6da6e17",
+      "records": 41
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+PC-4354 H13   2026-12-29
+CPython 3.14.0, NumPy 2.4.3, Windows x86-64, one BLAS thread requested
+Strip SHA-256 c19158870409d5ad299f07f18815d3cfa496ff0a372d8b11e05555ef39e31485
+gates.txt SHA-256 (LF) c1cc11397fde7661c59bf7b070bb5dc9a68d39e74b22cc82ac491d3000c429cf
+
+Full run using python -IBu verify.py with the pinned local strip path
+canonical: defect 1.5333825e-14, propagation 1.2475562e-12, eta 1.262783e-12, lambda >= 3.7252903e-09
+checked up0
+checked low0
+checked topE0
+checked botE0
+checked up2
+checked low2
+checked topE2
+checked botE2
+checked t10
+checked t11
+checked t20
+checked t21
+checked b10
+checked b11
+checked b20
+checked b21
+checked t10
+checked t11
+checked t20
+checked t21
+checked b10
+checked b11
+checked b20
+checked b21
+gate 0 integer Gram and displacement row sums / 2^92: 1058999376235287 3239292698114658513765952926
+gate 1 integer Gram and displacement row sums / 2^92: 983253475235039 3273852378791428755754832401
+gate 2 integer Gram and displacement row sums / 2^92: 1100517181805964 71050614960160054824019060
+gate 3 integer Gram and displacement row sums / 2^92: 1088738958891948 78082915006677699030038779
+bare -10.95582522239723   F(I) -6.21487861724705   F -6.95458647822132
+origin 0   J -4.63653764454983   J(I) -4.62709601881054   penalty 0.00201757703517
+origin 2   J -4.52981123008823   J(I) -4.52041985995284   penalty 0.00200846812041
+per-site budget 3.4928965542e-06 < 4e-06
+first layer -0.73097081771072
+unrounded rational sum -2592211747499814368173/3541774862152233910272
+before error budget -0.73189625213066   allowance 1/250000
+after error budget -0.73189225213066
+PASS   e(7/8) < -182973/250000 = -0.731892
+
+An earlier full run using python -IBOu and the same final gate data
+returned the identical fraction, with a target of -0.731891.
+Only the final target comparison changed between these two runs.
+
+Diagnostics using python -IBO for test_car.py, test_overlap.py and budget.py
+topE0 OK, 680 nonzero entries
+botE0 OK, 742 nonzero entries
+t10 OK, 303 nonzero entries
+b10 OK, 191 nonzero entries
+t11 OK, 177 nonzero entries
+b11 OK, 346 nonzero entries
+t20 OK, 304 nonzero entries
+b20 OK, 186 nonzero entries
+t21 OK, 182 nonzero entries
+b21 OK, 324 nonzero entries
+middle OK, 2212 nonzero entries
+exterior00 OK, 1443 nonzero entries
+exterior01 OK, 1407 nonzero entries
+exterior10 OK, 1214 nonzero entries
+exterior11 OK, 1574 nonzero entries
+exterior20 OK, 1574 nonzero entries
+exterior21 OK, 1447 nonzero entries
+exterior30 OK, 1349 nonzero entries
+exterior31 OK, 1612 nonzero entries
+PASS: 19 matrices and unnormalized middle energy 535032
+origin 0   J 151890.00000000000000   J(I) 149018.00000000000000   penalty 256406.83333333334303
+origin 2   J 158278.00000000000000   J(I) 157564.00000000000000   penalty 252480.83333333334303
+PASS: 8 shared spin bonds, all 16 endpoints used once
+single changes [2872, 714] mixed -2414 direct change 1172
+upper bound 1537421/3 six times slack 3067810
+per-site budget 3.4928965542e-06 < 4e-06
