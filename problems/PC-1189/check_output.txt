@@ -1,0 +1,13 @@
+n=16 beta=3.0 hopping=0.72 observed width=5 fitted width=6
+tail nuclear actual=0.000099208 bound=0.000147950
+per fit shots=120000000 eps=0.001474747
+baseline actual infidelity=0.002561998
+12 fits actual loss range [0.000000505, 0.000001411]
+12 fits loss upper range [0.000506999, 0.000507812]
+12 fits baseline lower range [0.000959611, 0.001005886]
+12 fits K nuclear upper range [0.199218455, 0.199321605]
+beta=2.85 residual=1.77985798 error=0.00132921 bound=0.02361855
+beta=3.00 residual=1.87186796 error=0.00254265 bound=0.02481835
+beta=3.15 residual=1.96818250 error=0.00129059 bound=0.02601938
+scalar shots=245760000 energy error=0.00009407 bound=0.18392700
+mean force operator bound (last fit)=0.14111380

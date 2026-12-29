@@ -1,0 +1,4 @@
+p=1.00 mean entropy=0.14707907 bound=0.53968856
+p=0.25 mean entropy=0.16262219 bound=2.63581780
+decoder error sum=0.15016291 pair bound=2.43547796
+line pair counts passed

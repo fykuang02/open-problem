@@ -1,0 +1,3 @@
+partitions 203 sign assignments 64 link types 33
+neutral sign reversals 5592 cancellation groups 3504
+PASS

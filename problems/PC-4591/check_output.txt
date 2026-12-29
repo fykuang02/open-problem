@@ -1,0 +1,4 @@
+interior reference x = 1.9000000, target = 0.527520848
+period 0.1 length 0.014488937 circulation/length 0.527430486
+period 0.01 length 0.0014492103 circulation/length 0.527519940
+period 0.001 length 0.00014492135 circulation/length 0.527520839

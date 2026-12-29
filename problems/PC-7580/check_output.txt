@@ -1,0 +1,3 @@
+ring n=4 susceptibility=3.020000 u1=0.300277329 four-leg=0.300277329
+20 matrix renewals and five resolvent checks passed
+scalar n=50000 n^(3/2) K_n=0.282096908 limit=0.282094792

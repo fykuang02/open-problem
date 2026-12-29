@@ -1,0 +1,6 @@
+diffusion barrier 0.0497576285, jump barrier 0.05
+V   fixed target / prediction   saddle / fixed target   residual-bound ratio
+  200   0.97390496   0.49564602   3.9e-08
+  800   0.97735932   0.49496675   1e-22
+ 3200   0.98510445   0.50036906   6.8e-78
+10000   0.99067887   0.49989483   2.8e-230

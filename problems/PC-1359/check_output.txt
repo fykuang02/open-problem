@@ -1,0 +1,9 @@
+y = 3/5  passage/N -> 527/912  A -> 125/392
+y = 4/5  passage/N -> 94/189  A -> 375/847
+y = 19/20  passage/N -> 12953/29718  A -> 33000/80899
+N = 32  scaled profile / limit 0.8614340 0.8827528 0.8911827
+at t = 100 normalized by the coolest distance 1.000000 1.949022 1.662940
+N = 128  scaled profile / limit 0.9841463 0.9861630 0.9867969
+at t = 100 normalized by the coolest distance 1.000000 1.958656 1.671099
+N = 384  scaled profile / limit 0.9965122 0.9967404 0.9968120
+at t = 100 normalized by the coolest distance 1.000000 1.958656 1.671099

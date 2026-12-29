@@ -1,0 +1,5 @@
+n,k,p,m 5 2 1/4 3 optimal online 570807/1048576 upper 15/16
+n,k,p,m 5 2 1/2 3 optimal online 79/1024 upper 3/4
+n,k,p,m 5 3 1/4 3 optimal online 527067/1048576 upper 15/16
+n,k,p,m 5 3 1/2 3 optimal online 59/1024 upper 3/4
+PASS

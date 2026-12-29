@@ -1,0 +1,4 @@
+D intervals: 175  H x ell cells: 12000
+lower envelopes (low, high): 50 129
+certified uniform margin >= 331/5000
+PASS

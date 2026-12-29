@@ -1,0 +1,5 @@
+500 projection tests passed
+XX L=14 M=2 excess=0.000000000 heavy-atom lower=0.000000000
+XX L=14 M=4 excess=0.218484377 heavy-atom lower=0.218484377
+XX L=14 M=8 excess=0.458694880 heavy-atom lower=0.458694880
+1000 rate identities passed

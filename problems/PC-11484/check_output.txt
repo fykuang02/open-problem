@@ -1,0 +1,4 @@
+epsilon per entry = 19/2000
+rounded up RHS 0.2115022996, required >= 0.2143705463
+rate gain = 133/40000
+certified lower bound > 2.4736379
