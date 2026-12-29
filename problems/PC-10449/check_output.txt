@@ -1,0 +1,3 @@
+0 K between -17 -15
+10000 K between -1213 -1211
+threshold bracket 4.485 to 4.486, finite negative slope passed

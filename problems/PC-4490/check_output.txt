@@ -1,0 +1,6 @@
+leading curvature at least 1/64
+quadratic, quartic: -0.056032326 -0.003436976
+quadratic, quartic: -0.254415790 0.051054831
+quadratic, quartic: -0.309856295 0.079944440
+quadratic, quartic: -0.268699529 0.052826019
+occupation-space and ordered-integral expressions agree at four test momenta

@@ -1,0 +1,2 @@
+cube pairs 65536 mass, first and second moments exact
+conservative rational bound on E p^2 below 0.0371

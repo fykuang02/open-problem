@@ -1,0 +1,4 @@
+categories 2 affine span 1 max parameter rank 1
+categories 4 affine span 3 max parameter rank 2
+categories 8 affine span 7 max parameter rank 3
+categories 16 affine span 15 max parameter rank 4

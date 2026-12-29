@@ -1,0 +1,2 @@
+states 32 oriented steps 160 comparison factor 41472
+all rational splice, flow and TV tests passed

@@ -1,0 +1,2 @@
+sign -1 two-hop edge slope = 0, three-hop edge slope = 0, curvature coefficient / delta^2 = 1/4
+sign 1 two-hop edge slope = 0, three-hop edge slope = 0, curvature coefficient / delta^2 = 1/4

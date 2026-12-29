@@ -1,0 +1,8 @@
+patterns tested 3 4 4096
+patterns tested 4 3 4096
+dimension, outer bound, K: 2 1/2 16
+dimension, outer bound, K: 2 99/100 1584
+dimension, outer bound, K: 3 1/2 32
+dimension, outer bound, K: 3 99/100 3168
+dimension, outer bound, K: 5 1/2 64
+dimension, outer bound, K: 5 99/100 6336

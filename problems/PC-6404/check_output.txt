@@ -1,0 +1,2 @@
+adaptive leaves 146 sampled leaves 3, nodes per leaf 6
+two histograms, 12 validation fields: combined L1 error < 1e-8

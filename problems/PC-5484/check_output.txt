@@ -1,0 +1,3 @@
+1000A, 1000B: -90 34 cap below 2/5 stripe coefficient above 7/20
+1000A, 1000B: -100 80 cap below 101/250 stripe coefficient above 12/25
+1000A, 1000B: -120 150 cap below 419/1000 stripe coefficient above 31/50

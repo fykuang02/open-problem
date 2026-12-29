@@ -1,0 +1,4 @@
+cyclic count: all lengths 5 through 11, p=2,3,4
+radius 6 scaled two-defect mass 0.4774213
+radius 9 scaled two-defect mass 0.4591119
+radius 12 scaled two-defect mass 0.4568856

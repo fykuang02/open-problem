@@ -1,0 +1,4 @@
+512 x 512 cells, rational bounds
+J-minus < 0.620759, commutator source > 1.03, error coefficient < 41
+kinetic penalty > 10609/8405000
+ordinary BKT temperature / t < 0.31060

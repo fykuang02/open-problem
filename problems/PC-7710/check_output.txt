@@ -1,0 +1,3 @@
+W = 235581/100000, U = 8, t = 1
+strictly positive blocks: 34 positive leading minors: 1022
+isolated zero modes: empty and full

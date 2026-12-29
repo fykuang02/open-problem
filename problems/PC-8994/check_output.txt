@@ -1,0 +1,2 @@
+alignment 0.0 mean 0.500000 load 0.296326 error coefficient 1.69500
+alignment 0.5 mean 0.503569 load 0.303930 error coefficient 2.82500

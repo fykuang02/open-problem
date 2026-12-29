@@ -1,0 +1,2 @@
+sine coefficient 2 orders 4.91 4.96
+sine coefficient 0 orders 2.93 2.96
