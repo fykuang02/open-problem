@@ -5,7 +5,7 @@ The H3, H5, H6, H7, H11, H14, H15, H16, H17, H19 and H20 results address separat
 | Block | Result | Discussion |
 |---|---|---|
 | H3 | [Uniform d-wave pair amplitude bound](H3/submission/README.md) | [#6760](https://github.com/OpenRSI-Foundation/physics-commons/issues/6760) |
-| H5 | [D-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes](H5/README.md) | Prepared |
+| H5 | [D-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes](H5/README.md) | [#13515](https://github.com/OpenRSI-Foundation/physics-commons/issues/13515) |
 | H6 · v1 | [Pair decay above the first threshold](../../versions/PC-4354/H6/v1/submission/H6.pdf) | [#5393](https://github.com/OpenRSI-Foundation/physics-commons/issues/5393) |
 | H6 · v2 | [Eight-site improvement](../../versions/PC-4354/H6/v2/eight/README.md) | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | H6 · v3 | [Positive spin-polarization window](H6/spin-window/README.md) | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
