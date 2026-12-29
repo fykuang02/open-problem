@@ -1,0 +1,8 @@
+radius 2.0 circulation / (2 pi) -2.0 odd load -0.9
+radius 1.0 circulation / (2 pi) -2.0 odd load -3.6
+radius 2.0 circulation / (2 pi) 1.2 odd load 0.54
+radius 1.0 circulation / (2 pi) 1.2 odd load 2.16
+radius 2.3 circulation / (2 pi) -2.0 odd load -0.680529
+radius 0.2 circulation / (2 pi) -2.0 odd load -90.0
+radius 2.3 circulation / (2 pi) 1.2 odd load 0.408318
+radius 0.2 circulation / (2 pi) 1.2 odd load 54.0

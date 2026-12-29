@@ -1,0 +1,2 @@
+two control settings, three quantum spins: 12 conditional scores passed
+Hessian bounds and local free-energy difference verified

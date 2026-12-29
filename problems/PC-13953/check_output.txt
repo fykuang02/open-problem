@@ -1,0 +1,2 @@
+64 preparations per eigenvector, 16 eigenvectors
+minimum curvature 0.01806336 finite-time identity passed

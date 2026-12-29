@@ -1,0 +1,7 @@
+electrons per rung: 178/25
+electrons per rung: 162/25
+shell 16 scaled model variance 3.498843
+shell 32 scaled model variance 3.573688
+shell 64 scaled model variance 3.583044
+shell 128 scaled model variance 3.601755
+shell 256 scaled model variance 3.604094

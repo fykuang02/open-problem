@@ -1,0 +1,4 @@
+K/D 0.1 polarization ceiling 0.063549
+K/D 1.0 polarization ceiling 0.545166
+K/D 5.0 polarization ceiling 0.961539
+9 crowding tests passed

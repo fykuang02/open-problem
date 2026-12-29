@@ -1,0 +1,8 @@
+c 0 concurrence 1.0
+c 0.1 concurrence 0.7689583
+c 0.5 concurrence 0.5386784
+c 1 concurrence 0.4023024
+c 2 concurrence 0.2554493
+c 5 concurrence 0.0879172
+c 10 concurrence 0.0193975
+short-window coefficient within 1e-5 of 1/3

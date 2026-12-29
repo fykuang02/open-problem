@@ -1,0 +1,2 @@
+rational upper bound is below -0.0380
+matching counts for fixed crossing set [45, 0, 36, 0, 24]

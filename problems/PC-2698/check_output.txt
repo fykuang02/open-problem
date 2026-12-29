@@ -1,0 +1,2 @@
+two rows of four, all column contractions verified
+256 residual probes: mean identity and variance bound passed

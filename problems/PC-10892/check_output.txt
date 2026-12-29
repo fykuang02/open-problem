@@ -1,0 +1,5 @@
+adjacent center and shared center oscillations 9 2
+row coefficient 42
+n, n times central and shifted mass 30 0.808825 0.551472
+n, n times central and shifted mass 120 0.822412 0.44293
+n, n times central and shifted mass 480 0.825846 0.442727

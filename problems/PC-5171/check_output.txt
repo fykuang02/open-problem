@@ -1,0 +1,5 @@
+radius 12 axial curvature cost 145.294
+radius 24 axial curvature cost 160.444
+radius 48 axial curvature cost 164.966
+radius 96 axial curvature cost 166.19
+affine cancellation verified on sampled two-particle transitions

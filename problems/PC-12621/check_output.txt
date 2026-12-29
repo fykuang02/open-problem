@@ -1,0 +1,3 @@
+two sectors of dimension 2, every row pair independent
+exterior identity passed for word lengths 2,4,8
+q / lambda_1^4 = 0.99076092

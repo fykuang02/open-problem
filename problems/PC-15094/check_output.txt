@@ -1,0 +1,2 @@
+27 nested flag configurations, all partial transposes agree
+joint mean 1.96296296, product of separate means 1.88751715

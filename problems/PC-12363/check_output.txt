@@ -1,0 +1,6 @@
+fraction 0.25 scale 10 scaled excess -0.295441
+fraction 0.25 scale 100 scaled excess -0.439307
+fraction 0.25 scale 1000 scaled excess -0.489849
+fraction 0.5 scale 10 scaled excess -0.59032
+fraction 0.5 scale 100 scaled excess -0.878613
+fraction 0.5 scale 1000 scaled excess -0.979697

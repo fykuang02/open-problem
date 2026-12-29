@@ -1,0 +1,4 @@
+bath particles 2 insertions 4 all contact tests passed
+bath particles 3 insertions 6 all contact tests passed
+bath particles 4 insertions 8 all contact tests passed
+bath particles 5 insertions 10 all contact tests passed

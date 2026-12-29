@@ -1,0 +1,10 @@
+width 4 global < .648, J/t <= 1: < .633
+J/t 0 upper envelope 0.588312117
+J/t 1/2 upper envelope 0.604950582
+J/t 1 upper envelope 0.632342933
+J/t 2 upper envelope 0.646197674
+width plane global < .648, J/t <= 1: < .633
+J/t 0 upper envelope 0.581992569
+J/t 1/2 upper envelope 0.600257141
+J/t 1 upper envelope 0.629933083
+J/t 2 upper envelope 0.646354143
