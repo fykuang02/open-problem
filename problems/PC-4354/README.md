@@ -4,7 +4,7 @@ The H2, H3, H5, H6, H7, H11, H14, H15, H16, H17, H18, H19 and H20 results addres
 
 | Block | Result | Discussion |
 |---|---|---|
-| H2 | [Energy exclusions for number-projected pairs, two determinants and 42 active spin orbitals](H2/README.md) | Prepared |
+| H2 | [Energy exclusions for number-projected pairs, two determinants and 42 active spin orbitals](H2/README.md) | [#13718](https://github.com/OpenRSI-Foundation/physics-commons/issues/13718) |
 | H3 | [Uniform d-wave pair amplitude bound](H3/submission/README.md) | [#6760](https://github.com/OpenRSI-Foundation/physics-commons/issues/6760) |
 | H5 | [D-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes](H5/README.md) | [#13515](https://github.com/OpenRSI-Foundation/physics-commons/issues/13515) |
 | H6 · v1 | [Pair decay above the first threshold](../../versions/PC-4354/H6/v1/submission/H6.pdf) | [#5393](https://github.com/OpenRSI-Foundation/physics-commons/issues/5393) |
