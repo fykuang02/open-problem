@@ -16,7 +16,7 @@ The H3, H5, H6, H7, H11, H14, H15, H16, H17, H18, H19 and H20 results address se
 | H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md), including [flat U(2) links](H16/flat/README.md) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) · [Addendum](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152#issuecomment-8117822212) |
 | H17 | [Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound](H17/submission/README.md) | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | H17 · waves | [Sharp long-wavelength charge bound and a dilute-hole criterion for coexistence](H17/long-wavelength/README.md) | [#10623](https://github.com/OpenRSI-Foundation/physics-commons/issues/10623) |
-| H18 | [Leading d-wave mode of the irreducible pair vertex at filling 7/8](H18/README.md) | Prepared |
+| H18 | [Leading d-wave mode of the irreducible pair vertex at filling 7/8](H18/README.md) | [#13628](https://github.com/OpenRSI-Foundation/physics-commons/issues/13628) |
 | H19 | [Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8](H19/README.md) | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
 | H20 | [Minimum pseudospin up to U/t = 0.510 for L ≥ 52](H20/spectral/README.md) | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
 
