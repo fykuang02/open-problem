@@ -1,0 +1,6 @@
+width 0.400 saddle c 5.416941 error 0.083608
+width 0.200 saddle c 5.353973 error 0.020640
+width 0.100 saddle c 5.338477 error 0.005144
+width 0.050 saddle c 5.334618 error 0.001285
+width 0.025 saddle c 5.333655 error 0.000321
+limit 5.33333333

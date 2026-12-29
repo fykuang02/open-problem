@@ -1,0 +1,8 @@
+all overlap phases verified
+['A', 'A', 'B'] binary rank 21
+['A', 'B', 'A'] binary rank 21
+['B', 'A', 'A'] binary rank 21
+['AB', 'A'] binary rank 21
+['A', 'AB'] binary rank 21
+['A', 'A'] binary rank 7
+['A', 'B', 'AB', 'A', 'B'] binary rank 225

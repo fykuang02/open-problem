@@ -1,0 +1,1 @@
+64 configurations. Weighted energy identity and forgotten-label count bound passed.

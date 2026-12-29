@@ -1,0 +1,2 @@
+twists 3 doubled dimension 12 operators 8
+intertwining, reflection and second derivative passed

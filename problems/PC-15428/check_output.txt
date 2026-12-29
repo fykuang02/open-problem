@@ -1,0 +1,9 @@
+L 6 states 120 wall 0.64722 plateau -0.20052 root[0,.95] 0.66542 leading 0.55662
+quadratic residual -0.07421, sum of squared local means 0.35830
+conditional large-L coefficient -L*Cbar 0.988000
+L 8 states 120 wall 0.53542 plateau -0.13140 root[0,.95] 0.55507 leading 0.49540
+quadratic residual 0.08408, sum of squared local means 0.15633
+conditional large-L coefficient -L*Cbar 0.988000
+L 10 states 120 wall 0.56167 plateau -0.10993 root[0,.95] 0.48513 leading 0.44241
+quadratic residual 0.00230, sum of squared local means 0.05159
+conditional large-L coefficient -L*Cbar 0.988000

@@ -1,0 +1,3 @@
+integral lower estimate 1439936/175
+forced I exceeds 4647419/106700
+new interval length / old 4

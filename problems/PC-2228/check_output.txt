@@ -1,0 +1,4 @@
+L 3 three twisted-transfer identities passed
+L 4 three twisted-transfer identities passed
+L 5 three twisted-transfer identities passed
+lag-two tests passed, including delayed shift

@@ -1,0 +1,3 @@
+histories 512 nonzero inversion coefficients 232
+forced omitted Hilbert-Schmidt norm 0.00947431
+expansion, support criterion and inversion passed

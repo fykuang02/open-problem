@@ -1,0 +1,3 @@
+Dimer energy -0.3245553203
+edge multiplicity 17280 over 40320 permutations
+maximum replacements under the tested swap 4

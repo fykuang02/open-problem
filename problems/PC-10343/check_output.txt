@@ -1,0 +1,1 @@
+11 cutoff scales, 99 band pairs, 128 triangle lengths passed

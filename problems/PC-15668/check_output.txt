@@ -1,0 +1,7 @@
+transverse overlap 0.013803367
+slow complement separation 0.1514719
+ramp displacement -1.0347515
+epsilon 0.1000 residual/epsilon^2 3.784090
+epsilon 0.0500 residual/epsilon^2 3.394960
+epsilon 0.0250 residual/epsilon^2 3.289294
+epsilon 0.0125 residual/epsilon^2 3.262207
