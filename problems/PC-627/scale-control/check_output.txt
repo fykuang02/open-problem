@@ -1,0 +1,23 @@
+python -I -B -OO check_slabs.py
+(5, 1, 1) exp(K)=(2, 3, 5) cuts=12 insertions=5 exits=6 plane_equalities=2 positive_strict=1 bridge_equalities=9
+(3, 2, 2) exp(K)=(2, 3, 5) cuts=256 insertions=80 exits=48 plane_equalities=16 positive_strict=24 bridge_equalities=0
+(5, 2, 1) exp(K)=(4, 3, 2) cuts=192 insertions=50 exits=40 plane_equalities=8 positive_strict=18 bridge_equalities=0
+
+python -I -B -OO check_contrast.py
+Contrast (5): 2 vertical modes, 4 positive diagonal determinants, axis signs, 4 direct kernel rows
+Walsh expansion: exact partition sum and 50 centered covariance entries
+
+python -I -B -OO check_curvature.py
+Curvature (4)-(5): 80 exact identities and inequalities on five vertices
+
+python -I -B -OO check_torus.py
+Curvature (1): periodic 3x3x3, 134217728 states, 685 classes, 4 coupling triples, 36 exact derivative bounds
+
+python -I -B -OO check_short.py
+Short (9)-(11): 11 starts x 2 offset laws, 121 reciprocal identities
+
+python -I -B -OO check_controls.py
+slabs: 4 deliberate errors rejected at the expected checks
+contrast: 4 deliberate errors rejected at the expected checks
+curvature: 4 deliberate errors rejected at the expected checks
+short: 4 deliberate errors rejected at the expected checks
