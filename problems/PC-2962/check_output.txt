@@ -1,0 +1,8 @@
+d 2 axial 4 two shared 8 second coefficient 5
+d 3 axial 6 two shared 18 second coefficient 8
+d 4 axial 8 two shared 32 second coefficient 12
+d 5 axial 10 two shared 50 second coefficient 17
+d 6 axial 12 two shared 72 second coefficient 23
+d 7 axial 14 two shared 98 second coefficient 30
+d 8 axial 16 two shared 128 second coefficient 38
+d 9 axial 18 two shared 162 second coefficient 47

@@ -1,0 +1,21 @@
+g=0.6000000 b=0.000  lambda=1.74991212  predicted C=0.29472163
+s=0.200  extracted C=0.28529378  residual/s^4=-0.235696
+s=0.100  extracted C=0.29254324  residual/s^4=-0.217839
+s=0.050  extracted C=0.29418804  residual/s^4=-0.213437
+g=0.3200000 b=0.000  lambda=1.31560478  predicted C=-0.05207744
+s=0.200  extracted C=-0.05906734  residual/s^4=-0.174748
+s=0.100  extracted C=-0.05380313  residual/s^4=-0.172569
+s=0.050  extracted C=-0.05250734  residual/s^4=-0.171959
+g=0.3779645 b=0.000  lambda=1.41269630  predicted C=-0.00000000
+s=0.200  extracted C=-0.00770275  residual/s^4=-0.192569
+s=0.100  extracted C=-0.00188772  residual/s^4=-0.188772
+s=0.050  extracted C=-0.00046939  residual/s^4=-0.187757
+g=0.6000000 b=0.550  lambda=1.38381411  predicted C=0.15983393
+s=0.200  extracted C=0.14588180  residual/s^4=-0.348803
+s=0.100  extracted C=0.15651211  residual/s^4=-0.332182
+s=0.050  extracted C=0.15901404  residual/s^4=-0.327958
+g=0.6000000 b=-0.400  lambda=1.97175040  predicted C=0.43188750
+s=0.200  extracted C=0.42647246  residual/s^4=-0.135376
+s=0.100  extracted C=0.43072788  residual/s^4=-0.115962
+s=0.050  extracted C=0.43160942  residual/s^4=-0.111230
+Numerical comparison on the odd two-wall model only.

@@ -1,0 +1,6 @@
+free-segment ratio range 0.6031712 0.9900438
+tilt identities for both signs passed
+r 64 median W/r 5.9726 median W/(r log r) 1.4361
+r 256 median W/r 8.5747 median W/(r log r) 1.5463
+r 1024 median W/r 11.2455 median W/(r log r) 1.6224
+r 4096 median W/r 13.7751 median W/(r log r) 1.6561

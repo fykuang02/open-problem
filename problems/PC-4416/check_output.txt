@@ -1,0 +1,10 @@
+Interval and closure checks at levels 7 through 70 passed.
+k = 7 L = 4 zero short sums over 140 based paths
+k = 7 L = 6 zero short sums over 1142 based paths
+k = 8 L = 4 zero short sums over 184 based paths
+k = 8 L = 6 zero short sums over 1704 based paths
+k = 9 L = 4 zero short sums over 228 based paths
+k = 9 L = 6 zero short sums over 2284 based paths
+k = 15 L = 4 zero short sums over 492 based paths
+k = 15 L = 6 zero short sums over 5764 based paths
+Witnesses at L = 6,8 both have cost 1.

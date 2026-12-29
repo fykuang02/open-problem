@@ -1,0 +1,3 @@
+one-refresh segments verified for lengths 1 through 128
+16 masks, signed derivative l1 norm 2
+polynomial mass coefficients [1, 0, 0, 0, 0]

@@ -1,0 +1,19 @@
+36 to 72 and 72 to 100 at t0: upper defects 0.3478511246914931 0.34
+i | u=p(2n,t) | v=q(n,t) | interpolation B [bounds]
+0 0.01964516 0.117 0.05267555
+1 0.0004626662 0.01250321 0.001035203
+2 1.786076e-07 0.0001095552 3.652307e-07
+3 2.223225e-14 8.015485e-09 4.450733e-14
+4 3.301504e-28 4.283212e-17 6.60302e-28
+5 7.266646e-56 1.22306e-33 1.453329e-55
+tail at step 6: r <= 3.5202767036207546e-111 t = 1568
+All rational comparisons imply gap > 4/25 for even L >= 36 under (S35) and both multiplicity bounds.
+Universal rectangle test. k, B_k bound
+0 1.3478260869565217
+1 1.1712452941745919
+2 0.7378398291968242
+3 0.21580455052852215
+4 0.01576317361487564
+5 8.283492889264383e-05
+tail at step 6: r <= 1.143604242082724e-09
+If the rectangular ratio is at most 3/2 then all later even rings have gap > 3/(10t).

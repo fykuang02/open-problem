@@ -1,0 +1,12 @@
+3 2 complete False vary False gap 0.0018704213 penalty 0.00039645235
+3 2 complete False vary True gap 0.0044708874 penalty 0.0007174321
+3 2 complete True vary False gap 0 penalty 0
+3 2 complete True vary True gap 0 penalty 0
+3 3 complete False vary False gap 0.004569944 penalty 0.00013156345
+3 3 complete False vary True gap 0.0087403851 penalty 0.00019403091
+3 3 complete True vary False gap 0 penalty 0
+3 3 complete True vary True gap 0 penalty 0
+4 3 complete False vary False gap 0.00073204081 penalty 2.912359e-05
+4 3 complete False vary True gap 0.0016406954 penalty 5.1853169e-05
+4 3 complete True vary False gap 0 penalty 0
+4 3 complete True vary True gap 6.7860213e-05 penalty 0

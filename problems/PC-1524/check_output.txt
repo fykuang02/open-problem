@@ -1,0 +1,6 @@
+side 2 gauge signings 8
+side 3 gauge signings 256
+directed splice tests 8192
+square side 8 maximum prefix cut 39
+square side 16 maximum prefix cut 122
+square side 32 maximum prefix cut 287

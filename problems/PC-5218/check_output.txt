@@ -1,0 +1,5 @@
+15 exact drive-epoch laws agree
+n 8 lambda=n/2^n, P(n), P(n-1), residual 0.46091255 0.45489131 0.08419614
+n 16 lambda=n/2^n, P(n), P(n-1), residual 0.48091336 0.48089041 0.03819622
+n 32 lambda=n/2^n, P(n), P(n-1), residual 0.49148002 0.49148002 0.01703995
+n 64 lambda=n/2^n, P(n), P(n-1), residual 0.49593038 0.49593038 0.00813924

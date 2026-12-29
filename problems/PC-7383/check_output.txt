@@ -1,0 +1,2 @@
+Green identities, T, energies 511/128 201013/65536 16253/1024
+center Green, return probability, P(at least 7 departures) 23/13 10/23 1000000/148035889

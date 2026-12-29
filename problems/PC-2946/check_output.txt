@@ -1,0 +1,5 @@
+14 exact quotient Parseval checks on nested integer-bond instances
+projection checks 66729
+100 clipped sum / n^(11/15) 1.688551
+1000 clipped sum / n^(11/15) 1.838273
+10000 clipped sum / n^(11/15) 1.913643

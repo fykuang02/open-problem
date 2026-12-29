@@ -1,0 +1,8 @@
+labelled outcomes checked n=1..9 [2, 2, 4, 6, 10, 16, 26, 42, 68]
+first internal weights 1/4 1/6 1/8
+hole density 0.2 cutoff 70 overlap rate estimate 0.0001152516579
+hole density 0.2 cutoff 120 overlap rate estimate 0.0001152517005
+hole density 0.3 cutoff 70 overlap rate estimate 0.0001560144013
+hole density 0.3 cutoff 120 overlap rate estimate 0.0001560144013
+hole density 0.4 cutoff 70 overlap rate estimate 9.223880416e-05
+hole density 0.4 cutoff 120 overlap rate estimate 9.223880416e-05

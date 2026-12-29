@@ -1,0 +1,4 @@
+stage 2 power 2 classes 36 inner product 2/25
+stage 3 power 2 classes 117 inner product -1/63
+stage 3 power 3 classes 3429 inner product 5/441
+checked 603 missing-linear-term approximation errors

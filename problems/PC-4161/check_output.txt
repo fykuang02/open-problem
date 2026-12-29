@@ -1,0 +1,4 @@
+thresholds -1 -0.75 Fejer order 101 grid outer error 0.0123737
+thresholds -0.5 -0.4375 Fejer order 403 grid outer error 0.0238748
+thresholds -0.25 -0.234375 Fejer order 1609 grid outer error 0.0250346
+exact recursion checks 3000
