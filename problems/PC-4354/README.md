@@ -11,7 +11,7 @@ The H3, H6, H7, H11, H14, H15, H16, H17, H19 and H20 results address separate bl
 | H7 | [Two-particle charge gap at most 9.14 at U/t = 8 and quadratic weak-coupling bound](H7/README.md) | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | H11 | [Open 8 by 8 ground energy above −0.808900 per site at U/t = 8](H11/README.md) | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | H14 | [Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4](H14/README.md) | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
-| H15 | [D-wave pair amplitudes below 0.37820 and 0.16173 at diagonal hopping −0.2](H15/README.md) | Prepared |
+| H15 | [D-wave pair amplitudes below 0.37820 and 0.16173 at diagonal hopping −0.2](H15/README.md) | [#13479](https://github.com/OpenRSI-Foundation/physics-commons/issues/13479) |
 | H16 | [Adjacent charge-sector gaps at U/t ≥ 11.996](H16/README.md), including [flat U(2) links](H16/flat/README.md) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) · [Addendum](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152#issuecomment-8117822212) |
 | H17 | [Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound](H17/submission/README.md) | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | H17 · waves | [Sharp long-wavelength charge bound and a dilute-hole criterion for coexistence](H17/long-wavelength/README.md) | [#10623](https://github.com/OpenRSI-Foundation/physics-commons/issues/10623) |
