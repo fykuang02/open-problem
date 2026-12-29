@@ -1,0 +1,71 @@
+Python 3.14.0 NumPy 2.4.3 Numba 0.67.0
+
+$ python -IBSO check_density.py
+PASS Machin enclosure of pi with width 10^-30
+s = 4731191615850733211/40000000000000000000, 10^25*(7/8 - n_free(-2s)) in [-3302, -3301]
+s = 29569947599067082569/250000000000000000000, 10^25*(7/8 - n_free(-2s)) in [5243, 5244]
+PASS 0.118279790396268330275 < -mu_free/2 < 0.118279790396268330276
+
+$ python -IBSO verify_h18.py
+PASS 3.14159 < pi < 3.14160
+PASS patch angles, slope and cross-axis elliptic arguments
+PASS same-axis upper bounds 0.2212 and 0.2960
+PASS cross lower sum 10562289827/32000000000 > 0.3300
+PASS thermal margins, negative Rayleigh quotient below -0.00103
+PASS free and interacting density 7/8 chemical-potential window
+
+$ python -IBSO check_pressure.py
+PASS Machin enclosure of pi with width 10^-30
+s = 4731191615850733211/40000000000000000000, 10^25*(7/8 - n_free(-2s)) in [-3302, -3301]
+s = 29569947599067082569/250000000000000000000, 10^25*(7/8 - n_free(-2s)) in [5243, 5244]
+PASS 0.118279790396268330275 < -mu_free/2 < 0.118279790396268330276
+PASS interaction and entropy cost < 17/10^6
+PASS trial gain >= 19576/10^9
+PASS -0.25 < mu < -0.224 at density 7/8, U <= 0.006, T <= 0.0001
+
+$ python -IBSO check_fluctuation.py
+PASS Machin enclosure of pi with width 10^-30
+s = 4731191615850733211/40000000000000000000, 10^25*(7/8 - n_free(-2s)) in [-3302, -3301]
+s = 29569947599067082569/250000000000000000000, 10^25*(7/8 - n_free(-2s)) in [5243, 5244]
+PASS 0.118279790396268330275 < -mu_free/2 < 0.118279790396268330276
+PASS interaction and entropy cost < 17/10^6
+PASS trial gain >= 19576/10^9
+PASS -0.25 < mu < -0.224 at density 7/8, U <= 0.006, T <= 0.0001
+PASS shell volumes and centered interaction coefficient 4
+PASS supporting chemical potential bound 26 U^2 + 34 T^2
+
+$ python -IBSO check_bcs.py
+PASS 3.14159 < pi < 3.14160
+PASS patch angles, slope and cross-axis elliptic arguments
+PASS same-axis upper bounds 0.2212 and 0.2960
+PASS cross lower sum 10562289827/32000000000 > 0.3300
+PASS thermal margins, negative Rayleigh quotient below -0.00103
+PASS free and interacting density 7/8 chemical-potential window
+PASS cross-shell margin and exponent coefficient 971
+PASS normal-state thermal correction and 0.03 condensation coefficient
+PASS integrated one-spin Lindhard norm less than one
+
+$ python -IBSO check_dynamic.py
+PASS static one-spin response below 6
+PASS squared DOS and one-spin surface mass below 1/4
+PASS mean transfer error at most 12 times frequency for |Omega| <= 1/256
+PASS Hilbert-Schmidt error at most 6 times |Omega|^(1/4)
+
+$ python -IBSO audit_legs.py
+PASS 45 exact Grassmann checks: 5 shell schedules x 3 pair choices x 3 absorption fractions
+
+$ python -IBO check_spectrum.py
+octant panels, subintervals, transfers 768 256 4718592
+upper HS numerators in units 1e-6 (A1 residual, B1 residual, B2 residual, A2, odd residual, B1 full)
+[3024, 2212, 2529, 3040, 3894, 9059]
+negative harmonic Rayleigh lower numerator in units 1e-6 7577
+PASS: one simple leading B1g mode (-9059,-7577) and remainder > -3894, units 1e-6.
+
+$ python -IBSO check_exponential.py
+PASS reciprocal exclusions: 2b >= 2/25, 4b >= 4/25 in torus max distance
+PASS six-leg dimensions and two geometric sums
+PASS effective even BCS endpoints 132 and 328
+PASS normalized error <= 11599999588000003/19999999200000006000000 < 1/1000000
+PASS leading interval (-9060,-7576), complement > -3895, gap > 3681 (1e-6)
+This checks implications of analytical estimates, not values of a or T1.
+PASS: nine finite checks completed. The analytic arguments need separate review.

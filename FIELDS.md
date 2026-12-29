@@ -350,6 +350,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
 | [PC-4354 H5](problems/PC-4354/H5/README.md) | H5 d-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes | [#13515](https://github.com/OpenRSI-Foundation/physics-commons/issues/13515) |
 | [PC-4354 H15](problems/PC-4354/H15/README.md) | H15 d-wave pair amplitudes A(0,0) &lt; 0.37820 and A(0,π) &lt; 0.16173 at t' = -0.2 | [#13479](https://github.com/OpenRSI-Foundation/physics-commons/issues/13479) |
+| [PC-4354 H18](problems/PC-4354/H18/README.md) | Leading d-wave mode of the irreducible pair vertex at filling 7/8 | Prepared |
 | [PC-4354 H19](problems/PC-4354/H19/README.md) | Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8 | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
 | [PC-4356](problems/PC-4356/README.md) | Pair addition and removal spectra that distinguish slow transverse singlet powers on eight-leg cylinders | [#10804](https://github.com/OpenRSI-Foundation/physics-commons/issues/10804) |
