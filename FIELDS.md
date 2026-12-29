@@ -1027,7 +1027,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-13343](problems/PC-13343/README.md) | A uniform binding interval and a two-sided logarithmic energy estimate | Prepared |
 | [PC-13989](problems/PC-13989/README.md) | Predicting the second synthetic-spin Bragg curvature from the stationary line | Prepared |
 | [PC-14523](problems/PC-14523/README.md) | Four-pulse lower bounds for resolved axial modes of a free dipolar droplet | [#12039](https://github.com/OpenRSI-Foundation/physics-commons/issues/12039) |
-| [PC-14525](problems/PC-14525/revision-11996/README.md) | Finite-size limits of transverse instability and release tests for NaCs rows | [#11996](https://github.com/OpenRSI-Foundation/physics-commons/issues/11996) |
+| [PC-14525](problems/PC-14525/revision-11996-v2/README.md) | Depth and tail sensitivity of a rigid-profile test for NaCs droplet rows | [#11996](https://github.com/OpenRSI-Foundation/physics-commons/issues/11996) |
 | [PC-15729](problems/PC-15729/README.md) | Counting the additional soft phonons conditional on a trimer | Prepared |
 | [PC-15731](problems/PC-15731/README.md) | A finite-time center-of-mass test and low-frequency resonance bounds for swept droplet chains | [#12003](https://github.com/OpenRSI-Foundation/physics-commons/issues/12003) |
 | [PC-91275](problems/PC-91275/README.md) | An excitation compactness criterion and a square-root separation error for the resonant impurity | [#13682](https://github.com/OpenRSI-Foundation/physics-commons/issues/13682) |
@@ -1052,7 +1052,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1345](problems/PC-1345/README.md) | Two replica tests and the endpoint of the matched overlap law | Prepared |
 | [PC-1862](problems/PC-1862/README.md) | A pair of static shear statistics that identifies every rate in a reversible-base flow model | Prepared |
 | [PC-1907](problems/PC-1907/README.md) | Shear advection splits the response of a single plastic event into two Kelvin-mode tails | [#13929](https://github.com/OpenRSI-Foundation/physics-commons/issues/13929) |
-| [PC-3569](problems/PC-3569/revision-12058/README.md) | Exact tiling and loss of rigidity under independent diameters on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
+| [PC-3569](problems/PC-3569/revision-12058-v2/README.md) | Independent diameters localize first compression to a bounded force network on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
 | [PC-3910](problems/PC-3910/README.md) | A signed stress-transfer certificate for band location and a threshold-swap test at intermediate drive range | [#13995](https://github.com/OpenRSI-Foundation/physics-commons/issues/13995) |
 | [PC-3911](problems/PC-3911/README.md) | A misalignment phase and two radial zeros in the seventh displacement harmonic of a plastic disk | [#13993](https://github.com/OpenRSI-Foundation/physics-commons/issues/13993) |
 | [PC-3912](problems/PC-3912/README.md) | A logarithmic persistence scale for predicting the first irreversible cluster from local shear | [#13992](https://github.com/OpenRSI-Foundation/physics-commons/issues/13992) |

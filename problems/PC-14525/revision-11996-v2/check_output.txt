@@ -1,0 +1,10 @@
+10^4 times enclosures of L and T: (59443, 60626) (52704, 59714)
+10^4 times enclosures of L and T: (34009, 84879) (-609579, 176138)
+Transverse moment test, v and u 0.7687091778961712 1.0046316434397204
+Population ratio 1 minimum threshold 2128/425 5.007058823529412
+Undamped e-folding upper limit (ms) 8
+Population ratio 6/5 minimum threshold 2660/781 3.4058898847631243
+Undamped e-folding upper limit (ms) 27
+ms 15 10^4 times b interval (16793, 16911) gain lower bound rounded down at 0.01 5.47
+ms 20 10^4 times b interval (20309, 20504) gain lower bound rounded down at 0.01 7.79
+ms 25 10^4 times b interval (23960, 24227) gain lower bound rounded down at 0.01 10.19
