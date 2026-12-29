@@ -1,0 +1,2 @@
+sites, rows, bond occurrences 12 4096 16
+upper bound on average W in thousandths 2222

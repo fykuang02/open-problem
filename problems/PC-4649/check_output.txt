@@ -1,0 +1,4 @@
+integer interval systems checked 10000
+sign 1 beta 3 ranges [(0, 0), (4, 4), (1, 7), (4, 4), (0, 0)]
+sign -1 beta 3 ranges None
+sign -1 beta 5 ranges [(0, 0), (0, 0), (0, 5), (0, 0), (0, 0)]

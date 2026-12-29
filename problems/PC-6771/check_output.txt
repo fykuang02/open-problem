@@ -1,0 +1,7 @@
+matched logistic slopes passed
+off-axis ratio 0.94444444
+Gaussian ratios 1.00000000 0.99156506
+width 1 ratio 1.0000000
+width 0.1 ratio 0.5000000
+width 0.01 ratio 0.0833333
+width 0.001 ratio 0.0089286

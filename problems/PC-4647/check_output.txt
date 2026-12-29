@@ -1,0 +1,3 @@
+graphs tested 1024
+slip coefficients [2, 1]
+quadratic tests 169

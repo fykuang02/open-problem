@@ -1,0 +1,15 @@
+k,d,max log bound/d plus v/4 on grid 1 5 -8.66157
+k,d,max log bound/d plus v/4 on grid 1 10 -8.92535
+k,d,max log bound/d plus v/4 on grid 1 100 -9.40107
+k,d,max log bound/d plus v/4 on grid 1 1000 -9.73531
+k,d,max log bound/d plus v/4 on grid 1 1000000 -10.29204
+k,d,max log bound/d plus v/4 on grid 2 5 -8.74837
+k,d,max log bound/d plus v/4 on grid 2 10 -9.01412
+k,d,max log bound/d plus v/4 on grid 2 100 -9.45629
+k,d,max log bound/d plus v/4 on grid 2 1000 -9.75197
+k,d,max log bound/d plus v/4 on grid 2 1000000 -10.23028
+k,d,max log bound/d plus v/4 on grid 3 5 -8.72088
+k,d,max log bound/d plus v/4 on grid 3 10 -8.95161
+k,d,max log bound/d plus v/4 on grid 3 100 -9.32683
+k,d,max log bound/d plus v/4 on grid 3 1000 -9.5874
+k,d,max log bound/d plus v/4 on grid 3 1000000 -10.00656

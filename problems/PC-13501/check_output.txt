@@ -1,0 +1,9 @@
+Coulomb 128 gain 1.3630882 log-slope 0.3181719
+Coulomb 512 gain 1.8042398 log-slope 0.3183012
+Coulomb 2048 gain 2.2455035 log-slope 0.3183093
+gate 128 gain 0.3956968 log-slope 0.0795688
+gate 512 gain 0.5060071 log-slope 0.0795769
+gate 2048 gain 0.6163244 log-slope 0.0795774
+compensated 128 gain 0.3296503 log-slope -0.0000000
+compensated 512 gain 0.3296503 log-slope -0.0000000
+compensated 2048 gain 0.3296503 log-slope -0.0000000

@@ -1,0 +1,2 @@
+common classes 4 local stabilizer order 4
+equiprobable label support [0, 6, 11, 13]

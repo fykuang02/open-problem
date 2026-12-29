@@ -1,0 +1,5 @@
+half-filled tile density (NN only) -1.1243694701436884
+upper bound using pi < 22/7 -1.199886890331439
+AF cosine moment and half-zone fraction 0.41441666666666666 0.28215602836879433
+spiral bound with eps <= 0.0004 1.1961241134751772
+max local hole density floor at zero defect 0.20533333333333334

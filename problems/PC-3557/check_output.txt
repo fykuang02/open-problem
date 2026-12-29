@@ -1,0 +1,5 @@
+d, r, R, transverse, quadratic force 2 24/47 32/33 33/16 2209/512
+d, r, R, transverse, quadratic force 3 48/71 72/73 73/36 5041/1728
+d, r, R, transverse, quadratic force 8 2016/2297 512/513 513/256 5276209/2752512
+d, r, R, transverse, quadratic force 25 3900/4061 5000/5001 5001/2500 16491721/10156250
+checked 2 through 25

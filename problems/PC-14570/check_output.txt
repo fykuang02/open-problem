@@ -1,0 +1,4 @@
+Ising D^2 4 fixed [2]
+neutral stack D^2 8 fixed [(2, 0), (2, 1)]
+Abelian D^2 4 fixed []
+Abelian Hall -1 filling residue 1

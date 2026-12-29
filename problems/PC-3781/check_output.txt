@@ -1,0 +1,6 @@
+level, packing words, l1 commutator 0 1 0
+level, packing words, l1 commutator 1 25 6
+level, packing words, l1 commutator 2 150 8
+level, packing words, l1 commutator 3 200 0
+level, packing words, l1 commutator 4 25 0
+level, packing words, l1 commutator 5 1 0

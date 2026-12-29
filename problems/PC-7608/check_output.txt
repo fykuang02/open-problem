@@ -1,0 +1,4 @@
+verified sectors 28
+trial energy density -1.5210743130
+field lower bound -7229/500
+upper bound on m_s 12937/30000 0.43123333333333336

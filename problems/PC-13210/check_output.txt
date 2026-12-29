@@ -1,0 +1,2 @@
+projector frequencies checked 4
+quadratic comparisons 256

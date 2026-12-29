@@ -1,0 +1,3 @@
+copies 1  entropy/N 0.204702114  var/N 0.000860160  mean phi 0.661391835
+copies 2  entropy/N 0.102351057  var/N 0.001720320  mean phi 0.661407952
+residual 0.020000000
