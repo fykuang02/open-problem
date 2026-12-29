@@ -1,0 +1,19 @@
+$ python -IBO verify.py
+PASS  six modes, 72 CAR identities, parity, nested commutator
+PASS  Hermitian 64 x 64 polynomial over Z[sqrt(5)], interaction < 813/200
+PASS  all-q Fourier moments and homogeneous deficit
+PASS  complex pair example, 12 Majoranas, 144 slot tests and odd CAR
+PASS  C_mu < 29/4, higher commutator coefficient, tower overlap
+PASS  optional H3/H13 chords, C_mu < 6, all-orbital transfer
+
+$ python -IBO audit_matrix.py
+-1 all leading minors positive; determinant = 696012235236532343703865572271392314458731979091937563043075259609363142924120047121395885586984798665284879857886803670196124516108579328570776073668344092394928448364496254362165927886962890625
+1 all leading minors positive; determinant = 696012235236532343703865572271392314458731979091937563043075259609363142924120047121395885586984798665284879857886803670196124516108579328570776073668344092394928448364496254362165927886962890625
+characteristic polynomial = z**8*(z - 5)**6*(z - 4)**6*(z - 1)**6*(z + 1)**6*(z + 4)**6*(z + 5)**6*(z**2 - 12*z - 69)**2*(z**2 + 12*z - 69)**2*(z**3 - 12*z**2 - 84*z + 240)**2*(z**3 + 12*z**2 - 84*z - 240)**2
+isolating intervals near top root ((39297/2417, 8048/495), 1)
+Laurent average over momentum and deficit PASS
+
+$ python -IBO audit_clifford.py
+PASS 36 mixed and 36 pure CAR, signed parity, 144 Q pairs and 144 exterior replacements
+PASS 30 directions and 435 sums span all quadratic tests for complex skew F on 6 orbitals
+PASS density, rotation norm, and single plus double replacements in all 1395 second derivatives
