@@ -1,0 +1,13 @@
+Bounded state, raw strengths. Mixture minus original ratio. One SE, paired by chain.
+AB    charge (2,0) S=0.2597329 shift=+0.0002736 (0.0002405) z=+1.14
+AB    charge (0,2) S=0.0761416 shift=+0.0001248 (0.0001267) z=+0.99
+AB    spin   (7,8) S=4.2434665 shift=-0.0012950 (0.0017870) z=-0.72
+AB    spin   (8,7) S=0.5181397 shift=+0.0003124 (0.0005933) z=+0.53
+diag  charge (2,0) S=0.2426284 shift=-0.0002042 (0.0003546) z=-0.58
+diag  charge (0,2) S=0.0786572 shift=+0.0001987 (0.0001924) z=+1.03
+diag  spin   (7,8) S=4.1823642 shift=-0.0013097 (0.0027049) z=-0.48
+diag  spin   (8,7) S=0.5491708 shift=-0.0009566 (0.0010577) z=-0.90
+diag2 charge (2,0) S=0.2533178 shift=+0.0007207 (0.0003616) z=+1.99
+diag2 charge (0,2) S=0.0818817 shift=+0.0004808 (0.0002372) z=+2.03
+diag2 spin   (7,8) S=4.2359265 shift=-0.0001763 (0.0026968) z=-0.07
+diag2 spin   (8,7) S=0.5377753 shift=+0.0010926 (0.0009491) z=+1.15

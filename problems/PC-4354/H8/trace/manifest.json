@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-29T16:23:50.557Z",
+  "ended": "2026-12-29T16:58:10.517Z",
+  "events": 36,
+  "events_with_time": 36,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected primary-session excerpts. User messages, private data, unrelated tasks and parallel sessions are omitted.",
+    "Some calls and outputs are partial or omitted. Includes exploratory attempts. The pinned code supersedes early versions."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "call IDs": "local sequence",
+    "tool wrappers": "research excerpts only"
+  },
+  "sources": [
+    {
+      "name": "H8-public-extract.jsonl",
+      "sha256": "2823b7d84f5660ea22b7a5853722ce2c5b143c6695ac6bdeec7698566f3652f6",
+      "records": 36
+    }
+  ]
+}
