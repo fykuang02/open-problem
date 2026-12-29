@@ -1,0 +1,2 @@
+multiplicity 10 27 mean 0.1 all 15 bonds
+disjoint covariance -0.08666667 matches overlap correction

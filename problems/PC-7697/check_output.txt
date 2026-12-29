@@ -1,0 +1,3 @@
+22/25 lower bound rounded down to millionths 32137
+89/100 lower bound rounded down to millionths 254900
+93/100 lower bound rounded down to millionths 816428

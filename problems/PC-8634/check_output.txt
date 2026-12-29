@@ -1,0 +1,2 @@
+absolute summed-gap derivative on truncated arms 1.585709e-10
+four-mode CAR identity, pole amplitudes and commutator derivative passed

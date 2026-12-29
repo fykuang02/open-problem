@@ -1,0 +1,3 @@
+worst finite-D ratio and dimension (Fraction(249963209318049747, 250000000000000000), 30)
+failed []
+large-D singleton bound / alpha 124885518873209913/125000000000000000

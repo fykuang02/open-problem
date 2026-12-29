@@ -1,0 +1,2 @@
+ordered gaps 12 round-trip error < 1e-7
+uncoupled chain abstains

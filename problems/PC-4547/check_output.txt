@@ -1,0 +1,5 @@
+inverse and boundary resolvent checked on 4 chains
+M 1 scaled onset, width/transport, width/ramp 1.227946 1.000001 0.195434
+M 5 scaled onset, width/transport, width/ramp 0.721429 5.0 0.574095
+M 50 scaled onset, width/transport, width/ramp 0.693147 50.0 5.51589
+M 500 scaled onset, width/transport, width/ramp 0.693147 500.0 55.1589

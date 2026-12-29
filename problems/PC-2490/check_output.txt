@@ -1,0 +1,3 @@
+U, pair grid full, bubble, continuum margin 2.0 45.1597644 106.4979824 0.777671
+U, pair grid full, bubble, continuum margin 6.0 102.6344235 316.8869087 1.9518227
+U, pair grid full, bubble, continuum margin 12.0 107.2638898 428.4425452 0.5154821

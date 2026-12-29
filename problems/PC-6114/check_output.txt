@@ -1,0 +1,5 @@
+43 finite second moment
+172 infinite second moment
+344 infinite second moment
+collision stretch threshold in (1.11010, 1.11011)
+weight tail index at stretch 9/8 in (1.742, 1.743)

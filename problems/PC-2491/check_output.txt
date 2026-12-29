@@ -1,0 +1,6 @@
+L 4 k/pi False upper coefficient relative to n/2 0.5655946
+L 4 k/pi True upper coefficient relative to n/2 1.2420016
+L 6 k/pi False upper coefficient relative to n/2 0.5683016
+L 6 k/pi True upper coefficient relative to n/2 1.2471322
+L 8 k/pi False upper coefficient relative to n/2 0.5683283
+L 8 k/pi True upper coefficient relative to n/2 1.2471848

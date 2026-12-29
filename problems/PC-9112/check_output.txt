@@ -1,0 +1,2 @@
+frustrated-arm tests: 192
+increasing events: 168 parameter pairs: 6 all comparisons passed

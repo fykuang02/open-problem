@@ -1,0 +1,2 @@
+two adjacent squares, 64 environments, 3 root strengths
+threshold, gauge and density tests passed: 1152

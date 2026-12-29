@@ -1,0 +1,2 @@
+Sector ranks checked: 42638 including ties: 0
+First stable squared radius matched on all nine sizes.
