@@ -1,0 +1,44 @@
+python -I -B audit_angles.py
+High-temperature match for 3D cube 729
+High-temperature match for free lattice 1 (3, 4) (5, 6) 81
+High-temperature match for free lattice 2 (3, 2) (1, 0) 225
+High-temperature match for free lattice 2 (3, 2) (0, 1) 225
+12-site spin enumeration, conditional variance and triangle 49140 34992
+High-temperature match for periodic lattice 144
+FK reflection 384 strict 48 counterexamples for unpaired bond 12
+Absolute-coordinate endpoints 11520
+Lagrange absolute sums 227692
+
+python -I -B audit_heat.py
+weights 2 3 2 sections 5 axial checks 34200 indefinite first separation 5 rejected uncorrected 1954
+weights 3 2 5 sections 5 axial checks 34200 indefinite first separation 5 rejected uncorrected 5770
+weights 2 3 23 sections 5 axial checks 34200 indefinite first separation 5 rejected uncorrected 6082
+overcover cases 5
+
+python -I -B audit_levels.py
+fixed-ray models 2 two-filter checks 18
+band kernel samples 3420
+
+python -I -B check_dense.py
+12-site spin enumeration, conditional variance and triangle 49140 34992
+integer interpolation subsets 187806
+dyadic endpoint gaps 136776
+
+python -I -B check_mirrors.py
+sides (5, 3) coeff (1, 0) reflection tests 104 strict 39 on plane 43 sign tests 225 triangle 216 diagonal 34 PSD matrices 3
+sides (5, 3) coeff (0, 1) reflection tests 104 strict 44 on plane 43 sign tests 225 triangle 216 diagonal 22 PSD matrices 3
+sides (3, 3, 3) coeff (5, 7, 2) reflection tests 486 strict 216 on plane 243 sign tests 729 triangle 512 diagonal 42 PSD matrices 7
+
+python -I -B check_projections.py
+displacement identities 12 filter subset checks 49128
+joint height projections 90 wrong phase rejections 48
+band kernel comparisons 880
+
+python -I -B check_signed.py
+finite signed DFT tests 36 wrong-index rejections 24
+distinct ordered gap pairs 73563
+
+python -I -B check_tangent.py
+dyadic cells 511 reversed-slope rejections 453
+projection windows 45
+normal decompositions 3125

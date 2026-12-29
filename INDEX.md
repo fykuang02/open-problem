@@ -28,6 +28,11 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-627 bond identities](problems/PC-627/mixed-comparison/contacts.md) | Statistical physics | A squared translation bound and the contribution fixed by bond identities | [#13970](https://github.com/OpenRSI-Foundation/physics-commons/issues/13970) |
 | [PC-627 energy annuli](problems/PC-627/mixed-comparison/spatial.md) | Statistical physics | Energy covariance bounds after deleting a growing neighbourhood | [#13971](https://github.com/OpenRSI-Foundation/physics-commons/issues/13971) |
 | [PC-627 sixth deficit](problems/PC-627/mixed-comparison/field.md) | Statistical physics | A stronger power and a two-sided estimate for the sixth cumulant deficit | [#13972](https://github.com/OpenRSI-Foundation/physics-commons/issues/13972) |
+| [PC-627 reflected response](problems/PC-627/box-comparison/mirrors.md) | Statistical physics | Pointwise reflection inequality for a symmetrized local energy insertion | Prepared |
+| [PC-627 dense boxes](problems/PC-627/box-comparison/dense.md) | Statistical physics | A reflected diagonal or all coordinate signs on distant boxes | Prepared |
+| [PC-627 two-axis escape](problems/PC-627/box-comparison/escape.md) | Statistical physics | Mixed response on two prescribed axes and independent susceptibility levels | Prepared |
+| [PC-627 signed boxes](problems/PC-627/box-comparison/signed.md) | Statistical physics | Bounds for signed energy insertions on boxes and joint height sums | Prepared |
+| [PC-627 critical chords](problems/PC-627/box-comparison/tangent.md) | Statistical physics | Logarithmic bound on the sum of layer costs along critical chords | Prepared |
 | [PC-628](problems/PC-628/README.md) | Statistical physics | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-635](problems/PC-635/README.md) | Statistical physics | A common first correction in total variation for arbitrary ergodic Heisenberg phases | [#12247](https://github.com/OpenRSI-Foundation/physics-commons/issues/12247) |
 | [PC-698](problems/PC-698/README.md) | Nonlinear dynamics | Extensive multimode periodic data without upper-band thermalization at arbitrarily small mean energy | [#5626](https://github.com/OpenRSI-Foundation/physics-commons/issues/5626) |
