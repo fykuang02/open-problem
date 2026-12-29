@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Problem index](INDEX.md) · [Releases](VERSIONS.md)
 
-Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The PC-4354 submissions and local drafts appear separately.
+Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The seventeen submissions for PC-4354 appear separately.
 
 ## Statistical physics
 
@@ -390,7 +390,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H17 · waves](problems/PC-4354/H17/long-wavelength/README.md) | Sharp long-wavelength charge bound and a dilute-hole criterion for coexistence | [#10623](https://github.com/OpenRSI-Foundation/physics-commons/issues/10623) |
 | [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | [PC-4354 H11](problems/PC-4354/H11/README.md) | Open 8 by 8 ground energy above −0.808900 per site at U/t = 8 | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
-| [PC-4354 H13](problems/PC-4354/H13/README.md) | Infinite square-lattice energy below −0.731892 at filling 7/8 and U/t = 8 | Prepared |
+| [PC-4354 H13](problems/PC-4354/H13/README.md) | Infinite square-lattice energy below −0.731892 at filling 7/8 and U/t = 8 | [#13792](https://github.com/OpenRSI-Foundation/physics-commons/issues/13792) |
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
 | [PC-4354 H5](problems/PC-4354/H5/README.md) | H5 d-wave pair spectral weight and ordered low-energy states on weakly linked plaquettes | [#13515](https://github.com/OpenRSI-Foundation/physics-commons/issues/13515) |
 | [PC-4354 H15](problems/PC-4354/H15/README.md) | H15 d-wave pair amplitudes A(0,0) &lt; 0.37820 and A(0,π) &lt; 0.16173 at t' = -0.2 | [#13479](https://github.com/OpenRSI-Foundation/physics-commons/issues/13479) |
