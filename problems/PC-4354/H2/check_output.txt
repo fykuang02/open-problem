@@ -1,0 +1,67 @@
+== check_energy ==
+Wick lower bound -0.7017570745
+required deficit intercept 1.8669736183
+1 paired blocks -0.7099383545 active modes 4 -0.7099562193
+2 paired blocks -0.7181131923 active modes 8 -0.7181475466
+4 paired blocks -0.7344439588 active modes 16 -0.7345072891
+6 paired blocks -0.7507490951 active modes 24 -0.7508362759
+7 paired blocks -0.7588918974 active modes 28 -0.7589891637
+required effective dimension 28.5452627070
+== check_pairs ==
+equality x1: Fock support 2, deficit 1/2, R 1
+equality x2: Fock support 4, deficit 1, R 2
+equality p=9/25: Fock support 4, deficit 12/25, R 576/625
+complex r=1: Fock support 28, deficit 1264469/16993200, R 159/175
+complex r=2: Fock support 70, deficit 18455125/204573852, R 18976/19663
+complex r=3: Fock support 28, deficit 3398717/66441100, R 872592/1092025
+large R: Fock support 70, deficit 41305/249696, R 2
+overlapping supports: Fock support 210, deficit 8337653869/136030330800, R 1513871/1482975
+fixed core and vacancy: Fock support 66, deficit 2525/30258, R 1600/1681
+== check_overlap ==
+full square: leaves 14875 max depth 14
+1 AGPs -0.7082809727
+2 AGPs -0.7147434727
+3 AGPs -0.7212059727
+4 AGPs -0.7276684727
+5 AGPs -0.7341309727
+6 AGPs -0.7405934727
+7 AGPs -0.7470559727
+8 AGPs -0.7535184727
+9 AGPs -0.7599809727
+== audit_overlap ==
+direct pair inequality, leaves 5371 max depth 14
+== check_ten ==
+full square: leaves 15229 max depth 17
+1 AGPs -0.7075372227
+2 AGPs -0.7132559727
+3 AGPs -0.7189747227
+4 AGPs -0.7246934727
+5 AGPs -0.7304122227
+6 AGPs -0.7361309727
+7 AGPs -0.7418497227
+8 AGPs -0.7475684727
+9 AGPs -0.7532872227
+10 AGPs -0.7590059727
+== audit_ten ==
+ten factors, intervals 5443 max binary depth 32
+== check_compression ==
+upper bounds, single and pair (rounded up) 360195645 360817196 in units 1e-9
+41 active spin orbitals, lower bound -0.7595734807
+== check_cubic ==
+upper bounds, single and pair (rounded up) 353334848 353770076 in units 1e-9
+42 active spin orbitals, lower bound -0.7600242926
+== audit_compression ==
+singular sum a_i 288/625 sum S_x 288/625
+dense sum a_i 622868563543/8659457280000 sum S_x 481717087409/2886485760000
+41 modes: single 720314615397199/2000000000000000 pair 288479992708357/800000000000000 leaves 42127
+local Bernstein leaves 32
+42 modes: single 3533185204962111/10000000000000000 pair 3539998770559021/10000000000000000 leaves 13765
+== check_two ==
+two determinants: 72 rational marginal comparisons
+two determinants -0.7330070745
+combined allowance 14.88 -0.7600711676
+== check_mask ==
+ensemble < 882122/1000000000
+two-state coefficient < 3461574/1000000000
+m=159, tr(D^2)=1024, tr(D^4)=9216, denominator=1302528
+All 11 finite checks passed.

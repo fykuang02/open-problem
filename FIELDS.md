@@ -354,6 +354,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4267](problems/PC-4267/README.md) | A quantitative spin constraint on charge-stripe scaling at one-eighth doping | Prepared |
 | [PC-4351](problems/PC-4351/README.md) | A negative symmetrized-noise integral forced by early retarded diffusion | [#6136](https://github.com/OpenRSI-Foundation/physics-commons/issues/6136) |
 | [PC-4352](problems/PC-4352/revision-12081/README.md) | A two-wave-number test at z = 2 and the role of thermal-time amplitude bounds | [#12081](https://github.com/OpenRSI-Foundation/physics-commons/issues/12081) |
+| [PC-4354 H2](problems/PC-4354/H2/README.md) | Energy exclusions for number-projected pairs, two determinants and 42 active spin orbitals | Prepared |
 | [PC-4354 H6 v1](versions/PC-4354/H6/v1/README.md) | H6 — uniform d-wave pair decay with exponent 1/4 for T ≥ 151π/1600 | [#5393](https://github.com/OpenRSI-Foundation/physics-commons/issues/5393) |
 | [PC-4354 H6 v2](versions/PC-4354/H6/v2/README.md) | H6 eight-site bound for d-wave decay at T &gt;= 0.284703 | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | [PC-4354 H6 v3](problems/PC-4354/H6/spin-window/README.md) | H6 pair decay for a positive spin-polarization window at T &gt;= 0.24983 | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
