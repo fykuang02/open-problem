@@ -24,6 +24,12 @@ $$
 
 where $D(u)=0.23+[F(\max(u,12))-F(12)]/2$ and $F(s)=s+16/(s+5/s+\sqrt{(s+5/s)^2+16})$. By summation all ground states of the uncentered model at $|\mu-U/2|<tD(u)$ have $V$ particles. The result concerns fixed total number. General links can mix the two spin labels, and we make no claim for fixed spin imbalance or nonidentity plaquette products.
 
+## Boundary twists and comparison
+
+Flatness implies that the two cycle holonomies based at the same site commute. Their commutator is the holonomy around the boundary of a cut fundamental square, a product of transported elementary plaquettes, all equal to the identity. Parallel transport on the cut square gives site frames making all interior links trivial. The jumps at opposite sides are the two constant commuting holonomies, up to the convention for cycle orientation. A single global change of spin basis simultaneously diagonalizes both unitaries. Thus each spin species in that basis has an independent boundary phase in each direction. The on-site charge and interaction are unchanged. The bound is uniform in these spin-dependent twists and still minimizes over all spins at fixed total charge.
+
+As pointed out in [the maintainer's comparison](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152#issuecomment-8167036070), [#5875](https://github.com/OpenRSI-Foundation/physics-commons/issues/5875) already treats arbitrary scalar hopping phases at $U/t\ge14.7$. For scalar boundary twists the improvement here is the interval $11.996\le U/t<14.7$ on the indicated tori and the adjacent-sector estimate. The flat-link argument does not cover nonzero plaquette flux below $14.7$ or establish a bound at fixed spin imbalance. The hypotheses on $L$ and all constants above are unchanged.
+
 ## Proof
 
 **Charge symmetry.** Compose particle-hole conjugation with complex conjugation in the occupation basis. The resulting antiunitary takes $c_{x\alpha}$ to $(-1)^{x_1+x_2}c_{x\alpha}^\dagger$. The two signs on a bond have product $-1$, including across seams. Anticommutation at distinct sites therefore sends $c_x^\dagger A_{xy}c_y$ to $c_y^\dagger A_{xy}^\dagger c_x$. The onsite term is invariant and the charge changes sign.

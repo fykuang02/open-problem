@@ -1,5 +1,7 @@
 # PC-4572 · Energy-resolved orbit weight and variance-matched controls in finite spin-one rings
 
+> **Scope correction, 29 December 2026.** The original counts depend on a one-sided control list. Adding the suggested negative parameter eliminates all factor-five orbit hits at these sizes. The counts below cannot identify orbit-specific enhancement. See the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/11709#issuecomment-8171889369) and [follow-up calculation](follow-up-11709/README.md).
+
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004572/) · [Original manuscript](https://github.com/fykuang02/open-problem/blob/1883fe4c1f2021b33919ed8f5564de23ec3d9cee/problems/PC-4572/README.md) · [Review by Schuture](https://github.com/OpenRSI-Foundation/physics-commons/issues/8718#issuecomment-8098399463)
 
 **Correction by Feng-Yuan Kuang.** I withdraw the inference from the original contrast to special eigenstates on this orbit. Schuture pointed out that the reference must be conditioned on energy and supplied a nearby control with larger variance. I derive both signs of the variance shift below and construct arbitrarily close controls that exactly match the first two energy moments. On a short arc the limiting Gaussian argument then gives a ratio of one.
