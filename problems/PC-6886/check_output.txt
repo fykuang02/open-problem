@@ -1,0 +1,6 @@
+M4 Wick R4 13/20 17/20 -1/5
+t, 4-atom variance, sixth 1 1/16 1/16
+t, 4-atom variance, sixth 2 1/64 1/4
+t, 4-atom variance, sixth 8 1/1024 4
+t, 4-atom variance, sixth 32 1/16384 64
+quadratic-contact threshold checks passed

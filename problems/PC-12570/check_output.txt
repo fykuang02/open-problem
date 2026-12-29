@@ -1,0 +1,7 @@
+q   estimated fourth coefficients at two mesh sizes
+0.16 -0.63840 -0.63840
+0.08 -0.62479 -0.62479
+0.04 -0.61795 -0.61795
+0.02 -0.61453 -0.61453
+0.01 -0.61282 -0.61282
+predicted limit -0.611111

@@ -1,0 +1,10 @@
+exponents of s: plane, reconstruction, normalized error 2 2 1/8
+side 2 max covariance row majorant 1.75
+side 5 max covariance row majorant 4.777778
+side 19 max covariance row majorant 12.033604
+side 42 max covariance row majorant 17.546911
+m 1 log2(1/s) 1031 variance majorant 16
+m 3 log2(1/s) 1073741839 variance majorant 1
+m 6 log2(1/s) 1152921504606847003 variance majorant 1/64
+m 10 log2(1/s) 1267650600228229401496703205419 variance majorant 1/16384
+summability and joint error exponents passed

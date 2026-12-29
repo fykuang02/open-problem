@@ -1,0 +1,6 @@
+p=1.25  C2=1.38630290 scaled tail at 20=1.38630290
+N=3 tied offset 0.82357198, errors for w=1e-2,1e-4,1e-6: 0.005617 5.621e-05 5.621e-07
+p=2  C2=1.10904232 scaled tail at 20=1.10904232
+N=3 tied offset -0.14774438, errors for w=1e-2,1e-4,1e-6: 0.005409 5.371e-05 5.371e-07
+p=5  C2=0.92420193 scaled tail at 20=0.92420193
+N=3 tied offset -1.78333420, errors for w=1e-2,1e-4,1e-6: 0.003833 3.322e-05 3.316e-07

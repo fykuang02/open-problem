@@ -1,0 +1,2 @@
+consistent block partitions 256
+hidden unstable eigenvalue and unexcited Jordan direction OK

@@ -1,0 +1,3 @@
+sites 5 even products 120 C2, ghost bound, log-rate derivative and dilation: passed
+sites 8 even products 1016 C2, ghost bound, log-rate derivative and dilation: passed
+sites 10 even products 4088 C2, ghost bound, log-rate derivative and dilation: passed

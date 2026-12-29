@@ -1,0 +1,6 @@
+Nested atomic cost estimates 0.31870527 0.31265307 0.30914652 0.30723909 0.30624188 0.30573151
+n 7 normed cost factor 0.0101012678 cell variance 0.043209595
+n 12 normed cost factor 0.000866551777 cell variance 0.03299175
+n 41 normed cost factor 0.00029735356 cell variance 0.017848435
+n 99 normed cost factor 5.10178052e-05 cell variance 0.011486147
+n 239 normed cost factor 8.75327154e-06 cell variance 0.0073925283

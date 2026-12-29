@@ -1,0 +1,5 @@
+odds 1/3 visible Fisher 0.382250414
+odds 1 visible Fisher 0.827148438
+odds 7/5 visible Fisher 0.972021646
+odds 3 visible Fisher 0.966397706
+curvature, cancellation and contraction passed

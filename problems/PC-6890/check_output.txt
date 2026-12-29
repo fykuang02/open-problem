@@ -1,0 +1,10 @@
+n 3 Hermite coefficient 1/2 noise factor 11/2
+n 5 Hermite coefficient 1/8 noise factor 83/8
+n 7 Hermite coefficient 1/48 noise factor 261/16
+n 9 Hermite coefficient 1/384 noise factor 2963/128
+n 11 Hermite coefficient 1/3840 noise factor 7879/256
+n 13 Hermite coefficient 1/46080 noise factor 40063/1024
+n 15 Hermite coefficient 1/645120 noise factor 98573/2048
+n 17 Hermite coefficient 1/10321920 noise factor 1892483/32768
+n 19 Hermite coefficient 1/185794560 noise factor 4453491/65536
+n 21 Hermite coefficient 1/3715891200 noise factor 20631493/262144

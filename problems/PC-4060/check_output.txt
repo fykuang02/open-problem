@@ -1,0 +1,8 @@
+p 0.0 relative shell differences 0.996892 0.9999024 0.9999969
+p 0.5 relative shell differences 0.9984439 0.9999512 0.9999985
+p 1.0 relative shell differences 1.0 1.0 1.0
+p 1.5 relative shell differences 1.0015604 1.0000488 1.0000015
+d s 1 -0.5 scaled dyadic sum 2.266047 2.26618 2.2661801 2.2661801
+d s 2 0 scaled dyadic sum 0.7213425 0.7213475 0.7213475 0.7213475
+d s 3 1 scaled dyadic sum 0.2404441 0.2404492 0.2404492 0.2404492
+d s 4 3 scaled dyadic sum 0.3567928 0.3606585 0.3606738 0.3606738

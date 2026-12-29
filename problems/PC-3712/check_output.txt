@@ -1,0 +1,6 @@
+a 0.25 gap point 1.15912271 trace -2.17097950
+a 0.25 interior band point 2.52990110
+a 1.0 gap point 2.09662271 trace -4.73567196
+a 1.0 interior band point 3.46740110
+a 3.0 gap point 10.09662271 trace -26.62104763
+a 3.0 interior band point 11.46740110

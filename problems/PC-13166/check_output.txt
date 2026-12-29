@@ -1,0 +1,4 @@
+2x2 exterior interpolation and missing-color checks passed
+colors 3 relative two-pin weights 141/121 141/49
+colors 4 relative two-pin weights 5/4 45/16
+colors 5 relative two-pin weights 225/169 25/9

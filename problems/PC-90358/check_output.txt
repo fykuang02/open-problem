@@ -1,0 +1,8 @@
+N=8 parity lift, second moments and characteristic function agree: True
+Gaussian characteristic at 1: 0.65188556
+N      Re phi      Im phi     abs error
+  8   0.6630334  -0.0000934   0.0111483
+ 16   0.6578647  -0.0000241   0.0059792
+ 32   0.6549259  -0.0000077   0.0030403
+ 64   0.6534150  -0.0000026   0.0015294
+128   0.6526522  -0.0000009   0.0007666

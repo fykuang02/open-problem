@@ -1,0 +1,9 @@
+period, sites, block energy 6 36 21.05718421
+period, sites, block energy 12 49 114.64466957
+period, sites, block energy 16 81 114.55129855
+fourth moment ratio 1.11418431
+s, transition power eta=a^p 1/8 1
+s, transition power eta=a^p 1/4 7/6
+s, transition power eta=a^p 1/2 7/4
+s, transition power eta=a^p 3/4 7/2
+tests passed

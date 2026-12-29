@@ -1,0 +1,4 @@
+N 2 real Gaussian directions 9 x 4 spreads: passed
+N 4 real Gaussian directions 33 x 4 spreads: passed
+N 7 real Gaussian directions 99 x 4 spreads: passed
+N 15 real Gaussian directions 451 x 4 spreads: passed
