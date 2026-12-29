@@ -19,6 +19,10 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627 bond contrast](problems/PC-627/scale-control/contrast.md) | Critical response to splitting two equal Ising couplings with arbitrary third coupling | [#13613](https://github.com/OpenRSI-Foundation/physics-commons/issues/13613) |
 | [PC-627 curvature](problems/PC-627/scale-control/curvature.md) | A strict mixed derivative bound for the Ising susceptibility | [#13614](https://github.com/OpenRSI-Foundation/physics-commons/issues/13614) |
 | [PC-627 short returns](problems/PC-627/scale-control/short.md) | Single-step Ising current bounds and a change of smoothing law | [#13615](https://github.com/OpenRSI-Foundation/physics-commons/issues/13615) |
+| [PC-627 width ratios](problems/PC-627/width-ratios/README.md) | Separated spin responses and thermal widths for unequal Ising couplings | Prepared |
+| [PC-627 lower curvature](problems/PC-627/width-ratios/curves.md) | Lower bounds on the susceptibility Hessian and variation of matched thermal slopes | Prepared |
+| [PC-627 width separation](problems/PC-627/width-ratios/windows.md) | Persistent separation of thermal widths and two-shape return estimates | Prepared |
+| [PC-627 sixth cumulant](problems/PC-627/width-ratios/response.md) | A quantitative sixth cumulant deficit and a thermal width formula | Prepared |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-635](problems/PC-635/README.md) | A common first correction in total variation for arbitrary ergodic Heisenberg phases | [#12247](https://github.com/OpenRSI-Foundation/physics-commons/issues/12247) |
 | [PC-1326](problems/PC-1326/README.md) | Connectivity of stealthy configurations on the circle | Prepared |

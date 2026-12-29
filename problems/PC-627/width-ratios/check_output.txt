@@ -1,0 +1,38 @@
+python -I -B -OO check_shells.py
+Torus ((1, 1, 1), 9, 8) nontrivial shell starts 1
+Torus ((1, 2, 3), 5, 4) nontrivial shell starts 3
+Torus ((3, 2, 1), 2, 1) nontrivial shell starts 4
+Tree truncations 77 | Product tests 9 | PASS
+
+python -I -B -OO check_energy.py
+52-site strip (1, 1, 1) spin sums 223
+52-site strip (1, 2, 3) spin sums 223
+52-site strip (2, 1, 2) spin sums 223
+Geometric tests 216 | PASS
+
+python -I -B -OO check_curves.py
+exp(K)=((6, 5), (7, 6))  component sets=[213, 213]  negative entries=0
+exp(K)=((3, 2), (5, 4))  component sets=[213, 213]  negative entries=2
+exp(K)=((2, 1), (7, 4))  component sets=[213, 213]  negative entries=4
+PASS: exact 3 x 3 torus checks of curves.md Sections 1 and 2
+
+python -I -B -OO check_field.py
+PASS n=1, 2 deletion sets, 7 fields
+PASS n=6, 64 deletion sets, 7 fields
+PASS n=8, 256 deletion sets, 7 fields
+
+python -I -B -OO check_asymmetric.py
+PASS | losses, sixth, deficit, two-root [12, 50, 992, 152]
+
+python -I -B -OO check_windows.py
+Two-shape identities 8
+One-sided cell comparisons 5184
+Window events (present, absent) (1314, 1770)
+
+python -I -B -OO check_controls.py
+shells: 4 deliberate errors rejected at the expected checks
+energy: 3 deliberate errors rejected at the expected checks
+curves: 3 deliberate errors rejected at the expected checks
+field: 5 deliberate errors rejected at the expected checks
+asymmetric: 2 deliberate errors rejected at the expected checks
+windows: 4 deliberate errors rejected at the expected checks
