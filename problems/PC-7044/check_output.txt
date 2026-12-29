@@ -1,0 +1,4 @@
+Projected factorial moment 1 quasi-free bound 203/144
+Projected factorial moment 71/84 quasi-free bound 1235/1008
+Projected factorial moment 4/3 quasi-free bound 41/24
+Large-radius integrability threshold checked

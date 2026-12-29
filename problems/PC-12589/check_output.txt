@@ -1,0 +1,3 @@
+matchings 105 anchor tests 2856
+threshold disagreements on full grid 86
+changed vertices in original configuration 4

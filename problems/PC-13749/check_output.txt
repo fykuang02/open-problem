@@ -1,0 +1,4 @@
+s 8 transverse weight 40 min cleaned radius >= 8
+s 16 transverse weight 128 min cleaned radius >= 16
+s 32 transverse weight 416 min cleaned radius >= 32
+s 64 transverse weight 1344 min cleaned radius >= 64

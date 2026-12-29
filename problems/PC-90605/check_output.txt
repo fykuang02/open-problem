@@ -1,0 +1,2 @@
+all 3 by 3 seed sets checked 512
+one-axis tile seam counts checked 11297

@@ -1,0 +1,3 @@
+path vectors [(0, 0, 0), (1, 1, 1), (2, 1, 1), (2, 1, 2)] determinant -1
+configurations 729 edge deletions 2916
+configurations with cardinality ties 54

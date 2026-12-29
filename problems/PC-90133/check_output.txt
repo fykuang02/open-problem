@@ -1,0 +1,3 @@
+P_(397/100)(1/3) lower and upper (rounded): -0.001939212891 -0.001939209491
+relative angular exponent exceeds 1.072
+beta integral and radial ODE agree on 3 rational inputs

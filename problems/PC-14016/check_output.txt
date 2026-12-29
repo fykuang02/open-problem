@@ -1,0 +1,4 @@
+h 1/10 max mismatch 1/10 square error 2/5 factor error 1/10
+h 1/100 max mismatch 1/100 square error 1/25 factor error 1/100
+h 1/1000 max mismatch 1/1000 square error 1/250 factor error 1/1000
+h 1/10000 max mismatch 1/10000 square error 1/2500 factor error 1/10000

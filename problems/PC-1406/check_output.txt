@@ -1,0 +1,3 @@
+ordered row advantage and all contour margins: OK
+toy conditional sign comparisons: 81 patterns: 7
+dependent-control quantum entropy checks: 256

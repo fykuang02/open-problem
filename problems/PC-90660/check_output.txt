@@ -1,0 +1,2 @@
+56 determinants and all projected sine-density coefficients passed
+169 two-direction entropy identities including zero passed

@@ -1,0 +1,4 @@
+root transform pairs 16
+resonant windows 199
+moment slopes 501
+two-generation checks 625 threshold inequalities 21

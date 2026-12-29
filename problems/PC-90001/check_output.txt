@@ -1,0 +1,4 @@
+radius 1 paths 16 conditioned positions 62
+radius 2 paths 81 conditioned positions 343
+radius 4 paths 625 conditioned positions 2972
+radius 8 paths 6561 conditioned positions 39880

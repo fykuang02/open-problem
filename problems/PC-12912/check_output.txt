@@ -1,0 +1,3 @@
+ordered replacement times [8, 12, 13, 14]
+witness thinning probability 19/400
+marked hazard checks 48

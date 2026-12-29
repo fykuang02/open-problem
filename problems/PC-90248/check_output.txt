@@ -1,0 +1,4 @@
+m 2 H4 4
+m 3 H4 42
+left gain sums by slot [8, 0, 0, 8, 8]
+right gain sums by slot [8, 8, 0, 0, 8]

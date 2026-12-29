@@ -1,0 +1,4 @@
+Hydrogen product mean distance 35/16
+Equal-mass one-minority bound 4995/12992
+13-particle bulk fraction 23933/24000
+Conditional physical all-count coefficient 9070581/18371500

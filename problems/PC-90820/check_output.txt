@@ -1,0 +1,3 @@
+support 2 identities up to scalar 0
+support 3 identities up to scalar 0
+support 4 identities up to scalar 26

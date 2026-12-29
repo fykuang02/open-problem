@@ -1,0 +1,2 @@
+cross configurations 1134 sites 189 max steps 5
+strip colourings 4096
