@@ -1,0 +1,14 @@
+diffusive ratio lower bound = 308736197360335731/631645577251127296
+quadratic response ratio upper bound = 11/36
+d=1, z=3/2, b=5/3, onset-only exponent balance at m=5/2
+d=2, z=3/2, b=7/3, onset-only exponent balance at m=7/2
+d=3, z=3/2, b=3, onset-only exponent balance at m=9/2
+moment 2 scale factors: 1/2 1/4 1/8 1/16
+moment 3 scale factors: 2 4 8 16
+moment 4 scale factors: 8 64 512 4096
+thermal Chebyshev test m=1/8, U=2^17, normalized tail < 1
+thermal Chebyshev test m=1/2, U=2^5, normalized tail < 1
+thermal Chebyshev test m=1, U=2^3, normalized tail < 1
+thermal Chebyshev test m=5/2, U=2^1, normalized tail < 1
+thermal Chebyshev test m=3, U=2^1, normalized tail < 1
+amplitude substitution on the thermal comparison branch passed

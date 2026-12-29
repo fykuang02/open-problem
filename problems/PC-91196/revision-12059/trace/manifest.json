@@ -1,0 +1,40 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91196",
+  "models": [
+    "OpenAI GPT-6"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-28T11:13:52Z",
+  "ended": "2026-12-28T11:28:11Z",
+  "events": 38,
+  "events_with_time": 38,
+  "complete": false,
+  "omitted": [
+    "Problem-specific excerpts only. Other studies, private conversation, non-public material, local environment details, routine setup and inter-agent coordination omitted.",
+    "Some mixed tool inputs and outputs are excerpted. Web results are restricted to returned public URLs or short headers. Long papers, unrelated text and repeated file reads omitted. See truncated flags.",
+    "Source files and tool calls use neutral aliases. Times are original UTC timestamps at second precision. Hashes cover source snapshots at export."
+  ],
+  "removed": {
+    "truncated_events": 17
+  },
+  "unreadable_lines": 0,
+  "kind": "session",
+  "sources": [
+    {
+      "file": "research.jsonl",
+      "sha256": "e6d1254350a4320de9bd663bb16228f1644a7a0952bae6b0477e44055c57c653",
+      "records": 532
+    },
+    {
+      "file": "review.jsonl",
+      "sha256": "558901e2a6fa9cffa946c2b3a33bb25d7d8c0bc8b3187bbd2f2506bb8d45517f",
+      "records": 381
+    },
+    {
+      "file": "summary.jsonl",
+      "sha256": "4c6105c8c3df22710b990110db5a599eefda43137dab9e3031e63aea07e20531",
+      "records": 89207
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+4000 events. Largest ratio to harmonic bound 0.998954
+u=0.040, D=-0.11850050, |D|/bound=0.938016
+u=0.020, D=-0.03108635, |D|/bound=0.984283
+u=0.010, D=-0.00786455, |D|/bound=0.996057
+u=0.005, D=-0.00197197, |D|/bound=0.999013
+synthetic spectator shift 1/100 cosine loss 0.001973272
+synthetic spectator shift 1/6 cosine loss 0.5
+synthetic spectator shift 1/4 cosine loss 1.0
+uniform-angle diagnostic (illustrative): 0.85872774
+order 2 triplet 0 transverse 0
+order 4 triplet -128/81 transverse -128/81
+order 6 triplet -4480/729 transverse -4480/729
+order 8 triplet -41216/2187 transverse -1065856/59049
+triplet 0.431420979 transverse 0.000000000
+transverse cap at RMS .03 = 0.086626928, gap 0.344794051
+Dy nominal relative collision scale divided by transverse threshold 0.23684

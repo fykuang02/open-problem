@@ -1,0 +1,24 @@
+Pure power uses p=-0.367 throughout, with N0=2048
+window in t | no shift | paired log | horizontal log | paired algebraic | pure power (rms dex)
+rounded 0.025-dex samples
+ 0.5 2 0.085911 0.017169 0.218239 0.017196 0.015515
+   0 2 0.086409 0.023754 0.219548 0.024353 0.019830
+ 0.5 3 0.078856 0.025801 0.208529 0.025703 0.023514
+   0 3 0.079843 0.027954 0.211017 0.028238 0.024650
+-0.375 2 0.083264 0.025289 0.224554 0.025582 0.022702
+direct vector paths
+p on one calibration window [0.5,2], grid -1 to 0 by 0.001
+best p -0.367 rms 0.01565022
+ 0.5 2 0.085911 0.017274 0.218271 0.017543 0.015650
+   0 2 0.086796 0.024120 0.219299 0.025167 0.020467
+ 0.5 3 0.078818 0.026018 0.208494 0.025892 0.023625
+   0 3 0.079843 0.028083 0.210999 0.028863 0.024765
+-0.375 2 0.083270 0.025334 0.224589 0.025618 0.022745
+N | logarithmic shift | algebraic shift | pure-power shift | 100/sqrt(N)
+256 0.345757 0.353872 0.331434 6.25000
+1024 0.103482 0.108958 0.110478 3.12500
+4096 -0.094471 -0.097802 -0.110478 1.56250
+16384 -0.261838 -0.255741 -0.331434 0.78125
+max log-algebraic shift difference over all integer sizes in observed range 0.009975
+conditional log exponents from bulk inversion and paired fit with linear core
+4.256696 1.756696

@@ -1,0 +1,14 @@
+600 heterogeneous endpoint solves: relative errors < 1e-8
+transfer determinant including endpoints agrees within 1e-8 * max(1,|ratio|)
+pair rates 1.48 0.52
+pair HBT opposite/same at pi/3 0.25
+s=0.00 full=2.513274 midpoint=2.470619 tailcap=0.042667
+s=0.10 full=5.026548 midpoint=4.941243 tailcap=0.085333
+s=0.22 full=8.042477 midpoint=7.906009 tailcap=0.136533
+s=0.50 full=8.042477 midpoint=7.786751 tailcap=0.256000
+2 power ratio 81.0000000 forward 2.502678 reverse 0.278075
+3 power ratio 22.2244898 forward 0.954155 reverse 0.202396
+4 power ratio 6.0978759 forward 0.366723 reverse 0.148508
+5 power ratio 1.6731133 forward 0.141518 reverse 0.109408
+6 power ratio 0.4590628 forward 0.054689 reverse 0.080716
+critical interior forward zero, reverse finite

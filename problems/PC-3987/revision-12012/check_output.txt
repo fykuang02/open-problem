@@ -1,0 +1,39 @@
+tube ell(um), lambda*, target(a0) 1.052176 2.474063 111.3328
+fold N, widths, transverse and cubic projections 4251.879 0.2929774 0.2929774 2.287412 5.127957 -4.668964
+fold N, widths, transverse and cubic projections 5160.409 0.6165894 0.6165894 4.065983 1.219446 1.291878
+crossing N, energy 4505.519 0.7647996
+compact widths 0.2409756 0.2409756 2.08831 K,V,C,D,L 8.667739 0.02903461 33.5459 -45.82355 4.345675
+  Qx,Qy,Q*,Qhalf 206.206 206.206 196.3898 -58.47205
+  matched MF and full dilation stiffness -17.04513 12.28818
+broad widths 0.7767279 0.7767279 4.992164 K,V,C,D,L 0.8387979 0.3016531 1.350684 -1.761445 0.03510983
+  Qx,Qy,Q*,Qhalf 7.926503 7.926503 6.361135 -2.091898
+  matched MF and full dilation stiffness 1.338935 1.575927
+index-one saddle excess 0.1392544
+log slopes wrt trap and scattering length -0.1009504 6.733294
+residual squared-frequency slope, 5 Hz linear and reoptimized N -0.9516994 4470.082 4474.981
+N, compact-broad, relative input tolerance, finite-delay bias, moment tolerance
+4300 0.2318296 0.006568339 -0.001257578 4.821213e-06
+4400 0.1233698 0.002931835 -0.002214258 2.533337e-06
+4600 -0.115113 0.002237743 -0.003733051 2.328932e-06
+5000 -0.6234686 0.009514963 -0.005178508 1.292832e-05
+tau (us) 14.46863
+plane ell(um), lambda*, target(a0) 0.5816119 2.911789 116.4716
+fold N, widths, transverse and cubic projections 1973.501 0.3479936 0.3507315 2.350728 3.616845 -3.292428
+fold N, widths, transverse and cubic projections 2537.345 0.7855133 1.014056 4.943139 0.5196714 0.2567328
+crossing N, energy 2119.873 0.4818701
+compact widths 0.281701 0.2826436 2.139083 K,V,C,D,L 6.334423 0.01983886 18.07143 -27.26916 3.325338
+  Qx,Qy,Q*,Qhalf 122.9352 122.4872 151.3264 -33.03219
+  matched MF and full dilation stiffness -12.47046 9.975573
+broad widths 0.9442811 2.194019 7.557122 K,V,C,D,L 0.3366862 0.2229167 0.1965846 -0.2780902 0.003772866
+  Qx,Qy,Q*,Qhalf 1.827888 0.6749244 1.181582 -0.3015994
+  matched MF and full dilation stiffness 1.555795 1.581262
+index-one saddle excess 0.1342381
+log slopes wrt trap and scattering length -0.09825057 5.03803
+residual squared-frequency slope, 5 Hz linear and reoptimized N -3.46335 2114.208 2115.122
+N, compact-broad, relative input tolerance, finite-delay bias, moment tolerance
+2000 0.2201674 0.01121669 1.749847e-05 5.204274e-06
+2050 0.1324829 0.005626092 0.0001194464 3.12903e-06
+2150 -0.05926597 0.002040332 0.0005223698 1.38868e-06
+2400 -0.5697153 0.01459033 0.002766106 1.34025e-05
+tau (us) 4.420971
+PASS

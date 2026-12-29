@@ -1,0 +1,48 @@
+N 256 1024 4096 16384
+h 0.05 UC/OC 0.574 0.783 0.756 0.393
+h 0.1 UC/OC 0.691 0.777 0.784 0.578
+h 0.2 UC/OC 0.820 0.836 0.805 0.708
+h 0.4 UC/OC 0.916 0.857 0.863 0.641
+h 10 UC/OC 1.009 0.956 0.992 0.929
+h UC secant exponent 0.951 0.945 0.939 1.231
+N=16384 vertices 5 best linear multiplicative factor 1.20426
+h OC secant exponent 0.693 0.898 0.894 0.806
+N=16384 vertices 15 best linear multiplicative factor 1.08695
+f 0.05 UC/OC 1.080 1.403 1.418 2.814
+f 0.1 UC/OC 1.013 1.259 1.198 2.818
+f 0.2 UC/OC 0.952 1.181 1.307 2.132
+f 0.4 UC/OC 0.952 1.120 1.173 1.566
+f 10 UC/OC 0.959 0.954 0.998 0.999
+f UC secant exponent 1.222 1.221 1.004 1.126
+N=16384 vertices 6 best linear multiplicative factor 1.07586
+f OC secant exponent 1.314 1.345 1.063 1.326
+N=16384 vertices 18 best linear multiplicative factor 1.46086
+weight 0.4231149
+N=16384 x=0.1 | e | h lower upper | f lower upper | product lower | min residual factor
+0 0.39508 0.63235 2.15224 3.24310 1.45291 1.14025
+0.01 0.37729 0.82747 2.05537 3.39594 1.36075 1.11430
+0.02 0.36031 0.86646 1.74442 4.65929 1.13260 1.04472
+x=.1, nominal brackets: N Rh_low Rh_high Rf_low Rf_high P_low P_high interpolated_P
+256 0.328314 1.039729 0.775122 1.182279 0.483844 1.201930 0.865693
+1024 0.540767 1.057864 1.134384 3.225373 0.874566 3.303062 1.131372
+4096 0.629637 0.874239 0.682244 2.095125 0.560960 1.979305 1.080586
+16384 0.395075 0.632354 2.152237 3.243097 1.452912 2.671426 2.235246
+N=16384, x=.1. count sensitivity, given step calibration
+h UC unit 0.0004118 count range 16 24 representative 22 max residual 0.00898
+  bootstrap relative sd limits for count, given representative K and M 134 0.19492 0.99626
+h OC unit 0.0010424 count range 15 16 representative 15 max residual 0.00369
+  bootstrap relative sd limits for count, given representative K and M 336 0.25237 0.99851
+h representative ratio, delta log SE, conditional 97.5% limits 0.579406 0.334845 0.261885 1.329546
+h count-envelope conditional band 0.166863 1.433376
+f UC unit 0.0030558 count range 22 29 representative 28 max residual 0.008
+  bootstrap relative sd limits for count, given representative K and M 134 0.16808 0.99626
+f OC unit 0.0039045 count range 7 8 representative 8 max residual 0.00241
+  bootstrap relative sd limits for count, given representative K and M 336 0.34932 0.99851
+f representative ratio, delta log SE, conditional 97.5% limits 2.739224 0.400892 1.102527 7.989502
+f count-envelope conditional band 0.831601 10.187608
+P representative, independent log SE, log P/SE 2.174414 0.42519 1.82685
+P Bonferroni envelope for the counting model 0.389837 11.863984
+No cluster-level inference from figure coordinates.
+whole-packing log SE possible range Rh 0.318877 1.410518
+whole-packing log SE possible range Rf 0.387654 1.410518
+whole-packing log SE possible range P 0.399557 2.007329

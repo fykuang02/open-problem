@@ -1,0 +1,18 @@
+zero-separation test y=0.001, 2 Re(c)/ratio = 0.9999998001
+N=  32  Kbar=(-0.0002863,-0.0089455)  Kmid=(-0.0004534,-0.0099264)  dark rms 0.0034201
+N=  64  Kbar=(+0.0010140,-0.0107902)  Kmid=(+0.0010571,-0.0119032)  dark rms 0.0033669
+N= 128  Kbar=(+0.0027233,-0.0114616)  Kmid=(+0.0033343,-0.0128876)  dark rms 0.0030411
+N= 257  Kbar=(+0.0033039,-0.0111184)  Kmid=(+0.0048135,-0.0112048)  dark rms 0.0022851
+N= 362  Kbar=(+0.0034659,-0.0112245)  Kmid=(+0.0039742,-0.0104573)  dark rms 0.0019572
+N= 512  Kbar=(+0.0035684,-0.0111687)  Kmid=(+0.0033393,-0.0113126)  dark rms 0.0016622
+N=1024  Kbar=(+0.0037089,-0.0111802)  Kmid=(+0.0036596,-0.0113594)  dark rms 0.0011912
+N=63  theta_in=68.577768 mrad
+L=1e+50  N_eff=63.000000  peak s=62  output=791.534750 mrad  |D|=0.00205425786  coefficient=4.21997537e-06  err<1e-12
+L=12  N_eff=10.887581  peak s=62  output=791.534750 mrad  |D|=0.000561332326  coefficient=3.1509398e-07  err<1e-12
+N=64  theta_in=55.713785 mrad
+L=1e+50  N_eff=64.000000  peak s=63  output=790.515723 mrad  |D|=0.00200020254  coefficient=4.0008102e-06  err<1e-12
+tau=0.1 leakage equality scale dq=1.96290574e-05, outgoing 1.31716425 microradians
+order 12 analytic field truncation bound 1.25534509e-29
+norm cap=0.03381462  t=1 dark/initial bright 1.47893664e-06  dark/current bright 4.03262282e-06
+L=12  N_eff=10.905392  peak s=63  output=790.515723 mrad  |D|=0.00055082541  coefficient=3.03408632e-07  err<1e-12
+arbitrary complex coefficients passed
