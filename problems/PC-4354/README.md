@@ -11,7 +11,7 @@ The H2, H3, H5, H6, H7, H8, H11, H13, H14, H15, H16, H17, H18, H19 and H20 resul
 | H6 · v2 | [Eight-site improvement](../../versions/PC-4354/H6/v2/eight/README.md) | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | H6 · v3 | [Positive spin-polarization window](H6/spin-window/README.md) | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
 | H7 | [Two-particle charge gap at most 9.14 at U/t = 8 and quadratic weak-coupling bound](H7/README.md) | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
-| H8 | [Spin and charge stripes in low-energy variational states](H8/README.md) | Prepared |
+| H8 | [Spin and charge stripes in low-energy variational states](H8/README.md) | [#13967](https://github.com/OpenRSI-Foundation/physics-commons/issues/13967) |
 | H11 | [Open 8 by 8 ground energy above −0.808900 per site at U/t = 8](H11/README.md) | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | H13 | [Infinite square-lattice energy below −0.731892 at filling 7/8 and U/t = 8](H13/README.md) | [#13792](https://github.com/OpenRSI-Foundation/physics-commons/issues/13792) |
 | H14 | [Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4](H14/README.md) | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
