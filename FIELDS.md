@@ -23,6 +23,11 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627 lower curvature](problems/PC-627/width-ratios/curves.md) | Lower bounds on the susceptibility Hessian and variation of matched thermal slopes | [#13654](https://github.com/OpenRSI-Foundation/physics-commons/issues/13654) |
 | [PC-627 width separation](problems/PC-627/width-ratios/windows.md) | Persistent separation of thermal widths and two-shape return estimates | [#13655](https://github.com/OpenRSI-Foundation/physics-commons/issues/13655) |
 | [PC-627 sixth cumulant](problems/PC-627/width-ratios/response.md) | A quantitative sixth cumulant deficit and a thermal width formula | [#13657](https://github.com/OpenRSI-Foundation/physics-commons/issues/13657) |
+| [PC-627 mixed responses](problems/PC-627/mixed-comparison/README.md) | Fixed spatial boxes and the transverse part of the thermal response | Prepared |
+| [PC-627 shape derivatives](problems/PC-627/mixed-comparison/shape.md) | Alternating cumulant contractions and two-sided bounds on thermal slopes | Prepared |
+| [PC-627 bond identities](problems/PC-627/mixed-comparison/contacts.md) | A squared translation bound and the contribution fixed by bond identities | Prepared |
+| [PC-627 energy annuli](problems/PC-627/mixed-comparison/spatial.md) | Energy covariance bounds after deleting a growing neighbourhood | Prepared |
+| [PC-627 sixth deficit](problems/PC-627/mixed-comparison/field.md) | A stronger power and a two-sided estimate for the sixth cumulant deficit | Prepared |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-635](problems/PC-635/README.md) | A common first correction in total variation for arbitrary ergodic Heisenberg phases | [#12247](https://github.com/OpenRSI-Foundation/physics-commons/issues/12247) |
 | [PC-1326](problems/PC-1326/README.md) | Connectivity of stealthy configurations on the circle | Prepared |

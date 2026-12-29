@@ -1,0 +1,5 @@
+# Research and review trajectory
+
+[events.jsonl](events.jsonl) contains 76 selected, time-ordered entries from two local sessions and six parallel research and review tasks on 30 December 2026 in China. Times use UTC. The objectives are summaries, the progress messages are in Chinese and the tool excerpts include searches, evolving proof and code fragments, incomplete drafts, test failures and subsequent checks. The working record was retained from the start.
+
+The full visible record is kept privately. This public selection omits personal and machine data, unrelated context, access details, routine operations, repeated output and third-party text. The excerpts are historical. In particular the first Taylor test was insufficiently sensitive, and an early independent check of the weighted example omitted terms in one denominator. The [log](../log.md) explains both corrections. Use the [final statements](../README.md), [review](../AUDIT.md) and [final outputs](../check_output.txt) for reproduction.

@@ -1,0 +1,71 @@
+python -I -B check_contacts.py
+roots 5 ordered comparisons 180
+roots 7 ordered comparisons 448
+synthetic array entries 15625 balance tests 30752
+
+python -I -B check_field.py
+asymmetric with isolated site: 80 rooted graphs, 185 thresholds, 0 bond tests
+cycle: 192 rooted graphs, 378 thresholds, 3 bond tests
+weighted prism: 192 rooted graphs, 414 thresholds, 3 bond tests
+weighted cube: 1024 rooted graphs, 3704 thresholds, 4 bond tests
+(11) n=8, ratio=0.273358
+(11) n=16, ratio=0.129865
+(11) n=32, ratio=0.0635971
+(11) n=64, ratio=0.0315093
+(11) n=128, ratio=0.0156879
+
+python -I -B check_persistent.py
+(2, 2, 2) (1, 2, 3) envelopes 1080 set tests 1530
+(3, 2, 2) (2, 1, 1) envelopes 2340 set tests 798
+(3, 2, 2) (1, 3, 2) envelopes 2340 set tests 798
+
+python -I -B check_rectangles.py
+two-spin layers, exact spectral comparisons 21 Taylor tests 84
+grid pieces 430080 long intervals 363392
+
+python -I -B check_shape.py
+leaves [1, 2, 16, 272, 7936]
+ring paired derivative tests 84 two-root tests 3
+star paired derivative tests 84 two-root tests 3
+
+python -I -B check_spatial.py
+96-site torus (1, 2, 3) reflected layers 5
+96-site torus (2, 1, 1) reflected layers 5
+Geometry cases, clipped sectors, directed edges (3968, 8, 24)
+Single-product sign classes 63 | PASS
+
+python -I -B audit_arrays.py
+checked s 16 side 5 joint entries per root 15625 total mass after scaling 226207897/1782272
+checked s 36 side 7 joint entries per root 117649 total mass after scaling 9335661509/21676032
+
+python -I -B audit_controls.py
+10 of 10 deliberate errors detected at the intended tests
+
+python -I -B audit_direct.py
+5 7 2187 15 OK
+6 4 81 4 OK
+7 7 2187 22 OK
+5 10 59049 16 OK
+2 ratio 2.2304052337398375 n*ratio 4.460810467479675
+8 ratio 0.2733582984555516 n*ratio 2.1868663876444128
+16 ratio 0.12986523912235626 n*ratio 2.0778438259577
+32 ratio 0.06359713534088907 n*ratio 2.03510833090845
+64 ratio 0.03150929312041946 n*ratio 2.0165947597068454
+128 ratio 0.015687935459773077 n*ratio 2.008055738850954
+1000 ratio 0.0020010039980139912 n*ratio 2.001003998013991
+1000000 ratio 2.000001000004e-06 n*ratio 2.000001000004
+
+python -I -B audit_parity.py
+(3, 3) (1, 7) all subset-row inequalities 27594 positive residuals 984
+(3, 2, 2) (1, 2, 4) all subset-row inequalities 294840 positive residuals 3232
+(4, 3) (5, 3) all subset-row inequalities 294840 positive residuals 2124
+
+python -I -B audit_sensitivity.py
+actual rejections at degrees 6/18/36/80 vs 300 0 0
+zero rejections at degrees 6/18/36/80 vs 300 0 21
+constant rejections at degrees 6/18/36/80 vs 300 0 18
+reversed rejections at degrees 6/18/36/80 vs 300 0 18
+
+python -I -B audit_transfer.py
+exact transfer comparison (1, 2, 3) passed 19 quantities
+exact transfer comparison (2, 1, 1) passed 19 quantities
