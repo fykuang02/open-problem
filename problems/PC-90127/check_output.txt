@@ -1,0 +1,6 @@
+tan t(P+leaf) <= 167/500 < tan t(P), tan t(base)
+R 1 nodes 8 sheets 7
+R 2 nodes 50 sheets 43
+R 3 nodes 302 sheets 259
+R 4 nodes 1814 sheets 1555
+PASS

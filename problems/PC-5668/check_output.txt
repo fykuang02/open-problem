@@ -1,0 +1,6 @@
+N 5 polarized residual variance per site 530/3969
+N 6 polarized residual variance per site 265/882
+N 7 polarized residual variance per site 9805/23814
+N 9 polarized residual variance per site 2915/5292
+limiting residual variance 7685/7938
+five exact collision tests passed

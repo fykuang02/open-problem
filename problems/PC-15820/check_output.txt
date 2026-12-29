@@ -1,0 +1,5 @@
+outside-word matching tests 128264
+Bell crossing counts passed
+r 48 upper log2[e P (D+1)] / L -0.413719
+r 64 upper log2[e P (D+1)] / L -0.884958
+r 80 upper log2[e P (D+1)] / L -1.356198

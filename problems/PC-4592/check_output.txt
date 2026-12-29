@@ -1,0 +1,4 @@
+T= 0.20 conserved=2.45413731 action=0.66968746
+T= 1.00 conserved=0.15654147 action=0.16004617
+T= 4.00 conserved=0.01009401 action=0.04043398
+1224 rotated-basis inequalities passed

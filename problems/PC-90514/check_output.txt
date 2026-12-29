@@ -1,0 +1,6 @@
+pieces 0 cases 1 positive 0
+pieces 1 cases 11 positive 0
+pieces 2 cases 66 positive 22
+pieces 3 cases 286 positive 170
+pieces 4 cases 1001 positive 568
+PASS

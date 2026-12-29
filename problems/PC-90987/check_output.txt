@@ -1,0 +1,5 @@
+L 20 simple cycle length 40 slab coverage PASS
+L 30 simple cycle length 60 slab coverage PASS
+L 40 simple cycle length 80 slab coverage PASS
+L 70 simple cycle length 140 slab coverage PASS
+turn witnesses 12 straight incidences per parity 4

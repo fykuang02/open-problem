@@ -1,0 +1,4 @@
+r 2 slice counts, common perimeter and majority verified
+r 4 slice counts, common perimeter and majority verified
+r 6 slice counts, common perimeter and majority verified
+residues and rational budget thresholds verified

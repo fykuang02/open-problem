@@ -1,0 +1,3 @@
+28 deletions at orders 2,3,4 agree within 1e-10
+mixed-difference subset test passed
+100 discrete curvature tests passed

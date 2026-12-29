@@ -1,0 +1,3 @@
+U upper 851/1296 W/V mean lower 27/851 coefficient 13824/616295051 2.243081455476429e-05
+matched entry numerators checked 1944
+PASS

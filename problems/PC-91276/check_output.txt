@@ -1,0 +1,4 @@
+L 3 origin trace 0.48148148
+L 5 origin trace 0.496
+L 9 origin trace 0.49931413
+predicted shell coefficient 0.612372436
