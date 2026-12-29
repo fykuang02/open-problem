@@ -1,0 +1,115 @@
+== verify_collective.py ==
+Integral upper in billionths: 3630569794
+E <= -329357/500000 joint amplitude < 20623/50000 weight < 425308129/10000000000
+E <= -3313/5000 joint amplitude < 5141/12500 weight < 26429881/625000000
+PASS symmetric tensor grid 1024 x 1024 cells
+== audit_collective.py ==
+PASS complex rank-two projection, spin-averaged singlet factor and 96 anticommutator entries
+== verify_nambu.py ==
+PASS 00 E cap -500000 in millionths, amplitude below 44501 in 1e-5 units
+PASS 00 E cap -658714 in millionths, amplitude below 39580 in 1e-5 units
+PASS 00 E cap -662600 in millionths, amplitude below 39435 in 1e-5 units
+PASS 0pi E cap -500000 in millionths, amplitude below 28276 in 1e-5 units
+PASS 0pi E cap -658714 in millionths, amplitude below 24087 in 1e-5 units
+PASS 0pi E cap -662600 in millionths, amplitude below 23971 in 1e-5 units
+== audit_nambu.py ==
+PASS 6 complex Fock states and mode combinations, 96 momentum blocks
+PASS onsite signs, both orderings, mean projected occupations, multiplier and pair factors
+== verify_widths.py ==
+PASS circumference 4 energy in 1e-6 -667610 00, 0pi, pi0 in 1e-5 39135 24070 23352
+PASS circumference 8 energy in 1e-6 -662600 00, 0pi, pi0 in 1e-5 39459 23978 23988
+PASS circumference 16 energy in 1e-6 -662600 00, 0pi, pi0 in 1e-5 39436 23973 23974
+PASS circumference 32 energy in 1e-6 -662600 00, 0pi, pi0 in 1e-5 39436 23972 23972
+PASS circumference 64 energy in 1e-6 -662600 00, 0pi, pi0 in 1e-5 39436 23972 23972
+== cross_strip.py ==
+PASS 1 open 1568 occupations, exact norm and energy (191823872, 46830864)
+PASS 1 wrapped 1568 occupations, exact norm and energy (191823872, 46851088)
+PASS 2 open 1568 occupations, exact norm and energy (107307008, 26762812)
+PASS 2 wrapped 1568 occupations, exact norm and energy (107307008, 26794076)
+PASS 3 open 1568 occupations, exact norm and energy (134283264, 33554992)
+PASS 3 wrapped 1568 occupations, exact norm and energy (134283264, 33557212)
+PASS 4 open 1568 occupations, exact norm and energy (448233472, 120988740)
+PASS 4 wrapped 1568 occupations, exact norm and energy (448233472, 120988740)
+PASS signed length-192 products in both directions
+== audit_strip_roundoff.py ==
+136 u,v upper in units of 1e-12 (2827, 9174)
+176 u,v upper in units of 1e-12 (2827, 10937)
+case 0 wrap False error in units 1/D rounded up 2 8
+case 0 wrap True error in units 1/D rounded up 2 8
+case 1 wrap False error in units 1/D rounded up 2 2
+case 1 wrap True error in units 1/D rounded up 2 2
+case 2 wrap False error in units 1/D rounded up 2 1
+case 2 wrap True error in units 1/D rounded up 2 3
+case 3 wrap False error in units 1/D rounded up 1 5
+case 3 wrap True error in units 1/D rounded up 1 6
+PASS 8 nonexact rounded contractions against full-precision Fock values
+== audit_station.py ==
+PASS 288 stationarity commutators, 288 nonzero in both complex components
+== audit_polynomial.py ==
+PASS 7 kernel coefficients and 7448 exact rational evaluations
+== verify_station.py ==
+PASS half-filled trial, upper in millionths -465877
+PASS 00 tails, amplitude below 295070 millionths
+PASS 00 mu -1500000 amplitude below 221061 millionths
+PASS 00 mu 1088160 amplitude below 368676 millionths
+PASS 00 mu 1573800 amplitude below 378197 millionths
+PASS 00 mu 3700000 amplitude below 338874 millionths
+PASS 00 66564 kernel nodes, max upper in millionths 378197
+PASS 0pi tails, amplitude below 160637 millionths
+PASS 0pi mu -1500000 amplitude below 90552 millionths
+PASS 0pi mu -350000 amplitude below 145745 millionths
+PASS 0pi mu -350000 amplitude below 145812 millionths
+PASS 0pi mu 60000 amplitude below 156857 millionths
+PASS 0pi mu 60000 amplitude below 156408 millionths
+PASS 0pi mu 310000 amplitude below 159587 millionths
+PASS 0pi mu 310000 amplitude below 159661 millionths
+PASS 0pi mu 430000 amplitude below 160789 millionths
+PASS 0pi mu 430000 amplitude below 160417 millionths
+PASS 0pi mu 550000 amplitude below 161059 millionths
+PASS 0pi mu 550000 amplitude below 161063 millionths
+PASS 0pi mu 650000 amplitude below 161510 millionths
+PASS 0pi mu 650000 amplitude below 161492 millionths
+PASS 0pi mu 750000 amplitude below 161718 millionths
+PASS 0pi mu 750000 amplitude below 161724 millionths
+PASS 0pi mu 850000 amplitude below 161667 millionths
+PASS 0pi mu 850000 amplitude below 161681 millionths
+PASS 0pi mu 935000 amplitude below 161369 millionths
+PASS 0pi mu 935000 amplitude below 161376 millionths
+PASS 0pi mu 1025000 amplitude below 161104 millionths
+PASS 0pi mu 1025000 amplitude below 161111 millionths
+PASS 0pi mu 1088160 amplitude below 160428 millionths
+PASS 0pi mu 1150000 amplitude below 158390 millionths
+PASS 0pi mu 1150000 amplitude below 158709 millionths
+PASS 0pi mu 1400000 amplitude below 150092 millionths
+PASS 0pi mu 1400000 amplitude below 151677 millionths
+PASS 0pi mu 1573800 amplitude below 140344 millionths
+PASS 0pi mu 1900000 amplitude below 128122 millionths
+PASS 0pi mu 1900000 amplitude below 116705 millionths
+PASS 0pi mu 2400000 amplitude below 109481 millionths
+PASS 0pi mu 2400000 amplitude below 83178 millionths
+PASS 0pi mu 3000000 amplitude below 99716 millionths
+PASS 0pi mu 3000000 amplitude below 68131 millionths
+PASS 0pi mu 3700000 amplitude below 112141 millionths
+PASS 0pi 565794 kernel nodes, max upper in millionths 161724
+PASS 764456 matrix pairs including both tail certificates
+== verify_strip.py ==
+PASS Gram ratio <= 10001/10000, maximum block width 182
+32 sites contracted
+64 sites contracted
+96 sites contracted
+128 sites contracted
+Upper estimate in trillionths -662601009030
+PASS e(7/8) < -0.66260
+== verify_strip.py --width4 ==
+PASS Gram ratio <= 10001/10000, maximum block width 182
+32 sites contracted
+64 sites contracted
+96 sites contracted
+128 sites contracted
+Upper estimate in trillionths -667614106513
+== verify_dilute.py ==
+PASS Gram ratio <= 10001/10000, maximum block width 121
+32 sites contracted
+64 sites contracted
+Upper estimate in trillionths -798629858805
+PASS e(3/4) < -0.79862
