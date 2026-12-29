@@ -1,0 +1,6 @@
+predictable path Jensen checks 16
+common mode operator norm 4 diagonal 1
+common mode operator norm 9 diagonal 1
+common mode operator norm 81 diagonal 1
+common mode operator norm 1024 diagonal 1
+uniform drift contraction, margins and free covariance: passed

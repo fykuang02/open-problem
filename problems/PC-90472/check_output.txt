@@ -1,0 +1,7 @@
+two odd m,n 4 3 real projective nullity 40 first positive 0.50000000
+two odd m,n 5 3 real projective nullity 61 first positive 0.33333333
+two odd m,n 5 4 real projective nullity 61 first positive 0.33333333
+two odd m,n 6 4 real projective nullity 86 first positive 0.33333333
+all even m,n 3 2 real projective nullity 14 first positive 0.50000000
+all even m,n 4 3 real projective nullity 27 first positive 0.33333333
+all even m,n 5 3 real projective nullity 44 first positive 0.33333333

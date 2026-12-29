@@ -1,0 +1,4 @@
+beta 0.1428571 integral -0.202705332446 relative coefficient in s -0.0065514400392
+beta 0.3333333 integral -1.68261852639 relative coefficient in s -0.0222548790175
+beta 0.49 integral -48.6256104202 relative coefficient in s -0.31782568587
+logarithmic coefficient in s at beta=1/2 -0.00625

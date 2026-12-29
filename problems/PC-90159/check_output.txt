@@ -1,0 +1,5 @@
+cubic Gaussian test 1.9884287514
+L 10 scaled coefficient in Gaussian model 1.66668681
+L 100 scaled coefficient in Gaussian model 1.94636444
+L 1000 scaled coefficient in Gaussian model 1.98408367
+L 10000 scaled coefficient in Gaussian model 1.98799280

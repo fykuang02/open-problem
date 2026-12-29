@@ -1,0 +1,9 @@
+k 4 count 4032 loss coefficient 2079/128
+k 5 count 83200 loss coefficient 46475/256
+k 6 count 1551600 loss coefficient 135732675/65536
+loss through k=6, tail, thermal 0.0264607333 0.0000726827 0.0000003373
+reserve for winding >= 0.0001; tension coefficient >= 7/256
+strong/weak 1 transition polynomial 0.2968750
+strong/weak 2 transition polynomial 0.4911152
+strong/weak 10 transition polynomial 0.9400966
+strong/weak 100 transition polynomial 0.9989216

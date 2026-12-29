@@ -1,0 +1,4 @@
+a,c = 7/5 2/5 upper losses and certified remainder (rounded): 0.74888972 0.21108339 0.04002689
+a,c = 1 1/4 upper losses and certified remainder (rounded): 0.49601542 0.12776449 0.37622009
+a,c = 1/2 1/10 upper losses and certified remainder (rounded): 0.22055012 0.05171543 0.72773445
+three-site sectors verified

@@ -1,0 +1,11 @@
+states 23 constant -3/2 1/D -11/12
+(1, 2, 3, -2) 1/2 -4/3
+(1, 2, 3, -1) 1 -3/4
+(1, 2, 3, 3) 1 1/2
+2 13 upper numerator 258749774 endpoint approx 2.22981157
+3 22 upper numerator 447453760 endpoint approx 0.892557221
+4 23 upper numerator 645178324 endpoint approx 0.543691458
+5 23 upper numerator 844882212 endpoint approx 0.389166382
+10 23 upper numerator 1846340120 endpoint approx 0.160091877
+25 23 upper numerator 4848307366 endpoint approx 0.0578491575
+100 23 upper numerator 19849550269 endpoint approx 0.0137985968

@@ -1,0 +1,4 @@
+four-step extensions per orientation: 621
+cube components (size,count): [(4, 6), (6, 16), (8, 6)]
+zero-perturbation beta sufficient above 0.803916385
+patch gap test passed

@@ -1,0 +1,6 @@
+radius 2 minimum overlap 6
+radius 4 minimum overlap 42
+radius 5 minimum overlap 72
+incompatibility coefficient 21 interior bound 317/5 total 554/5
+certified cutoff from input estimates 0.0102739941
+mismatch bound 951/50000

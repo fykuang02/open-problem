@@ -1,0 +1,5 @@
+r 1 scaled limit 1.77777778 t=32 1.77882075
+r 2 scaled limit 4.18879020 t=32 4.18879020
+r 3 scaled limit 7.11111111 t=32 7.10694270
+r 5 scaled limit 14.22222222 t=32 14.19723269
+all subcritical shell sums passed

@@ -1,0 +1,4 @@
+side 2 raw sectors 4 images 1
+side 4 raw sectors 26 images 2
+side 6 raw sectors 290 images 7
+side 8 raw sectors 5640 images 42

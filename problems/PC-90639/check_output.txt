@@ -1,0 +1,8 @@
+k 3 D 13 growth < 8960459/1000000 activity estimate 0.36270966
+rigorous lower bound on endpoint 362709 / 1000000
+k 5 D 33 growth < 4863869/200000 activity estimate 0.11905831
+rigorous lower bound on endpoint 119058 / 1000000
+k 7 D 61 growth < 23101193/500000 activity estimate 0.06079978
+rigorous lower bound on endpoint 60799 / 1000000
+k 8 D 78 growth < 59566641/1000000 activity estimate 0.04680917
+rigorous lower bound on endpoint 46809 / 1000000

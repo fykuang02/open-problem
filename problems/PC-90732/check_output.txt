@@ -1,0 +1,5 @@
+marked residual-time identity passed
+Gaussian tilt passed
+delta 0.1 A 0.0770869
+delta 1.0 A 0.4429783
+delta 10.0 A 0.9741715

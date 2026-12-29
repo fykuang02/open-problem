@@ -1,0 +1,11 @@
+log window 100 ladder height ratio 0.414479
+log window 200 ladder height ratio 0.401074
+log window 500 ladder height ratio 0.369530
+log window 1000 ladder height ratio 0.367402
+log window 10000 ladder height ratio 0.380531
+k 0.2 difference energy / k^2 0.23921122
+k 0.1 difference energy / k^2 0.23885191
+k 0.05 difference energy / k^2 0.23876227
+k 0.025 difference energy / k^2 0.23873988
+k 0.0125 difference energy / k^2 0.23873428
+unit Gaussian variance 0.443113463

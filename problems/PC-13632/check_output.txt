@@ -1,0 +1,4 @@
+plateau 0 mass 293/4096 entropy coefficients 0 3/16
+plateau 3/32 mass 157/2048 entropy coefficients 3/4096 3/16
+step length 0.0625 scaled logarithm 16.009255, limit 16
+step length 0.125 scaled logarithm 8.006531, limit 8

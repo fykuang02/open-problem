@@ -1,0 +1,5 @@
+restricted and total-field power sums ordered through k=12
+3x3 in side 3,5,7 scaled second cumulant powers at k=1,12
+13.1784706 2.46359927e+10
+14.5575802 1.4160614e+11
+14.9022518 2.14150785e+11

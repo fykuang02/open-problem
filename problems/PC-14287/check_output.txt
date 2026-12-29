@@ -1,0 +1,9 @@
+w 0.03, mean 1.000562, real cubic 0.0623772
+w 0.20, mean 1.024890, real cubic 0.0574743
+w 0.60, mean 1.217539, real cubic 0.0344371
+w 1.00, mean 1.581139, real cubic 0.0172085
+w 1.30, mean 1.956151, real cubic 0.0098304
+R 20 scaled leading shift 12.45025963
+R 50 scaled leading shift 12.35466607
+R 100 scaled leading shift 12.34138201
+R 500 scaled leading shift 12.33717932

@@ -1,0 +1,5 @@
+s 0.01 squared envelope / sqrt(s) 1.333000000
+s 0.0001 squared envelope / sqrt(s) 1.333333000
+s 1e-08 squared envelope / sqrt(s) 1.333333333
+s 1e-12 squared envelope / sqrt(s) 1.333333333
+singular pencil slopes and orthogonality passed
