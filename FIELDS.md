@@ -15,10 +15,10 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627 signed drift](problems/PC-627/signed-drift/README.md) | Spatial scales and reverse transitions in the signed Ising comparison | [#9446](https://github.com/OpenRSI-Foundation/physics-commons/issues/9446) |
 | [PC-627 thermal weight](problems/PC-627/thermal-weight/README.md) | Uniform control of reverse transitions under the original Ising thermal weight | [#10352](https://github.com/OpenRSI-Foundation/physics-commons/issues/10352) |
 | [PC-627 width comparison](problems/PC-627/width-comparison/README.md) | Four-step returns and two-step collisions in the anisotropic Ising model | [#12105](https://github.com/OpenRSI-Foundation/physics-commons/issues/12105) |
-| [PC-627 axial bounds](problems/PC-627/scale-control/README.md) | Joint axial decay bounds and thermal widths for unequal Ising couplings | Prepared |
-| [PC-627 bond contrast](problems/PC-627/scale-control/contrast.md) | Critical response to splitting two equal Ising couplings with arbitrary third coupling | Prepared |
-| [PC-627 curvature](problems/PC-627/scale-control/curvature.md) | A strict mixed derivative bound for the Ising susceptibility | Prepared |
-| [PC-627 short returns](problems/PC-627/scale-control/short.md) | Single-step Ising current bounds and a change of smoothing law | Prepared |
+| [PC-627 axial bounds](problems/PC-627/scale-control/README.md) | Joint axial decay bounds and thermal widths for unequal Ising couplings | [#13612](https://github.com/OpenRSI-Foundation/physics-commons/issues/13612) |
+| [PC-627 bond contrast](problems/PC-627/scale-control/contrast.md) | Critical response to splitting two equal Ising couplings with arbitrary third coupling | [#13613](https://github.com/OpenRSI-Foundation/physics-commons/issues/13613) |
+| [PC-627 curvature](problems/PC-627/scale-control/curvature.md) | A strict mixed derivative bound for the Ising susceptibility | [#13614](https://github.com/OpenRSI-Foundation/physics-commons/issues/13614) |
+| [PC-627 short returns](problems/PC-627/scale-control/short.md) | Single-step Ising current bounds and a change of smoothing law | [#13615](https://github.com/OpenRSI-Foundation/physics-commons/issues/13615) |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-635](problems/PC-635/README.md) | A common first correction in total variation for arbitrary ergodic Heisenberg phases | [#12247](https://github.com/OpenRSI-Foundation/physics-commons/issues/12247) |
 | [PC-1326](problems/PC-1326/README.md) | Connectivity of stealthy configurations on the circle | Prepared |
