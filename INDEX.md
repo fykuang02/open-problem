@@ -160,7 +160,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-3555](problems/PC-3555/README.md) | Statistical physics | The random-start contact threshold has a common width and no root-N median offset with or without random shifts | Prepared |
 | [PC-3557](problems/PC-3557/README.md) | Statistical physics | A fold forces a t⁻² lower bound on mean excess energy for jammed harmonic tracers at fixed dimension | Prepared |
 | [PC-3558](problems/PC-3558/README.md) | Statistical physics | Explicit anisotropic subcritical and supercritical regions by FK cycle and star comparisons | [#13693](https://github.com/OpenRSI-Foundation/physics-commons/issues/13693) |
-| [PC-3569](problems/PC-3569/revision-12058/README.md) | Soft matter | Exact tiling and loss of rigidity under independent diameters on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
+| [PC-3569](problems/PC-3569/revision-12058-v2/README.md) | Soft matter | Independent diameters localize first compression to a bounded force network on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
 | [PC-3590](problems/PC-3590/README.md) | Condensed matter | A certified missing weight for nearest-neighbor dimers on 36 kagome sites | Prepared |
 | [PC-3627](problems/PC-3627/README.md) | Condensed matter | Sharp local persistence with uncorrelated perturbing terms in an embedded spin chain | [#6026](https://github.com/OpenRSI-Foundation/physics-commons/issues/6026) |
 | [PC-3629](problems/PC-3629/README.md) | Condensed matter | Vanishing spectral weight of the free Ising kink-pair space at fixed longitudinal field | [#5550](https://github.com/OpenRSI-Foundation/physics-commons/issues/5550) |
@@ -709,7 +709,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-14455](problems/PC-14455/README.md) | Quantum physics | Three ray switches and exact zeros of the regulated XX-chain front | [#6095](https://github.com/OpenRSI-Foundation/physics-commons/issues/6095) |
 | [PC-14478](problems/PC-14478/README.md) | Quantum information | Classical entropy vectors from the overlap graphs of product ensembles | Prepared |
 | [PC-14523](problems/PC-14523/README.md) | Atomic and molecular | Four-pulse lower bounds for resolved axial modes of a free dipolar droplet | [#12039](https://github.com/OpenRSI-Foundation/physics-commons/issues/12039) |
-| [PC-14525](problems/PC-14525/revision-11996/README.md) | Atomic & molecular | Finite-size limits of transverse instability and release tests for NaCs rows | [#11996](https://github.com/OpenRSI-Foundation/physics-commons/issues/11996) |
+| [PC-14525](problems/PC-14525/revision-11996-v2/README.md) | Atomic & molecular | Depth and tail sensitivity of a rigid-profile test for NaCs droplet rows | [#11996](https://github.com/OpenRSI-Foundation/physics-commons/issues/11996) |
 | [PC-14570](problems/PC-14570/README.md) | Condensed matter | A sharp entropy window and a flux-sector test for the unit-filling hole plateau | Prepared |
 | [PC-14573](problems/PC-14573/README.md) | Condensed matter | An order-N yrast boundary layer and a 1/(3π) upper bound on scaled Laughlin detuning | Prepared |
 | [PC-14574](problems/PC-14574/README.md) | Mathematical physics | Location of the four-boson contact gap at all angular momenta | Prepared |

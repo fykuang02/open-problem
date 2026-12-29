@@ -1,0 +1,20 @@
+alpha,n,segments 1/2 3 4
+cycle/LP max difference 2.22e-16
+positive margins 8 of 8
+cycle, LP, min_center_distance 1.0286394 1.0286394 0.4734175
+cycle, LP, min_center_distance 1.0124331 1.0124331 0.4559575
+alpha,n,segments 1/2 4 20
+cycle/LP max difference 4.44e-16
+positive margins 8 of 8
+cycle, LP, min_center_distance 1.0702825 1.0702825 0.37957
+cycle, LP, min_center_distance 1.0604141 1.0604141 0.4293613
+alpha,n,segments 2/3 4 24
+cycle/LP max difference 2.22e-16
+positive margins 8 of 8
+cycle, LP, min_center_distance 1.0827913 1.0827913 0.2631525
+cycle, LP, min_center_distance 1.0712347 1.0712347 0.4100344
+alpha,n,segments 1/2 5 40
+cycle/LP max difference 2.22e-16
+positive margins 8 of 8
+cycle, LP, min_center_distance 1.0579288 1.0579287 0.3097825
+cycle, LP, min_center_distance 1.0668519 1.0668519 0.4173975
