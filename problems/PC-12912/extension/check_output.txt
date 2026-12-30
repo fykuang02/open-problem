@@ -1,0 +1,4 @@
+Convolution, derivative and secant error checks: 243
+Scaled edge-minimum metric inequalities: 512
+Euler product truncation at 100000 variance 1.6449241, skew -1.1395575
+Only finite checks. The volume, shape and bridge inputs are assumed.

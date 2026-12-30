@@ -505,7 +505,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-9112](problems/PC-9112/README.md) | Statistical physics | Nonzero-field extension of the diluted spin-glass cancellation window in six dimensions | [#13845](https://github.com/OpenRSI-Foundation/physics-commons/issues/13845) |
 | [PC-9115](problems/PC-9115/README.md) | Statistical physics | A nonflat link-overlap curve forces a susceptibility peak at zero spin overlap | Prepared |
 | [PC-9116](problems/PC-9116/README.md) | Statistical physics | Dynamical bounds on the integral aging exponent in the cubic sign-bond model | [Original #9051](https://github.com/OpenRSI-Foundation/physics-commons/issues/9051) |
-| [PC-9122](problems/PC-9122/README.md) | Statistical physics | A concentration and dimension theorem for four-arm mass in critical FK-Ising | Research note |
+| [PC-9122](problems/PC-9122/README.md) | Statistical physics | A concentration and dimension theorem for four-arm mass in critical FK-Ising · [Extension — A spacing threshold for the marked Poisson law of FK–Ising four-arm radii](problems/PC-9122/extension/README.md) | Research note |
 | [PC-9125](problems/PC-9125/README.md) | Statistical physics | An exact spin-transport map doubles any positive crossover exponent for a pair of SU(2) perturbations | Prepared |
 | [PC-9126](problems/PC-9126/README.md) | Statistical physics | Three AGP scaling laws and exponentially degenerate first-order levels for a bilocal XX deformation | Prepared |
 | [PC-9127](problems/PC-9127/README.md) | Statistical physics | A bilocal crossing perturbation in a homogeneous two-layer qubit circuit | [#6643](https://github.com/OpenRSI-Foundation/physics-commons/issues/6643) |
@@ -657,7 +657,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-12895](problems/PC-12895/README.md) | Condensed matter | A time-reversal-even crossover pairing with a resonant leg-spin obstruction | [#6025](https://github.com/OpenRSI-Foundation/physics-commons/issues/6025) |
 | [PC-12899](problems/PC-12899/README.md) | Quantum physics | A two-moment obstruction for all higher symmetric powers of SU(d) | [#6585](https://github.com/OpenRSI-Foundation/physics-commons/issues/6585) |
 | [PC-12910](problems/PC-12910/README.md) | Statistical physics | A stronger necessary integral for linear growth and a sharp one-dimensional test | Prepared |
-| [PC-12912](problems/PC-12912/README.md) | Statistical physics | The marked Poisson process of replacement bridges in long-range first passage | Research note |
+| [PC-12912](problems/PC-12912/README.md) | Statistical physics | The marked Poisson process of replacement bridges in long-range first passage · [Extension — Joint passage-time rates and the exponential-moment domain in long-range first passage](problems/PC-12912/extension/README.md) | Research note |
 | [PC-12913](problems/PC-12913/README.md) | Statistical physics | Every subsequential passage-time law has a density and the same small-time exponent | Prepared |
 | [PC-12914](problems/PC-12914/README.md) | Statistical physics | A separation of typical fluctuation scales within the linear regime | Prepared |
 | [PC-12915](problems/PC-12915/README.md) | Statistical physics | Isolated components at a growing cutoff from independent boundary trials | Prepared |

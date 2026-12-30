@@ -1,0 +1,8 @@
+Synthetic joint TV to product: 0.06766296
+Near radius 0  TV upper bound 0.08551898
+Near radius 1  TV upper bound 0.25929502
+Near radius 2  TV upper bound 0.38897643
+Near radius 3  TV upper bound 0.47525871
+Near radius 4  TV upper bound 0.51509179
+Grid estimates checked: 216
+Finite checks only. No FK samples or tests of the assumed arm law.
