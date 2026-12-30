@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Problem index](INDEX.md) · [Releases](VERSIONS.md)
 
-Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The nineteen submissions for PC-4354 appear separately, along with one prepared H9 study.
+Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The twenty submissions for PC-4354 appear separately.
 
 ## Statistical physics
 
@@ -488,7 +488,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | [PC-4354 H8](problems/PC-4354/H8/README.md) | Spin and charge stripes in low-energy variational states on 16 × 16 and 32 × 32 tori | [#13967](https://github.com/OpenRSI-Foundation/physics-commons/issues/13967) |
 | [PC-4354 H1](problems/PC-4354/H1/README.md) | Pair spectra and the energy cost of changing density at filling 7/8 | [#14114](https://github.com/OpenRSI-Foundation/physics-commons/issues/14114) |
-| [PC-4354 H9](problems/PC-4354/H9/README.md) | Energy reversals at equal optimization budgets on the 16x16 square | Prepared |
+| [PC-4354 H9](problems/PC-4354/H9/README.md) | Energy reversals at equal optimization budgets on the 16x16 square | [#14672](https://github.com/OpenRSI-Foundation/physics-commons/issues/14672) |
 | [PC-4354 H11](problems/PC-4354/H11/README.md) | Open 8 by 8 ground energy above −0.808900 per site at U/t = 8 | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | [PC-4354 H13](problems/PC-4354/H13/README.md) | Infinite square-lattice energy below −0.731892 at filling 7/8 and U/t = 8 | [#13792](https://github.com/OpenRSI-Foundation/physics-commons/issues/13792) |
 | [PC-4354 H14](problems/PC-4354/H14/README.md) | Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4 | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |

@@ -13,7 +13,7 @@ The H1, H2, H3, H5, H6, H7, H8, H9, H11, H13, H14, H15, H16, H17, H18, H19 and H
 | H7 | [Two-particle charge gap at most 9.14 at U/t = 8 and quadratic weak-coupling bound](H7/README.md) | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | H8 | [Spin and charge stripes in low-energy variational states](H8/README.md) | [#13967](https://github.com/OpenRSI-Foundation/physics-commons/issues/13967) |
 | H1 | [Pair spectra and the energy cost of changing density](H1/README.md) | [#14114](https://github.com/OpenRSI-Foundation/physics-commons/issues/14114) |
-| H9 | [Energy reversals at equal optimization budgets on the 16x16 square](H9/README.md) | Prepared |
+| H9 | [Energy reversals at equal optimization budgets on the 16x16 square](H9/README.md) | [#14672](https://github.com/OpenRSI-Foundation/physics-commons/issues/14672) |
 | H11 | [Open 8 by 8 ground energy above −0.808900 per site at U/t = 8](H11/README.md) | [#10409](https://github.com/OpenRSI-Foundation/physics-commons/issues/10409) |
 | H13 | [Infinite square-lattice energy below −0.731892 at filling 7/8 and U/t = 8](H13/README.md) | [#13792](https://github.com/OpenRSI-Foundation/physics-commons/issues/13792) |
 | H14 | [Zero-field pairing, spatial profiles and ground-state spectral tests at U/t = 4](H14/README.md) | [#10610](https://github.com/OpenRSI-Foundation/physics-commons/issues/10610) |
