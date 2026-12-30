@@ -790,6 +790,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 
 | Problem | Submission | Issue |
 |---|---|---:|
+| [PC-141 YM-C11](problems/PC-141/YM-C11/README.md) | Signed Wilson loop bounds and a [0.477543, 0.658674] plaquette interval for 4D SU(3) | Research note |
 | [PC-849](problems/PC-849/README.md) | A diagonal finite-section criterion for the Feinberg-Zee spectrum | [#5740](https://github.com/OpenRSI-Foundation/physics-commons/issues/5740) |
 | [PC-1126](problems/PC-1126/README.md) | Weak-coupling gap, transfer and transport bounds for the cosine skew shift | [#5505](https://github.com/OpenRSI-Foundation/physics-commons/issues/5505) |
 | [PC-1380](problems/PC-1380/README.md) | All spatial profiles of short charges in the PXP deformation plane | [#12201](https://github.com/OpenRSI-Foundation/physics-commons/issues/12201) |

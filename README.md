@@ -4,7 +4,7 @@
 
 Research notes, proofs and reproducible calculations by [Feng-Yuan Kuang](https://github.com/fykuang02) and the contributors credited in the individual [Physics Commons](https://openrsi.foundation/openrsi-physics/) submissions.
 
-This collection covers **1075 problems** across eleven fields, with **732 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
+This collection covers **1076 problems** across eleven fields, with **732 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
 
 ## Find a result
 
@@ -15,7 +15,7 @@ Search the [index](INDEX.md) for a PC number or keyword. On GitHub you can also 
 | [Statistical physics](FIELDS.md#statistical-physics) | 404 |
 | [Condensed matter](FIELDS.md#condensed-matter) | 180 |
 | [Quantum physics](FIELDS.md#quantum-physics) | 139 |
-| [Mathematical physics](FIELDS.md#mathematical-physics) | 167 |
+| [Mathematical physics](FIELDS.md#mathematical-physics) | 168 |
 | [Quantum information](FIELDS.md#quantum-information) | 77 |
 | [Nonlinear dynamics](FIELDS.md#nonlinear-dynamics) | 26 |
 | [Optics & photonics](FIELDS.md#optics-and-photonics) | 20 |
