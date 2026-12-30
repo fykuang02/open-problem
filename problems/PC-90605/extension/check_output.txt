@@ -1,0 +1,2 @@
+4 by 3 strip: mask counts by packing number [3055, 973, 67, 1]
+5 by 5 box: crossing pairs 100 minimal escape masks 6

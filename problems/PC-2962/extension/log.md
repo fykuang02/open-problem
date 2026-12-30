@@ -1,0 +1,13 @@
+# PC-2962 research log
+
+Feng-Yuan Kuang (Huazhong University of Science and Technology) with OpenAI Codex. Local time in UTC+08:00. This is a dated summary of the work and checks. A full agent trajectory is not included.
+
+- 2026-12-30T18:27:02+08:00 — Read the question, prior restricted-pressure calculation and the supplied project record of Jacob Damböck's #10449. Reviewed the pinned geometry, weights and transition files to locate where the original bulk accuracy was lost.
+- 2026-12-30T18:28:30+08:00 — Checked the geometric hypotheses of Peled and Spinka, Lemmas 4.1, 4.3 and 8.2–8.3, including parity reversal for single-set approximations. Compared the singleton filling in (5) of #10449 with its product upper bound after (8). The two estimates leave an error at the scale of the desired correction. Developed a symmetric restricted-gas comparison with a separate interface cost. Used a larger cutoff so the record discovery count remains affordable at the reduced pressure gap.
+- 2026-12-30T18:28:52+08:00 — Set up a new revision. Derived the log gas coefficients from ordered distinct triples, with repeated sites handled separately. Reduced the connected-triple enumeration to supports involving at most four axes.
+- 2026-12-30T18:29:18+08:00 — First exact coefficient program. The ordered bracket totals for the central gas were 6, 180, 480, 288 and those for the ordered gas were 90, 1572, 4080, 2592. The third crossing coefficient in the binomial basis was 4, 8, 45/2, 11, −12.
+- 2026-12-30T18:30:29+08:00 — Drafted the arbitrary-domain estimate via the connected expansion, along with the finite coefficient computation. Checked how to keep the overlap exclusion on both sides using fixed domains and a boundary-layer bound. Revisited the distance-15 agreement after erasure by isolating the retained component afresh.
+- 2026-12-30T18:32:56+08:00 — Assembled the proof including enumeration, entropy comparison, transition and conditional checks against the earlier argument.
+- 2026-12-30T18:33:26+08:00 — Extended the exact program with polynomial identities and a separate enumeration of all rooted pairs and triples on a side-seven three-dimensional torus, including disconnected tuples. Ran `python -B check.py`. The two cubic log coefficients were 466/3 and 4354/3 as predicted.
+- 2026-12-30T18:34:24+08:00 — Reproduced the exact output in a fresh Python process and compared lines. This confirms the finite coefficient checks only. The pressure-to-threshold comparison requires independent mathematical review.
+- 2026-12-30T18:34:59+08:00 — Following a separate Codex reading of sections 3 through 6, clarified the exterior path through the erased annulus, the interior condition in (6) and the sequence of differentiability points.

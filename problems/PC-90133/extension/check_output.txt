@@ -1,0 +1,6 @@
+polynomial barriers by forward differences from 16 passed
+scaled residual widths (upper absolute values, in bits) 14 14
+including analytic tails, max residual <= 10^-9000
+minimum denominator bounded by consecutive multiples of 10^4485
+228094574337459 228094574337460
+leading digits of beta as a multiple of 10^-50 91287850208722812548727036737919442639342193101536

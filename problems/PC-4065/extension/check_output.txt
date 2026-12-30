@@ -1,0 +1,3 @@
+dual recurrences and cubic cancellations 56 order 11
+formal inverse coefficients checked 4704
+exact adjacent-mode balance and phase probes 50

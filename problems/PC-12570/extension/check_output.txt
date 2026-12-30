@@ -1,0 +1,2 @@
+Green coefficients, symmetry and point-mass contribution 5776
+translation, half-line mass and first-moment balances 1024

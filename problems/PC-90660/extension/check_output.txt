@@ -1,0 +1,3 @@
+signed pair identities 1998
+residual population tests 900
+without-replacement identities 4

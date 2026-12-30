@@ -1,0 +1,5 @@
+side 1 configurations 16 positive four-mark patterns 0
+side 2 configurations 4096 positive four-mark patterns 4
+side 3 configurations 12951 positive four-mark patterns 42
+side 4 configurations 102091 positive four-mark patterns 208
+unequal bisections checked
