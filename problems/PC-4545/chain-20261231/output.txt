@@ -1,0 +1,8 @@
+Passed canonical differences and both oriented empty-space tests.
+Additive case, 48 samples per L. Columns: L, mean r, median D*R.
+6 0.330333 0.878421
+8 0.38612 1.78597
+10 0.384524 2.984983
+12 0.39359 4.004395
+14 0.380593 5.476276
+16 0.385194 8.630791

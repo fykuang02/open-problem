@@ -1,0 +1,5 @@
+conditional rotation max error 8.889551658534164e-14
+5-site one period 0.9838436927881219
+s, profile, scaled isolated-rotation errors 0.5 0.9197304100897601 [np.float64(1.1407803395035998e-05), np.float64(7.164442024087947e-07), np.float64(4.479143989044587e-08)]
+s, profile, scaled isolated-rotation errors 2 1.0247341594606063 [np.float64(0.00033472966123193615), np.float64(2.0920519743450328e-05), np.float64(1.307535175021357e-06)]
+s, profile, scaled isolated-rotation errors 10 1.0583788214211276 [np.float64(0.00026753014146629894), np.float64(1.67228116225715e-05), np.float64(1.0451814833611905e-06)]

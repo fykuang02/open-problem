@@ -1,0 +1,4 @@
+Direct GKL comparison passed at t=1 and 2.
+Minimum Hamming weight: 6
+q_8(1/8) = 70357769621302715074155396776257403/340282366920938463463374607431768211456
+4312 times uniform upper bound < 91/100

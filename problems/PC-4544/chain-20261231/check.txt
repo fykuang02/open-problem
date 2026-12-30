@@ -1,0 +1,7 @@
+Exact trimer losses at zero: [1841/3552, 449/888, 1841/3552]
+Decimals: [0.5182995495495496, 0.5056306306306306, 0.5182995495495496]
+8-state versus moment projection max abs error: 1.8561541192951836e-16
+midpoint grid 400 lambda estimates at [0.3  0.4  0.45 0.5 ] [1.7375  0.66875 0.2775  0.0375 ]
+midpoint grid 800 lambda estimates at [0.3  0.4  0.45 0.5 ] [1.739375 0.663125 0.28     0.04    ]
+midpoint grid 1600 lambda estimates at [0.3  0.4  0.45 0.5 ] [1.73953125 0.66632813 0.28046875 0.04023438]
+midpoint grid 3200 lambda estimates at [0.3  0.4  0.45 0.5 ] [1.73955078 0.66507813 0.28015625 0.04003906]

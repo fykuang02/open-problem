@@ -1,0 +1,5 @@
+N 4 F 0.9999 lower bound in 1e-8 units 240551928
+N 6 F 0.9995 lower bound in 1e-8 units 244230968
+N 8 F 0.999 lower bound in 1e-8 units 244429502
+N 8 F 0.99 lower bound in 1e-8 units 230872664
+tier 3 one-sided robust lower bound 235584351 sum 729212398

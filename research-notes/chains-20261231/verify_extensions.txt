@@ -1,0 +1,6 @@
+PC-90627 double commutator coefficient 1/2 on five rings and both vacua
+PC-6405 kurtosis coefficients -3 + 3*pi/2 -7*sqrt(3)*pi/6
+PC-3309 lower coefficient 0.02641498000410215
+PC-2169 density 0.4226497308103742
+PC-8353 6-site XXX twist and zero-twist tests OK
+PC-2264 trimer entropy estimate and initial chirality OK

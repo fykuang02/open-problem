@@ -1,0 +1,4 @@
+finite absolute remainder, analytic tail 2.6040326410923855e-05 5.922349199308949e-07
+angular bound 0.9208333810792694
+angular bound 0.9205975262007073
+A_* < 133.375

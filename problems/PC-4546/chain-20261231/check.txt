@@ -1,0 +1,4 @@
+half-filled sector OK 4
+half-filled sector OK 6
+half-filled sector OK 8
+phase average of B 0.9817477042468103 late interval lower coefficient 0.1701239133049689

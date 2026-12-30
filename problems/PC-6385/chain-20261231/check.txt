@@ -1,0 +1,5 @@
+R=1, span=10, transpose sign=-1, 3190 trials
+R=2, span=12, transpose sign=1, 2136 trials
+delta radius 1/1000 s^2 1/25 bounds 0.45912686287016524 0.4554202290881767 gap 0.0037066337819885446
+delta radius 1/1000 s^2 1/16 bounds 0.5086041413255149 0.4662315350010424 gap 0.04237260632447248
+uniform gap > 1/500 for delta radius 1/1000
