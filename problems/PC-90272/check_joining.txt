@@ -1,0 +1,4 @@
+field comparisons 1296
+pair (0, 2) sites (0, 1, 2) binary updates 224 heat orders 0 to 4, missing cross terms rejected
+pair (0, 0) sites (1, 3) binary updates 96 heat orders 0 to 4, missing cross terms rejected
+pair (0, 3) sites (1, 2) binary updates 96 heat orders 0 to 4, missing cross terms rejected

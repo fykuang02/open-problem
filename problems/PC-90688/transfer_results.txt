@@ -1,0 +1,5 @@
+ladder: exact nested projections and losses 78
+ladder: exact two-layer density factorizations 1024
+sliding shell grids 26
+nonnormal example: sufficient record gap 3
+moving-coordinate example: record checks 97

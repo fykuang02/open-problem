@@ -1,0 +1,32 @@
+PC-646, 2026-12-30. Consolidated results, not a raw terminal transcript.
+Input SHA-256 841689f1249b1fe20abe8b867debc5fe8f93e8a30cd5d78ac0b6756bba5ebce1
+Commands assume the working directory contains all three programs and certificate.json.
+
+python -I -B -OO integer_boxes.py certificate.json
+box  keys   rows    n   floor(10^12 * lower excess)
+D23      9      5    6   22824733
+D33     48     28    5   25176209
+D13     77     50   12    1768759
+D22    203    242   12    1425930
+D03    364    202   10    1757080
+D12   6821   3601    9    1968623
+D02  21664  13533    5    2778437
+D01  48246  28444    2   23047194
+D11  86427  51415    3    5496117
+All nine passed. Rectangle interval [0.43627,0.4366].
+
+python -I -B -OO verify.py certificate.json
+The numerical rectangle check passed. The patch and torus use integer bounds.
+At 136337/312500 the old mixed test fails for bits 0,1 at base 4.
+Two-copy lower bound > 9.0902e-12. Torus surplus > 1.4033866e-7.
+
+python -I -B -OO check_referee.py . certificate.json
+4096 replica moments. 2604 rectangle checks. Independent exponential intervals passed.
+2403 patch terms at nine displacements. 304128 required signs passed.
+Worst (flip,support) = (1633,4071). Normalized floor at 10^21 = 9090226880.
+Complementary even signs below error = 0.
+All four torus histograms agree. Normalized floor at 10^21 = 140338668793916.
+Uniform K = 0.43 control negative.
+
+These checks concern the local sufficient comparisons. See README.md for the
+separate slab, collar, strip and limiting arguments adopted from the cited works.

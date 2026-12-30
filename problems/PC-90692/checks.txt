@@ -1,0 +1,80 @@
+Python 3.14.0, NumPy 2.4.3, Numba 0.67.0
+Selected local outputs. Times are UTC+8. The direct-order audit is in ordered.txt.
+Wed Dec 30 04:29:20 2026 python -I -B verify.py
+shell moments checked 6456
+restored source 3236
+signed upper numerator value x 10^6 rounded up -3785113
+beta lower x 10^21 rounded down 218910093640572576145
+Wed Dec 30 04:29:34 2026 status 0
+Wed Dec 30 04:29:34 2026 python -I -B -OO verify.py
+shell moments checked 6456
+restored source 3236
+signed upper numerator value x 10^6 rounded up -3785113
+beta lower x 10^21 rounded down 218910093640572576145
+Wed Dec 30 04:29:49 2026 status 0
+Wed Dec 30 04:34:36 2026 python -I -B direct.py
+directly summed shell assignments 48 core configurations 6144 exact signed and derivative agreement
+Wed Dec 30 04:34:38 2026 status 0
+Wed Dec 30 04:34:38 2026 python -I -B rank.py
+congruence forest 435 heat bath residues [5359, 49633, 44874]
+independent selected rows 91
+kernel rank at least 344 upper bound 91
+Wed Dec 30 04:34:41 2026 status 0
+Wed Dec 30 04:34:41 2026 python -I -B endpoint.py
+lower 3 297080030186
+stripped diagonal lower 28214180317
+Bernstein 4383300 Counter({'empty': 256, 'square': 94, 'base': 3})
+refined endpoint floor x 10^21 218910094901229630680
+Wed Dec 30 04:34:45 2026 status 0
+Wed Dec 30 04:34:45 2026 python -I -B -OO direct.py
+directly summed shell assignments 48 core configurations 6144 exact signed and derivative agreement
+Wed Dec 30 04:34:48 2026 status 0
+Wed Dec 30 04:34:48 2026 python -I -B -OO rank.py
+congruence forest 435 heat bath residues [5359, 49633, 44874]
+independent selected rows 91
+kernel rank at least 344 upper bound 91
+Wed Dec 30 04:34:52 2026 status 0
+Wed Dec 30 04:34:52 2026 python -I -B -OO endpoint.py
+lower 3 297080030186
+stripped diagonal lower 28214180317
+Bernstein 4383300 Counter({'empty': 256, 'square': 94, 'base': 3})
+refined endpoint floor x 10^21 218910094901229630680
+Wed Dec 30 04:34:57 2026 status 0
+complete 0 201a5d1d574c544239877e0bbc0c70f78ebd79645154e108590318130e1076fc
+complete 1 7d86adc75b1902c59f9199aceeff2c9d335b43510895a6779c647c3d503db4b7
+Wed Dec 30 04:32:21 2026 python -I -B audit.py
+restored even polynomial 43242
+poly 3220 6.64 a36d2f035b3eb5a832006b8df05e220885561847f0ec6abc4048b073c4823f45
+path_rows 3220 3.19 294b3366a73e3e0d7640b5936f99480765e5090953251818e0f7ab4b76c498a2
+ring_rows 3216 2.8 9bf078b6e82a411f54ab5f6041329b3b3b0e9450dec6407b97f1d308dfe99ba8
+stripped 3220 11.45 1b48d55e100614590364c749d4e2825980b490b6db2c6d7649dd8a75d3b10d96
+recolor-0 3077 0.75 f561e85ecac81ffecb50a56a4b643f3896195e4f9c55cbb5ae18fe6c7f8f6f0e
+recolor-1 2677 0.48 91b7a9636680cf238c71ebecfbcc7a19d94576aa61f363b80b28d56ae719b837
+stars-2 3220 50.86 6c65021b5a846fa1ad49c65584d625f38ac64beaab63c47dc2401102cd15f277
+stars-3 3220 4.54 f1fef97c1b8bb78bedf1e311ff814c7e6d70dbffe5715453d5554fab7fb4e66d
+stars-4 3220 32.59 36aea1e0526fe811b0422a97d1327f4e625e4b481c0073f9dfe087c509153132
+stars-5 3220 4.48 e7d8e64234a272bcc976937c57f728b90e4d9dc84b96f4ade32ee1ec0c43396c
+stars-6 3220 0.49 a8a4c995b294ff3cf96c9aad3b168caa2ee7a0a77b417951de5343a24d028594
+stars-7 3220 12.44 d292744e59102ae818a3830e769c3df65c6235064f797fdc8f2c0da2686aed82
+negative, D (0, 0) 73f0be31fbb7bd05896223fd53e161b96bc6b80b8a9ba478d87119fcb32f740e
+remove stars >= 2 (1736, 282157422702244576)
+remove stars >= 3 (1680, 227951452920581197)
+remove stars >= 4 (1678, 227735329543021002)
+remove stars >= 5 (1668, 214411032696158371)
+remove stars >= 6 (1624, 173494615747256614)
+remove stars >= 7 (1610, 165901136563655827)
+matching He residual False
+minimum residual x 10^9 rounded down 95524194405729
+Wed Dec 30 04:34:35 2026 status 0
+Wed Dec 30 04:34:57 2026 python -I -B upper/continuation.py
+r 62599999999988371/40100000000000000
+frozen window cost * 10^12 ceiling 61405995
+reflection blocks cost * 10^12 ceiling 101717
+spin flip cost * 10^12 ceiling 19074
+inverse transfer cost * 10^12 ceiling 10049356
+infrared constant cost * 10^12 ceiling 1
+deficit tables cost * 10^12 ceiling 1697667
+remaining margin * 10^12 floor 1726193
+beta upper * 10^21 ceiling 222694471896671786737
+improvement * 10^21 floor 92883386
+Wed Dec 30 04:35:02 2026 status 0

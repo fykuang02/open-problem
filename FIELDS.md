@@ -35,6 +35,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-627 critical chords](problems/PC-627/box-comparison/tangent.md) | Logarithmic bound on the sum of layer costs along critical chords | [#14050](https://github.com/OpenRSI-Foundation/physics-commons/issues/14050) |
 | [PC-628](problems/PC-628/README.md) | A dilute obstruction to ergodicity on connected intermediate-energy shells with strictly repulsive smooth forces | Prepared |
 | [PC-635](problems/PC-635/README.md) | A common first correction in total variation for arbitrary ergodic Heisenberg phases | [#12247](https://github.com/OpenRSI-Foundation/physics-commons/issues/12247) |
+| [PC-646](problems/PC-646/README.md) | A two-copy comparison for translation breaking and positive step free energy at beta >= 0.4362784 | Prepared |
 | [PC-842](problems/PC-842/README.md) | Tighter kagome bond thresholds and a limiting column for each fixed certificate | Research note |
 | [PC-1326](problems/PC-1326/README.md) | Connectivity of stealthy configurations on the circle | Prepared |
 | [PC-1356](problems/PC-1356/README.md) | A fixed-parameter 2D thermal passage law with a nondegenerate Gaussian fluctuation | [#13743](https://github.com/OpenRSI-Foundation/physics-commons/issues/13743) |
@@ -209,6 +210,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-10873](problems/PC-10873/README.md) | Shared even powers at all temperatures and a size-independent criterion on Heisenberg strips | [#12246](https://github.com/OpenRSI-Foundation/physics-commons/issues/12246) |
 | [PC-10880](problems/PC-10880/README.md) | Weak-disorder comparison through a two-copy partition function | Prepared |
 | [PC-10886](problems/PC-10886/README.md) | Exact-arithmetic interval 0.2167670640 &lt; K_c &lt; 0.2293891806 for 3D Ising Track 2 | [#5089](https://github.com/OpenRSI-Foundation/physics-commons/issues/5089) |
+| [PC-10886 B4](problems/PC-10886/joint-fields/README.md) | Conditional joint spin and energy scaling, thermal pressure and spatial large deviations | Prepared |
 | [PC-10888](problems/PC-10888/README.md) | The fractional collision correction and the logarithmic transition in Sine-beta | Research note |
 | [PC-10889](problems/PC-10889/README.md) | A second-order impurity expansion from translated Jacobi densities | Research note |
 | [PC-10890](problems/PC-10890/README.md) | Cancellation and the leading pair harmonics in all orthogonal sine cumulants | Prepared |
@@ -250,6 +252,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-12913](problems/PC-12913/README.md) | Every subsequential passage-time law has a density and the same small-time exponent | Prepared |
 | [PC-12914](problems/PC-12914/README.md) | A separation of typical fluctuation scales within the linear regime | Prepared |
 | [PC-12915](problems/PC-12915/README.md) | Isolated components at a growing cutoff from independent boundary trials | Prepared |
+| [PC-13161](problems/PC-13161/README.md) | One-period invariance and low-temperature classification under a surface-order deficit | Prepared |
 | [PC-13163](problems/PC-13163/README.md) | A sharp planar window bound from the critical inverse temperature up to log 2 | [Original #8769](https://github.com/OpenRSI-Foundation/physics-commons/issues/8769) |
 | [PC-13164](problems/PC-13164/README.md) | A necessary length scale for residual anisotropy in a three-layer Ising free energy | [Original #8940](https://github.com/OpenRSI-Foundation/physics-commons/issues/8940) |
 | [PC-13166](problems/PC-13166/README.md) | Every ordered Potts mixture using only genuine spins and single-site holes on one ray | Research note |
@@ -343,6 +346,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90260](problems/PC-90260/README.md) | Both terms of a single intermediate matrix-channel split reach the upper moment constant | [#5462](https://github.com/OpenRSI-Foundation/physics-commons/issues/5462) |
 | [PC-90269](problems/PC-90269/README.md) | Blue-density balance through (2d−1)β² = 0.702 in all dimensions and 0.739 in two | [#13842](https://github.com/OpenRSI-Foundation/physics-commons/issues/13842) |
 | [PC-90270](problems/PC-90270/README.md) | A uniform positive-skewness certificate through affinity 14.83 | [#6023](https://github.com/OpenRSI-Foundation/physics-commons/issues/6023) |
+| [PC-90272](problems/PC-90272/README.md) | Pointwise covariance retention, overlap convolution and random-field stability under spatial estimates | Prepared |
 | [PC-90358](problems/PC-90358/README.md) | The leading trace norm of stationary coherence in the closed column | Research note |
 | [PC-90385](problems/PC-90385/README.md) | How narrow may defects in a critical entropy weight be? | Research note |
 | [PC-90400](problems/PC-90400/README.md) | Kinetic and uniform ladder patterns are exponentially distinguishable at every interior jam density | Research note |
@@ -364,6 +368,9 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90648](problems/PC-90648/README.md) | Zero stationary path-entropy fluctuation rate rules out the proposed nontrivial limit | [#5366](https://github.com/OpenRSI-Foundation/physics-commons/issues/5366) |
 | [PC-90674](problems/PC-90674/README.md) | A seam commutator bound of 5/8 for zero-flux dimer variance and 12/5 for the candidate stiffness | [#13787](https://github.com/OpenRSI-Foundation/physics-commons/issues/13787) |
 | [PC-90681](problems/PC-90681/README.md) | A dyadic Fejér estimate extends the interval of Sak decay to σ = 1 + 1/8192 | [#13784](https://github.com/OpenRSI-Foundation/physics-commons/issues/13784) |
+| [PC-90688](problems/PC-90688/README.md) | Energy lower bounds and quantitative rotation with explicit spin-limit inputs | Prepared |
+| [PC-90691](problems/PC-90691/README.md) | Double-reflection threshold projection and fixed-probe spectral mass under a conformal spin limit | Prepared |
+| [PC-90692](problems/PC-90692/README.md) | Simple-cubic critical coupling from a four-site lower certificate and a conditional upper continuation | Prepared |
 | [PC-90702](problems/PC-90702/README.md) | A growing-window thermodynamic limit for the microcanonical hard-point current | [#7538](https://github.com/OpenRSI-Foundation/physics-commons/issues/7538) |
 | [PC-90703](problems/PC-90703/README.md) | Ground-state control on growing boxes and the fourth-order magnetization | Prepared |
 | [PC-90704](problems/PC-90704/README.md) | A tree formula at zero temperature and bounds uniform in the cold regime | Prepared |

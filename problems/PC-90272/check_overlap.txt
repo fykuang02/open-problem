@@ -1,0 +1,8 @@
+python -I -B -OO check_overlap.py
+conditional positivity and O2 at orders 0..5, covariance 27254280/105493441
+conditional positivity and O2 at orders 0..5, covariance 0
+conditional positivity and O2 at orders 0..5, covariance 2355200/9740641
+conditional positivity and O2 at orders 0..5, covariance 113/422
+graphs [4, 27, 256, 3125, 46656]
+induced path sizes [29, 253, 861, 3997, 16381]
+PASS

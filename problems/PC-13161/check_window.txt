@@ -1,0 +1,4 @@
+4x4 connected sets, holes, non-axially-connected collars 37196 593 7879
+shift checks, nonzero equality, failures without switch count 5632 1276 4372
+cube cuts, strict inequalities 5304 3818
+PASS

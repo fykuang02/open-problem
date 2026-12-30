@@ -1,0 +1,3 @@
+fold: 8192 spin assignments, 32 overlap classes, 16 strictly positive classes
+replica: 225 exact pair-pair identities
+cube: 17550 disjoint path witnesses, maximum vertices used 13

@@ -1,0 +1,5 @@
+coloured multigraphs 514 eligible 11571 distinct hit images 10208
+restricted AG tests 1786 wrong-domain rejections 101
+plane and half-space 32
+anchored Gram matrices 9
+shell-to-tip hops 81694

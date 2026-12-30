@@ -1,0 +1,16 @@
+{"utc": "2026-12-29T19:34:42.056Z", "kind": "tool_input_excerpt", "excerpt": "// @exec: {\"yield_time_ms\":1000}\nawait eval(load('searchshort'))({search_query:[{q:'3D Ising roughening translation breaking Dobrushin threshold 0.4366 2026 upper bound Dobrushin r"}
+{"utc": "2026-12-29T19:37:46.185Z", "kind": "progress", "excerpt": "C1 的现有证明把三维界面问题化成平面上的有限个比较。我在试一种双副本检验，直接比较替换局部区域前后的相关函数。先用已有证书测试它能否放宽限制，再决定是否值得做整段温度区间的严格计算。"}
+{"utc": "2026-12-29T19:39:43.852Z", "kind": "progress", "excerpt": "C1 的新检验有了正面结果。在 \\(\\beta=0.4364\\) 的初筛中，原来的逐项比较已出现负值，双副本检验仍全部通过。这只是浮点筛选。接下来要用整数或定向舍入验证，并覆盖从候选值到 0.4366 的整个区间。"}
+{"utc": "2026-12-29T19:42:48.327Z", "kind": "progress", "excerpt": "C1 的区间验证我会分两步做。先检查每个局部盒里所有边界赋值能否覆盖，再单独验证双副本不等式和周期平面模型的临界判据。"}
+{"utc": "2026-12-29T19:45:49.774Z", "kind": "progress", "excerpt": "调节平面模型的六类耦合后，候选下界从 0.4364 降到了约 0.4362784。九类小盒的种子覆盖和分支树都已核对。部分盒的端点通过了，但整个区间的误差界还不够紧，我会把这些区间细分后重算。"}
+{"utc": "2026-12-29T19:46:54.964Z", "kind": "progress", "excerpt": "九类小盒在整个 \\([0.43627,0.4366]\\) 上都通过了分段检验，最小余量约 \\(1.43\\times10^{-6}\\)。这个区间只对应局部提取步骤。最终能报到哪一位，还要看另外两个判据的精确结果。"}
+{"utc": "2026-12-29T19:47:36.652Z", "kind": "tool_input_excerpt", "excerpt": "await eval(load('cadd'))(\"integer_patch.py\",String.raw`\"\"\"Finite sign tests. Integer scales and certified rational exponential bounds.\"\"\"\nfrom patch import (pos,vertices,ref,cls,si"}
+{"utc": "2026-12-29T19:47:59.370Z", "kind": "tool_output_excerpt", "excerpt": "b= 136337/312500 K numerator (44001964, 44003844, 43978335, 44260155, 44212754, 43966805)\ntorus normalized surplus x1e14 floor 14033866\nsigns 304128 worst masks (1633, 4071) lower normalized x1e16 floor 90902"}
+{"utc": "2026-12-29T19:53:30.847Z", "kind": "progress", "excerpt": "五层棋盘格试算中，一种位置改善了对角点对，另一种位置却使同类约束最多下降约 6%。我会保留这个反例，避免把局部增益当成统一改进。"}
+{"utc": "2026-12-29T19:57:03.792Z", "kind": "tool_output_excerpt", "excerpt": "D23 9 5 6 excess x10^12 floor 22824733\nD33 48 28 5 excess x10^12 floor 25176209\nD13 77 50 12 excess x10^12 floor 1768759\nD22 203 242 12 excess x10^12 floor 1425930\nD03 364 202 10 excess x10^12 floor 1757080\n\n52255"}
+{"utc": "2026-12-29T19:58:27.205Z", "kind": "tool_output_excerpt", "excerpt": "D12 6821 3601 9 excess x10^12 floor 1968623"}
+{"utc": "2026-12-29T20:01:52.311Z", "kind": "tool_output_excerpt", "excerpt": "D02 21664 13533 5 excess x10^12 floor 2778437\r\nD01 48246 28444 2 excess x10^12 floor 23047194"}
+{"utc": "2026-12-29T20:09:43.870Z", "kind": "tool_output_excerpt", "excerpt": "D11 86427 51415 3 excess x10^12 floor 5496117\r\nPASS: integer replay of requested rectangles"}
+{"utc": "2026-12-29T20:09:48.588Z", "kind": "progress", "excerpt": "C1 的九类小盒现在都通过了全整数区间复算，最小乘法余量超过 \\(1.4259\\times10^{-6}\\)。"}
+{"utc": "2026-12-29T20:10:08.147Z", "kind": "progress", "excerpt": "已找到一个四自旋反例。即使所有二点符号检查都通过，加上一个铁磁相互作用后，目标二点函数仍可能反向。这个例子能检验程序是否漏查高阶支集。我还会用另一组周期坐标复算环面判据。"}
+{"utc": "2026-12-29T20:14:33.321Z", "kind": "progress", "excerpt": "完整复算得到的最弱符号仍在掩码 1633 和 4071，归一化下界超过 \\(9.0902\\times10^{-12}\\)。额外检查的 306,176 项也全部通过，这组权重满足完整的 Wells 比较条件。接下来我会把证明依赖、算术边界和程序防护建议写入审查记录。"}

@@ -1,0 +1,4 @@
+functional graphs 126125 leaf removals 473164 fully active sharp cases 5693
+longitudinal and transverse polynomial reproductions 3465
+split positions and adjacent slab sizes 10400
+growth recursion and angle exponents: n = 2..1000
