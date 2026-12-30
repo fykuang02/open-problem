@@ -1,0 +1,6 @@
+L1_Stripe 32 chains contact 9.58e-16  kinetic 5.68e-14  statistics 2.15e-14 energy -0.67464412 +/- 0.00025929
+L1_dBCS 32 chains contact 6.94e-16  kinetic 8.53e-14  statistics 2.95e-14 energy -0.68818829 +/- 0.00023553
+L1_Coex 32 chains contact 8.47e-16  kinetic 9.95e-14  statistics 4.47e-14 energy -0.67399384 +/- 0.00032669
+L2_Stripe 32 chains contact 9.16e-16  kinetic 7.11e-14  statistics 2.32e-14 energy -0.68187676 +/- 0.00033205
+L2_dBCS 32 chains contact 6.94e-16  kinetic 8.53e-14  statistics 2.2e-14 energy -0.69760912 +/- 0.00016345
+L2_Coex 32 chains contact 7.49e-16  kinetic 5.68e-14  statistics 2.32e-14 energy -0.69076704 +/- 0.00020041

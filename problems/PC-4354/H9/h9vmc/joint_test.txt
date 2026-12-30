@@ -1,0 +1,2 @@
+1296 configurations 0 nodes max errors [3.46944695e-18 2.27682456e-18 8.67361738e-19]
+1296 configurations 241 nodes max errors [1.73472348e-18 2.16840434e-18 3.25260652e-19]

@@ -1,0 +1,10 @@
+Stripe decimal full rank mod 1000003 scaled det 703720
+Stripe binary64 full rank mod 1000003 scaled det 249130
+Stripe 170 planned starts, product of minors mod 1000003 decimal and binary64 896349 643571
+dBCS decimal full rank mod 1000003 scaled det 135365
+dBCS binary64 full rank mod 1000003 scaled det 787062
+dBCS 170 planned starts, product of minors mod 1000003 decimal and binary64 662322 582847
+Coex decimal full rank mod 1000003 scaled det 514523
+Coex binary64 full rank mod 1000003 scaled det 649551
+Coex 170 planned starts, product of minors mod 1000003 decimal and binary64 6831 455469
+distinct seeds including earlier runs 1836 planned pure starts per reading 510

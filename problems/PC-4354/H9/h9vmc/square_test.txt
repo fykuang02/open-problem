@@ -1,0 +1,3 @@
+3x3 1296 nodes 0 max component error 5.302425165609748e-13 expectation error 7.105427357601002e-15 lost term 0.0
+3x3 1296 nodes 301 max component error 1.4210854715202004e-14 expectation error 0.0 lost term 2.8613176902085438
+80 measurements 2.467451900243759 max linear discrepancy 9.094947017729282e-13

@@ -1,0 +1,6 @@
+L1_Stripe J 7.11e-15 E_total 7.11e-13 G 1.68e-13 S+- 4.11e-15 P 1.58e-14 pair trials 285/320 nonzero
+L1_dBCS J 3.55e-15 E_total 6.54e-13 G 3.88e-13 S+- 1.13e-13 P 1.38e-13 pair trials 211/248 nonzero
+L1_Coex J 0 E_total 1.88e-12 G 4.85e-13 S+- 3.17e-14 P 1.59e-13 pair trials 257/296 nonzero
+L2_Stripe J 0 E_total 1.39e-12 G 3.18e-13 S+- 1.8e-15 P 5.06e-14 pair trials 264/300 nonzero
+L2_dBCS J 3.55e-15 E_total 7.39e-13 G 5.25e-13 S+- 3.38e-13 P 1.75e-13 pair trials 189/228 nonzero
+L2_Coex J 0 E_total 1.08e-11 G 1.09e-12 S+- 9.57e-14 P 1.46e-13 pair trials 264/304 nonzero

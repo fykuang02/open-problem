@@ -1,0 +1,5 @@
+features and SR maximum discrepancies 2.0605739337042905e-13 4.547473508864641e-13
+test 0 6 complete paths, matched histories 3 ablation vectors 9 max reported residual 7.59186130317166e-09
+test 1 6 complete paths, matched histories 3 ablation vectors 9 max reported residual 8.212683360554474e-09
+pure 0 12 complete paths, matched histories 9 ablation vectors 0 max reported residual 5.167703007543154e-07
+pure 1 12 complete paths, matched histories 9 ablation vectors 0 max reported residual 3.4902268136284153e-09

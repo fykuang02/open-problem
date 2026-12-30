@@ -1,0 +1,5 @@
+resolution: 576 saved chain means, 27 contrasts, max discrepancy 1.149e-11
+test0: 48 reused chains, near cut 0/1080109, max Gram discrepancy 6.6787e-17, max summary discrepancy 3.3307e-16
+test1: 48 reused chains, near cut 0/1086633, max Gram discrepancy 7.7195e-17, max summary discrepancy 1.1449e-16
+pure0: 48 reused chains, near cut 0/1102590, max Gram discrepancy 9.7145e-17, max summary discrepancy 2.2204e-16
+pure1: 48 reused chains, near cut 0/1104884, max Gram discrepancy 4.6838e-17, max summary discrepancy 1.1102e-16

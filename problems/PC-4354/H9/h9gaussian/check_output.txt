@@ -1,0 +1,38 @@
+check_fock.py
+basis 14400 prob 3.2694565500576544e-05 energy 0.3061164011301529 variance 1.613477716842259 Q 0.0005126394985134036 max abs difference 7.114753231007853e-12
+derivative gap 3.920141419810896e-09
+phase pi p 0.3273232864099481 max abs difference 7.994049866510977e-12
+basis 14400 prob 0.4121224282725999 energy -0.5999203608822506 variance 0.7779988034554876 Q 0.01688579825463379 max abs difference 6.5503158452884236e-15
+derivative gap 2.025601908428598e-11
+check_integer.py
+Fock norm, energy discrepancy 1.27675647831893e-15 0.0
+Fock norm, energy discrepancy 7.216449660063518e-16 6.245004513516506e-17
+p, slope discrepancy 2.220446049250313e-16 3.599551212651875e-17
+certify.py
+stripe 12  e=-0.578229811140  radius<0.000000004451
+both   12  e=-0.569901194102  radius<0.000000079792
+d      12  e=-0.074533376634  radius<0.000000021061
+  C-S 0.008328617037 ordering verified
+stripe 15  e=-0.585884012307  radius<0.000000004452
+both   15  e=-0.585714006435  radius<0.000000084440
+d      15  e=-0.075139870205  radius<0.000000020316
+  C-S 0.000170005872 ordering verified
+stripe 16  e=-0.586376660137  radius<0.000000004452
+both   16  e=-0.586435602134  radius<0.000000084624
+d      16  e=-0.075308600533  radius<0.000000020094
+  C-S -0.000058941997 ordering verified
+stripe 60  e=-0.587630197033  radius<0.000000004453
+both   60  e=-0.588168128993  radius<0.000000082254
+  p 0.977058706916 slope 0.001065835398 radius p, slope 0.000000005318 0.000000170581 x_cross in (0.504,0.506)
+d      60  e=-0.077773864135  radius<0.000000015269
+  C-S -0.000537931960 ordering verified
+All frozen-state comparisons passed.
+audit.py
+main crossing steps [16] final C-S -0.0005379319598377563
+restricted crossing steps [] final C-S 0.002094708081611607
+half crossing steps [33] final C-S -0.0005403555515481884
+full crossing steps [22] final C-S -0.001081272191616911
+main largest moment/grid change 4.121147867408581e-13 largest block residual 1.2633781975260702e-15
+restricted largest moment/grid change 2.5082158572331537e-12 largest block residual 8.521324330955909e-16
+half largest moment/grid change 1.9895196601282805e-13 largest block residual 1.1311996321027742e-15
+full largest moment/grid change 1.2789769243681803e-13 largest block residual 6.398728908562674e-16
