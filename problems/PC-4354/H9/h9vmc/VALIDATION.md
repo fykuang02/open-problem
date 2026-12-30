@@ -1,0 +1,7 @@
+# Matched validation plan fixed before relaxation
+
+Two independent training streams, replicates 0 and 1. In each stream take the mean parameters after steps 13 through 16 (Early), and after steps 29 through 32 for the retained uniform space (Uniform) and expanded space (Release). Verify the first sixteen updates agree bit for bit and freeze the full parameter manifest before the first test chain of each stream. Every reported endpoint is from this rule, regardless of the test energies.
+
+At each of the 18 endpoints take exactly 16 fresh chains by the fixed-state measurement protocol in sample.py. Burn 1+768 sweeps, measure 1920 consecutive local energies, and measure off-diagonal quantities every 24 sweeps, 80 per chain. Use entropy [30312030, 20000+1000*r+100*l+j, i] with r in {0,1}, l=0,1,2 for Early, Uniform, Release, j the branch index in MODES, i=0,...,15. No validation data enter either training replicate.
+
+Primary quantities for each replicate are the three within-level differences of mean energy per site, and the change in the ordering of Coex and Stripe after the matched release vs continuation. Include separate training replicate estimates and uncertainty from the independent validation chains, without treating these as estimates of training-to-training variation. The additional diagnostics, sum checks and correlation conventions are those in analyze.py. Spin and charge momenta (7,8) and (4,0) use reciprocal indices modulo 16. Report peak searches descriptively. This design does not assume that finite chains are exact equilibrium draws.

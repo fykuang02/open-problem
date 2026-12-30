@@ -1,0 +1,38 @@
+input stripe12.npz ae337a31a6c0ed2da5e2ba55a8fea8c7e33919d471a8cf2d066a954f3c402258
+checkpoint stripe12.npy d8c04bdfbe628ec5041c423d189a6a26c8ddc5d908563be1994d36fdfab83b80
+stripe12 floor of squares * 1e32 27924 3015 25030 floor of diagonal weight * 1e8 99999999
+input both12.npz f50ae897921b7fd20907c87c696673dfd1b43479d74c562bb35eaffda7870b59
+checkpoint both12.npy 9f28bfa89740123f6d221d5772cad69589947d2fb159d57db2663d4101b7712d
+both12 floor of squares * 1e32 36182 5008 37989 floor of diagonal weight * 1e8 5575212
+input d12.npz 75ad9bf65d2ae0ecddf91b380facf162f62b20127a40ec36a9b5a3a2b795cf78
+checkpoint d12.npy 7b4b57d631ef4d6dd3ab97d085cea98944ce93cac7e546ca3e2866e5e39750bf
+d12 floor of squares * 1e32 33515 4893 36453 floor of diagonal weight * 1e8 20781023
+input stripe15.npz a8ac418c8e3aff0ae5df1ace58d116f82e20aa5fe585ecad6c60206089704dd0
+checkpoint stripe15.npy 921be8436db85b68dec196c449e125943dc7a90e97a6b888268d45037b9559dd
+stripe15 floor of squares * 1e32 30005 3317 26560 floor of diagonal weight * 1e8 99999999
+input both15.npz 042d445139f47fa0861338fe574a263e537815d0db19a0d9ca9d2f4a005fc883
+checkpoint both15.npy c5e1ea187cf79615937767cbb7a4be441cac8d76c072608a108c8bb69fc15a67
+both15 floor of squares * 1e32 38932 5319 42009 floor of diagonal weight * 1e8 5271072
+input d15.npz f20c89b70ae9859ddc459ede1d59c6cfecf8c602727b822962011f4cdcc79ff1
+checkpoint d15.npy be8469c013ce60f3d13c57ea70633cad4d54c1981da5fc3d06518530807c2f8d
+d15 floor of squares * 1e32 30857 4130 32961 floor of diagonal weight * 1e8 21543822
+input stripe16.npz 11d7dea161644dd0371902e83cf66a9fab28f04095a752e38e1bcfcde8a008e6
+checkpoint stripe16.npy ef733bc41c2ab100e90ca8b295fc1d08c7824110cf3efb71a47e8b788aef2af3
+stripe16 floor of squares * 1e32 31655 4074 28149 floor of diagonal weight * 1e8 100000000
+input both16.npz ec01e651fc6a1cf130caa54db5543e30a033d89f6fbd53c963df88b3bec0fdf2
+checkpoint both16.npy 78e6d357ece6bf2e2af59e4fc74a69667000fdabfbb907808fa67981d793485b
+both16 floor of squares * 1e32 39182 5445 44274 floor of diagonal weight * 1e8 5259708
+input d16.npz 496658b7811a2494a343e2af013a0333d1ed660ec177f443d4b17e8144fbbd77
+checkpoint d16.npy 0e57f203a1225069a70c4e4a5713c1d646e0b32c936d630c8ae02827c338c601
+d16 floor of squares * 1e32 33262 3559 34278 floor of diagonal weight * 1e8 21782278
+input stripe60.npz 563dc9b331d16485f49869821d85352b9de146a7152f639f511f225d8240cfe1
+checkpoint stripe60.npy 564df5c525c5787ccc056bf8012e7c6c088db9fdcec9cb03768ed753d4503717
+stripe60 floor of squares * 1e32 525953 3446 26257 floor of diagonal weight * 1e8 100000000
+input both60.npz 00518b2d70a175b475a5533e99c50cd0b3695524c90d68d0cb342c106abb7bdc
+checkpoint both60.npy ce63f012fe567f52b50ce07711167f5757ba7d2ca7473a36c8f5a0c51b86591f
+both60 floor of squares * 1e32 34852 4980 38660 floor of diagonal weight * 1e8 5411572
+input d60.npz 20f1391de4db6e1f6d0600bbe3c099773d52b9a84135198b4bb0b3fd779f6329
+checkpoint d60.npy f06a26e09780790a9ae7bc1d127d5f4786531be03701838e005f09b0e60aeedf
+d60 floor of squares * 1e32 27823 3346 28323 floor of diagonal weight * 1e8 28668066
+All 12 saved checkpoint energies within 8e-11 of frozen candidates.
+All inequalities transferred. Raw phase crossing in (0.504703,0.504706).

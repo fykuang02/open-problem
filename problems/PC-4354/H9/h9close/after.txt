@@ -1,0 +1,12 @@
+0 Early_Stripe 7 compared 2870 differences 0 all 2688 records and 1920 configurations matched
+0 Uniform_Stripe 15 compared 2889 differences 0 all 2688 records and 1920 configurations matched
+0 Magnetic_Stripe 5 compared 2882 differences 0 all 2688 records and 1920 configurations matched
+0 Density_Stripe 3 compared 2798 differences 0 all 2688 records and 1920 configurations matched
+1 Early_Stripe 9 compared 2909 differences 0 all 2688 records and 1920 configurations matched
+1 Uniform_Stripe 2 compared 2821 differences 0 all 2688 records and 1920 configurations matched
+1 Uniform_Stripe 10 compared 2749 differences 0 all 2688 records and 1920 configurations matched
+1 Magnetic_Stripe 0 compared 2740 differences 0 all 2688 records and 1920 configurations matched
+1 Magnetic_Stripe 9 compared 3050 differences 0 all 2688 records and 1920 configurations matched
+1 Release_Stripe 0 compared 2805 differences 0 all 2688 records and 1920 configurations matched
+flagged sweeps 140 comparisons 28513 discrepancies 0
+others sweeps 470 comparisons 76386 discrepancies 0

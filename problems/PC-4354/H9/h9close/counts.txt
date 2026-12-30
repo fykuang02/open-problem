@@ -1,0 +1,10 @@
+First sweep 480 chains 38 disputed moves on 10 chains
+Main comparison disputes 9
+all sweep 2 480 sweeps 77982 comparisons, max log error 0.918652722
+flagged 3-13 110 sweeps 22266 comparisons, max log error 1.00986934
+flagged 770,2689 20 sweeps 4651 comparisons, max log error 3.42543277e-05
+run 0 Uniform retained Stripe 15 SD 0.016726082 CD 0.014244049 CS -0.002482033 
+run 0 Release retained Stripe 16 SD -0.010107172 CD -0.002963490 CS 0.007143682 
+run 1 Uniform retained Stripe 14 SD 0.017147039 CD 0.014170163 CS -0.002976876 
+run 1 Release retained Stripe 15 SD -0.011174126 CD -0.003942230 CS 0.007231896 
+Smallest retained gap 5365479140422519/2161727821137838080

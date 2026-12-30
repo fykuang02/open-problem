@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-29T19:17:38.239Z",
+  "ended": "2026-12-30T03:52:41.307Z",
+  "events": 41,
+  "events_with_time": 41,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected H9 excerpts from the primary session. User messages, personal information, other topics and parallel sessions are excluded.",
+    "Tool calls and outputs are excerpted. Some have no included counterpart. The final audit supersedes preliminary counts."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "call IDs": "local sequence",
+    "tool wrappers": "research excerpts only"
+  },
+  "sources": [
+    {
+      "name": "H9-public-extract.jsonl",
+      "sha256": "b1de69d1a0a126bf3a29ec0360a02ac98692976ea195544da2030ffd0108d0a9",
+      "records": 41
+    }
+  ]
+}

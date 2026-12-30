@@ -1,0 +1,14 @@
+V 256 N_up=N_down 112 P 1000003 diameter 25200 sweep bound 1575
+entries are checked exactly, reported minimum truncated at 10^-24
+L1_Stripe decimal minimum * 10^24 >= 1002432405000000000 scaled full determinant mod P = 188175
+L1_Stripe binary64 minimum * 10^24 >= 1002432405000000052 scaled full determinant mod P = 249130
+L1_dBCS decimal minimum * 10^24 >= 275007966500000000000 scaled full determinant mod P = 396548
+L1_dBCS binary64 minimum * 10^24 >= 275007966500000005337 scaled full determinant mod P = 787062
+L1_Coex decimal minimum * 10^24 >= 94158167480000000000 scaled full determinant mod P = 684145
+L1_Coex binary64 minimum * 10^24 >= 94158167480000004015 scaled full determinant mod P = 649551
+L2_Stripe decimal minimum * 10^24 >= 2021528736651183414 scaled full determinant mod P = 116192
+L2_Stripe binary64 minimum * 10^24 >= 2021528736651188862 scaled full determinant mod P = 886562
+L2_dBCS decimal minimum * 10^24 >= 43933197486911070951 scaled full determinant mod P = 646145
+L2_dBCS binary64 minimum * 10^24 >= 43933197486911062037 scaled full determinant mod P = 192412
+L2_Coex decimal minimum * 10^24 >= 93787673076546878 scaled full determinant mod P = 859276
+L2_Coex binary64 minimum * 10^24 >= 93787673076571272 scaled full determinant mod P = 193992

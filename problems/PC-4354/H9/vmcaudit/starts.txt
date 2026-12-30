@@ -1,0 +1,8 @@
+numpy 2.4.3 modulus 1000003
+L1_Stripe 32 starts, determinant products mod P decimal, binary64 551677 793859
+L1_dBCS 32 starts, determinant products mod P decimal, binary64 51163 672242
+L1_Coex 32 starts, determinant products mod P decimal, binary64 976488 433540
+L2_Stripe 138 starts, determinant products mod P decimal, binary64 627609 548973
+L2_dBCS 138 starts, determinant products mod P decimal, binary64 291997 238065
+L2_Coex 138 starts, determinant products mod P decimal, binary64 915409 692999
+verified 510 starts in each reading, 486 distinct proposal seeds before deliberate pairing

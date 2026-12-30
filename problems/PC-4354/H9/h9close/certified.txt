@@ -1,0 +1,5 @@
+events SHA-256 after LF normalization 7005d3aee11dcdb87a304817ad6fe80f00040d91cbcff4976372ba7e9eb76f95
+F,h,W SHA-256 039a06b89eeed95a4a523580f58a7fb9df15c86283961da7474eaf75f89781c7
+verified disputes 38 accept 26 reject 12
+minimum distance in trillionths 224329608
+max scaled residual ceiling in trillionths 361245021

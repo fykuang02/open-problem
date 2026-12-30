@@ -1,0 +1,11 @@
+L1_Stripe 96 additional starts, product of minors mod 1000003 decimal and binary64 409008 624857
+L1_dBCS decimal full det mod P 396548 floor(1e12 max abs differences) 0 0
+L1_dBCS binary64 full det mod P 787062 floor(1e12 max abs differences) 0 0
+L1_dBCS 96 additional starts, product of minors mod 1000003 decimal and binary64 781352 918870
+L1_Coex 96 additional starts, product of minors mod 1000003 decimal and binary64 21843 655513
+L2_Stripe 192 additional starts, product of minors mod 1000003 decimal and binary64 433134 507610
+L2_dBCS decimal full det mod P 646145 floor(1e12 max abs differences) 495978900 487771106
+L2_dBCS binary64 full det mod P 192412 floor(1e12 max abs differences) 495978900 487771106
+L2_dBCS 192 additional starts, product of minors mod 1000003 decimal and binary64 972115 162123
+L2_Coex 192 additional starts, product of minors mod 1000003 decimal and binary64 829353 777952
+distinct proposal seeds 1350 additional start checks per reading 864

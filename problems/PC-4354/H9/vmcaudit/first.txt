@@ -1,0 +1,6 @@
+L1_Stripe 32 matches. Max residual before 2.533e-07 after 0.03266, smallest log gap 0.004925
+L1_dBCS 32 matches. Max residual before 8.628e-12 after 5.6e-10, smallest log gap 0.001728
+L1_Coex 32 matches. Max residual before 7.293e-10 after 7.674e-07, smallest log gap 0.001325
+L2_Stripe 32 matches. Max residual before 6.943e-10 after 1.199e-07, smallest log gap 0.0006208
+L2_dBCS 32 matches. Max residual before 1.777e-10 after 6.635e-09, smallest log gap 0.001214
+L2_Coex 32 matches. Max residual before 7.23e-11 after 1.571e-07, smallest log gap 0.0002309

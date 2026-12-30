@@ -1,0 +1,5 @@
+L 3 each spin 3 origins 24 one-hop nodes 47 with nonzero Hpsi 46 max normalized errors 6.03e-16 2.42e-15
+L 3 each spin 6 origins 24 one-hop nodes 94 with nonzero Hpsi 93 max normalized errors 6.33e-15 1.87e-14
+L 3 each spin 8 origins 12 one-hop nodes 84 with nonzero Hpsi 48 max normalized errors 1.66e-16 1.83e-16
+L 4 each spin 4 origins 18 one-hop nodes 24 with nonzero Hpsi 24 max normalized errors 1.1e-14 1.24e-14
+L 4 each spin 10 origins 8 one-hop nodes 30 with nonzero Hpsi 28 max normalized errors 3.92e-14 4.16e-14
