@@ -6,7 +6,7 @@ Use the problem number to open the local manuscript and the issue number for the
 
 | Problem | Field | Submission | Issue |
 |---|---|---|---:|
-| [PC-141 YM-C11](problems/PC-141/YM-C11/README.md) | Mathematical physics | Signed Wilson loop bounds and a [0.477543, 0.658674] plaquette interval for 4D SU(3) | Research note |
+| [PC-141 YM-C11](problems/PC-141/YM-C11/README.md) | Mathematical physics | Signed Wilson loop bounds and a [0.477543, 0.658674] plaquette interval for 4D SU(3) | [#15538](https://github.com/OpenRSI-Foundation/physics-commons/issues/15538) |
 | [PC-484](problems/PC-484/README.md) | Condensed matter | A sharp moment bound for band-limited flux noise from spin-conserving clusters | Prepared |
 | [PC-564](problems/PC-564/revision-12005/README.md) | Soft matter | Rounding sensitivity of a shared branch-hopping parameter in comb polymers | [#12005](https://github.com/OpenRSI-Foundation/physics-commons/issues/12005) |
 | [PC-627](problems/PC-627/README.md) | Statistical physics | A uniform 1/180 directional response bound for the anisotropic 3D Ising model | [#5389](https://github.com/OpenRSI-Foundation/physics-commons/issues/5389) |
