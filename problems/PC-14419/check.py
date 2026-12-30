@@ -29,6 +29,10 @@ def critical_u(n, t, r):
             ((1-t)*n+2*r*sqrt((1-t)*n*(n+1))+r*r*(n+1-t)))
 
 
+def worst_choice(phase,r):
+    return -r*phase.conjugate()/abs(phase) if phase else r
+
+
 def disk_test():
     rng = Random(14419)
     max_error = 0.0
@@ -42,14 +46,16 @@ def disk_test():
         f = margin(data, r)
         assert (f > 0) == (u < critical_u(n, t, r))
         phase = data[3].conjugate()*data[4]-a*data[5].conjugate()
-        w = -r*phase.conjugate()/abs(phase)
+        w = worst_choice(phase,r)
         max_error = max(max_error, abs(direct(data, w)-f))
         for j in range(512):
             w = r*cmath.exp(2j*pi*j/512)
             assert direct(data, w) >= f-1e-11
+            assert direct(data,w)/(1-abs(w)**2) >= f/(1-r*r)-1e-10
         for _ in range(64):
             w = r*rng.random()*cmath.exp(2j*pi*rng.random())
             assert direct(data, w) >= f-1e-11
+            assert direct(data,w)/(1-abs(w)**2) >= f/(1-r*r)-1e-10
     assert max_error < 1e-11
     print("250 rephased trials, direct disk error < 1e-11 and all sampled points passed")
 
@@ -79,11 +85,24 @@ def pad(data, rho, eta, noise, eps):
 
 def run():
     disk_test()
+    print("t u rescaled normalized")
+    for t0,u0 in ((0.6,0.60),(0.6,0.25),(1.,0.)):
+        data0=source(.2,t0,u0)
+        F=margin(data0,.25)
+        print(t0,u0,format(F,'.6f'),format(F/(1-.25**2),'.6f'))
+    pure=source(.2,1.,0.)
+    phase=pure[3].conjugate()*pure[4]-pure[0]*pure[5].conjugate()
+    assert phase==0
+    for r0 in (0,.25,.6,.9,.99):
+        assert worst_choice(phase,r0)==r0
+        for w in (r0,1j*r0,-r0,0):
+            assert abs(direct(pure,w)/(1-abs(w)**2)-.2)<1e-12
+    print("zero interference control passed")
     n, t, u, r = 0.2, 0.6, 0.25, 0.25
     data = source(n, t, u)
     print("n,t,u,r", n, t, u, r)
     print("a,b,c populations and m,k,s", *(f"{x:.8f}" for x in data))
-    print("critical u and margin", f"{critical_u(n,t,r):.8f}", f"{margin(data,r):.8f}")
+    print("critical u and rescaled F_r", f"{critical_u(n,t,r):.8f}", f"{margin(data,r):.8f}")
     for j in (1, 2, 3):
         N = 4096
         xs = [(i+0.5)/N-0.5 for i in range(N)]
@@ -105,7 +124,7 @@ def run():
         print(f"{eps:.3f}", M, *(f"{x:.8f}" for x in bounds+margins))
     # An entangled apparent pair can include a separable candidate.
     data2 = source(n, t, 0.6)
-    print("u=0.6 nominal and robust margins", margin(data2, 0), margin(data2, r))
+    print("u=0.6 nominal violation and rescaled F_r", margin(data2, 0), margin(data2, r))
     assert margin(data2, 0) > 0 > margin(data2, r)
 
 

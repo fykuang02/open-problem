@@ -63,7 +63,21 @@ The first ratio reverses sign through $z=(5\pm\sqrt5)/10$ for nonzero contrast, 
 
 ## Scope of the controls
 
-A common isotropic scalar screening multiplier in Fourier space can change both radial polynomials after inversion. It cancels from the ratio of the $7$ and $3$ angular coefficients of $\hat U$ **at the same wavevector radius**, leaving $q e^{-4i\phi}$ off the zeros of the common radial factor. A fixed unknown radial source profile also cancels there. Anisotropic or tensor screening need not cancel. An independently calibrated contrast and two matched angles $\pm\phi$ predict a signed imaginary difference proportional to $\sin 4\phi$, while a common angular background with no angle dependence subtracts out at the coefficient level.
+A common radial factor multiplying the already solved Fourier-space displacement can change both radial polynomials after inversion. It cancels from the ratio of the $7$ and $3$ angular coefficients of $\hat U$ **at the same wavevector radius**, leaving $q e^{-4i\phi}$ off the zeros of the common radial factor. A fixed unknown radial source profile also cancels there. Anisotropic or tensor screening need not cancel. An independently calibrated contrast and two matched angles $\pm\phi$ predict a signed imaginary difference proportional to $\sin 4\phi$, while a common angular background with no angle dependence subtracts out at the coefficient level.
+
+**Additive screening.** The [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13993#issuecomment-8208397487) correctly distinguished the preceding cancellation from a scalar displacement term in force balance, as in [Mondal et al., Eqs. (9)–(10)](https://arxiv.org/abs/2305.11253). Here is the distinction for the frozen anisotropic tangent with the source kept fixed. Parameterize the signed transverse stiffness shift by $\sigma k_s^2$ in the symbol $k^2w^TCw+\sigma k_s^2$, with $\sigma=\pm1$ fixed by the force convention, and set $h=1+\sigma k_s^2/k^2$. Work on wavevector shells with $h>0$ and $h+\kappa>0$. The source remains $w^TCd$. Thus the new angular factor has the **original numerator** and denominator $h+\kappa\sin^2 x$. Define
+
+$$
+q_h=\frac{\sqrt{1+\kappa/h}-1}{\sqrt{1+\kappa/h}+1}.
+$$
+
+The Fourier coefficients of the reciprocal denominator at $4j$ are $q_h^{|j|}e^{-4ij\phi}/\sqrt{h(h+\kappa)}$. The original numerator has frequencies $2$ and $-2$ only. For the positive harmonic $4j+2$ with $j\ge0$, the two contributions use reciprocal indices $j$ and $j+1$. Both acquire the factor $q_h e^{-4i\phi}$ on increasing $j$ by one. The transverse vector raises each index by one, so
+
+$$
+\widehat U_7(k)/\widehat U_3(k)=q_h e^{-4i\phi}
+$$
+
+where the ratio is defined. For nonzero contrast and nonzero $k_s$ the modulus now varies with $k$. The misalignment factor survives, with the sign of the real prefactor fixed by $\kappa$. The real-space polynomial zeros above are for the unscreened disk. No assertion is made across a pole, or for a source that changes with the screening law.
 
 For a finite vessel suppose the difference from the infinite-plane field is a smooth boundary response $H$ over the observation disk. If the $|n|$th directional derivatives have modulus at most $B_n/R^{|n|}$, the harmonic error is at most $B_n(r/R)^{|n|}/|n|!$ by subtracting the Taylor polynomial of degree $|n|-1$. Add a measured harmonic noise ceiling to this bound to obtain $\delta_n$. If $|U_3|>\delta_3$, the ratio error is at most
 $(\delta_7+|U_7/U_3|\delta_3)/(|U_3|-\delta_3)$.
@@ -77,4 +91,4 @@ Qingyun Qian [#9102](https://github.com/OpenRSI-Foundation/physics-commons/issue
 
 ## Scope and verification
 
-This is a conditional continuum prediction with a prescribed plastic disk in a locally homogeneous tangent medium. I do not claim that a disordered packing selects that core, that all screening is scalar, or that the elastic moduli remain homogeneous over arbitrary distances. The test integrates the angular response directly and averages the point-source harmonics across a disk. It checks both sign changes independently of the polynomial expression. Run `python -B -X utf8 check.py` with Python 3 (standard library) and compare with [check_output.txt](check_output.txt).
+This is a conditional continuum prediction with a prescribed plastic disk in a locally homogeneous tangent medium. I do not claim that a disordered packing selects that core, that additive screening cancels, or that the elastic moduli remain homogeneous over arbitrary distances. The test integrates the angular response directly and averages the point-source harmonics across a disk. It checks both sign changes independently of the polynomial expression and compares both signs of a scalar stiffness shift at three radii. Run `python -B -X utf8 check.py` with Python 3 (standard library) and compare with [check_output.txt](check_output.txt).

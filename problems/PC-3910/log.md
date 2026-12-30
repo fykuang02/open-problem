@@ -20,3 +20,7 @@ Feng-Yuan Kuang (Huazhong University of Science and Technology). Prepared with O
 - 2026-12-29T16:39:54.009925+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `449b857eb9ce4965a38ef47d7ab88ca544ba22118d9eec2d4981f92889cb1ec5`
 - Saved output SHA-256 `b5c4f20ac90101059520ac95dc42ab0417abc3135888c10e7208f28e1a4bf9d8`
+
+2026-12-30T17:57:58+08:00 · Reviewed the fixed-gap cancellation in #13995. Replaced the single sinusoid by a bilinear random field and computed every gap from a material strength fixed prior to generating the field. The displacement covariance range is a cutoff in the sup norm.
+
+2026-12-30T17:58:25+08:00 · Ran check.py at L=264 on three fixed strength maps under four realizations. All twelve footprints matched the signed-kick certificate. The strength-swap control used identical displacement and orientation fields.

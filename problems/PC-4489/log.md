@@ -16,3 +16,8 @@ Feng-Yuan Kuang (Huazhong University of Science and Technology). Prepared with O
 - 2026-12-29T17:00:53.888008+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `4de358e7c08c27174976dccc62b42218085197c644e4e63ff939e6557b530c95`
 - Saved output SHA-256 `e1b7d3251a3a4bc2c92e568f90ae1275f11072b58dd1cb291b96935fbf43c567`
+
+
+## Revision after [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/14005#issuecomment-8208410012)
+
+2026-12-30T17:56:40+08:00 · Read [Wang and Tan v2, pp. 3–5](https://arxiv.org/pdf/2103.13869v2#page=5), especially Eqs. (10)–(12) and (33)–(36). Expanded the indexed sum at equal masses and compared each monomial with the collision calculation. The script passed all three comparisons at 45 decimal digits of working precision. Narrowed the claim to the conditional canonical application and two-density subtraction. Revision supported by OpenAI Codex.

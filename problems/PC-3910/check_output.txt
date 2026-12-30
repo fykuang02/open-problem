@@ -1,2 +1,12 @@
-L 264 spanning y 0 two-site arrest y 132 released 266
-L 264 spanning y 132 two-site arrest y 0 released 266
+L 264 PP (0, 0) released by row 0 0
+L 264 PP (0, 1) released by row 0 264
+L 264 PP (1, 0) released by row 264 0
+L 264 PP (1, 1) released by row 264 264
+L 264 PQ (0, 0) released by row 0 0
+L 264 PQ (0, 1) released by row 0 2
+L 264 PQ (1, 0) released by row 264 0
+L 264 PQ (1, 1) released by row 264 2
+L 264 QP (0, 0) released by row 0 0
+L 264 QP (0, 1) released by row 0 264
+L 264 QP (1, 0) released by row 2 0
+L 264 QP (1, 1) released by row 2 264

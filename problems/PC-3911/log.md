@@ -19,3 +19,12 @@ Feng-Yuan Kuang (Huazhong University of Science and Technology). Prepared with O
 - 2026-12-29T16:39:50.683335+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `ba348f01999beb3c9c57a2f20f7b2a7bb123d032854547dd32ba53270f762b1a`
 - Saved output SHA-256 `bf00a864beba01d30c7fe99fc73d51039da984d71960498f8393dd8e7ec4ea36`
+
+## Review follow-up
+
+2026-12-30T17:56:05+08:00 · Separated the two screening operations following the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13993#issuecomment-8208397487). Derived the shifted symbol result for a fixed source and checked the two Fourier coefficients by quadrature on twelve shells.
+
+Re-ran the local check with Python in isolated mode. Exit status 0. [Current output](check_output.txt). The earlier entries refer to the original version.
+
+- Program SHA-256 fa4ea114339046ccb21a93ef78a4b6e505e9bfa87455c2ecf82983f0bb2b8c11
+- Output SHA-256 ea14998f9dd61e471599e19d774890ffaa0a823660413629ead46ba9b56cfe55

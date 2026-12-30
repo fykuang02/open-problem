@@ -28,3 +28,23 @@ for z in (.1,.4,.6,.8):
     print('a^2/r^2',z,'disk factors',round(a,4),round(b,4))
 assert out==[True,False,False,True]
 print('16 angular comparisons and both sign reversals passed')
+
+def shifted_ratio(kappa, phi, h):
+    # Project directly onto the complex displacement harmonics.
+    def coef(n):
+        ans=0j
+        for j in range(1024):
+            psi=2*pi*j/1024
+            x=2*(psi-phi)
+            source=-((1+kappa)*sin(x)*cos(2*phi)+cos(x)*sin(2*phi))
+            ans+=exp(1j*(1-n)*psi)*source/(h+kappa*sin(x)**2)
+        return ans/1024
+    observed=coef(7)/coef(3)
+    qh=(sqrt(1+kappa/h)-1)/(sqrt(1+kappa/h)+1)
+    assert abs(observed-qh*exp(-4j*phi))<1e-11
+    return abs(observed)
+for kappa in (-0.4,3.0):
+    for sign in (-1,1):
+        values=[shifted_ratio(kappa,.31,1+sign/k**2) for k in (2,3,6)]
+        assert max(values)-min(values)>1.e-3
+        print('contrast,sign,moduli at k=2,3,6 for ks=1',kappa,sign,*(round(x,8) for x in values))

@@ -37,6 +37,13 @@ $$
 $$
 The last brace is nonnegative since $|k|^2\le n_a n_c$ by the ordinary number correlation inequality. The worst phase makes the linear term negative and the worst radius is $r$. The $+1$ prices the commutator of the conjugate channel, even when it is in vacuum.
 
+**Normalized violation.** As [DDDIGHE pointed out in review #13282](https://github.com/OpenRSI-Foundation/physics-commons/issues/13282), $F_r$ is a rescaled margin. To give the actual minimum, let $A=|m|^2-n_a n_b$, $B=|m^* k-n_a s^*|$ and $D=n_a(n_c+1)-|k|^2$. For physical moments $A\le n_a\le D$, using $|m|^2\le n_a(n_b+1)$ and $|k|^2\le n_a n_c$. At fixed $x=|w|$ the least normalized violation is
+$$
+ f(x)=\frac{A-2Bx-Dx^2}{1-x^2},\qquad
+ f'(x)=-2\frac{B(1+x^2)+(D-A)x}{(1-x^2)^2}\le0.
+$$
+The minimum on the disk is therefore $F_r/(1-r^2)$. This rescaling preserves the sign and threshold but matters for comparing numerical margins across radii. If $B=0$ every phase minimizes at a given radius. The code takes $w=r$ in this case. For an ideal squeezed pair with the third mode in vacuum one has $B=0$ and $A=D=n_a$, so the normalized violation is constant over the disk.
+
 **Sharpness given only these moments.** Assume the moments are physical. If (2) fails, select its minimizing $w$. Average the three-mode state under $(a,c)\mapsto e^{i\phi}(a,c)$ and $b\mapsto e^{-i\phi}b$. This preserves all six moments. Take the centred Gaussian state with the resulting real quadrature covariance, which exists because a physical covariance satisfies the uncertainty relation. The pair $a,b_w$ now has no single-mode squeezing and no normal cross correlation. Its only phase-sensitive cross moment is $m_w=\langle ab_w\rangle$. Since $|m_w|^2\le n_a n_{b_w}$, there exists a classical centred proper complex Gaussian $(A,B^*)$ with covariance
 $$
  \begin{pmatrix} n_a&m_w\\m_w^*&n_{b_w}\end{pmatrix}\succeq0 .
@@ -93,17 +100,23 @@ $$
  u<\frac{tn(1-r^2)}
  {(1-t)n+2r\sqrt{(1-t)n(n+1)}+r^2(n+1-t)} . \tag{7}
 $$
-At $n=0.2,t=0.6,r=0.25$ the threshold is $0.412966$. Taking $u=0.6$ gives a nominal margin $0.072$ but a worst margin $-0.050952$, so the nominal inference is unsafe. For $u=0.25$ the worst margin is $0.044395$.
+At $n=0.2,t=0.6,r=0.25$ the threshold is $0.412966$. The nominal violation at $u=0.6$ is $0.072$. Here are the two conventions at $r=0.25$, with the independent-vacuum control of [review #13282](https://github.com/OpenRSI-Foundation/physics-commons/issues/13282) in the last row.
 
-For the latter example take independent efficiency $\eta=0.5$ followed by a classical mixing matrix $A$ of the signed heterodyne channels. Leave $a$ unchanged and use the downstream block with diagonal one and real off-diagonal $\rho$. Add independent electronic variance $v=0.05$ per mixed channel. Thus $T=\sqrt\eta A$ and $N=(1-\eta)AA^\dagger+vI$. To choose illustrative overlaps use the normalized Gram element of two Hann-weighted plane waves at separation $j=\Delta k\,L_{\rm ap}/(2\pi)$ over aperture $L_{\rm ap}$. Fourier expansion of $\cos^4(\pi x/L_{\rm ap})$ on the centred aperture gives $\rho=2/3,1/6,0$ at $j=1,2,3$. This models a calibrated classical readout. It is not a derivation of the intracavity uncertainty $r$.
+| $t$ | $u$ | Rescaled $F_r$ | Minimum normalized violation |
+|---:|---:|---:|---:|
+| 0.6 | 0.60 | −0.050952 | −0.054348 |
+| 0.6 | 0.25 | +0.044395 | +0.047355 |
+| 1 | 0 | +0.187500 | +0.200000 |
+
+The first nominal inference is unsafe. For the second row take independent efficiency $\eta=0.5$ followed by a classical mixing matrix $A$ of the signed heterodyne channels. Leave $a$ unchanged and use the downstream block with diagonal one and real off-diagonal $\rho$. Add independent electronic variance $v=0.05$ per mixed channel. Thus $T=\sqrt\eta A$ and $N=(1-\eta)AA^\dagger+vI$. To choose illustrative overlaps use the normalized Gram element of two Hann-weighted plane waves at separation $j=\Delta k\,L_{\rm ap}/(2\pi)$ over aperture $L_{\rm ap}$. Fourier expansion of $\cos^4(\pi x/L_{\rm ap})$ on the centred aperture gives $\rho=2/3,1/6,0$ at $j=1,2,3$. This models a calibrated classical readout. It is not a derivation of the intracavity uncertainty $r$.
 
 For $j=1$ the [standard-library calculation](check.py) gives the following sufficient design bounds.
 
-| $\epsilon$ | Independent records | Bound on each tail | Margin for (6) |
+| $\epsilon$ | Independent records | Bound on each tail | Rescaled margin for (6) |
 |---:|---:|---:|---:|
 | 0.015 | 162,649 | 0.01 | −0.001946 |
 | 0.010 | 365,653 | 0.01 | +0.014299 |
 
 The second row would give at least 98% probability of simultaneous coverage and detection under the stated synthetic model. The first row is inconclusive. Neither row predicts the required acquisition time in a real cavity. In particular the intensity contrasts in Fig. 2 cannot determine $n,t,u$, packet efficiency, independent shot count or $r$.
 
-Run **python -B -I -X utf8 check.py**. The script checks (2) against conjugated packet moments and a phase scan, verifies (7), integrates the aperture weights and evaluates (5)–(6). The experimental question remains open pending calibrated spontaneous records, branch identification and statistical validation. Even a certified pair would require separate controls to establish its horizon origin against other pair-production backgrounds.
+Run **python -B -I -X utf8 check.py**. The script checks (2) against conjugated packet moments, a phase scan and the zero-interference limit, verifies (7), integrates the aperture weights and evaluates (5)–(6). The experimental question remains open pending calibrated spontaneous records, branch identification and statistical validation. Even a certified pair would require separate controls to establish its horizon origin against other pair-production backgrounds.

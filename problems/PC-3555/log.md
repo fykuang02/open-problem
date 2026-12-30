@@ -18,3 +18,12 @@ Limitation. The result is for the contact-count precursor on random initial posi
 - 2026-12-29T17:00:48.720079+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `f3dc4aba30e7a0cfc526f18c935a321012a9e28ba4a527dd601e50149dd46e38`
 - Saved output SHA-256 `84c62154e8e6b002fdfa638a1378726b93dbd8d6ba21b34536005f3962b6be8a`
+
+## Review follow-up
+
+2026-12-30T17:57:15+08:00 · Checked Theorem 5.15 and (5.27) of Lachièze-Rey, Schulte and Yukich against the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13997#issuecomment-8210775580). Reclassified the original calculation as a baseline only and credited the earlier result. No new relaxed jamming result is claimed.
+
+Re-ran the local check with Python in isolated mode. Exit status 0. [Current output](check_output.txt). The earlier entries refer to the original version.
+
+- Program SHA-256 eb66060cc841eed1d0b46fdd830f86123925caab721da82525a643e0cb8e7933
+- Output SHA-256 63b564175c3325121d1cee172a9c5d4cae602b0ecadfaf93112c016f14de1d49

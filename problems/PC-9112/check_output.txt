@@ -1,2 +1,3 @@
 frustrated-arm tests: 192
 increasing events: 168 parameter pairs: 6 all comparisons passed
+multiset and site-field tests: 576 nonzero induced terms: 432

@@ -1,2 +1,2 @@
-kernel dimension 4, TFD residual below 1e-10
-gap 0.9928374, lower bound 0.9865690
+rectangle count 36 split exteriors 1638 frame paths 1639
+14 nonempty proper cuts, global residual below 1e-10

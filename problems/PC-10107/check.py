@@ -34,3 +34,34 @@ for h in [0.015,0.001,1e-5,1e-7,1e-9]:
     print("%g  %.9f  %.9f" % (h,direct,scaled))
 assert abs(direct-7/16)<1e-8
 assert abs(scaled-9/16)<1e-8
+
+# Equalized pitches at fixed transverse coordinates and end displacement.
+def axial(h,t,b):
+    c=1-h*b
+    z=hypot(c,opening(h)*t)
+    return (2*b-h*b*b-(2-h)*t*t)/(1+z)*sqrt(c/z)
+def invert(f,target,lo,hi):
+    assert f(lo)<=target<=f(hi)
+    for k in range(62):
+        mid=(lo+hi)/2
+        if f(mid)>target:hi=mid
+        else:lo=mid
+    return (lo+hi)/2
+def free(h,t):
+    def pitches(lam):
+        return [invert(lambda b:axial(h,x,b),lam,0,4) for x in t]
+    lam=invert(lambda l:sum(pitches(l)),len(t),.375,2)
+    b=pitches(lam)
+    assert abs(sum(b)-len(t))<1e-12
+    assert max(abs(axial(h,x,y)-lam) for x,y in zip(t,b))<1e-12
+    c=[1-h*y for y in b]
+    assert min(c)>.5 and all(hypot(y,opening(h)*x)<1 for x,y in zip(t,c))
+    v=[lam*lam*opening(h)*x/y for x,y in zip(t,c)]
+    scale=max(abs(x-y) for x,y in zip(v,v[1:]))/sqrt(2*h)
+    limit=(1-sum(x*x for x in t)/len(t))**2*max(abs(x-y) for x,y in zip(t,t[1:]))
+    assert abs(scale-limit)<8*h
+    return scale,limit
+print('equalized row h, B/(F sqrt(2h)), prediction')
+for h in (1e-2,1e-4,1e-6,1e-8):
+    print('%.1e %.8f %.8f'%(h,*free(h,[0,.5,-.2,-.3,.4,-.4])))
+    assert abs(free(h,[.5,-.5]*3)[0]-tests(h)[1]/sqrt(2*h))<1e-10

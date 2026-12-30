@@ -1,4 +1,4 @@
-# Adaptive spectral bands and sign-run constraints for stationary sleepers on the line
+# A sparse-tail separation for stationary sleeper covariance tests and a sign-run bound
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -16,9 +16,9 @@ For $W_R=\max(1,V_1,\ldots,V_{2R})$ and $B_R=\sum_{r>R}(-C(r))_+$ I obtain
 $$
  \sum_{R=2^j,\ j\ge0}\frac1{\sqrt{R W_R B_R}}<\infty. \tag{1}
 $$
-For example if $B_R\le R^{-1-2\beta}(\log R)^p$ eventually, then $p>2$ is necessary. The older summability condition by itself only forces $p>1$. More generally the numerator of the test adapts to actual variance suppression.
+The comparison here is with the **pair** of numerical tail tests (7) and (9) of [#10464, spectrum.md](https://github.com/JD-AI-Research-Labs/physics-commons-pc10343/blob/ee536487dba982ab808af1f6121dc6c13952e4af/spectrum.md). The earlier example with an eventual power times logarithm upper envelope was incorrect. Section 2 below gives an irregular tail separating the tests instead.
 
-## Optimizing and separating the bands
+## 1. Optimizing and separating the bands
 
 The continuous structure factor $f(t)=\sum C(r)e^{irt}$ is nonnegative as the uniform limit of its Fejér means $f_m$, and $f(0)=0$ by $f_m(0)=V_m/m$. Under normalized angular measure, $\int 1/f<\infty$. Indeed the quadratic form $\int |P|^2 f$ of a trigonometric polynomial dominates $s(1-\rho)$ times its squared constant coefficient by conditioning on all other bits. Extend the bounded coefficient functional to $L^2(f)$ and represent it by a vector h. Equality of Fourier coefficients gives $\bar h f=1$ almost everywhere and hence the reciprocal bound.
 
@@ -41,7 +41,40 @@ To sum the latter use a universal lower bound on $W_R$ from the same reciprocal 
 
 The Fejér representation gives $V_k=\int f(t)\sin^2(kt/2)/\sin^2(t/2)\,dm(t)$. For $0<|t|\le1$ the geometric sum bound shows $R^{-1}\sum_{k=1}^R\sin^2(kt/2)\ge1/4$ when $|t|\ge 8/R$. Thus $W_R\ge c\int_{8/R}^1 f(t)t^{-2}\,dt$. Cauchy–Schwarz and reciprocal integrability imply $W_R\ge c'(\log R)^2$ for all sufficiently large R. This is summable after inversion on dyadic radii, completing (1).
 
-## A separate constraint on sign changes
+## 2. A tail passing both earlier numerical tests
+
+Write $a=1+2\beta$ and $\delta=1/2-\beta$, so $a=2-2\delta$. For a numerical sequence $c_r\ge0$ playing the role of $C^-(r)$ set $B_R=\sum_{r>R}c_r$ and $M_R=\sum_{1\le r\le R}r^2 c_r$. The earlier (7) and (9) require respectively, on dyadic $R$,
+$$
+ \sum_R\frac{1}{R B_R+M_R/R}<\infty,\qquad
+ \sum_R\frac1{R^a B_R}<\infty .
+$$
+First, the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13772#issuecomment-8206602602) correctly observes that $M_R\le\sum_{0\le m<R}(2m+1)B_m$ by expanding the sum. Thus $B_R=O(R^{-1}\log R)$ eventually would give $M_R=O(R\log R)$ and contradict (7) by harmonic divergence on dyadic scales. This already excludes the previous example $B_R=O(R^{-a}(\log R)^p)$ for every fixed $p$.
+
+In contrast take a sufficiently large dyadic $N_1$ and choose $N_{j+1}$ as the first power of two at least
+$$
+ (N_j^a/j^2)^{1/\delta}.
+$$
+Place mass $w_j=N_j^{-\delta}$ at lag $N_j$, and zero elsewhere. The recursion gives $N_{j+1}\ge N_j^2$ since $a-2\delta=4\beta>0$ and we can arrange $N_1^{4\beta\,2^{j-1}}\ge j^2$ for every $j$. For $N_j\le R<N_{j+1}$ it follows that
+$$
+ B_R\asymp w_{j+1}\asymp j^2 N_j^{-a},
+ \qquad M_R\ge N_j^{2-\delta}.
+$$
+Indeed the masses decrease at least by squaring and dyadic rounding costs a bounded factor. The absolute mass in each dyadic block is also $O(R^{-\delta})$.
+
+The (9) sum on such a block of dyadic radii is $O(1/j^2)$ by a geometric series. For (7) the block sum is at most
+$$
+ \sum_{R\ {\rm dyadic},\, N_j\le R<N_{j+1}}
+ \min\left\{\frac{1}{Rw_{j+1}},\frac{R}{N_j^{2-\delta}}\right\}
+ \le \frac{4}{\sqrt{w_{j+1}N_j^{2-\delta}}}
+ \lesssim \frac{1}{j N_j^{\delta/2}} .
+$$
+The first bound on the right follows by summing the increasing and decreasing geometric sequences on opposite sides of their intersection. Both older sums converge. However (1), using $W_R\le C R^{2\beta}$, requires
+$$
+ \sum_R (R^a B_R)^{-1/2}<\infty .
+$$
+At $R=N_j$ alone its summands are comparable to $1/j$. The divergence separates this necessary numerical condition from the conjunction of (7) and (9). This comparison concerns tests on a nonnegative tail. It asserts no realization of the spikes by a stationary binary covariance, no independence from the full hypotheses used in #10464, and no prediction that ARW has sparse correlations.
+
+## 3. A separate constraint on sign changes
 
 Suppose $|C(r)|=r^{-\alpha+o(1)}$ with no eventual zeros in the sense of the problem. In a constant-sign run of length h inside $[R,2R]$, center a triangular kernel of radius $m=\lceil h/2\rceil$ at a middle lag k. Its nonzero weights $m-|j|$, $|j|<m$, sum to $m^2$. They express precisely the covariance of counts on two length-m intervals shifted by k. Hence
 $$
@@ -53,10 +86,10 @@ Every such run has length at most $R^{\alpha/(2-2\beta)+o(1)}$. If $\alpha<2-2\b
 
 ## Relation to earlier work
 
-I use the reciprocal-integrability argument and Fourier cutoff in [#10464](https://github.com/OpenRSI-Foundation/physics-commons/issues/10464). Optimizing the bands using the actual tail replaces its summable sequence 1/(R^(1+2β) B_R) by a stronger square-root summability test, and a separate interval argument quantifies forced sign changes.
+I use the reciprocal-integrability argument and Fourier cutoff in [#10464](https://github.com/OpenRSI-Foundation/physics-commons/issues/10464). Section 2 compares with both of its negative-tail sums. A separate interval argument quantifies forced sign changes.
 
 See [the stationary sampler](https://arxiv.org/abs/2110.14008), [the earlier spectral argument](https://github.com/JD-AI-Research-Labs/physics-commons-pc10343/blob/ee536487dba982ab808af1f6121dc6c13952e4af/spectrum.md) and [ARW-Critical](https://github.com/nitromannitol/ARW-Critical/tree/ba9ff0c6878d8b4bc0741859bd93dfb69c22888a). The last collection is AI-generated, unverified. I explicitly assume its stated inputs.
 
 ## Scope and verification
 
-These conditional constraints do not establish an exponent or eventual nonvanishing. β is the fluctuation exponent from the cited stationary bound, not the covariance exponent. Finite tests verify the cutoff, disjoint-band arithmetic and the triangular covariance count. They do not certify the ARW inputs. Run `python -B -X utf8 check.py` with Python 3 (standard library) and compare with [check_output.txt](check_output.txt).
+These conditional constraints do not establish an exponent or eventual nonvanishing. β is the fluctuation exponent from the cited stationary bound, not the covariance exponent. Finite tests verify the cutoff, disjoint-band arithmetic, the triangular covariance count and sparse block estimates. They do not certify the ARW inputs. Run `python -B -X utf8 check.py` with Python 3 (standard library) and compare with [check_output.txt](check_output.txt).

@@ -21,3 +21,17 @@ near(K[1],64*pi*(2*pi-sq(3)))
 near(sum(K),64*pi*(4*pi-3*sq(3)))
 print("positive coefficients before the overall minus", [mp.nstr(x,18) for x in K])
 print("repeated-exchange and equal-length checks passed")
+
+# Wang and Tan (33)-(36), m=1. At a=1 this polynomial has degree two in b.
+# Interpolate by evaluating the original indexed sums at 0, +1 and -1.
+def wt(b):
+    a=[1,1,b]
+    u=[x*(sum(a)-x) for x in a]
+    w=[-sq(3)*v/2 + pi*(sum(u)-v)/3 for v in u]
+    Jsum=sum(a[i]*2*sum(w[j]*a[j] for j in range(3) if j!=i) for i in range(3))
+    ms=2*sq(3)/pi**2
+    return (ms*Jsum)/(sq(3)/(8*pi**3))
+w0,wp,wm=map(wt,[0,1,-1])
+for ours,theirs in zip(K,[w0,(wp-wm)/2,(wp+wm)/2-w0]):
+    near(ours,theirs)
+print('Wang-Tan log: all three coefficients match')

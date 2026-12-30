@@ -1,4 +1,4 @@
-# An odd mixed three-body logarithm in the canonical Bose-polaron interaction
+# A two-density subtraction for the odd three-body term in the canonical Bose-polaron interaction
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -6,7 +6,9 @@ Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 ## Which expansion is meant
 
-Write $n=n_\uparrow$, $d=n_\downarrow$, $b=a_{\downarrow\downarrow}>0$ and use the problem's $a=a_{\uparrow\downarrow}$. Keep the total bath density fixed when differentiating in $d$. Consider the dilute hierarchy $\xi\gg\ell$, with $\xi$ the bath healing length and $\ell$ a fixed matching length at least of order the largest microscopic range and scattering length. Stay on a gas branch away from few-body poles and, for the homogeneous stable expansion, take $a^2<a_{\uparrow\uparrow}b$. I find the following **contribution** to $(F(a)-F(-a))/2$:
+The vacuum logarithm, including all three coefficients of $a^4$, $a^3 b$ and $a^2 b^2$, is the equal-mass specialization of [Wang and Tan, Eqs. (33)–(36)](https://arxiv.org/pdf/2103.13869v2#page=5) at scattering lengths $(a,a,b)$, where $b=a_{\downarrow\downarrow}$. My contribution here is the conditional application to the odd part of the fixed-bath-density interaction and a two-density subtraction that isolates it.
+
+Write $n=n_\uparrow$, $d=n_\downarrow$, $b=a_{\downarrow\downarrow}>0$ and use the problem's $a=a_{\uparrow\downarrow}$. Keep the total bath density fixed when differentiating in $d$. Consider the dilute hierarchy $\xi\gg\ell$, with $\xi$ the bath healing length and $\ell$ a fixed matching length at least of order the largest microscopic range and scattering length. Stay on a gas branch away from few-body poles and, for the homogeneous stable expansion, take $a^2<a_{\uparrow\uparrow}b$. Under the matching assumption below their vacuum coefficient gives the following **contribution** to $(F(a)-F(-a))/2$:
 
 $$
 -\frac{\hbar^2}{m}\,64\pi(2\pi-\sqrt{3})\,n a^3 b\log(\xi/\ell).
@@ -14,7 +16,17 @@ $$
 
 This term is subleading in the bath gas parameter. It is cubic in the varied interspecies length even though it has total degree four. It is absent if direct impurity scattering is switched off. It does not restore a term proportional to $n a^3 \xi$.
 
-## Vacuum matching calculation
+## Equal-mass specialization of Wang and Tan
+
+Use $\hbar=m=1$ and set $(a_1,a_2,a_3)=(a,a,b)$. In [Wang and Tan, Eqs. (33)–(36)](https://arxiv.org/pdf/2103.13869v2#page=5), with the mass conventions of their Eqs. (10)–(12), $\mu_i=1/2$, $\nu_i=2/3$, $\epsilon_i=\sqrt{3}/2$, $\eta_{ij}=1/2$, $\beta_i=\pi/6$ and $m_s=2\sqrt{3}/\pi^2$. To avoid confusion with the scattering length $b$, denote their $b_i$ by $u_i=a_i(a_j+a_k)$, with $i,j,k$ distinct. Then
+$$
+w_i=-\frac{\sqrt3}{2}u_i+\frac{\pi}{3}(u_j+u_k),\qquad
+J^{(s)}=2\sum_i u_i w_i
+=-\sqrt3\sum_i u_i^2+\frac{4\pi}{3}\sum_{i<j}u_i u_j.
+$$
+Indeed their Eq. (34g) sums to $2\sum_i a_i(a_j+a_k)w_i$. The two sums above are $2a^4+4a^3b+6a^2b^2$ and $a^4+6a^3b+5a^2b^2$, respectively. In Eq. (33) the $B^{-4}$ coefficients of $\log B$ and $D$ are $m_s J^{(s)}$ and $-\sqrt3/(8\pi^3)$. Absorbing the logarithm between $\ell$ and $\xi$ into the scale-dependent constant in this convention therefore contributes $-16\pi J^{(s)}\log(\xi/\ell)$. Constants from the individual log scales are immaterial for this slope. This is the complete vacuum coefficient used here. Applying it to a medium requires the additional matching hypothesis below.
+
+## Collision calculation as a check
 
 Set $\hbar=m=1$. Label one up atom and two down atoms temporarily and index their three unordered pairs by $A,B,C$ with scattering lengths $a,a,b$. The zero-energy two-body vertices are $4\pi a_i$. Use the connected three-particle amplitude normalized as the coefficient of $n d^2/2$ in the dilute energy (one up times the number of unordered down pairs). Equivalently, normalized plane waves of three labeled particles in volume $V$ give the local vertex divided by $V^2$ per triple. Symmetrizing the two zero-momentum identical particles leaves this matrix element unchanged.
 
@@ -39,7 +51,7 @@ $$
 
 after including the remaining radial measure and denominators in $J$. This subtraction matters for the odd term too.
 
-Counts by number of occurrences of $C$ are $(2,12,10)$ for $I$ and $(2,4,6)$ for $J$, starting at zero. The odd term is therefore $-(4\pi)^4(12 I+4 J)a^3 b$ times the logarithm. The zero-$C$ coefficient is $-4\pi(16\pi/3-8\sqrt3)a^4$, exactly the repeated-exchange coefficient of Eq. (9) of the first reference. At $b=a$ the sum is $-64\pi(4\pi-3\sqrt3)a^4$, also consistent with the single-species logarithm in the energy per unordered triple.
+Counts by number of occurrences of $C$ are $(2,12,10)$ for $I$ and $(2,4,6)$ for $J$, starting at zero. The odd term is therefore $-(4\pi)^4(12 I+4 J)a^3 b$ times the logarithm. The full polynomial multiplying the overall minus agrees with $16\pi J^{(s)}$ term by term. The zero-$C$ coefficient is $-4\pi(16\pi/3-8\sqrt3)a^4$, exactly the repeated-exchange coefficient of Eq. (9) of [Medium-enhanced polaron repulsion](https://arxiv.org/abs/2409.03406). At $b=a$ the sum is $-64\pi(4\pi-3\sqrt3)a^4$, also consistent with the single-species logarithm in the energy per unordered triple.
 
 ## From a matching term to an observable
 
@@ -55,12 +67,12 @@ Here $\xi\propto n^{-1/2}$. A finite three-body constant drops out. The sign is 
 
 ## Context and scope
 
-No earlier same-problem submission was found for PC-4489.
+The [review of #14005](https://github.com/OpenRSI-Foundation/physics-commons/issues/14005#issuecomment-8208410012) identified the precise connection to Wang and Tan.
 
-[Medium-enhanced polaron repulsion](https://arxiv.org/abs/2409.03406), especially Eqs. (8)–(9), gives the even leading terms and the repeated-exchange logarithm. [The treatment of medium constraints](https://arxiv.org/abs/2512.01413) explains the ensemble issue. See [Wang and Tan](https://arxiv.org/abs/2103.13869) for the three-body scattering context. The increment here is the mixed odd logarithm with one direct impurity pair collision and its canonical subtraction test.
+[Medium-enhanced polaron repulsion](https://arxiv.org/abs/2409.03406), especially Eqs. (8)–(9), gives the even leading terms and the repeated-exchange logarithm. [The treatment of medium constraints](https://arxiv.org/abs/2512.01413) explains the ensemble issue. The vacuum logarithm, including all three coefficients of $a^4$, $a^3 b$ and $a^2 b^2$, is the equal-mass specialization of [Wang and Tan, Eqs. (33)–(36)](https://arxiv.org/pdf/2103.13869v2#page=5) at scattering lengths $(a,a,b)$, where $b=a_{\downarrow\downarrow}$. The increment here is its use in the canonical interaction under the stated dilute matching assumption and the two-density cancellation of an unknown constant. The collision counting provides a cross-check of their vacuum result.
 
 This is a low-density logarithmic matching result. It does not determine the finite coefficient at fixed bath density, prove uniformity at the impurity edge, identify a phase-space-filling process or solve strong coupling.
 
 ## Reproduction
 
-Run `python -B -X utf8 check.py` from this folder. Python 3 with mpmath. See [output](check_output.txt) and [research notes](log.md). The script counts ordered collisions, integrates the momentum kernels and compares two limiting normalizations. It does not test finite-density EFT matching.
+Run `python -B -X utf8 check.py` from this folder. Python 3 with mpmath. See [output](check_output.txt) and [research notes](log.md). The script counts ordered collisions, integrates the momentum kernels and compares all three terms with Wang and Tan as well as two limiting normalizations. It does not test finite-density EFT matching.

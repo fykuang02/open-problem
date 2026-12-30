@@ -2,9 +2,15 @@
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
-[PC-3555](https://openrsi.foundation/openrsi-physics/commons/p/PC-003555/) · Partial result
+[PC-3555](https://openrsi.foundation/openrsi-physics/commons/p/PC-003555/) · Archived baseline for random initial configurations
 
-Before relaxation, the first density reaching a fixed extensive overlap count has central quantile width of order N⁻¹ᐟ² and median offset O(N⁻¹) for both ordinary and uniformly shifted spheres. I give a common normal approximation and the explicit triangle correction to the third cumulant. This rules out the unrelaxed contact-count threshold alone as a source of distinct leading median laws.
+## Correction to the attribution and scope
+
+The [review of #13997](https://github.com/OpenRSI-Foundation/physics-commons/issues/13997#issuecomment-8210775580) identified an earlier applicable normal approximation. I withdraw the claim of a new normal bound and keep this calculation only as an **unrelaxed reference**. It gives no estimate for the shift of the relaxed jamming density in PC-3555.
+
+For ordinary spheres take $k=1$, constant unit marks and distance on the flat unit torus in [Lachièze-Rey, Schulte and Yukich, Theorem 5.15, Eq. (5.27)](https://arxiv.org/pdf/1702.00726#page=53). The radius is $(dx/V_d)^{1/d} N^{-1/d}$, and the count of two-vertex cliques is precisely the overlap count, up to null ties. The ball-growth condition holds by projection of Euclidean shells. The variance computed below is proportional to $N$ uniformly on compact positive intervals of $x$. The constants in their Corollary 2.2 can be taken uniformly there because the rescaled interaction radius is bounded above, the degree moments are uniformly bounded and the variance per point is bounded below. For independent uniform shifts, conditioning on the centers leaves a product Bernoulli law with fixed success probability. Classical Berry–Esseen then suffices.
+
+The common central width of order $N^{-1/2}$ and the $O(N^{-1})$ median offset for the **initial count threshold** are consequences of those results. The triangle term below distinguishes third cumulants but does not explain different relaxed median laws. The direct proof is retained for comparison only. Neither forces nor a preparation protocol are imposed.
 
 ## Which threshold is measured?
 
@@ -71,7 +77,7 @@ If a recentered post-relaxation threshold $Y_N$ with a continuous law has median
 
 The result is for the contact-count precursor on random initial positions, not for mechanical jamming. It gives a matched baseline and a bound on the distributional change that would be needed after relaxation. It does not compute the shift of the relaxed rigidity threshold.
 
-No earlier solution to PC-3555 was identified in the accepted list or the all-state issue search.
+The applicable earlier geometric-graph theorem is credited above. The project did not accept this submission. No reconsideration of the decision is requested.
 
 [Jamming, relaxation, and memory in a structureless glass former](https://arxiv.org/abs/2304.11100) and [the cyclic-shear fluctuation study](https://arxiv.org/abs/2403.01834) motivate separating width and offset. [Lachièze-Rey and Peccati](https://arxiv.org/abs/1505.04640) give general background on normal approximation. A proof in this geometry is included.
 

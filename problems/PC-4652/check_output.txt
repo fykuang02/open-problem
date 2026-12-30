@@ -1,3 +1,10 @@
 copies 1  entropy/N 0.204702114  var/N 0.000860160  mean phi 0.661391835
 copies 2  entropy/N 0.102351057  var/N 0.001720320  mean phi 0.661407952
 residual 0.020000000
+copies 1  entropy/N 0.204702114  var/N 0.000860160  mean phi 0.672060040
+copies 2  entropy/N 0.102351057  var/N 0.001720320  mean phi 0.672077132
+copies 1  entropy/N 0.204702114  var/N 0.000000000  mean phi 0.666666667
+copies 2  entropy/N 0.102351057  var/N -0.000000000  mean phi 0.666666667
+plus variants 0 D -0.012000 MVar 0.00033600 inferred q 0.300000 entropy 0.204702
+plus variants 1 D -0.000000 MVar 0.00048000 inferred q 0.300000 entropy 0.204702
+plus variants 2 D 0.012000 MVar 0.00033600 inferred q 0.300000 entropy 0.204702

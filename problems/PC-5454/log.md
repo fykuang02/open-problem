@@ -18,3 +18,7 @@ Limitation. This is a controlled fixed-pair test on prepared hard-sphere arrays.
 - 2026-12-29T17:00:48.975604+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `1571f3e46a453b44bc62425106e80fc9f775b2609d6318c24aadbb81367a8db3`
 - Saved output SHA-256 `2c056dbe715fcc935f4063f4c395870c15f42590f1275f267e216a62fff5a8cb`
+
+2026-12-30T17:59:36+08:00 · Read the review and revisited the PC-5454 statement. A pilot at N=32 and N=54 used 12 independent chains per size. The N=32 split means and boundary maximum disfavored its use. The N=54 pilot paired peak difference was -0.003572, with a jackknife standard error of 0.005624 and a short 2.4 time limit. I expanded the duration and burn-in for a new N=54 sample with independent seeds.
+
+2026-12-30T17:59:36+08:00 · Ran flight.py and closure.py. The primary N=54 calculation covered 1920 configurations from twelve chains and 44 observation times through 7.5. The triplet projection fitted all pair bins to within 1e-8. The paired peak difference changed sign from the pilot and remains below two standard errors. Raw samples kept locally. The sampled curves, fit summary and block estimates are in closure_output.txt. Reviewed the density convention against [Valeriani et al.](https://arxiv.org/abs/1203.4766).

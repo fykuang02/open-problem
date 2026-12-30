@@ -1,3 +1,4 @@
 counts [[2, 12, 10], [2, 4, 6]]
 positive coefficients before the overall minus ['36.4268215900880702', '915.059885406468076', '530.383585883410178']
 repeated-exchange and equal-length checks passed
+Wang-Tan log: all three coefficients match

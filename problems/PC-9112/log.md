@@ -16,3 +16,8 @@ Feng-Yuan Kuang (Huazhong University of Science and Technology). Prepared with O
 - 2026-12-29T14:45:05.120236+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `37ed5c5ffea44890c6db5fcea54b80e2a3930c008c83e3924b5e1ce76b09ffe9`
 - Saved output SHA-256 `7ab02df7953432c6dd0865df3741452f680280ea0183b6fc366f10c8bd119d10`
+
+
+## Revision after [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13845#issuecomment-8206824503)
+
+2026-12-30T17:57:41+08:00 · Read [Pei, November 2026, DOI 10.5281/zenodo.24049737](https://peabrane.github.io/files/papers/24049738.pdf), including Theorems 1.1 and 9.1, Definition 2.1, Lemma 2.3 and Proposition 3.5. Corrected the prior scope and derived the field-dependent arm log ratio. Added unequal-magnitude and induced-field checks. All tests passed, without independently re-proving the quantitative percolation input. The previous check hashes above refer to the previous version. Revision supported by OpenAI Codex.

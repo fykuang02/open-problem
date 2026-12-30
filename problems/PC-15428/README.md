@@ -1,4 +1,4 @@
-# A size-uniform early crossing law for connected spins and a conditional coefficient from energy curvature
+# An initial-transient connected-spin crossing and a conditional inverse-square-root law
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -11,7 +11,7 @@ $$
  C(t)=L^{-1}\mathbb E\big[\langle D\rangle_t-\sum_i z_i(t)z_{i+1}(t)\big],
  \qquad \bar C=-b_L.
 $$
-The bar is the infinite-time Cesàro mean. Use the literal first equality of the averaged curve to its mean. A crossing selected after the first transient or a crossing of a smoothed envelope is a different statistic.
+The bar is the infinite-time Cesàro mean. Here $\tau_L$ denotes the literal first equality of the averaged connected curve to its mean. Under the hypotheses below that equality occurs on the **initial transient**, as the curve descends from zero. The stars in Figs. 1(d) and 2(d) of [Lezama et al.](https://arxiv.org/pdf/2102.11882) mark a much later connected-correlator crossing $t^*$. They report a growing finite-size fit $t^*\propto L^\gamma$ with $\gamma>3$ in Eq. (14). The conditional $L^{-1/2}$ law below applies exclusively to $\tau_L$.
 
 Let $\rho_L$ be the ensemble-mean fraction of unlike neighboring spins initially. For any such ensemble,
 $$
@@ -72,7 +72,7 @@ For real eigenvectors $U$ and initial spectral weights $p$, the code uses the tw
 
 ## Scope, comparisons and reproduction
 
-The uniform local expansion needs no thermalization hypothesis. The plateau asymptotic assumes central-state selection, a quadratic diagonal-response residual and vanishing summed local memory. It does not establish those assumptions, the other three exponents or the timing of a late spectral dip.
+The uniform local expansion needs no thermalization hypothesis. The plateau asymptotic assumes central-state selection, a quadratic diagonal-response residual and vanishing summed local memory. These are sufficient assumptions only. The initial-transient $\tau_L$ and its conditional $L^{-1/2}$ scaling give no estimate for the later connected $t^*$ starred in Lezama et al., Figs. 1(d) and 2(d), whose reported fit has $\gamma>3$. None of the four late crossing exponents is determined here. How the dip depth affects those times remains open.
 
 Qian's [#9933](https://github.com/OpenRSI-Foundation/physics-commons/issues/9933) separates the early connected crossing from the late minimum numerically and tests depth equalization. I give a volume-uniform first-root inversion, derive a conditional coefficient and test the response residual separately.
 

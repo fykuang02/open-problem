@@ -18,3 +18,12 @@ Limitation. For quadratic and cubic budgets the leading upper coefficients are 3
 - 2026-12-29T17:00:48.874903+00:00 · Ran `python -B -X utf8 check.py` in this directory. Exit code 0. Compared the output with [check_output.txt](check_output.txt) after normalizing line endings and stripping boundary whitespace. They agreed.
 - Script SHA-256 `1a42af68f63756b84661ff14614807b92c681653eb6c31e3688206832f5e1f8d`
 - Saved output SHA-256 `c67ceb8d49f1352e3b4af70d06694530e29801d2ea971b4d6152a4ff7b27b8de`
+
+## Review follow-up
+
+2026-12-30T17:55:19+08:00 · Compared the center-volume and radial factors with the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13999#issuecomment-8208404531). Derived the circular-spacing check and changed both the prefactor and the excess threshold in the test.
+
+Re-ran the local check with Python in isolated mode. Exit status 0. [Current output](check_output.txt). The earlier entries refer to the original version.
+
+- Program SHA-256 6256202c5c41b2aaf14ff49dd51b3cafcb3bc932f68b6e9c81e492f00c5ff661
+- Output SHA-256 04c93acadb0d2458e1ebf7aac9c525e4597368652881be5ee49675cba1a4c213

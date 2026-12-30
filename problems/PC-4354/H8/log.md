@@ -14,3 +14,8 @@ The times below are UTC on 29 December 2026. See [selected trajectory events](tr
 The analysis used public measurements and configurations with no new sampling. The integer statements concern finite empirical distributions with each record retained at positive weight. Error estimates for the physical state depend on representative sampling. Energy ordering, phase selection and long-distance extrapolations require additional evidence. This work does not assign an order to the exact Hubbard ground state or establish superconducting coexistence.
 
 The contribution is the analysis and its verification. Upstream data, optimization, energies and previously published measurements retain their original attribution. Only derived tables, programs, notes, plots and redacted excerpts are included.
+
+
+## Revision after [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13967#issuecomment-8207975633)
+
+2026-12-30T17:55:56+08:00 · Checked Chen et al. [main text and Fig. 3](https://arxiv.org/pdf/2610.30321v3#page=6) and [supplement, pp. 30–32](https://arxiv.org/pdf/2610.30321v3#page=30). Their discussion explicitly identifies both periods and decay of pairing in both families. Corrected priority in the opening and separated the finite-record results. This attribution-only edit leaves all calculations and numerical outputs unchanged. Drafting and checks used OpenAI Codex.

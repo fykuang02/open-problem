@@ -1,6 +1,15 @@
 tan t(P+leaf) <= 167/500 < tan t(P), tan t(base)
-R 1 nodes 8 sheets 7
-R 2 nodes 50 sheets 43
-R 3 nodes 302 sheets 259
-R 4 nodes 1814 sheets 1555
+R 1 nodes 8 sheets 7 merges 0
+R 1 nodes 8 sheets 8 merges 1
+R 1 nodes 8 sheets 10 merges 3
+R 2 nodes 50 sheets 43 merges 0
+R 2 nodes 50 sheets 44 merges 1
+R 2 nodes 50 sheets 46 merges 3
+R 3 nodes 302 sheets 259 merges 0
+R 3 nodes 302 sheets 260 merges 1
+R 3 nodes 302 sheets 262 merges 3
+R 4 nodes 1814 sheets 1555 merges 0
+R 4 nodes 1814 sheets 1556 merges 1
+R 4 nodes 1814 sheets 1558 merges 3
+signed triangle checks: 729
 PASS
