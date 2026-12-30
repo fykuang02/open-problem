@@ -6,6 +6,8 @@ Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted 
 
 **Partial result.** The earlier statement detected pairs on lengths of order $W$. Here the event is a maximal run of **exactly three** large local losses. We obtain its full marked Poisson law at lengths of order $W^2$ in the interacting chain. This distinguishes an actual local three-spin process from two independent pairs and from a single higher-order flip. It does not identify the transition at finite disorder.
 
+**Extension.** [The endpoint and the extreme-value window](threshold.md) removes the lower restriction on fixed positive thresholds, gives $0.508064929521<h_*<0.508064929522$ for the largest simultaneous loss of the limiting trimer, and proves the quadratic vanishing of the intensity. It also treats the joint limit in which the threshold approaches $h_*$ with increasing disorder.
+
 ## 1. Observable and prediction
 
 Use the open spin-half chain, exchange one, $Z=2S^z$, $n=(1+Z)/2$,
