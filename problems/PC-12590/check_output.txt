@@ -1,3 +1,4 @@
-path vectors [(0, 0, 0), (1, 1, 1), (2, 1, 1), (2, 1, 2)] determinant -1
-configurations 729 edge deletions 2916
-configurations with cardinality ties 54
+One edge with exterior connections: 1875
+Two simultaneous centers: 2304
+Shortened-test comparisons: 15744
+Finite checks only. No CLT or density limit tested by enumeration.

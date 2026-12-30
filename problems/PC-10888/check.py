@@ -34,6 +34,10 @@ def check(beta):
     D=2*(I+m.quad(f,[0,1])-beta/(1-2*beta))
     E=-(J+m.quad(h,[0,1])+4*beta**2/(1-2*beta))
     assert D<0 and abs(D-E)<m.mpf('1e-17')
+    # Fang, Corollary 1.2, Eqs. (8)-(9).
+    secant=1/m.cos(m.pi*beta)
+    fang=K(2*beta,b)*G(1+beta)**2/G(2+2*beta)*(secant-1)
+    assert abs(fang+D*K(2*beta,b)/2**(1+2*beta))<m.mpf("1e-17")
     print("beta",m.nstr(beta,7),"integral",m.nstr(D,12),"relative coefficient in s",m.nstr(D*K(2*beta,b)/2**(1+2*beta),12))
 
 
@@ -41,3 +45,22 @@ if __name__ == "__main__":
     for x in (m.mpf(1)/7,m.mpf(1)/3,m.mpf(49)/100):
         check(x)
     print("logarithmic coefficient in s at beta=1/2",m.nstr(-K(1,m.mpf(1)/4)/4,12))
+
+    for n in (2,3,11,100,1000):
+        b=m.mpf(1)/4
+        direct=morris(n-1,1+2*b,b)/(2*m.pi*n*morris(n,1,b)) if n<100 else K(1,b)*G(2+n*b)/(G(1+n*b)*n*b)
+        assert abs(40*direct-1-m.mpf(4)/n)<m.mpf("1e-30")
+    print("Fang subcritical conversions",3,"finite critical multipliers",5)
+    cnt=0
+    for L in (12,25,50):
+        for u in (-2,-1,0,1,2):
+            delta=m.mpf(u)/L
+            beta=(1+delta)/2
+            assert 2<=5*beta<=3
+            Lt=L+m.log(2)
+            v=Lt*delta
+            via_phi=Lt*(-m.expm1(-v)/v if u else 1)
+            via_integral=m.quad(lambda y:m.exp(-delta*y),[0,Lt])
+            assert abs(via_phi-via_integral)<m.mpf("1e-30")
+            cnt+=1
+    print("transition integral identities",cnt)

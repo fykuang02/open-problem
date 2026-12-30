@@ -1,75 +1,125 @@
-# Joint fluctuations of optimal weight and the two extremal matching sizes at critical dilution
+# Local Gaussian limits for maximum matching weight with continuous edge weights
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
-[PC-12590](https://openrsi.foundation/openrsi-physics/commons/p/PC-012590/) · Research extension · Not independently refereed
+[PC-12590](https://openrsi.foundation/openrsi-physics/commons/p/PC-012590/) · Revised partial result · For independent review
 
-## Result
+## Correction and inputs
 
-The atomless scalar question is answered in [A-rated #7868](https://github.com/OpenRSI-Foundation/physics-commons/issues/7868). I use the switching and simplicity argument in [its proof, sections 2, 4 and 5](https://github.com/DTitovAI/physics-commons-research/blob/53a8396aff54aa3a98d2a26ea6e3080a7a92db93/pc-12590-switching-clt/proof.md). Here the optimizer can have extensive ties. Locality will come from extinction, without the message comparison for atomless laws. For other settings see [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219) for exponential weights and [Glasgow et al.](https://arxiv.org/abs/2402.05851) for the cardinality problem on a sparse random graph.
+The [review of #15083](https://github.com/OpenRSI-Foundation/physics-commons/issues/15083#issuecomment-8225610787) correctly noted that requiring atoms at 0, 1 and 2 excludes every distribution on the card. I withdraw the [earlier tied-weight calculation](https://github.com/fykuang02/open-problem/tree/e5fbc9bf9408e2b825cb47ce15e720aa00404038/problems/PC-12590) as a contribution to this question. The theorem below concerns the original maximum weight itself under the original continuous-law assumptions.
 
-Use the question's uniform simple graph with prescribed degrees $d_i\le D$, $N=\sum_i d_i\ge n$. Write
+For each deterministic graphical list with maximum degree at most a fixed $D$ and total degree $N\ge n$, sample the uniform simple labelled graph on $n$ vertices with that list. Independently assign i.i.d. edge weights of a **fixed atomless nonnegative** law $F$ of finite positive variance. Write $W_n$ for the maximum matching weight, $\mu_n=\mathbb E W_n$, $\sigma_n^2=\operatorname{Var}W_n$ and $Z_n=(W_n-\mu_n)/\sigma_n$, all annealed. Write $\phi,\Phi$ for the standard normal density and cdf.
+
+I use the [theorem of #7868](https://github.com/DTitovAI/physics-commons-research/blob/53a8396aff54aa3a98d2a26ea6e3080a7a92db93/pc-12590-switching-clt/proof.md) as an input:
 $$
- \kappa_n=\frac{\sum_i d_i(d_i-1)}{N}.
+   \sigma_n^2\asymp n,\qquad
+   \Delta_n=\sup_x|\Pr(Z_n\le x)-\Phi(x)|\longrightarrow 0 .
 $$
-Assign independent nonnegative weights with common law within each row $n$. Assume their squares are uniformly integrable, each of $0,1,2$ has probability at least a fixed $\epsilon>0$, and with $p_n=\Pr(W>0)$ assume
+The cdf formulation follows by continuity. [#7868](https://github.com/OpenRSI-Foundation/physics-commons/issues/7868) already answers the scalar CLT, including the uniform case. See also [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219) for exponential weights. The only other input from #7868 is the elementary simplicity estimate in its §5. I have not independently proved its CLT.
+
+## Strengthening
+
+For **every** such $F$ and every fixed $h>0$,
 $$
- \liminf\kappa_n>0,\qquad \limsup p_n\kappa_n\le1.
+ \sup_{x\in\mathbb R}\left|
+ \sigma_n\Pr(W_n\in[x,x+h))-h\phi((x-\mu_n)/\sigma_n)
+ \right|\ \longrightarrow\ 0. \tag{1}
 $$
-Delete zero edges. Let $H$ be maximum total weight, and $C_-,C_+$ the smallest and largest numbers of **positive edges** in any matching of weight $H$. Removing zero edges leaves all three statistics unchanged with this convention. For $F=(H,C_-,C_+)^\top$, let $\Sigma$ be its annealed covariance. Then
+No convergence of the degree frequencies or of $\sigma_n^2/n$ is required.
+
+* If some convolution power $F^{*q}$ has a nonzero absolutely continuous part, $Z_n$ converges to the normal law in total variation. Otherwise the distance (supremum over events) equals one for every $n$ with $\sigma_n>0$.
+* If some $F^{*q}$ **has a bounded density** for its whole law, $Z_n$ has a density $p_n$ for all large $n$. With the essential supremum norm,
 $$
- c n I_3\preceq \Sigma\preceq C n I_3,\qquad
- \Sigma^{-1/2}(F-\mathbb E F)\Rightarrow\mathcal N(0,I_3).
+ \|p_n-\phi\|_\infty
+ \le C\Delta_n\sqrt{\log(e/\Delta_n)}+C e^{-cn}. \tag{2}
 $$
-Also $\mathbb E(C_+-C_-)\ge c n$ for large $n$. For example a cubic graph with respective probabilities $1/2,1/4,1/4$ is exactly at the threshold. Row perturbations approaching this threshold from either side are covered. There is no assertion about a fixed supercritical positive-edge network.
-
-## 1. Increments and the local approximation
-
-Work first in the uniform pairing of the $N$ stubs, ignoring loops, retaining multiple edges. For a single positive-edge insertion or removal the change of $H$ is bounded by that edge's weight and each cardinality changes by at most one. To prove the second assertion, compare optimal matchings before and after insertion, each optimized lexicographically for $(H,+C)$ or each for $(H,-C)$. Their symmetric difference consists of alternating paths and even cycles, allowing two-edge cycles. On any component not containing the inserted edge a flip is feasible for both matching problems, so both the weights and cardinalities on that component agree by lexicographic optimality. The remaining component changes size by at most one. This proof does not require a unique optimizer.
-
-Consider any sequence of deterministic unit directions $u_n$ and $f=u_n^\top F$. Generate edge weights as quantiles of sums modulo one of two independent uniform stub marks. Use the lazy proposal of #7868, with probabilities $1/2,1/4,1/4$ for identity, refreshing one uniform stub mark, or transposing two uniform distinct labels in the pairing only. Each proposal deletes and reinserts at most two pairs. For $\delta=f(X')-f(X)$, the preceding bound gives uniform integrability of $\delta^2$, by domination by a constant plus the sum of at most four affected weights, each marginally of the given row law. The Poincaré estimate (3) there gives $\operatorname{Var} f\le CN$.
-
-After removing the affected pairs, explore the positive-edge components of their at most four exposed endpoints in the common remaining graph. If none reaches distance $R$ from the starting set, compute both statistics vectors on their union with the old and new pairs respectively, and subtract. All other components cancel by additivity. Otherwise return zero. Project onto $u_n$ and clip at a fixed $B$. This is a bounded-radius proposal function $g$, zero for identity. The rule examines the same bounded-radius data even when it fails.
-
-Pass to a subsequence on which degree frequencies and $p_n$ converge. For each fixed radius the endpoint explorations have the usual size-biased local limit. Indeed exposure of boundedly many mates has collision chance $O_{R,D}(1/N)$ and a new vertex has degree $j$ with probability $j\#\{i:d_i=j\}/N+o(1)$. Conditional on the pairing the remaining marks produce independent positive-edge indicators. Suppress null moves involving only one pair for a transposition. Each limiting tree has offspring a binomial thinning at limiting $p$ of the size-biased degree minus one. Its mean is $\lim p_n\kappa_n\le1$ and it has positive zero-offspring probability because $p\le1-\epsilon$. Thus extinction is almost sure even at equality. The failure probability tends to zero when $n$ then $R$ tend to infinity. Uniform integrability and clipping give
+The first term is zero at $\Delta_n=0$. This transfers the CLT error and does not assign it a rate. In particular for **Uniform[0,1]**, for any positive $h_n=o(\sigma_n)$, even arbitrarily small,
 $$
- \lim_{R,B\to\infty}\limsup_n\|\delta-g\|_2=0 .
+ \sup_x\left|\frac{\sigma_n}{h_n}\Pr(W_n\in[x,x+h_n))-
+ \phi((x-\mu_n)/\sigma_n)\right|\longrightarrow0. \tag{3}
 $$
-No rate of decay of critical component tails is needed.
+This follows by integrating (2) and using uniform continuity of $\phi$. These are absolute errors, with no relative claim in the tails.
 
-## 2. Three independent directions of variation
+The decomposition method for local limits has a general precedent in [Penrose and Peres, Theorem 2.1](https://arxiv.org/pdf/1006.3523#page=4). The total variation condition is the classical Prohorov criterion for sums, discussed by [Nourdin and Poly](https://arxiv.org/abs/1310.4266). The matching-specific steps here are the construction of many forced edges without examining their weights and control of the density even when that construction fails. The Fourier details are given to avoid any additional assumption on the limiting variance.
 
-There are order $n$ vertex-disjoint three-edge paths in expectation in the pairing model. Indeed the expected number of oriented stub paths with distinct vertices is
+## 1. A finite tree test independent of the central weight
+
+Write $f(H)$ for maximum weight on $H$ and $x_v(H)=f(H)-f(H-v)$. Splitting on the edge used at $v$ gives the usual identity, also (1) of #7868,
 $$
- \frac{\sum_{i,j,k,l\ {\rm distinct}}d_i d_j(d_j-1)d_k(d_k-1)d_l}
- {(N-1)(N-3)(N-5)}=\Theta(n)
+ x_v(H)=\max\left(\{0\}\cup\{w_{vu}-x_u(H-v):u\sim v\}\right).
 $$
-by the lower bound on $\kappa_n$ and bounded degrees. A greedy choice loses only a bounded factor since each vertex occurs in boundedly many paths. Make this selection without inspecting weights.
+Choose $0<a<b$ with $\Pr(X\le a)\Pr(X\ge b)>0$ for $X\sim F$, and an integer $r\ge1$ with $r(b-a)\ge a$. Set $L=2r+1$.
 
-Condition on the graph and on every weight outside the selected path edges. A path is isolated for our purpose when every other incident edge has zero weight, including chords and parallel edges. This occurs with probability at least $\epsilon^{4D}$. Given this information the isolated path vectors are independent of one another and of the remainder. On a path the following outcomes have probabilities at least $\epsilon^3$ each:
+Consider an edge $uv$ with both endpoints of degree $j$. Removing that edge, expose from $u,v$ two disjoint trees to depth $L$, each internal vertex having $j-1$ children. All neighbors of vertices above the last depth must be accounted for. Edges between boundary vertices and arbitrary exterior connections there are allowed. If $j=1$ this means an isolated edge. For $j\ge2$ require all edges from level $i$ to $i+1$ in both trees to have weights $\le a$ for even $i$ and $\ge b$ for odd $i$. This does not inspect $w_{uv}$.
+
+Apply the identity in $H=G-uv$ at $u$ and in $H-u$ at $v$, deleting ancestors as one descends. Boundary prices are nonnegative. The prices at level $2r$ are at most $a$. If an even level has upper bound $A\le a$, its parents have lower bound $b-A$ and its grandparents have upper bound $(A-(b-a))_+$. Every odd-level parent has a child. After $r$ repetitions the two root prices are zero. The same is immediate for $j=1$. Consequently
 $$
- (0,0,0)\mapsto(0,0,0),\quad
- (0,1,0)\mapsto(1,1,1),\quad
- (0,2,0)\mapsto(2,1,1),\quad
- (1,2,1)\mapsto(2,1,2).
+ f(G-uv)=f(G-\{u,v\}),\qquad
+ f(G)=w_{uv}+f(G-\{u,v\}).
 $$
-The three nonzero vectors form an invertible matrix. The independent-copy formula for variance against the zero outcome gives a fixed positive lower bound for every unit projection. Conditional variance and averaging give $\sigma^2=\operatorname{Var}f\ge cn$ in the pairing model. The last outcome also gives an extensive expected size gap. For the simple graph the same path count follows by forcing the three pairs and checking simplicity. Conditional on a prescribed distinct-vertex stub path, the remaining uniform pairing has degrees reduced by the path incidences, the same limiting degree frequencies, and its simplicity probability tends to the same positive constant by section 5 of #7868. Repeating any of the three prescribed edges has probability $O(1/N)$ by bounded degrees. These estimates are uniform over paths by subsequence extraction. Thus the expected count remains $\Theta(n)$ given simplicity, and the isolation argument applies there too.
+The edge is forced for positive central weight, which holds almost surely. The identities still hold after deleting endpoints of other disjoint test trees, since only exterior data at the boundary can change.
 
-## 3. Applying the switching CLT
+## 2. A linear number of independent contributions
 
-For clarity, the relevant hypotheses of the switching proof concern increments rather than the definition of $f$. A proposal changes the data of only boundedly many stubs, so for two adjacent states the local $g$ can differ only for proposals within bounded graph distance of these sites, probability $O_{D,R}(1/N)$. Transporting the initial proposal through identical future moves conjugates transpositions and either preserves or overwrites a mark refresh. Conditional on future labels the transposition pair stays uniform and refresh labels carry at most mass $1/N$ each. Consequently the $L^2$ approximation holds uniformly for each transported increment $\delta_j$. As in (6) of #7868, the conditional expectation of the product of the initial and transported local approximants given the starting state has variance $O_{D,R,B}(1/N)$ by the Poincaré bound.
+In the pairing model choose $j\in\{1,\ldots,D\}$ accounting for at least $N/D$ stubs, choosing it from the degree list alone. Starting from each such stub, pair it and explore the two trees out to depth $L$. Require each newly encountered vertex to be fresh and of degree $j$. At each step there are at least $N/D-O_{D,L}(1)$ eligible stubs. There are boundedly many exposures, so the probability of success is bounded below by a positive constant uniformly in the list for large $n$.
 
-In detail, for $Z=(f-\mathbb E f)/\sigma$, bounded smooth test $h$ with two bounded derivatives and $m=\lfloor aN\rfloor$, the reversible covariance identity (7) of #7868 gives
+Let $B$ count successful starting stubs, ignoring weights. Then $\mathbb EB\ge c_0 n$. A switch of two pairs changes $B$ by at most a constant. Only starts within distance $L+2$ of the changed endpoints in either graph can be affected. In the sequential pairing exposure, two choices of the next mate are coupled bijectively by one switch of the completed pairing. The Doob martingale thus has bounded increments, and Azuma's inequality gives $\Pr(B<c_0 n/2)\le C e^{-cn}$. Conditioning on simplicity preserves such a bound. Indeed along every convergent subsequence of $\lambda_n=N^{-1}\sum_i\binom{d_i}{2}$ the simplicity probability tends to $\exp(-\lambda-\lambda^2)$ by the factorial moment calculation of #7868 §5, and $\lambda_n\le(D-1)/2$. Conditional simplicity gives the required uniform graph since every simple realization has the same number of stub labellings.
+
+Greedily select vertex-disjoint successful trees, breaking ties without weights. Each selection eliminates boundedly many starting stubs by the degree bound. Test their noncentral edges as in §1. Conditional on the graph and stub labels, these tests are independent, each succeeding with probability bounded below uniformly in $j$. Thus for some $\delta>0$, outside an event of probability at most $C e^{-cn}$, at least $m=\lfloor\delta n\rfloor$ tests pass. This follows from the preceding estimate and the binomial lower-tail bound.
+
+Define the good event solely by at least $m$ tests passing. On this event take the first $m$ passing centers in the chosen order. Conditional on the graph, the selections and all weights except these centers, the center weights are still independent with law $F$. The tests and selection never query any of them. Repeated application of §1 expresses $W_n$ as their sum plus the optimum after deleting the chosen endpoints. In measure notation,
 $$
- \mathbb E[Z h(Z)]
- =\frac1{2\sigma^2}\sum_{j<m}\mathbb E[h'(Z)\delta\delta_j]+o(1)+O_h(e^{-c a}).
+ \mathcal L(W_n)=\rho_n * F^{*m}+\xi_n,\qquad
+ \|\xi_n\|_{\rm mass}\le C e^{-cn}, \tag{4}
 $$
-Here $a$ is fixed as $n$ tends to infinity. Taylor error vanishes by the uniform squared-increment integrability and $\sigma^2\asymp N$. The product variance estimate and local approximation allow factoring out $\mathbb E h'(Z)$ with total error $o(1)$, taking the approximation error to zero after the fixed-radius limit. The linear test in the unexpanded identity makes the remaining normalized sum $1+O(e^{-c a})$. Sending $a$ to infinity proves the normal characterization.
+where both measures are positive, and $\rho_n$ is the residual law restricted to the good event without renormalizing. No independence of the graph and residual is needed.
 
-To condition on simplicity, forcing any fixed compatible tuple of loop and double-edge prescriptions needs boundedly many pair switches. Each changes $f$ by bounded expected absolute value by section 1, uniformly in the tuple since forcing is independent of marks. Thus bounded Lipschitz expectations for $Z$ change by $O(N^{-1/2})$. The factorial moment inclusion-exclusion of #7868 section 5 applies unchanged, giving conditional normal convergence with pairing normalization. Since $\mathbb E Z^2=1$ and the limiting normal has second moment one, $Z^2$ is uniformly integrable, also after conditioning on the event of asymptotically positive probability. Conditional mean and variance normalization therefore work as stated.
+## 3. Fixed windows, including singular continuous laws
 
-Every subsequence has the required further subsequence. The argument holds for varying unit directions, so taking directions proportional to $\Sigma^{-1/2}v$ for fixed $v\ne0$ proves the joint assertion. This does not determine a limiting covariance per vertex.
+Use the characteristic-function convention $\widehat F(t)=\int e^{itx}dF(x)$. Finite positive variance gives $|\widehat F(t)|\le e^{-c t^2}$ for $|t|\le\eta$ for some $\eta>0$. On every compact set avoiding zero the supremum is strictly below one, since equality would require support in a lattice. For any Schwartz function $g$ with compactly supported Fourier transform, inversion therefore gives
+$$
+ \sup_x\left|\sigma_n\mathbb E g(W_n-x)
+ -\phi((x-\mu_n)/\sigma_n)\int g\right|\to0 . \tag{5}
+$$
+Indeed, after setting $u=\sigma_n t$, the characteristic function of the good submeasure, centered and rescaled, converges at each $u$ to $e^{-u^2/2}$ by the input CLT and (4). For $|u|\le\eta\sigma_n$ its modulus is at most $e^{-c' u^2}$ since $m/\sigma_n^2$ is bounded below. The remaining compact frequency range in $t$ costs $O_g(\sigma_n e^{-c_g n})$. The bad part costs at most $\sigma_n\|g\|_\infty\|\xi_n\|_{\rm mass}$. Dominated convergence works uniformly in $x$ since translations give unit-modulus phases.
 
-Run `python -B check.py` to enumerate a tied path and all four-vertex simple weighted graphs on the alphabet $\{0,1,2\}$ and check the insertion bounds, including tie cases.
+For clarity on the passage to intervals, a nonnegative band-limited Schwartz function positive on $[-1,1]$ is obtained by squaring the modulus of the inverse transform of a smooth bump of positive integral and dilating. Applying (5) gives $\sup_x\sigma_n\Pr(W_n\in[x,x+1])=O(1)$. Hence the left expectation functional in (5), including the factor $\sigma_n$, is uniformly bounded in the norm $\sum_{k\in\mathbb Z}\sup_{[k,k+1]}|g|$. Every continuous compactly supported function is approximable in this norm by convolution with a band-limited Schwartz approximate identity. Indeed translations have norm at most twice the original norm and are continuous at zero for these functions, so integration against the rescaled kernel gives the assertion. The convolutions are Schwartz with compact Fourier support. Finally sandwich $1_{[0,h)}$ by continuous compactly supported functions whose integrals differ by arbitrarily little, proving (1).
 
-Research, derivation, drafting and checks were carried out with OpenAI Codex. See the [research record](log.md), [check program](check.py) and [recorded output](check_output.txt).
+## 4. A density approximation on the good part
+
+Suppose $F^{*q}$ has a nonzero absolutely continuous part. Write $F^{*q}=pG+(1-p)H$ for $0<p\le1$, where $G$ has a bounded, compactly supported density. One obtains it by restricting and truncating a nonzero density component. In (4) form $\lfloor m/q\rfloor$ independent blocks using this mixture. With exponentially small loss, at least $l=\lfloor p\lfloor m/q\rfloor/2\rfloor$ blocks select $G$. Extract the first $l$ such blocks. This yields (4) with $G^{*l}$ in place of $F^{*m}$ and a possibly enlarged exponentially small exception.
+
+Let $A_n$ be this new good submeasure after centering by $\mu_n$ and scaling by $\sigma_n$, and $a_n$ its density. For all $T\ge1$,
+$$
+ \int_{|u|>T}|\widehat A_n(u)|\,du
+ \le C e^{-cT^2}+C e^{-cn}. \tag{6}
+$$
+Use the same small-frequency Gaussian bound as in §3. In the remaining region $|u|>\eta\sigma_n$ the integral is bounded by
+$\sigma_n s^{l-2}\int|\widehat G(t)|^2dt$, where $s=\sup_{|t|\ge\eta}|\widehat G(t)|<1$ by continuity, nonlattice support and Riemann–Lebesgue. Plancherel makes the integral finite. Constants here and below may change from line to line. The Fourier integral also gives a continuous version of $a_n$ for large $n$.
+
+Take a real Schwartz kernel $K$ whose Fourier transform is smooth, compactly supported and one on $[-1,1]$. Write $K_T(y)=T K(Ty)$. By (6) and the Gaussian tail in frequency, the sup error in replacing $a_n-\phi$ by its convolution with $K_T$ is at most $C e^{-cT^2}+C e^{-cn}$. The good cdf differs from $\Phi$ by at most $\Delta_n+C e^{-cn}$. Integration by parts bounds the convolution by
+$T\|K'\|_1(\Delta_n+C e^{-cn})$.
+With $d=\Delta_n+e^{-c_0 n}$ for sufficiently small $c_0>0$ take $T=C_0\sqrt{\log(e/d)}$ for large $C_0$. It follows that
+$$
+ \|a_n-\phi\|_\infty\le
+ C\Delta_n\sqrt{\log(e/\Delta_n)}+C e^{-c_1 n}.
+$$
+For the last simplification distinguish $\Delta_n\ge e^{-c_0n}$ and its complement. Since $\int a_n\to1$, integration of $\min(a_n,\phi)$ by dominated convergence yields $\|a_n-\phi\|_1\to0$. The omitted mass tends to zero, proving total variation convergence.
+
+Conversely, if every positive convolution power is singular, every fixed matching weight has a law carried by a Lebesgue null set, including the empty matching. There are finitely many graphs and matchings at each $n$. Their union of null sets carries $W_n$, hence $Z_n$ is singular as well. This also explains why (1) alone does not imply a density theorem.
+
+## 5. Controlling the exceptional part in sup norm
+
+Now assume $F^{*q}$ has a bounded density $g$ on the whole line. Use $G=F^{*q}$ without restricting the density in §4. The same estimates hold because $g\in L^1\cap L^\infty\subset L^2$ and the variance is finite and positive. Here all complete blocks are good, so only the original graph and tree test failures in (4) must be treated.
+
+Almost surely all weights are positive. An optimal matching is maximal and thus contains at least $N/(2(2D-1))$ edges since each selected edge covers at most $2D-1$ edges including itself. For large $n$ it contains a set $S$ of $q$ edges. Fix the graph and stub labels, and consider any such candidate set of disjoint edges. Delete from the list of tests every test reading a weight of $S$. At most $q$ tests are deleted because the trees are disjoint. If fewer than $m$ tests passed originally, fewer than $m$ pass on the shortened list. This last event ignores the weights in $S$.
+
+On graphs with $B\ge c_0 n/2$, the probability of the shortened failure is uniformly $O(e^{-cn})$ by choosing $\delta$ in §2 strictly below half the guaranteed mean success fraction. On the remaining graphs bound it by one. If the optimum uses $S$, its value is the sum of the weights on $S$ plus the optimum with their endpoints removed. Conditional on weights outside $S$, the latter quantity is fixed. Thus for a Borel set $I$, the conditional probability of failure, use of $S$ and $W_n\in I$ is at most the shortened failure indicator times $\|g\|_\infty |I|$, by dropping the selection constraint after writing this sum. Sum over at most $(Dn)^q$ candidate sets and average over graphs. The rare graph bound of §2 yields
+$$
+ \xi_n(I)\le C (Dn)^q e^{-cn}\|g\|_\infty |I|.
+$$
+This is an exponentially small density bound even after rescaling by $\sigma_n$. Combined with §4 it proves (2).
+
+## Checks and scope
+
+The [check program](check.py) uses exact integer matching optima to test the finite tree argument, arbitrary boundary interactions on small examples, simultaneous deletion of centers and the shortened failure test. [Output](check_output.txt) · [Research record](log.md). It checks finite identities only. The probabilistic argument requires the stated CLT input. The result is annealed, and no explicit speed for that input or quenched local theorem is claimed. OpenAI Codex assisted with the derivation, literature comparison, drafting and tests.

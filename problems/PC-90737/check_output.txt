@@ -1,4 +1,8 @@
 a,c = 7/5 2/5 upper losses and certified remainder (rounded): 0.74888972 0.21108339 0.04002689
 a,c = 1 1/4 upper losses and certified remainder (rounded): 0.49601542 0.12776449 0.37622009
 a,c = 1/2 1/10 upper losses and certified remainder (rounded): 0.22055012 0.05171543 0.72773445
+density a,c = 8/5 1 upper losses and certified remainder (rounded): 0.25467943 0.06327718 0.68204339
+density a,c = 39/10 10/3 upper losses and certified remainder (rounded): 0.73380913 0.21605021 0.05014065
+density a,c = 4 7/2 upper losses and certified remainder (rounded): 0.76157571 0.23202628 0.00639800
+two strict field-to-density comparisons verified
 three-site sectors verified

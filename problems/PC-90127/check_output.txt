@@ -12,4 +12,15 @@ R 4 nodes 1814 sheets 1555 merges 0
 R 4 nodes 1814 sheets 1556 merges 1
 R 4 nodes 1814 sheets 1558 merges 3
 signed triangle checks: 729
+K 4 nodes 16 old sheets 5 new 4 transfers 3
+K4 root transmission 1/2 tan t(D) <= 1252707137/4294967296 < tan t(P)
+K4 root transmission 3/5 tan t(D) <= 1102669987/4294967296 < tan t(P)
+K 5 nodes 65 old sheets 16 new 13 transfers 12
+K 6 nodes 326 old sheets 65 new 55 transfers 50
+K 7 nodes 1957 old sheets 326 new 280 transfers 276
+K 8 nodes 13700 old sheets 1957 new 1713 transfers 1708
+star sheets 1 all 0 connected 0
+star sheets 2 all 0 connected 0
+star sheets 3 all 48 connected 48
+star sheets 4 all 5184 connected 4608
 PASS

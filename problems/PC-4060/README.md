@@ -1,8 +1,10 @@
-# When can a hard spatial cutoff replace the smooth Riesz Gibbs prescription?
+# Sharp-cutoff errors and a boundary obstruction for Riesz Gibbs potentials
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-4060](https://openrsi.foundation/openrsi-physics/commons/p/PC-004060/) · Research extension · Pending independent assessment
+
+**Prior one-dimensional limits.** Symmetric sharp-cutoff convergence is already known in the one-dimensional examples at issue. For $-1<s<0$, [Yan Ru Pei, Theorem 1.3 and (9)](https://arxiv.org/pdf/2609.28503#page=3) proves almost sure convergence uniformly on an interval for **all real cutoff radii tending to infinity**, for every periodic thermodynamic limit in that paper. For $s=0$ and Sine-$\beta$, [Dereudre, Hardy, Leblé and Maïda, Theorem 2.1(B), (2.1)](https://arxiv.org/pdf/1809.03989#page=8) proves that the symmetric exterior product has a finite positive limit. Taking $-1/\beta$ times its logarithm gives the exterior potential difference with reference zero. I withdraw any claim to these convergence results. The contributions here concern a quantitative truncation error, comparison of two regularizations, and failure of sharp truncation on the other side of the threshold.
 
 [Qian and Yu, #4396](https://github.com/OpenRSI-Foundation/physics-commons/issues/4396) give canonical DLR equations for periodic limits with a smooth Fourier cutoff. [Titov, #4420](https://github.com/OpenRSI-Foundation/physics-commons/issues/4420) treats positive powers with a different smooth subtraction and an exterior-only prescription. I study the **potential difference** in the first convention. See also [Lewin](https://arxiv.org/abs/2202.09240), [Leblé](https://arxiv.org/abs/2410.04958) and [Pei](https://arxiv.org/abs/2609.28503). The assertions concerning those periodic limits take the specified inputs from #4396 as hypotheses.
 
@@ -12,10 +14,25 @@ $$
 $$
 Here $v(z)=|z|^{-s}$ for $s>0$, $-\log|z|$ for $s=0$, and $-|z|^{-s}$ for $s<0$. The background includes the entire ball, also inside the box. The sphere is centered at a common point for the two terms.
 
+To compare the conventions in dimension one, choose Pei's reference point $x_*=0$ in the interval. Both earlier potentials omit the deterministic integral
+$$
+ B_R(x)=\int_{-R}^R [v(x-y)-v(-y)]\,dy
+$$
+subtracted here. For $a=-s\in(0,1)$ it equals
+$$
+ -\frac{(R+x)^{a+1}+(R-x)^{a+1}-2R^{a+1}}{a+1}
+ =-a x^2 R^{a-1}+O_\Lambda(R^{a-3}).
+$$
+For $s=0$ it is $-x^2/R+O_\Lambda(R^{-3})$, by integrating the logarithm. Both vanish uniformly. Thus adding the background in this convention does not produce a new one-dimensional convergence theorem.
+
+**Results.**
+
+* For every one-dimensional periodic limit treated by Pei, $-1<s<0$, the error of the hard cutoff relative to its **limiting potential** has root mean square of order $R^{-s-1}$, for each fixed nonzero test location in the interval. The same order holds for the root mean square of the supremum over the interval. These are two-sided estimates for each sufficiently large real radius, with or without the background. They use Pei's bounded number variance and conditional density. No input from #4396 is needed here.
+
 * For $d-2\le s\le d-1$ with $s>-1$, the sharp prescription gives the same almost sure uniform limit on the box along $R=2^j$ as the Fourier prescription of #4396. The comparison error is square summable in mean square over dyadic radii. It is $o(R^{(d-s-2)/2})$ in root mean square.
 * For $-2<s\le-1$ and any dimension, a stationary positive finite intensity point process with locally positive fixed-count conditional densities cannot have convergence of $H_R(x)$ in probability for any fixed $x\ne0$, even along dyadic radii. For $s<-1$ it is not even tight. These statements apply to the processes of #4396 if its local Gibbs conclusion holds.
 
-Thus in dimension one there is an exact separation at $s=-1$ for the dyadic hard cutoff. Neither conclusion settles the intervening range $-1<s<d-2$ in higher dimensions. Failure of a particular truncation does not preclude DLR.
+The one-dimensional separation at $s=-1$ in the range $-2<s\le0$ combines the **known convergent side** of Pei (negative powers) and Dereudre–Hardy–Leblé–Maïda (Sine-$\beta$) with the boundary obstruction in §2 under its stated hypothesis. Pei's real-radius convergence already includes the dyadic sequence. The dyadic estimate in §1 measures the error against a different prescription at the same scale, whereas §3 estimates the tail to the limit. The interval $-1<s<d-2$ in higher dimensions remains open here. Failure of one truncation leaves other DLR prescriptions possible.
 
 ## 1. The positive comparison
 
@@ -70,6 +87,25 @@ On this event the two values of the increment $H_{2R}(x)-H_R(x)$ differ by at le
 
 The positivity hypothesis follows from a finite canonical Gibbs density with finite exterior potential and a finite internal interaction almost everywhere. In particular the argument does not use independence of remote particles, quantitative screening, or randomness of the local count given the exterior.
 
+## 3. The size of the one-dimensional tail
+
+Fix a bounded open interval $\Lambda$ containing zero and $0<a=-s<1$. Let $H_\infty$ be the limit in Pei's Theorem 1.3. For any fixed $x\in\Lambda\setminus\{0\}$ I obtain
+$$
+ c_x R^{a-1}\le \left(\mathbb E|H_\infty(x)-H_R(x)|^2\right)^{1/2}
+ \le\left(\mathbb E\sup_{z\in\Lambda}|H_\infty(z)-H_R(z)|^2\right)^{1/2}
+ \le C_\Lambda R^{a-1}.
+$$
+Constants may also depend on the process and exponent. The same bounds apply with $H_R+B_R$ in place of $H_R$. [Pei, Lemma 5.1, (37)–(39)](https://arxiv.org/pdf/2609.28503#page=15) controls almost sure convergence by a displacement envelope. The two-sided estimate here is in mean square at deterministic radii. It makes no claim about a uniform pathwise rate.
+
+**Upper bound.** Write $h_z(y)=v(z-y)-v(-y)$. For $S>R>2\sup_\Lambda|z|+1$, the difference $H_S-H_R$ integrates $h_z$ against $\eta=\mu-dy$ on the two outer intervals. Put $A_R(y)=\eta((R,y])$. By [Pei, Corollary 1.4, (11)](https://arxiv.org/pdf/2609.28503#page=3), $\sup_{y\ge R}\|A_R(y)\|_2\le C$. Integration by parts on the positive side gives
+$$
+ \int_{(R,S]} h_z(y)\,d\eta(y)
+ =h_z(S)A_R(S)-\int_R^S h'_z(y) A_R(y)\,dy .
+$$
+The two kernel bounds uniform in $z$ are $C_\Lambda y^{a-1}$ and $C_\Lambda y^{a-2}$ respectively by direct differentiation, as in Pei (39). Taking the supremum over $z$ inside each bound and using the triangle inequality in $L^2$ gives an upper bound by $C_\Lambda(S^{a-1}+\int_R^S y^{a-2}dy)\le C'_\Lambda R^{a-1}$. Reflect for the other side. Pass to the limit by Fatou and Pei's convergence. The background bound above also gives the result for the uncompensated sum.
+
+**Lower bound.** The conditional density from Pei's Theorem 1.3 is positive almost everywhere at the realized count. Use the two samples in §2 at the endpoint $R\,\mathrm{sign}(x)$ and the same event of probability $c>0$. Both copies have Pei's convergence almost surely. For every $S>2R$ their values of $H_S(x)-H_R(x)$ differ on that event by the contribution of the $k$ particles lying just outside the radius $R$ in the second sample. In the first sample all $k$ particles lie inside and contribute zero to this increment. The difference in magnitude is at least $ka|x|R^{a-1}/2$ for all large $R$ by the expansion in §2, valid also for $0<a<1$. It persists as $S\to\infty$. A deterministic background adjustment cancels in this comparison. Identical marginals give probability at least $c/2$ that one copy's absolute error is at least $ka|x|R^{a-1}/4$, which proves the lower bound.
+
 ## Reproduction
 
-Run `python -B check.py`. The standard-library checks compare the two shell arrangements in one dimension and evaluate the scaled dyadic bounds at low frequencies. They do not simulate an infinite Gibbs measure. See [output](check_output.txt) and the [research record](log.md). Proof development, verification and drafting used OpenAI Codex.
+Run `python -B check.py`. The standard-library checks compare the two shell arrangements in one dimension and evaluate the scaled dyadic bounds at low frequencies. They also check the background coefficients and the finite-interval discrepancy identity in §3. They do not simulate an infinite Gibbs measure. See [output](check_output.txt) and the [research record](log.md). Proof development, verification and drafting used OpenAI Codex.

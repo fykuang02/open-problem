@@ -30,6 +30,22 @@ def bound(a,c):
     return low,high
 
 
+def density_bound(a,c):
+    # The free entropy term evaluated with energy share 3/5.
+    assert 0 < a <= 4
+    pi_lo=Q(314159,100000)
+    scale=Q(12,5)*pi_lo
+    high=Q(5,2)*zeta_hi()*c*c*sqrt_hi(c)/(scale*sqrt_lo(scale)*a*a)
+    def integral(r,j):
+        return r**(j+1)/(j+1)-2*r**(j+3)/((j+3)*a*a)+r**(j+5)/((j+5)*a**4)
+    u=min(sqrt_hi(2*c),a)
+    v=min(sqrt_lo(2*c),a)
+    radial=2*c*integral(u,0)+integral(a,2)-integral(v,2)
+    low=sqrt_hi(Q(3,8)*radial/(pi_lo*pi_lo))
+    assert 35*a**3 < 625*pi_lo*pi_lo  # cost of positive excess field
+    return low,high
+
+
 if __name__=="__main__":
     assert zeta_hi()<Q(1342,1000)
     for a,c in [(Q(7,5),Q(2,5)),(Q(1),Q(1,4)),(Q(1,2),Q(1,10))]:
@@ -37,6 +53,16 @@ if __name__=="__main__":
         print("a,c =",a,c,"upper losses and certified remainder (rounded):",
               *[f"{float(x):.8f}" for x in (low,high,1-low-high)])
         assert 1-low-high>Q(3,100)
+    # Check the joint-limit lower bounds for the minority filling form.
+    for a,c,claim in [(Q(8,5),Q(1),Q(68,100)),(Q(39,10),Q(10,3),Q(5,100)),
+                      (Q(4),Q(7,2),Q(6,1000))]:
+        low,high=density_bound(a,c)
+        assert 1-low-high>claim
+        print("density a,c =",a,c,"upper losses and certified remainder (rounded):",
+              *[f"{float(x):.8f}" for x in (low,high,1-low-high)])
+    for field,density in [(Q(2,5),Q(10,3)),(Q(21,50),Q(7,2))]:
+        assert field**3*24**2 < density**3
+    print("two strict field-to-density comparisons verified")
     # Bond form h = n1+n2-hop: kernel is span of vacuum and symmetric singleton.
     # On 3 sites, estimate local ranks directly by exact elimination.
     for n in range(4):

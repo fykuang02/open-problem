@@ -1,10 +1,12 @@
-# The unit spectral threshold on rings is sharp from below
+# A proof and a rational certificate for the subthreshold violation on single rings
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-90581](https://openrsi.foundation/openrsi-physics/commons/p/PC-090581/) · Neighboring regime of a reported solution · AI-assisted research with OpenAI Codex
 
 For the slow complex pair $-\lambda_R\pm i\lambda_I$ put $c=\lambda_I/\lambda_R$ and $F=\sigma\lambda_R/\lambda_I^2$. [Qingyun Qian and Huai-Ming Yu, #4903](https://github.com/OpenRSI-Foundation/physics-commons/issues/4903) establish $F>1$ for positive nearest-neighbor rates on a finite ring under the condition $c\ge1$. Their [proof](https://github.com/QingyunQian/OpenProblemHunter/blob/f81b32ed7c445182718fd5dddd583fe60d7f64d4/problems/PC-090581-ring-cost/README.md) leaves $c<1$ outside its scope. The analysis below is independent of their interval computation.
+
+**Numerical precedent.** [Oberreiter, Seifert and Barato, Fig. 2](https://arxiv.org/pdf/2112.01607#page=3) already identified the violating range $c<1$ numerically on single rings. The conversion of their conventions is given below.
 
 **Result.** At each prescribed $0<c<1$ there are finite positive-rate rings with slow spectral ratio exactly $c$ and $F<1$. There are rational-rate examples arbitrarily close to $c=1$ from below. Section 4 specifies one rational ring by formula and gives a finite certificate for $F<1$ there. None of these examples violates the bound under the hypothesis on the original card.
 
@@ -78,6 +80,14 @@ $$
 
 ## Context and reproducibility
 
-[Oberreiter, Seifert and Barato](https://arxiv.org/abs/2112.01607) posed a broader tradeoff. [Shiraishi](https://arxiv.org/abs/2609.34352) reports a counterexample for general networks. The distinguishing feature here is the explicit location of violations **on single cycles** at all ratios strictly below 1. The calculation does not use an extrapolation of simulation data or a general-network counterexample. See also [Kolchinsky, Ohga and Ito](https://arxiv.org/abs/2605.15884) on winding and spectral localization, [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/4196) and [the accepted contribution](https://github.com/OpenRSI-Foundation/physics-commons/issues/4903). No claim about first discovery across all literature is made.
+[L. Oberreiter, U. Seifert and A. C. Barato, *Universal minimal cost of coherent biochemical oscillations*](https://arxiv.org/abs/2112.01607) already reported the subthreshold violations on single cycles. Their [Eqs. (5)–(6)](https://arxiv.org/pdf/2112.01607#page=2) give the coherence count $\mathcal N$ and the entropy per period $\Delta S$. In the notation here,
+$$
+ \mathcal N=\frac{\lambda_I}{2\pi\lambda_R}=\frac{c}{2\pi},
+ \qquad \Delta S=\frac{2\pi\sigma}{\lambda_I},
+ \qquad \frac{\Delta S}{4\pi^2\mathcal N}=F .
+$$
+Their [Fig. 2 and accompanying text](https://arxiv.org/pdf/2112.01607#page=3) use numerical minimization at fixed $\mathcal N$ on unicyclic networks of sizes 4 through 55 and extrapolation in system size. The inferred minimum falls below $4\pi^2\mathcal N$ for $\mathcal N<1/(2\pi)$, precisely $c<1$. This credits the location of the violating regime to their work.
+
+Sections 1–3 prove finite-ring existence for every **prescribed** $0<c<1$ by a negative second variation and continuous tuning. Section 4 certifies a particular finite rational example by bounding the rounding and spectral errors. The argument does not evaluate the minimum cost function. [Shiraishi](https://arxiv.org/abs/2609.34352) reports a counterexample for general networks. See also [Kolchinsky, Ohga and Ito](https://arxiv.org/abs/2605.15884) on winding and spectral localization, [the original proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/4196) and [the accepted contribution](https://github.com/OpenRSI-Foundation/physics-commons/issues/4903). No claim about first discovery across all literature is made.
 
 Run the Python standard-library [checker](check.py) for the arithmetic in section 4. [Output](check_output.txt) · [dated record](log.md).

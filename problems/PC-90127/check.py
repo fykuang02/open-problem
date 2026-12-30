@@ -1,4 +1,4 @@
-"""Exact checks on a base of two vertices with seven parallel bonds."""
+"""Matching, tree-phase and signed-field checks for PC-90127."""
 from fractions import Fraction as Q
 
 degree = 7
@@ -118,4 +118,123 @@ for y in product((-0.45,0.15,0.4),repeat=3):
         assert abs(Z(h,y))>=bound*Z(h,[0]*3).real-1e-12
         num+=1
 print('signed triangle checks:',num)
+
+# Strict tree-phase separation by sibling leaf transfer on complete graphs.
+from collections import Counter, defaultdict
+from itertools import combinations, permutations
+from math import factorial
+
+def witness(n):
+    labels = tuple(range(1,n))
+    P = {(0,)+s for k in range(n) for s in permutations(labels,k)}
+    D = set(P)
+    M = sum(factorial(n-2)//factorial(k) for k in range(n-1))
+    h = (M-1)//n
+    m = M-h
+    assert n*m >= len(P) > n*(m-1) and m < M
+    want = {c:h for c in labels}
+    seen = set()
+    for j,k in combinations(labels,2):
+        available = [i for i in labels if i not in (j,k)]
+        for ix,order in enumerate(permutations(available)):
+            p = (0,)+order
+            if n == 4:
+                b,c = (j,k) if k==j%3+1 else (k,j)
+            else:
+                b,c = (j,k) if ix < factorial(n-3)//2 else (k,j)
+            if not want[c]:
+                continue
+            assert p not in seen and p+(c,b) in D and p+(c,0) not in D
+            seen.add(p)
+            D.remove(p+(b,c))
+            D.add(p+(c,0))
+            want[c] -= 1
+    assert not any(want.values())
+    assert len(seen)==(n-1)*h and len(P)==len(D)
+    mult = Counter(p[-1] for p in D)
+    assert all(mult[i]==m for i in labels) and mult[0]==1+(n-1)*h<=m
+
+    # Test the immersion, construct each matching and check connectivity.
+    nxt = Counter()
+    idx = {}
+    for p in sorted(D):
+        idx[p] = nxt[p[-1]]
+        nxt[p[-1]] += 1
+    assigned = defaultdict(dict)
+    for p in D:
+        if len(p)==1:
+            continue
+        a,b = p[-2:]
+        i,j = idx[p[:-1]],idx[p]
+        if b<a:
+            a,b,i,j = b,a,j,i
+        assert i not in assigned[a,b]
+        assigned[a,b][i]=j
+    adj=defaultdict(list)
+    for a,b in combinations(range(n),2):
+        pairs=assigned[a,b]
+        assert len(pairs)==len(set(pairs.values()))
+        free=set(range(m))
+        pairs.update(zip(sorted(free-set(pairs)),sorted(free-set(pairs.values()))))
+        assert set(pairs)==set(pairs.values())==free
+        for i,j in pairs.items():
+            adj[a,i].append((b,j))
+            adj[b,j].append((a,i))
+    reached={(0,0)}
+    todo=list(reached)
+    while todo:
+        u=todo.pop()
+        for v in adj[u]:
+            if v not in reached:
+                reached.add(v)
+                todo.append(v)
+    assert len(reached)==n*m
+    print("K",n,"nodes",len(D),"old sheets",M,"new",m,"transfers",len(seen))
+    return P,D
+
+def crossed(T,x,root_q):
+    # x = tan(field). Use exact addition until a message exits.
+    accum = {p:x for p in T}
+    for p in sorted(T,key=len,reverse=True):
+        if len(p)==1:
+            break
+        transmission = root_q if 0 in p[-2:] else Q(1,2)
+        accum[p[:-1]] = add(accum[p[:-1]],transmission*accum[p])
+        if accum[p[:-1]] is None:
+            return True
+    return False
+
+for n in range(4,9):
+    P,D = witness(n)
+    if n==4:
+        for rq in [Q(1,2),Q(3,5)]:
+            lo,hi=Q(0),Q(1)
+            assert crossed(D,hi,rq)
+            for _ in range(32):
+                x=(lo+hi)/2
+                if crossed(D,x,rq):
+                    hi=x
+                else:
+                    lo=x
+            assert crossed(D,hi,rq) and not crossed(P,hi,rq)
+            print("K4 root transmission",rq,"tan t(D) <=",hi,"< tan t(P)")
+
+# Count labelled lifts where the prescribed rooted star occurs, first
+# unrestricted and then connected, using three parallel bonds.
+from math import comb
+connected={}
+for m in range(1,5):
+    perms=list(permutations(range(m)))
+    count=connected_count=0
+    for p in product(perms,repeat=3):
+        if len({e[0] for e in p})<3:
+            continue
+        count+=1
+        if len(list(components([dict(enumerate(e)) for e in p],m)))==1:
+            connected_count+=1
+    pred = m*(m-1)*(m-2)*factorial(m-1)**3
+    assert pred==count
+    connected[m]=pred-sum(comb(m-1,r-1)*comb(m,r)*connected[r]*factorial(m-r)**3 for r in range(1,m))
+    assert connected[m]==connected_count
+    print("star sheets",m,"all",count,"connected",connected_count)
 print("PASS")

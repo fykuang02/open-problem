@@ -1,43 +1,68 @@
-# Prescribed sheet counts for a path-tree test and a signed-field modulus bound
+# Strict first-zero comparison by a tree that fits below the simple-path tree's sheet threshold
 
 Feng-Yuan Kuang, Huazhong University of Science and Technology
 
-Partial result for [PC-90127](https://openrsi.foundation/openrsi-physics/commons/p/PC-090127/).
+Partial result for [PC-90127](https://openrsi.foundation/openrsi-physics/commons/p/PC-090127/). Second revision following [the review of the strictness claim](https://github.com/OpenRSI-Foundation/physics-commons/issues/13751#issuecomment-8220267359).
 
-Let $G$ be finite, connected and loopless, with finite positive edge couplings $J_e$. Parallel edges have distinct labels. Write $t_X$ for the first positive zero of the Ising partition function on $X$ with field $it$ at all vertices, using the lifted couplings. Let $P_v$ be the rooted tree of vertex-simple paths in $G$ from $v$, including the empty path. Each extension carries its last edge's coupling.
+Let $G$ be a finite connected loopless multigraph, with finite edge couplings $J_e>0$. In a cover, the couplings are pulled back from $G$. Write $t_X$ for the first positive zero of the Ising partition function on $X$ at the uniform field $it$. The rooted tree $P_v$ consists of all vertex-simple paths in $G$ from $v$, including the empty path. A node is labelled by the endpoint and an edge by the final edge of the extension. Parallel edges have distinct labels. Containment throughout means a label-preserving subgraph embedding. Extra edges are allowed.
 
-**Earlier results and corrected scope.** [Xu Cao and Wenxuan Xiao](https://zenodo.org/records/25270017/files/ising-cumulants-on-random-lifts.pdf?download=1) prove the free path-tree comparison in Theorem 3.1 and develop the extra-copy strictness argument in Proposition 3.2 and Theorem 1.2, including the endpoint test in the discussion of (3.4). Their Theorem 7.1 gives the infimum over finite covers and Theorem 7.2 gives the phase inequalities and spectral-radius criterion. I withdraw any claim to those results. Their comparisons also treat nonnegative field directions beyond the uniform case. The original version of this note had not checked the full text. The [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/13751#issuecomment-8206406279) prompted this correction.
+## What I add
 
-**What I add.** For a cyclic base and any prescribed finite tree $D$ immersed over $G$ (incident edge labels distinct at each node), define
+**Correction of priority.** On any cyclic base, connected covers with strict advance $t_H<t_G$ exist for every degree $m\ge2$ by [Watanabe, Lemma 3.3 and Proposition 3.5, pp. 20–21](https://arxiv.org/pdf/2612.02542v2#page=20) and [Cao–Xiao, Proposition 6.2, p. 14](https://zenodo.org/records/25270017/files/ising-cumulants-on-random-lifts.pdf?download=1#page=14). Choose a nonbridge, put one $m$-cycle on it and identity matchings elsewhere. The spanning connected remainder ensures connectivity. Watanabe's split construction has strictly decreasing first zeros, so even a gap uniform over $m\ge2$ follows. Cao and Xiao also obtain strictness for nonzero nonnegative directions. I withdraw any claim to that existence or gap result.
+
+Requiring $P_v$ only specifies a sufficient local witness for checking a **given** lift. It does not improve the known existence statement or prove that arbitrary lifts satisfy the conjecture. The free-tree comparison and the endpoint injection idea are already in Cao and Xiao, Theorem 3.1, Proposition 3.2 and the discussion of (3.4), pp. 5–7.
+
+**A replacement for the witness.** For $G=K_n$, $n\ge4$, fix $v$. All edges away from $v$ have coupling $J>0$. The edges incident to $v$ may have arbitrary couplings at least $J$. Set
 $$
-M(D)=\max_{a\in V(G)}|\{z\in V(D):z\text{ has label }a\}|.
+ M=\sum_{i=0}^{n-2}\frac{(n-2)!}{i!},\qquad
+ m_*=\left\lceil\frac{1+(n-1)M}{n}\right\rceil
+     =M-\left\lfloor\frac{M-1}{n}\right\rfloor.
 $$
-There exists a **connected** $m$-sheet lift containing the specified labelled tree for every integer $m\ge M(D)$, and for no smaller $m$. This concerns existence of a witness, without requiring all lifts to contain one. For $D=P_v$ these witnesses have a strict first-zero advance with a gap independent of $m$. For $D=T_R(v)$, the depth-$R$ nonbacktracking tree, this gives the explicit inequality
+I construct an explicitly labelled tree $D$ with as many vertices as $P_v$ such that **every cover containing $D$** satisfies
 $$
-\tau \le \min_{H\to G\ \mathrm{connected},\ \deg(H/G)=m} t_H
-\le t_{T_R(v)}\quad (m\ge M(T_R(v))),
+ t_H\le t_D<t_{P_v}\le t_G.
 $$
-where $\tau$ is the Cao–Xiao infimum. Thus the minima with **exact** prescribed degree tend to $\tau$ along all integers. I also give a signed imaginary-field bound for the modulus with arbitrary real parts, using a two-sided interval recursion.
+A connected lift containing $D$ exists at precisely the sheet counts $m\ge m_*$. This reaches the capacity lower bound for any tree of that size. At **every** $m_*\le m<M$, no $P_w$ for any root $w$ can embed in any lift. Hence the new test certifies lifts where the original path-tree test cannot even fit. For example, $K_7$ needs 326 sheets for a simple-path tree, while the modified tree needs 280. I do not claim optimality among smaller comparison graphs or that all such lifts are new cases relative to other methods.
 
-## Comparison with the strictness hypothesis
+The next sections give a construction for arbitrary immersed trees, exact counts of lifts accepting a specified witness and the proof of the replacement above. A separate signed-field estimate appears at the end.
 
-[Issue #2077](https://github.com/OpenRSI-Foundation/physics-commons/issues/2077) treats several restricted base classes and field directions, [#4269](https://github.com/OpenRSI-Foundation/physics-commons/issues/4269) analyzes extremal lifts with weak added interactions, and [#12398](https://github.com/OpenRSI-Foundation/physics-commons/issues/12398) uses a spanning-tree coupling condition.
+## Prior inputs
 
-Cao and Xiao's Proposition 3.2 asks for every base label outside the embedded comparison graph in the same component. This allows their stronger conclusion about all rooted cumulants and nonnegative directions. For the **uniform** first zero, their proof by (3.3) needs just one extra site. When $P_v$ embeds, an extra copy of $v$ exists since $v$ occurs only at the root and a cyclic base has a vertex with two distinct simple paths from $v$. Indeed, take a shortest path to a cycle and continue in its two directions to the same other cycle vertex. In the double cover of the triangle by a six-cycle, the rooted path tree fills both copies of each nonroot label, as in their Fig. 1. The all-label premise fails there. The single-vertex strictness test below is thus a corollary of their method with a weaker premise than their all-label proposition, and is not my main advance. This example does not claim to evade all their other results.
+[Xu Cao and Wenxuan Xiao](https://zenodo.org/records/25270017/files/ising-cumulants-on-random-lifts.pdf?download=1) prove the free path-tree inequality and develop the extra-copy strictness argument in Theorem 3.1, Proposition 3.2 and Theorem 1.2. Their all-label condition gives conclusions on rooted cumulants and nonnegative directions. For the uniform field a single extra site suffices by their proof around (3.3). If $P_v$ embeds, a cyclic base forces at least two sheets in that component, since a vertex on a cycle can be reached by two distinct simple paths from $v$. The root label occurs only once in $P_v$, so there is an extra copy of it. Their Theorems 7.1–7.2 give the infimum over finite covers and its phase criterion. I claim none of those results.
 
-I also use coupling monotonicity of Camia, Jiang and Newman as presented in [Watanabe, Theorem 2.10](https://arxiv.org/pdf/2612.02542), and strict deletion in his Lemma 2.20. For the half difference of pin phases under real shifts and **positive** angles see also his [Appendix E.7, (E.15)](https://arxiv.org/pdf/2612.02542#page=193). I do not claim the common-sign perturbation estimate as a new zero-free principle.
+I use coupling monotonicity of Camia, Jiang and Newman as presented in [Watanabe, Theorem 2.10](https://arxiv.org/pdf/2612.02542v2), and strict deletion in Lemma 2.20. For pin phases under real shifts with positive angles see [Appendix E.7, (E.15)](https://arxiv.org/pdf/2612.02542v2#page=193). [Issue #2077](https://github.com/OpenRSI-Foundation/physics-commons/issues/2077) treats restricted base classes and field directions, [#4269](https://github.com/OpenRSI-Foundation/physics-commons/issues/4269) treats extremal lifts with weak added interactions, and [#12398](https://github.com/OpenRSI-Foundation/physics-commons/issues/12398) uses a spanning-tree coupling condition.
 
 ## Prescribing the number of sheets
 
+Let $D$ be any finite rooted tree immersed in a cyclic base $G$, so the projected incident edges at each node are distinct. Write $n_a$ for the number of its nodes labelled $a$, $d_e$ for the number of its edges labelled $e$, and $M(D)=\max_a n_a$. A connected $m$-sheet cover containing $D$ exists exactly when $m\ge M(D)$.
+
 Necessity of $m\ge M(D)$ is counting in the fibres. Assign distinct indices in each fibre of $D$ from $1,\ldots,m$. For each base edge with one orientation chosen, the prescribed pairs give a partial matching because the map is locally injective. Complete each to a perfect matching independently. If the result is disconnected, consider its component containing $D$. Over a fixed simple base cycle the union of the lifted cycle edges in this component is a nonempty disjoint union of cycles, including doubled edges when the base cycle has length two. At least one of their edges, say $ab$, lies outside the prescribed tree edge set. Its deletion leaves this component connected. In a second component take a lift $a'b'$ of the same labelled, oriented base edge. It also lies on a lifted cycle. Replace $ab,a'b'$ by $ab',a'b$. This merges the components, preserves all prescribed edges, and still gives a perfect matching for that base edge. Repeat until connected. This construction does not require an induced embedding.
 
-The lower bound in the displayed minimum is Cao–Xiao Theorem 7.1. The upper bound follows from this construction by subgraph monotonicity. The limit follows by first fixing $R$ and then sending $R$ to infinity. For the one-vertex test the threshold $M(P_v)$ is exact for admitting the witness, without implying necessity for first-zero advance itself. For example with seven parallel edges and two vertices one has $M(P_v)=7$ while the tree has eight vertices. The construction works exactly at seven sheets.
+For example, $M(P_v)=7$ for a base with two vertices and seven parallel edges. For the radius-$R$ ball $T_R(v)$ of the universal covering tree, completion yields the deterministic estimate
+$$
+ \tau < \min_{H\to G\ {\rm connected},\ \deg(H/G)=m}t_H
+       \le t_{T_R(v)}\qquad(m\ge M(T_R(v))),
+$$
+where $\tau$ is the infimum from Cao–Xiao Theorem 7.1. The strict lower bound is theirs. For the upper bound restore omitted edges after adding isolated vertices, using coupling monotonicity. Since $t_{T_R(v)}$ decreases to $\tau$ by the same theorem, the minimum tends to $\tau$ along the full sequence of sheet counts. The point of this construction is the explicit sufficient size at each radius.
 
-## One-vertex comparison used in the construction
+## Exact counts at a fixed lift of the root
 
-**Finite test.** Suppose $G$ has a cycle. If, starting at some lift of $v$, the lifted paths of $P_v$ have pairwise distinct endpoints, then $t_H<t_G$. Moreover the gap is bounded below by a strictly positive constant depending only on $G,J,v$. In particular this holds for girth greater than $2(|V(G)|-1)$ in one component of $H$, counting a pair of parallel edges as a two-cycle. Only one vertex needs to pass the test.
+Assume $m\ge M(D)$ and fix the root at index 1 of its fibre. Distinguish all sheet indices separately in each fibre. Among the $(m!)^{|E(G)|}$ possible lists of edge matchings, the number $A_m$ admitting this embedding is
+$$
+ A_m=\frac{\prod_{a\in V(G)}(m)_{n_a}}{m}
+      \prod_{e\in E(G)}(m-d_e)!,
+ \qquad (m)_j=m!/(m-j)! .
+$$
+For smaller $m$ put $A_m=0$. In fact the first factor counts the assignments of node indices, with the root fixed. Every specified matching on $d_e$ pairs has $(m-d_e)!$ completions. With all matchings given, path lifting from the chosen root forces the entire embedding if it exists. This prevents overcounting. In particular for $D=P_v$ the ratio of $A_m$ to the total is an exact fixed-root version of the endpoint probability bounded using (3.4) of Cao and Xiao.
 
-## An angle bound allowing real perturbations
+Let $C_m$ count the connected lists among these. With $N=|V(G)|$ and $E=|E(G)|$,
+$$
+ C_m=A_m-\sum_{r=1}^{m-1}
+ \binom{m-1}{r-1}\binom mr^{N-1} C_r\,((m-r)!)^E .
+$$
+Indeed the component containing the root has equal size $r$ in every fibre by connectedness of the base. The binomials choose its indices. Its matchings must provide the entire rooted witness, whereas the complement is unconstrained. At $m=M(D)$ every list counted by $A_m$ is connected because the component containing the tree uses a full fibre.
+
+## Tree phases
 
 Define $g_e(a)=\arctan(\tanh J_e\tan a)$ on $[0,\pi/2)$ and extend continuously at $\pi/2$. On a rooted tree, starting from the leaves, use the phases
 
@@ -53,7 +78,31 @@ $$
 
 For $R=e^{2ia}$ this equals $e^{2i g_e(a)}$, and the factors in both conditioned sums are nonzero for $a<\pi/2$. Thus at and before the root crossing the conditioned sums at the root are nonzero with ratio $e^{2i\theta_{\rm root}}$. Their sum first vanishes at the crossing.
 
-I claim for any connected $X$ rooted at $x$ that
+## Moving leaves to reduce the sheet count
+
+In $K_n$, the label $v$ occurs once in $P_v$. Each other label occurs $M$ times by ordering any number of the other $n-2$ available vertices before that endpoint. Thus $|P_v|=1+(n-1)M$. Every choice of root gives the same multiplicities.
+
+**Local change.** Choose a path prefix from $v$ visiting all vertices except $b,c$. Its terminal vertex $a$ differs from $v$, since $n\ge4$. The two children of this prefix are $b$ and $c$. Each has exactly one child, a leaf carrying the other's label. Remove the $c$-leaf below $b$ and attach a new $v$-leaf below $c$. This is still a tree immersion. The child $c$ now has incident edges to the three distinct labels $a,b,v$. Returning to $v$ along this walk is allowed for an immersion. The multiplicity of $c$ drops by one and that of $v$ increases by one.
+
+Take any nonempty selection of these changes at distinct such prefixes. All prefixes have the same depth, so their affected branches are disjoint. Call the resulting tree $D$. To show $t_D<t_{P_v}$ assume instead $t_D\ge t_{P_v}$ and evaluate both recursions at $t=t_{P_v}$. All nonroot phases are then in $(0,\pi/2)$. Write $g=g_J$, $u=g(t)>0$ and $u'=g_{J_{cv}}(t)\ge u$. Before the change the two children contribute $2g(t+u)$ in total to the phase at $a$. Afterwards their contribution is
+$$
+ g(t)+g(t+u+u')\ge g(t)+g(t+2u)>2g(t+u).
+$$
+The first inequality uses monotonicity. For the second, $g'(z)=q/(\cos^2 z+q^2\sin^2 z)$ with $q=\tanh J\in(0,1)$ is strictly increasing there. Every changed prefix now has a strictly larger phase. All ancestor transmissions are strictly increasing. The new root phase is therefore greater than $\pi/2$, contradicting the assumption. This comparison uses strict convexity of the same tree message discussed by Cao and Xiao on p. 15.
+
+**Balancing the fibres.** Put $h=\lfloor(M-1)/n\rfloor$. We make $h$ changes targeting each label $c\ne v$. For each unordered pair of remaining labels there are $(n-3)!$ distinct prefixes. For $n\ge5$ split these equally between the two choices of target. Each label is now offered $(n-2)!/2$ distinct prefixes, with no conflicts. For $n=5$ this is $3=h$. For $n\ge6$, $M<3(n-2)!$ by the exponential series, so $h\le(n-2)!/2$. Select any $h$ offered prefixes per label. When $n=4$ we have $h=1$ and use the cyclic orientation on the three nonroot labels, targeting the head of each directed pair. There is at least one change for all $n\ge4$.
+
+The nonroot labels now have multiplicity $M-h$ each, and the root label has multiplicity $1+(n-1)h\le M-h$. Thus
+$$
+ M(D)=M-h=m_* .
+$$
+The sheet construction gives a connected lift at every $m\ge m_*$. In any supplied lift the test can be made by following the prescribed paths from a candidate root and checking that all endpoints, including those of the new return walks, are distinct. For any successful test, adding isolated spins then restoring omitted edges gives $t_H\le t_D$ by monotonicity. Cao–Xiao Theorem 3.1 gives $t_{P_v}\le t_G$, completing the strict comparison. Finally, fewer than $m_*$ sheets would give fewer total sites than $|D|$. This lower bound concerns the size of the witness, with no lower bound inferred for strict advance itself.
+
+## An angle bound allowing real perturbations
+
+For completeness the following reproduces the common-sign direction of the free-tree bound needed here and sets up the signed recursion. I do not claim the common-sign result as new.
+
+The known comparison for any connected $X$ rooted at $x$ is
 
 $$
 t_X\ge t_{P_x(X)}.
@@ -90,20 +139,10 @@ Project the two root terms onto their angle bisector. Their sum has modulus at l
 
 For one edge with angles $\alpha,-\alpha$, $0<\alpha<\pi/2$, the first root interval is $[\alpha-g_e(\alpha),\alpha]$ and the second root is a singleton. The resulting lower bound is $\cos^2\alpha$. Replacing both angles by their absolute values would fail the tree test once $\alpha+g_e(\alpha)\ge\pi/2$. Thus the signed certificate can work outside the domain certified by that replacement. No optimality is asserted.
 
-## Proof of the test by the earlier comparison method
-
-By endpoint injectivity $P_v$ is a weighted subgraph of the component of the chosen lift. This component is cyclic, for instance by lifting repeated turns around a base cycle until a sheet returns. Therefore it strictly contains the tree. Select one additional edge touching the tree, retaining its other endpoint if new, to form a connected graph $Q$. Lemma 2.20 gives $t_Q<t_{P_v}$, since deleting this edge leaves the tree and at most one isolated vertex with first zero $\pi/2$. Restoring all omitted edges and vertices cannot increase the first zero by coupling monotonicity, initially adding vertices as isolated spins. Hence
-
-$$
-t_H\le t_Q<t_{P_v}\le t_G .
-$$
-
-Only finitely many such one-edge extensions are possible with labels from $G$. Taking the minimum of $t_{P_v}-t_Q$ over them gives a positive lower bound on the gap. Distinct paths of length at most $|V(G)|-1$ ending at the same lift vertex would yield a cycle of length at most twice that number by cancelling common segments, proving the girth assertion. For a tree base every finite cover is trivial by unique path lifting.
-
 ## Dependence and scope
 
-The infimum, finite phase program and nonbacktracking criterion in the earlier draft are covered by Cao–Xiao Theorems 7.1–7.2. They are omitted from this revision except as cited inputs. The question whether every nontrivial finite cover has a strict advance is still open in this argument.
+The argument certifies coverings that contain the indicated tree. It does not settle the question for arbitrary nontrivial covers. Neither the exact rooted counts nor the signed-field bound require that every cover pass either test.
 
 ## Reproduction
 
-Run `python -I -B -X utf8 check.py`. The seven-edge example checks the one-edge comparison by exact tangents. The sheet test constructs connected covers with prescribed nonbacktracking trees at the minimum multiplicity and with additional sheets, forcing disconnected initial matchings before merging. The modulus check tests nonuniform signed angles by direct partition sums inside the certified domain. A tree that leaves the stated interval is inconclusive. These examples illustrate the proofs.
+Run **python -I -B -X utf8 check.py**. The [checks](check.py) complete the modified tree on $K_4$ through $K_8$ at the claimed minimal degree, verify connectivity and give two rational tangent separations for $K_4$. They enumerate all labelled matchings for a three-edge star through four sheets, including 5,184 successful lists of which 4,608 are connected at four sheets. Earlier tests on seven parallel edges and 729 signed-field examples are retained. These are finite illustrations. See [output](check_output.txt) and the [work record](log.md). OpenAI Codex assisted with research, derivation, code and drafting.
