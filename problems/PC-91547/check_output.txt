@@ -1,0 +1,2 @@
+5 simplex determinants and averaged margins passed
+27 conditional-count tilt checks passed

@@ -1,0 +1,3 @@
+Doublet contributions, lower bounds rounded down to 1e-7: 2487936 30336
+Tangent lower bound at 0 in units of 1e-6: 2904523
+Tangent lower bound at 2 in units of 1e-6: 2904519

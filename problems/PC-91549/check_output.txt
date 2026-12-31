@@ -1,0 +1,2 @@
+123 uniform-spacing identities passed
+limiting rate 3.1872485201 coefficient 0.6476102379

@@ -1,0 +1,2 @@
+Exchange window distance < 165 times epsilon.
+The middle arc inequality fails even at duration 1827/1000

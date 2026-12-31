@@ -1,0 +1,2 @@
+Trial crosses once on half-grid, R = 2048
+Convolution, real interference and normalization identities agree within 1e-11.

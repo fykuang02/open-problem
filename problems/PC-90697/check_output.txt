@@ -1,0 +1,8 @@
+q 1/8 certified sign 1
+q 1 certified sign -1
+q 9/2 certified sign 1
+q 9 certified sign -1
+L 50 right end scaled partial integral 1.5473005
+L 200 right end scaled partial integral 1.5594307
+L 1000 right end scaled partial integral 1.5672509
+L 5000 right end scaled partial integral 1.5698335

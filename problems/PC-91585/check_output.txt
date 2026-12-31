@@ -1,0 +1,1 @@
+130 even pool pairs checked with exact coefficients

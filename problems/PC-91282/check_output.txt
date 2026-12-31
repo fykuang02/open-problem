@@ -1,0 +1,2 @@
+pole, tangent, alignment and dimer margins verified
+admissible endpoint-supported grid vectors 12

@@ -1,0 +1,5 @@
+radii 7/5 7/10 local 2686.2964 889.432 total numerator 70000
+radii 7/5 0 local 767.2908 271.861 total numerator 8000
+weight 3 post-correction upper 0.412995829621529
+weight 4 post-correction upper 0.41428697380438534
+correction at most 0.0008329862557267805 vacuum at least 0.4145179226982732

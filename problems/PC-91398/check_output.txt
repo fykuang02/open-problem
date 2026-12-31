@@ -1,0 +1,5 @@
+weight-two correlation matrix 10 diagonal 1/9
+log N 90 factorial margin 4.02297
+log N 120 factorial margin 7.48529
+log N 240 factorial margin 21.79214
+log N 480 factorial margin 51.09899

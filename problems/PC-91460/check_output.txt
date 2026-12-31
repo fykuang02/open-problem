@@ -1,0 +1,4 @@
+(8, -3, 0) L1 upper bound rounded up in units of 1e-6: 5273754
+(22, 25, -24) L1 upper bound rounded up in units of 1e-6: 25882603
+(3, 0, 4) L1 upper bound rounded up in units of 1e-6: 4498324
+Joint obstruction gives at least 0.722.

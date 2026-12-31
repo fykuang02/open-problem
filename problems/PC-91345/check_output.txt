@@ -1,0 +1,2 @@
+Half-line winding -1, certified pole count 2 on Re(w) >= -0.4
+Local pole disk and derivative bounds passed
