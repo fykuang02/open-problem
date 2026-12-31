@@ -44,3 +44,11 @@ The maximum exists because $u\in H^1$ decays at infinity. For $x=M^2/\beta^2\ge1
 $$ r\ge\frac{\beta^2}{4(4-m)},\qquad
  \frac1J\ge F(m):=e^{2m}\left(\frac1{2m}+\frac1{4(4-m)}\right). $$
 Each summand of $F$ is log-convex. The tangent line at $.465078$ exceeds $1/.34430$ at both 0 and 2 as verified by the same rational series. This is uniform over all finite subcollections, so taking increasing sums includes infinitely many bound states. Applying the cited limit gives the upper bound on $C$.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The two-atom example in [#15916](https://github.com/OpenRSI-Foundation/physics-commons/issues/15916) improves my lower estimate. The budget-dependent estimates of [#15960](https://github.com/OpenRSI-Foundation/physics-commons/issues/15960) also address finite support. At unit budget their displayed bound 1−eC ≥ 1/(214·4) gives an upper bound above 0.36. My claim is confined to the stronger unit-budget upper bound C < 0.34430.

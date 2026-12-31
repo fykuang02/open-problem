@@ -56,3 +56,7 @@ $$
 The right side uses monotonicity of the quadratic for $t\ge r^{-3}>40$. The five resulting costs exceed $82.11,43.37,39.87,24.04,10.62$ respectively. The counts follow by the budget.
 
 For $d\le0.240$ retain just the $|h|^2$ improvement. With $T=0.240^{-3}$ this gives $|h|^2\le(82.031+40.55-T^2/20+2.000002T)/T$. Thus $p_i\cdot p_j\ge(1-2\tau)^2-2|h|^2-3\tau>0.844$. The argument supplies necessary local structure. It neither closes the 5% energy gap nor proves the proposed universal $Q_z$ threshold.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

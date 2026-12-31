@@ -25,3 +25,7 @@ Run the supplied Python script with NumPy. Bit 0 means I. Forbid triples and the
 For each surviving transition attach the fourth root of $p^\beta/(1+\lambda)$ where $\beta$ adds $2,2,-4,-2$ at endings OO, II, OOIOO, IIOOII. Product weights give the required linear counts. On forbidden endings attach zero. The script multiplies weights by $D=10^7$ and rounds upwards, checking by exact fourth powers. With $K$ the resulting integer transition matrix, it finds $x>0$ satisfying $Kx<Dx$ in all 5,067,255 rows. The signed 64-bit products and sums fit by the checked bounds $x_i\le10^{11}$ and weights at most $2D$. Floating estimates only propose the rounded integers.
 
 Consequently total word weight of length $N$ is at most $x_0(\max_i (Kx)_i/(Dx_i))^N$ since $x_i\ge1$. There are only $4(4N+1)^2$ possible roots and headings up to this upper bound. Summing with the fixed factor $p^{-9}$ over $N\ge4m$ tends to zero as the test box radius $m$ grows. The reflected limit argument of §6 of [#1367](https://github.com/OpenRSI-Foundation/physics-commons/issues/1367) yields distinct Gibbs measures. This resolves no possible reentrance below the new endpoint.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3 and NumPy. Compare standard output with [check_output.txt](check_output.txt).

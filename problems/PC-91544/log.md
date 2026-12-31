@@ -11,3 +11,7 @@ Combined the correlation formula and the energy estimate from #15690 using a tim
 Rechecked the corrected current against the gap bound (4.2), subpower estimate (6.2), parity projection and (8.2) in the pinned proof.
 
 2026-12-31T16:54:15+08:00 — Repeated the local check and matched the recorded output.
+
+### 31 December 2026, UTC+8, evening update
+
+Compared the public issue and decision history with the archived draft. The original targeted computation is unchanged. Reproduction command in this directory is `python -B -X utf8 check.py`. This is a summary only.

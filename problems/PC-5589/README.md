@@ -52,3 +52,7 @@ $$
 For clarity, the estimate uses the radial potential coefficient $f_\ell(r)$ in each harmonic, with $z=r^{1/2}f_\ell(r)$, $t=\log r$. Its Dirichlet integral divided by $4\pi$ in probability-normalized harmonics is $\int(|z'|^2+(\ell+1/2)^2z^2)dt$. The line Sobolev inequality (15) of that proof and Hölder bound $\int(r^3\sigma)^{2/3}z^2dt$ by this last energy times $(M/4\pi)^{2/3}/[3(\pi/4)^{2/3}\lambda^{4/3}]$ when $\ell+1/2\ge\lambda$ and the radial mass is at most $M$. Summing, applying weighted Cauchy–Schwarz to $\int g_j\phi_j$ and using $\int|\nabla\phi_j|^2=8\pi U[g_j]$ gives the coefficient above.
 
 The even part starts at degree two, allowing $(M,\lambda)=(2,5/2)$. The odd dipole has zero trace at the median by hypothesis, so the two half-lines each allow $(1,3/2)$. Higher odd degrees allow $(2,7/2)$, which costs less. The two controlling constants are strictly below $1.2564$ times $0.170$ and $0.211$ respectively. This proves the claim by the definition of the radial supremum. The strict deficit for nonradial densities uses $C_{\rm rad}>1.2564$ from the prior radial certificate, which is not recomputed here.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

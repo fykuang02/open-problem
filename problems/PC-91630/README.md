@@ -50,3 +50,7 @@ $$
  \lesssim \frac{1+\log(1/\eta)}{U\eta^7}.
 $$
 Indeed the summands grow at most as $x^8$ up to $x=\epsilon H=1$, are bounded by $O(x^7\log(2+x))$ up to $1/\eta$, and thereafter gain $(\eta x)^{-20}$. The two geometric tails converge. The mean error costs $O(\epsilon+\eta+1/U)$. Choose $\eta=(\log(2+U)/U)^{1/8}$. All bounds are independent of the interval location.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

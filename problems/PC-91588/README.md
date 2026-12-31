@@ -82,3 +82,7 @@ $$
  \mathbb E[C_s(o)\,1_{\{C_s(o)>(R/s)^2\}}]\right).
 $$
 In particular it would suffice that $\sup_s\mathbb E[C_s(o)\log^{1+\epsilon}(e+C_s(o))]<\infty$ for some $\epsilon>0$, by summing the resulting inverse powers of $1+\log(R/s)$. Even uniform integrability of these shell weights would yield $o(\log n)$ for the normalized mean by splitting the last sum at $R/s$ fixed and then sending that cutoff to infinity. The first-moment bounds (2) alone supply neither integrability hypothesis.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

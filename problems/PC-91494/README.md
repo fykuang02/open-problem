@@ -65,3 +65,7 @@ for a universal $c>0$. Indeed the interpolation error is at most twice the maxim
 For a closed set apply the polygonal upper bound to its closed $\epsilon$-neighborhood plus this error. First let $m$ increase, bounding the restricted infimum below by the unrestricted one on that neighborhood. Then let $\epsilon$ decrease. Sublevel sets of $I$ are compact by the square-root modulus from Cauchy and weak compactness of bounded derivative balls, so the infima converge to the required one. For an open set take a finite-rate point and an interior ball about it. For large $m$ its interpolant lies within a quarter radius and has no greater rate by Cauchy. Use the polygonal lower bound in a half-radius ball and subtract the error at a quarter radius, taking $m$ large enough that its exponential cost strictly exceeds the target rate. This proves the asserted principle. The conditional example follows by minimizing over $z\ge1$ and $\|w\|_\infty\ge b$ and approximating the minimizer $(1,bt)$ by strict inequalities.
 
 The statement concerns exponential rates. It gives no prefactor or finite-length accuracy estimate. The script only tests matrix normalization and the summation identity used for (A).
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

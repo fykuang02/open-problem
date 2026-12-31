@@ -59,3 +59,11 @@ $$ G+o(d^3L^2)\ge (2-o(1))d^3 J_m H_k . $$
 Bounded deficit forces both $m/L$ and $k/L$ bounded away from zero. Pass to subsequences on which they approach $q,q'$ with $q+q'\le c$. Monotonicity of $\sigma$ gives the stated result. For $M=o(L)$ one can take arbitrarily small $c$. For vertex counts, both individual paths are simple, so both piece counts can instead be bounded by the number of vertices. This gives the necessary superlogarithmic growth for coefficient 1.
 
 The bound does not identify the minimum size, nor prove sharpness at fixed $c$. The accompanying check tests the exact segment identity and a backtracking example.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The zero limit in [#14706](https://github.com/OpenRSI-Foundation/physics-commons/issues/14706) has been accepted. My result concerns necessary design size at the finer optimal asymptotic scale.

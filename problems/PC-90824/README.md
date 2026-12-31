@@ -63,3 +63,7 @@ $$
 The remainder is bounded as claimed by testing against every unit $h$ using the bounds on $j,\Sigma$. Take any sequence tending to infinity and extract $z_\alpha\rightharpoonup z$. Compactness gives $a_\alpha\to a$ strongly. Returning to (1) with arbitrary compactly supported $w$ gives $Da=-\beta z$ distributionally. Consequently $a\in H^1(\mu)$, $QDa=0$ since $Pz=z$, and we may insert **this same limit** $\chi=a$ in (2) before taking the weak limit. This gives $0=\langle z,Da\rangle=-\beta\|z\|^2$. Hence $a$ is constant and centered, so zero. Every sequence admits such a subsequence. This proves the claim by duality, and also $\sqrt\alpha Pj\rightharpoonup0$.
 
 The proof needs no strong convergence of the full momentum corrector. Compactness depends on keeping the model fixed. The check below illustrates the annihilation of an invariant direction by a constrained linear system and the loss of uniformity if the projector varies.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3 and NumPy. Compare standard output with [check_output.txt](check_output.txt).

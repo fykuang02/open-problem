@@ -9,3 +9,7 @@ Used the first two moments from the corrected equation in #7211 and compared its
 2026-12-31 16:46:20 +08:00 — Ran the accompanying consistency check. See the saved output for its scope.
 
 2026-12-31T16:54:15+08:00 — Repeated the local check and matched the recorded output.
+
+### 31 December 2026, UTC+8, evening update
+
+Compared the public issue and decision history with the archived draft. The original targeted computation is unchanged. Reproduction command in this directory is `python -B -X utf8 check.py`. This is a summary only.

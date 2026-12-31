@@ -66,3 +66,11 @@ $$
  p e^{-bu}\left(2b e^{-pu}-b^2e^{-2pu}\right)\ge p^2 e^{-u}.
 $$
 Indeed killed spectral Jensen gives $pe^{-bu}$ and $be^{-pu}$ for either state, also after averaging replacement patterns. Use $2b-b^2=p$ and independence. Multiplying gives at least $(p^2)^k e^{-T/(\zeta-1)}$. In the derivative of $Z$, summing over $4^k$ choices therefore gives a lower bound $cT^2\zeta^{-k}e^{-T/(\zeta-1)}$. Integrating to the next level alone suffices since all later gains are nonnegative and $Z\le1$. This proves both statements.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The long-time rate bound in [#16123](https://github.com/OpenRSI-Foundation/physics-commons/issues/16123) addresses decay as the observation time grows. Here the main result is a matching finite-depth error for each fixed positive time.

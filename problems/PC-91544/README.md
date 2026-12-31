@@ -67,3 +67,7 @@ The uncontrolled level is C §6's $i\Omega\Sigma\sum_{d,k,x} w_x^{(k)} Z_x^{[k]}
 Substitution gives $V(s/\Omega)\ge s^2 r^4/[9H_*(2+s/2)]$. Since $r^4/(9H_*)=r^3\gamma(\ell)^2/(738M^2)$, $\ell^2=2\log R+2b\ell$ and $r\sim R/\log R$, its logarithm is $\log L-O_W(\sqrt{\log L})$. This proves the stated bound.
 
 The result does not fix the sharp logarithmic power or a matching upper bound. The independent Python check tests the finite-time inequality in a singular, noncommuting matrix model using exact arithmetic. It does not check the infinite-volume construction in C.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

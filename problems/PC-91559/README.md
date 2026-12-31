@@ -47,3 +47,11 @@ $$
 for each center and each admissible perturbation. In this formula failure means presence of the undesired crossing.
 
 These are the initial hypotheses of Qian's cited annulus induction. In detail, $R_{i+1}=R_i^5$, and angular deletion uses $\sum_i C R_i^{-4}<h$. The conditional shared-line factor on the occupied side is at most $\exp(C\mu R_i^{-33/200})=O(1)$ since $B\ge8$. The remaining net and tuple bounds in §§2–3 there depend only on geometry and the fixed cap on prescribed lines. They give the unperturbed bounds $R_i^{-6}$ at every scale with this new start. As in §4 there, occupied crossing probabilities tending to zero preclude percolation at the lower density. At the upper density the vacant rectangle bounds sum over dyadic sizes since each scale range costs $O(R_i^{-2}\log R_i)$. Overlapping occupied crossings then yield percolation. Monotonicity proves the stated rate.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The fixed-offset limit of [#15863](https://github.com/OpenRSI-Foundation/physics-commons/issues/15863) has been accepted. My contribution here is a two-sided quantitative rate.

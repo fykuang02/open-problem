@@ -1266,10 +1266,10 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91592](problems/PC-91592/README.md) | Statistical physics | Removing a logarithmic loss from the polymer free-energy bound | Research note |
 | [PC-91596](problems/PC-91596/README.md) | Statistical physics | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
 | [PC-91600](problems/PC-91600/README.md) | Statistical physics | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
-| [PC-91602](problems/PC-91602/README.md) | Statistical physics | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91602](problems/PC-91602/README.md) | Statistical physics | Finite stopping errors and survival for Toom droplets at every field | Research note |
 | [PC-91603](problems/PC-91603/README.md) | Mathematical physics | From the open XXZ ground state to wired square-lattice loops by a two-row transfer | Research note |
 | [PC-91606](problems/PC-91606/README.md) | Statistical physics | A diffusive spectral gap for the alternating ball–piston path | Research note |
 | [PC-91610](problems/PC-91610/README.md) | Condensed matter | Optimizing both edge positions of a contact-limited transmission window | Research note |
-| [PC-91612](problems/PC-91612/README.md) | Statistical physics | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Statistical physics | Uniform all-order locations of individual strip zeros at bounded detuning | Research note |
 | [PC-91627](problems/PC-91627/README.md) | Statistical physics | Sharp finite-depth error for critical diamond persistence | Research note |
 | [PC-91630](problems/PC-91630/README.md) | Quantum information | A sharper uniform observation-window bound near the 27-cycle mixing corners | Research note |

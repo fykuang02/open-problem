@@ -35,3 +35,7 @@ Each good tile in $B$ sees an accepted path from that tile to the rim of the enl
 For a vertex infinite at time one take the infimum $T$ of its infinite times. Its component at $T$ is already infinite. Otherwise the finite boundary permits a positive delay, even if one boundary edge rings exactly at $T$, because accepting that edge could only merge two finite components, whose union still has finite boundary. Thus after $T$ no incident edges are accepted, and all vertices in this component have the same birth time by the same argument. The finite components of the vertex at times increasing strictly to $T$ exhaust the newborn component. Apply the estimate with $p_c<a<T$. The exterior witnesses cannot later join. Below $p_c$ ordinary percolation precludes births. Under the stated extra critical assumption this gives the descending chain by iteration.
 
 No existence or contradiction is inferred. The check enumerates small coarse animals for the boundary lemma, independently of the probabilistic input.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

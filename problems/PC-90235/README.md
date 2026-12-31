@@ -45,3 +45,7 @@ $$
  2P-2Q-S+2P(x+z^2)+R(1-x-z)_+^2 .
 $$
 For fixed $z\ge0$ this is increasing in $x$ since $P>R$. At $x=0$ minimize the remaining quadratic at $z=R/(2P+R)$, also comparing $z\ge1$. This gives the asserted constant. Finally $I_P\le A_P(v)$, so a Gaussian minimizing sequence proves the estimate for the infima.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3 and SymPy. Compare standard output with [check_output.txt](check_output.txt).

@@ -39,3 +39,7 @@ The [calculation](check.py) clips the polygon by the translated edge half-planes
 |1000|3365|7776|7609|
 
 The circular estimate of #4448 alone also exceeds the new bound at each of these four shells. Some shells favor the face estimate, e.g. shell 23. One can take the better upper bound at each shell. This argument leaves the asymptotic constant open.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

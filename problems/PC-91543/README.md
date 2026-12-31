@@ -65,3 +65,11 @@ For $T\ge0.0055$ use $P\le0.26$. For $T$ in $[0.00325,0.004]$ with $S\le0.014$, 
 | .004 | .0055 | .020 | 7 |
 
 Consequently $I=P M\|G\|^2\le48M D$. The accompanying standard-library Python check verifies the margins by rational arithmetic. It assumes the cited analytical lemmas.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The dependency [#15817](https://github.com/OpenRSI-Foundation/physics-commons/issues/15817) now has a request for a redacted research record. I use its analytic estimates as inputs and make no claim of acceptance for that manuscript.

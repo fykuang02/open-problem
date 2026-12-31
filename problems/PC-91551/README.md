@@ -59,3 +59,11 @@ $$
  2\sum_{i=1}^k i U_i=\sum_{j=1}^k [k(k+1)-(j-1)j](E_j-1).
 $$
 Its variance divided by $k^5$ tends to $\int_0^1(1-x^2)^2dx=8/15$. The maximum coefficient is $O(k^2)$, so Lyapunov's condition holds by the finite third absolute moment. This proves both the spacing equivalent used above and the displayed Gaussian limit after multiplication by three.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The leading asymptotics in [#15903](https://github.com/OpenRSI-Foundation/physics-commons/issues/15903) have been accepted. The new assertion is a distributional limit for fluctuations in a more restricted growing sector.

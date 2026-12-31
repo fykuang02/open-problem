@@ -66,3 +66,7 @@ Write $\theta(t)$ for the unit-density triangular theta sum including zero and $
 Finally the maximum in (1) requires $B=2b$ a.e. since the weight is strictly positive. For $0<c\le b$, the empty-cap sequence of [#10832 §2](https://github.com/hov31653-boop/physics-commons-research/blob/d88c94b9af33c48a15dcd5e8f6bab1cde6857808/PC-2821/README.md) at spacing loss $c/L$ achieves $c/2$ at zero relative to $Y$. Apply (1) with $b$ replaced by $c$. Every extracted profile must then equal $2c$ almost everywhere. The subsequence principle gives convergence of the full sequence at every fixed $\lambda$. The zero curve comes from $Y_n$. The same positivity proves simultaneous saturation from any one exponent.
 
 The Python check integrates low-degree Legendre polynomials by a finite recurrence to compare the two eigenvalue formulas. It checks normalization and sign only.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

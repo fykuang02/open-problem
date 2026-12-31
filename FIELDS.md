@@ -510,9 +510,9 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91592](problems/PC-91592/README.md) | Removing a logarithmic loss from the polymer free-energy bound | Research note |
 | [PC-91596](problems/PC-91596/README.md) | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
 | [PC-91600](problems/PC-91600/README.md) | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
-| [PC-91602](problems/PC-91602/README.md) | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91602](problems/PC-91602/README.md) | Finite stopping errors and survival for Toom droplets at every field | Research note |
 | [PC-91606](problems/PC-91606/README.md) | A diffusive spectral gap for the alternating ball–piston path | Research note |
-| [PC-91612](problems/PC-91612/README.md) | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Uniform all-order locations of individual strip zeros at bounded detuning | Research note |
 | [PC-91627](problems/PC-91627/README.md) | Sharp finite-depth error for critical diamond persistence | Research note |
 
 ## Condensed matter

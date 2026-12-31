@@ -62,3 +62,7 @@ $$
 Monotonicity of $f$ on preceding dyadic intervals proves the integral assertion.
 
 Finally, finiteness of the displayed moment would imply the assumed power bound by Markov's inequality. Integrating the tail against the derivative of the moment function would then give a finite integral of $tf(t)/(\log t\log\log t)$ at infinity. Partial integration using the proved cumulative lower bound makes this integral diverge. This excludes fixation under a weaker integrability test, while leaving actual fixation undecided.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

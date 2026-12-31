@@ -48,3 +48,7 @@ $$
 Choose $\epsilon,t>0$ sufficiently small. The continuity equation gives a positive limiting lower bound for $\mathbb E|U(tL)|^2$ by Jensen. Restrict the starts to a vanishing tolerance of weak profile convergence having probability tending to one, and select a deterministic start with at least the restricted average. Conversely flat starts have vanishing first modes, so [#13032](https://github.com/OpenRSI-Foundation/physics-commons/issues/13032) implies a nonzero stationary current up to lattice symmetry.
 
 No stationary separation or nonzero current has been established. The density selected by the current need not be $\rho$. The finite check tests the phase and averaging identities.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

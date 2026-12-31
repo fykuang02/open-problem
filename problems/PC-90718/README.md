@@ -58,3 +58,7 @@ If $\mu$ has density $g$ on a slightly larger interval then $D_n/2$ on the origi
 Conversely take a weakly convergent $L^p$ subsequence of $V_n^{3/2}/n$ on each bounded interval under the assumed uniform bound. Its limit $G$ satisfies $\int_I G\ge c\mu(I)$ for all interior intervals by testing against their indicators. This domination extends to open sets by disjoint decomposition and then Borel sets by regularity. It gives the required local density with bound $G/c$.
 
 The check below concerns the geometric argument on a full-support measure with highly nonuniform density. It does not simulate or prove the cited polymer estimates.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
