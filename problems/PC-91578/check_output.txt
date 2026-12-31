@@ -1,0 +1,4 @@
+bottom loss upper bound rounded up 0.00377287
+bottom loss upper bound rounded up 0.00098271
+30 barycenter inequalities passed
+remaining exponent margin 113/10000

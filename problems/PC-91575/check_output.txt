@@ -1,0 +1,7 @@
+1/2 256 diagonal part less leading log -1.071830
+1/2 4096 diagonal part less leading log -1.085126
+1 256 diagonal part less leading log -0.138341
+1 4096 diagonal part less leading log -0.140765
+2 256 diagonal part less leading log -1.071830
+2 4096 diagonal part less leading log -1.085126
+Laurent, partition and unitary hook sums pass

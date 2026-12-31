@@ -1,0 +1,2 @@
+128 shell sizes and 896 scale intervals passed
+finite test threshold multiplier = 32

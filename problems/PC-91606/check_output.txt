@@ -1,0 +1,5 @@
+start 1: final right energy >= 29/128
+start 2: final right energy >= 13/128
+start 3: final right energy >= 5/128
+start 4: final right energy >= 1/128
+inverse moment identity checked for N = 2,...,1000

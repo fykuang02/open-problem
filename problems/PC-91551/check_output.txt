@@ -1,0 +1,7 @@
+10 scaled linear variance 6.12612000
+100 scaled linear variance 4.92120601
+1000 scaled linear variance 4.81201201
+10000 scaled linear variance 4.80120012
+1/10 separations 289/640 187/320
+1/5 separations 149/320 87/160
+47/200 separations 6023/12800 3389/6400

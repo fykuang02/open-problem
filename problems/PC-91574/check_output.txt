@@ -1,0 +1,6 @@
+residue upper bound including tail < -1/100000: True
+number of positive-axis nodes checked: 10000
+C numerator nonzero coefficients all positive: 80
+C denominator nonzero coefficients all positive: 96
+E numerator nonzero coefficients all positive: 450
+E denominator nonzero coefficients all positive: 364

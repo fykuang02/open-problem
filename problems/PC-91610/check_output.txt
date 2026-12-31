@@ -1,0 +1,5 @@
+Numerical quadrature only. No certified error bars.
+A = 0.0335270820
+a=0.682096584, H(1)=9.337585800, optimal shift c=2.278750288
+a=1.868401253, H(1)=0.336305895, optimal shift c=1.127132806
+unshifted=0.117302706, shifted=0.098098990

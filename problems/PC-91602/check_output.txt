@@ -1,0 +1,2 @@
+initial eligible 14, interior supports 4, growth stages checked 99
+forward interference upper bound 18000/241081

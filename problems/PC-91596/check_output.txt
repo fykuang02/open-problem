@@ -1,0 +1,6 @@
+12 distinct switches with preserved probability
+1 scaled gamma peak 0.36787944
+2 scaled gamma peak 0.38278599
+4 scaled gamma peak 0.39073363
+64 scaled gamma peak 0.39842317
+4096 scaled gamma peak 0.39893416

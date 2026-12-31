@@ -1,0 +1,3 @@
+segments 4, cost 2.66666667, bound 2.66666667
+segments 5, cost 2.93590237, bound 1.87151894
+segments 4, cost 2.77777778, bound 2.13333333

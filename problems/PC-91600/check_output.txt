@@ -1,0 +1,3 @@
+reachable classes 373088
+minimum drift numerator 36115511986 denominator 10000000000
+upper matrix witness 11481/10000 12209/20000 speed < 4.863

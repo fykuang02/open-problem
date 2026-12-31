@@ -1,0 +1,4 @@
+m,n,equal,different,full 2 2 18 22 336
+m,n,equal,different,full 3 2 150 146 2352
+m,n,equal,different,full 4 2 1026 1030 16464
+root bridge tests 432

@@ -1,0 +1,3 @@
+rotation surrogate 415/1009 tested H from 4 to 400
+rotation surrogate 381/997 tested H from 4 to 400
+rotation surrogate 500/1001 tested H from 4 to 400

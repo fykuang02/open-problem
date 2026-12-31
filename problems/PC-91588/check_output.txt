@@ -1,0 +1,2 @@
+dyadic budget checks passed for 4096 radii
+incoming reciprocal-volume bound passed for radii 1 to 6

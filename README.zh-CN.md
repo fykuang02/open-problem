@@ -2,20 +2,20 @@
 
 [English](README.md) · [按题号查找](INDEX.md) · [按学科浏览](FIELDS.md) · [历史版本](VERSIONS.md)
 
-本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1139 道题**，索引中已有 **781 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
+本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1159 道题**，索引中已有 **781 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
 
 | 学科 | 题目数 |
 |---|---:|
-| [统计物理](FIELDS.md#statistical-physics) | 427 |
-| [凝聚态物理](FIELDS.md#condensed-matter) | 189 |
-| [量子物理](FIELDS.md#quantum-physics) | 147 |
-| [数学物理](FIELDS.md#mathematical-physics) | 185 |
+| [统计物理](FIELDS.md#statistical-physics) | 439 |
+| [凝聚态物理](FIELDS.md#condensed-matter) | 191 |
+| [量子物理](FIELDS.md#quantum-physics) | 148 |
+| [数学物理](FIELDS.md#mathematical-physics) | 188 |
 | [量子信息](FIELDS.md#quantum-information) | 81 |
-| [非线性动力学](FIELDS.md#nonlinear-dynamics) | 27 |
+| [非线性动力学](FIELDS.md#nonlinear-dynamics) | 28 |
 | [光学与光子学](FIELDS.md#optics-and-photonics) | 20 |
 | [原子与分子物理](FIELDS.md#atomic-and-molecular) | 26 |
 | [流体力学](FIELDS.md#fluid-dynamics) | 7 |
-| [软物质](FIELDS.md#soft-matter) | 28 |
+| [软物质](FIELDS.md#soft-matter) | 29 |
 | [生物物理](FIELDS.md#biophysics) | 2 |
 
 ## 查找与复现

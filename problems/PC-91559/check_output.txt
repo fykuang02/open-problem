@@ -1,0 +1,2 @@
+dyadic displacement multiplier <= 7/2
+shared-line cost exponent 33/200 net exponent slack 4/25

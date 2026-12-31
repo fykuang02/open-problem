@@ -1,0 +1,7 @@
+coefficients of sqrt(pi) times diagonal upper bound 64.10514324 -4.75149895 3.00320723
+0.2397 pair budget debit 82.113901 count <= 0
+0.249 pair budget debit 43.373428 count <= 1
+0.25 pair budget debit 39.879766 count <= 2
+0.255 pair budget debit 24.047780 count <= 3
+0.26 pair budget debit 10.625450 count <= 7
+close pair dot product > 0.844

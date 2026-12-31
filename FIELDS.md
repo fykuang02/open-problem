@@ -462,6 +462,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91345](problems/PC-91345/README.md) | Simple negative parking roots in a central band and a pole obstruction | [#15939](https://github.com/OpenRSI-Foundation/physics-commons/issues/15939) |
 | [PC-91348 · chain note](problems/PC-91348/README.md) | Transferring ring mixing near total asymmetry | [#15672](https://github.com/OpenRSI-Foundation/physics-commons/issues/15672) |
 | [PC-91421 · chain note](problems/PC-91421/README.md) | The first finite-ring correction to the restart penalty | [#15673](https://github.com/OpenRSI-Foundation/physics-commons/issues/15673) |
+| [PC-91494](problems/PC-91494/README.md) | Joint moderate deviations of conductance and the mass profile | Research note |
 | [PC-91522 · chain note](problems/PC-91522/stronger-20261231/README.md) | GKL classification through minority density 21/80 with a faster tail | [New estimate](problems/PC-91522/stronger-20261231/README.md) |
 | [PC-91532](problems/PC-91532/README.md) | A depth-dependent remixing exponent for boundary-driven activated random walk | Research note |
 | [PC-91535](problems/PC-91535/README.md) | A uniform small-activity region for pair connections at arbitrary rank | [#15930](https://github.com/OpenRSI-Foundation/physics-commons/issues/15930) |
@@ -469,9 +470,20 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91548](problems/PC-91548/README.md) | Uphill delay at large force with slowly or comparably rotating propulsion | [#15938](https://github.com/OpenRSI-Foundation/physics-commons/issues/15938) |
 | [PC-91549](problems/PC-91549/README.md) | Spacing of optimal Brownian reset rates at the last ranks | Research note |
 | [PC-91553](problems/PC-91553/README.md) | Balanced Dyck adsorption with a growing number of attractive sites | [#15927](https://github.com/OpenRSI-Foundation/physics-commons/issues/15927) |
+| [PC-91559](problems/PC-91559/README.md) | A square-root bound up to a logarithm for the dense-line threshold | Research note |
 | [PC-91567](problems/PC-91567/README.md) | A limiting constant and positive-order moments for asymmetric elephant separation | [#15928](https://github.com/OpenRSI-Foundation/physics-commons/issues/15928) |
 | [PC-91572](problems/PC-91572/README.md) | A six-cycle spectral bound and a faster honeycomb entropy expansion | Research note |
+| [PC-91578](problems/PC-91578/README.md) | A barycenter estimate for the upper void threshold | Research note |
+| [PC-91584](problems/PC-91584/README.md) | Cancellation of the first dimensional correction in the proposed time constant | Research note |
 | [PC-91585](problems/PC-91585/README.md) | A lattice local limit for hierarchical mirror conductance | [#15929](https://github.com/OpenRSI-Foundation/physics-commons/issues/15929) |
+| [PC-91588](problems/PC-91588/README.md) | A smaller logarithmic loss in the return tail and a cut moment criterion | Research note |
+| [PC-91591](problems/PC-91591/README.md) | A two-box criterion for sharpness in the bond-diluted XY model | Research note |
+| [PC-91592](problems/PC-91592/README.md) | Removing a logarithmic loss from the polymer free-energy bound | Research note |
+| [PC-91596](problems/PC-91596/README.md) | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
+| [PC-91600](problems/PC-91600/README.md) | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
+| [PC-91602](problems/PC-91602/README.md) | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91606](problems/PC-91606/README.md) | A diffusive spectral gap for the alternating ball–piston path | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
 
 ## Condensed matter
 
@@ -692,6 +704,8 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91322](problems/PC-91322/README.md) | Fermi pressure for ordered magnon pairs and an explicit contact error in the full chain | [#13677](https://github.com/OpenRSI-Foundation/physics-commons/issues/13677) |
 | [PC-91361 · chain note](problems/PC-91361/README.md) | A sharp susceptibility test for possible reentry | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | 34 layers and an improved interface bound of 132.56 | [New estimate](problems/PC-91412/stronger-20261231/README.md) |
+| [PC-91574](problems/PC-91574/README.md) | Residue and Bessel bounds for Josephson critical-current ambiguity | Research note |
+| [PC-91610](problems/PC-91610/README.md) | Optimizing both edge positions of a contact-limited transmission window | Research note |
 
 ## Quantum physics
 
@@ -845,6 +859,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91084](problems/PC-91084/README.md) | A diameter cutoff of 8.5 for the quantum-walk swallowtail | Prepared |
 | [PC-91086](problems/PC-91086/README.md) | Counting Fibonacci carries in the marginal work of a qutrit battery | Research note · [#10223](https://github.com/OpenRSI-Foundation/physics-commons/issues/10223) |
 | [PC-91196](problems/PC-91196/README.md) | Spin-zero ground-state probability tends to one for four fermions in a single shell · [redacted record](problems/PC-91196/revision-12059/trace) | [#12059](https://github.com/OpenRSI-Foundation/physics-commons/issues/12059) |
+| [PC-91551](problems/PC-91551/README.md) | Gaussian fluctuations of the slowest linewidth for growing dilute excitation sectors | Research note |
 | [PC-91554](problems/PC-91554/README.md) | A two-sided arc estimate raises the three-cell shift time penalty to 10⁻⁷ | [#15926](https://github.com/OpenRSI-Foundation/physics-commons/issues/15926) |
 | [PC-91556](problems/PC-91556/README.md) | The conjectured upper coefficient for wave-packet participation at time R squared | Research note |
 
@@ -1033,11 +1048,14 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91168](problems/PC-91168/README.md) | A reverse variational bound on the singlet–triplet splitting of ferromagnetic spin rings | [#10802](https://github.com/OpenRSI-Foundation/physics-commons/issues/10802) |
 | [PC-91299](problems/PC-91299/README.md) | A uniform strict improvement of the global Coulomb-chain factor 64/27 | [#13678](https://github.com/OpenRSI-Foundation/physics-commons/issues/13678) |
 | [PC-91406 · chain note](problems/PC-91406/README.md) | Linear rate in the coupling for convergence in density | [#15669](https://github.com/OpenRSI-Foundation/physics-commons/issues/15669) |
+| [PC-91419](problems/PC-91419/README.md) | How many rods does optimal thermal rectification require? | Research note |
 | [PC-91460](problems/PC-91460/README.md) | An integer separation certificate for the small-tolerance transfer cost | [#15934](https://github.com/OpenRSI-Foundation/physics-commons/issues/15934) |
 | [PC-91543](problems/PC-91543/README.md) | A directional entropy bound for Coulomb Landau dissipation | Research note |
 | [PC-91544](problems/PC-91544/README.md) | Divergent spread at every fixed slow time | Research note |
 | [PC-91550](problems/PC-91550/README.md) | Two unequal isotope defects and a universal bound from right-tail energy | Research note |
 | [PC-91557](problems/PC-91557/README.md) | A three-time heat test improves the universal damping ceiling | [#15925](https://github.com/OpenRSI-Foundation/physics-commons/issues/15925) |
+| [PC-91575](problems/PC-91575/README.md) | The second corner variation on circular lenses at every inverse temperature | Research note |
+| [PC-91603](problems/PC-91603/README.md) | From the open XXZ ground state to wired square-lattice loops by a two-row transfer | Research note |
 
 ## Quantum information
 
@@ -1156,6 +1174,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91050](problems/PC-91050/README.md) | A moving zero-spacing law for near-critical restitution | Prepared |
 | [PC-91093](problems/PC-91093/README.md) | A power-law exclusion for nearly equal Toda masses | Prepared |
 | [PC-91148](problems/PC-91148/README.md) | Uniform localization around finitely many cores and optical slaving for bounded-budget FPUT dimers | [#10797](https://github.com/OpenRSI-Foundation/physics-commons/issues/10797) |
+| [PC-91558](problems/PC-91558/README.md) | Arithmetic control of the longest contact run and the loss in growth factor | Research note |
 
 ## Optics and photonics
 
@@ -1254,6 +1273,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-12633](problems/PC-12633/README.md) | A positive white-noise floor after shuffling and its exact absence off the Eshelby axes | [#13928](https://github.com/OpenRSI-Foundation/physics-commons/issues/13928) |
 | [PC-15717](problems/PC-15717/README.md) | Cooling-rate dependence strengthens after freeze-out in colloidal monolayers | [#12066](https://github.com/OpenRSI-Foundation/physics-commons/issues/12066) |
 | [PC-15720](problems/PC-15720/README.md) | Lower bounds on collective overlap relaxation in a randomly pinned liquid | [#12046](https://github.com/OpenRSI-Foundation/physics-commons/issues/12046) |
+| [PC-90028](problems/PC-90028/README.md) | Certified short-contact counts and orientation alignment for all low-energy torus configurations | Research note |
 | [PC-91041](problems/PC-91041/README.md) | A single crossing and a nonexistence bound at activity 5/2 | Prepared |
 | [PC-91232](problems/PC-91232/README.md) | A larger lower bound on the twist threshold of the radial hedgehog | [#12062](https://github.com/OpenRSI-Foundation/physics-commons/issues/12062) |
 | [PC-91284](problems/PC-91284/README.md) | Exact box slices and integer axis matching in the core of every optimal Barlow stack | [#13736](https://github.com/OpenRSI-Foundation/physics-commons/issues/13736) |

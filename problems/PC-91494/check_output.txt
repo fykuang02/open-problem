@@ -1,0 +1,3 @@
+n=256 Abel residual < 1e-10 and four orthonormal block rows
+n=1024 Abel residual < 1e-10 and four orthonormal block rows
+n=4096 Abel residual < 1e-10 and four orthonormal block rows

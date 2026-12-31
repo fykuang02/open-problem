@@ -909,6 +909,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90018](problems/PC-90018/README.md) | Statistical physics | Order at coupling 27/20 by recovering interactions across multiple walls | [#6078](https://github.com/OpenRSI-Foundation/physics-commons/issues/6078) |
 | [PC-90021](problems/PC-90021/README.md) | Nonlinear dynamics | First-order tests for the full damped-chain optimum, including contact switches | [#6074](https://github.com/OpenRSI-Foundation/physics-commons/issues/6074) |
 | [PC-90022](problems/PC-90022/README.md) | Condensed matter | Superlinear time scales are necessary for erasure by a finite inclusion | [#5580](https://github.com/OpenRSI-Foundation/physics-commons/issues/5580) |
+| [PC-90028](problems/PC-90028/README.md) | Soft matter | Certified short-contact counts and orientation alignment for all low-energy torus configurations | Research note |
 | [PC-90057](problems/PC-90057/README.md) | Mathematical physics | A joint return-window bound for the critical almost Mathieu spectrum | Research note |
 | [PC-90063](problems/PC-90063/README.md) | Quantum physics | Sparse moving feedback cannot preserve a temperature interval | [#5960](https://github.com/OpenRSI-Foundation/physics-commons/issues/5960) |
 | [PC-90064](problems/PC-90064/README.md) | Statistical physics | Equilibrium reconstruction by factored generator blocks with quadratic state cost | [#6089](https://github.com/OpenRSI-Foundation/physics-commons/issues/6089) |
@@ -1194,8 +1195,10 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91398](problems/PC-91398/README.md) | Quantum information | A sublinear logarithmic bond cost at exponential precision for commuting long-range Gibbs chains | Research note |
 | [PC-91406 · chain note](problems/PC-91406/README.md) | Mathematical physics | Linear rate in the coupling for convergence in density | [#15669](https://github.com/OpenRSI-Foundation/physics-commons/issues/15669) |
 | [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | Condensed matter | 34 layers and an improved interface bound of 132.56 | [New estimate](problems/PC-91412/stronger-20261231/README.md) |
+| [PC-91419](problems/PC-91419/README.md) | Mathematical physics | How many rods does optimal thermal rectification require? | Research note |
 | [PC-91421 · chain note](problems/PC-91421/README.md) | Statistical physics | The first finite-ring correction to the restart penalty | [#15673](https://github.com/OpenRSI-Foundation/physics-commons/issues/15673) |
 | [PC-91460](problems/PC-91460/README.md) | Mathematical physics | An integer separation certificate for the small-tolerance transfer cost | [#15934](https://github.com/OpenRSI-Foundation/physics-commons/issues/15934) |
+| [PC-91494](problems/PC-91494/README.md) | Statistical physics | Joint moderate deviations of conductance and the mass profile | Research note |
 | [PC-91522 · chain note](problems/PC-91522/stronger-20261231/README.md) | Statistical physics | GKL classification through minority density 21/80 with a faster tail | [New estimate](problems/PC-91522/stronger-20261231/README.md) |
 | [PC-91532](problems/PC-91532/README.md) | Statistical physics | A depth-dependent remixing exponent for boundary-driven activated random walk | Research note |
 | [PC-91535](problems/PC-91535/README.md) | Statistical physics | A uniform small-activity region for pair connections at arbitrary rank | [#15930](https://github.com/OpenRSI-Foundation/physics-commons/issues/15930) |
@@ -1205,10 +1208,27 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91548](problems/PC-91548/README.md) | Statistical physics | Uphill delay at large force with slowly or comparably rotating propulsion | [#15938](https://github.com/OpenRSI-Foundation/physics-commons/issues/15938) |
 | [PC-91549](problems/PC-91549/README.md) | Statistical physics | Spacing of optimal Brownian reset rates at the last ranks | Research note |
 | [PC-91550](problems/PC-91550/README.md) | Mathematical physics | Two unequal isotope defects and a universal bound from right-tail energy | Research note |
+| [PC-91551](problems/PC-91551/README.md) | Quantum physics | Gaussian fluctuations of the slowest linewidth for growing dilute excitation sectors | Research note |
 | [PC-91553](problems/PC-91553/README.md) | Statistical physics | Balanced Dyck adsorption with a growing number of attractive sites | [#15927](https://github.com/OpenRSI-Foundation/physics-commons/issues/15927) |
 | [PC-91554](problems/PC-91554/README.md) | Quantum physics | A two-sided arc estimate raises the three-cell shift time penalty to 10⁻⁷ | [#15926](https://github.com/OpenRSI-Foundation/physics-commons/issues/15926) |
 | [PC-91556](problems/PC-91556/README.md) | Quantum physics | The conjectured upper coefficient for wave-packet participation at time R squared | Research note |
 | [PC-91557](problems/PC-91557/README.md) | Mathematical physics | A three-time heat test improves the universal damping ceiling | [#15925](https://github.com/OpenRSI-Foundation/physics-commons/issues/15925) |
+| [PC-91558](problems/PC-91558/README.md) | Nonlinear dynamics | Arithmetic control of the longest contact run and the loss in growth factor | Research note |
+| [PC-91559](problems/PC-91559/README.md) | Statistical physics | A square-root bound up to a logarithm for the dense-line threshold | Research note |
 | [PC-91567](problems/PC-91567/README.md) | Statistical physics | A limiting constant and positive-order moments for asymmetric elephant separation | [#15928](https://github.com/OpenRSI-Foundation/physics-commons/issues/15928) |
 | [PC-91572](problems/PC-91572/README.md) | Statistical physics | A six-cycle spectral bound and a faster honeycomb entropy expansion | Research note |
+| [PC-91574](problems/PC-91574/README.md) | Condensed matter | Residue and Bessel bounds for Josephson critical-current ambiguity | Research note |
+| [PC-91575](problems/PC-91575/README.md) | Mathematical physics | The second corner variation on circular lenses at every inverse temperature | Research note |
+| [PC-91578](problems/PC-91578/README.md) | Statistical physics | A barycenter estimate for the upper void threshold | Research note |
+| [PC-91584](problems/PC-91584/README.md) | Statistical physics | Cancellation of the first dimensional correction in the proposed time constant | Research note |
 | [PC-91585](problems/PC-91585/README.md) | Statistical physics | A lattice local limit for hierarchical mirror conductance | [#15929](https://github.com/OpenRSI-Foundation/physics-commons/issues/15929) |
+| [PC-91588](problems/PC-91588/README.md) | Statistical physics | A smaller logarithmic loss in the return tail and a cut moment criterion | Research note |
+| [PC-91591](problems/PC-91591/README.md) | Statistical physics | A two-box criterion for sharpness in the bond-diluted XY model | Research note |
+| [PC-91592](problems/PC-91592/README.md) | Statistical physics | Removing a logarithmic loss from the polymer free-energy bound | Research note |
+| [PC-91596](problems/PC-91596/README.md) | Statistical physics | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
+| [PC-91600](problems/PC-91600/README.md) | Statistical physics | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
+| [PC-91602](problems/PC-91602/README.md) | Statistical physics | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91603](problems/PC-91603/README.md) | Mathematical physics | From the open XXZ ground state to wired square-lattice loops by a two-row transfer | Research note |
+| [PC-91606](problems/PC-91606/README.md) | Statistical physics | A diffusive spectral gap for the alternating ball–piston path | Research note |
+| [PC-91610](problems/PC-91610/README.md) | Condensed matter | Optimizing both edge positions of a contact-limited transmission window | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Statistical physics | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
