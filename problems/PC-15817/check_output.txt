@@ -1,0 +1,3 @@
+256 net log / tail exponent 0.04595
+512 net log / tail exponent 0.04823
+1024 net log / tail exponent 0.04943

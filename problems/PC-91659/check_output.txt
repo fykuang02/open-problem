@@ -1,0 +1,3 @@
+Exact excursion comparisons: 6264
+Optimized coefficient verified for d = 3,...,20
+Tilted first moments and Green resolvent verified at all 27 sites

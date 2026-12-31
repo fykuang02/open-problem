@@ -1,0 +1,1 @@
+D, outward decimal bounds with scale 10^10: 1015029232 1015029242

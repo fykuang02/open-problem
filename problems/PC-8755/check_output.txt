@@ -1,0 +1,1 @@
+Disk harmonic sweep and stopped Green potentials checked to 1e-12

@@ -1,0 +1,3 @@
+two-mode panel matched degrees 0 through 3
+uniform bound 1/1048576
+Cauchy cofactor checks 5

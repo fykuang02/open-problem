@@ -1,0 +1,1 @@
+powers p=1..100, finite Fourier ratio tests passed

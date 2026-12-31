@@ -1,0 +1,3 @@
+Upper bounds (millionths): row sum, BK sum, contraction
+29140775 2234 994161
+Exponent strictly above 1.00365

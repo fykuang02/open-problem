@@ -1,0 +1,5 @@
+6 amplitude times 10^10, nearest integer 9712148407
+9 amplitude times 10^10, nearest integer 9571266845
+lambda in 49263/50000 49287/50000 rate in (0.00319, 0.00331)
+power 3 perturbation product < 0.143
+power 5 perturbation product < 0.398

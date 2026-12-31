@@ -1,0 +1,8 @@
+2 overlap, 8 epochs and displacement 3h 0.302108
+3 overlap, 8 epochs and displacement 3h 0.309418
+4 overlap, 8 epochs and displacement 3h 0.370891
+5 overlap, 8 epochs and displacement 3h 0.371917
+6 overlap, 8 epochs and displacement 3h 0.372288
+7 overlap, 8 epochs and displacement 3h 0.372145
+8 overlap, 8 epochs and displacement 3h 0.350536
+all offset laws through n=128 passed

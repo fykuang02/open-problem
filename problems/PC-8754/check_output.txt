@@ -1,0 +1,1 @@
+spin-bond winding probability = 1 - cover ratio = 531441/3507267682

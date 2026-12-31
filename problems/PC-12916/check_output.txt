@@ -1,0 +1,1 @@
+Four scale ratios, three subradii and bridge contractions verified.

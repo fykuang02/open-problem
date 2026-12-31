@@ -1,0 +1,1 @@
+All three FK marginals exactly recovered: [32, 32, 16]
