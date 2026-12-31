@@ -1,0 +1,2 @@
+Successful padded strings 128 of 256
+Exact likelihood comparisons and exponential tilts 64 each

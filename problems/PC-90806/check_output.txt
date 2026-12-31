@@ -1,0 +1,2 @@
+decorated cubes 19116
+minimum slack 0 number tight 888

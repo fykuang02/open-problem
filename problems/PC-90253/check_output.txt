@@ -1,0 +1,4 @@
+degree 16 atom error 0.0002594, Haar norm squared 0.499429
+degree 64 atom error 3.524e-18, Haar norm squared 0.273078
+degree 256 atom error 2.219e-75, Haar norm squared 0.139888
+degree 1024 atom error 5.702e-306, Haar norm squared 0.070378

@@ -1,0 +1,2 @@
+finite-time closing r=0.4935931651
+sign and winding tests 24

@@ -1,0 +1,3 @@
+Entropy upper bound: 3114353611/1683440000
+Mean leakage lower bound: 121/233280000
+All scalar comparisons passed with rational arithmetic.

@@ -1,0 +1,4 @@
+side 6 checked bonds 108
+side 12 checked bonds 432
+side 18 checked bonds 972
+side 24 checked bonds 1728

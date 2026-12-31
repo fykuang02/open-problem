@@ -1,0 +1,2 @@
+3.3522 < I < 3.353
+conditioned energy above -0.501 on all 5000 bins

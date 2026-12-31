@@ -1,0 +1,2 @@
+Exact inequalities and traffic identities passed.
+Conservative rate floor at x >= 100, rounded down to 12 places: 0.399999993121

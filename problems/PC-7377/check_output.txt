@@ -1,0 +1,3 @@
+Quartic correction verified on 81 sites.
+Exact product and variance identities through 12 events.
+Stopped states 121 variance 11326043693/4294967296

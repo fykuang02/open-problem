@@ -1,0 +1,7 @@
+R 8 source (0, 0) minimum 0.9185480 limit 1.0000000
+R 8 source (4, 0) minimum 0.3460033 limit 0.3333333
+R 16 source (0, 0) minimum 0.9661002 limit 1.0000000
+R 16 source (8, 0) minimum 0.3365794 limit 0.3333333
+R 24 source (0, 0) minimum 0.9732036 limit 1.0000000
+R 24 source (12, 0) minimum 0.3347441 limit 0.3333333
+Continuum ratio lower bounds passed.

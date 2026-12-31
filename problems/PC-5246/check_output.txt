@@ -1,0 +1,6 @@
+composition verified through degree 24
+test chord and arc winding 4
+mu=0.007812500 lower bound on log log(2n) approx 4.609456
+mu=0.003906250 lower bound on log log(2n) approx 11.695520
+mu=0.001953125 lower bound on log log(2n) approx 24.701411
+mu=0.000976562 lower bound on log log(2n) approx 50.138437

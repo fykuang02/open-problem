@@ -1,0 +1,2 @@
+Hermitian exchange survives, full product derivative vanishes
+exact mixed-current rank and pure first direction verified at four ranges

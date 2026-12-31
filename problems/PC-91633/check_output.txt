@@ -1,0 +1,4 @@
+B=0.33333333 budget=1.5707963268 probability exponent=2.4983481277
+B=0.40000000 budget=1.4137166941 probability exponent=2.3195203831
+B=0.70000000 budget=0.7068583471 probability exponent=1.2986947567
+B=0.99000000 budget=0.0235619449 probability exponent=0.0470057844
