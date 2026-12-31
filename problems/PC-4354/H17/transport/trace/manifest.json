@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4354",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-31T08:42:57.768Z",
+  "ended": "2026-12-31T10:30:21.001Z",
+  "events": 26,
+  "events_with_time": 26,
+  "complete": false,
+  "kind": "session",
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected H17 excerpts from the primary session. User messages, personal information, other topics and parallel sessions are excluded.",
+    "Tool calls and outputs are excerpted. Some have no included counterpart. The final audit supersedes the early route counts and corrects the magnetic crossover."
+  ],
+  "removed": {
+    "private data": "excluded at selection",
+    "call IDs": "local sequence",
+    "tool wrappers": "research excerpts only"
+  },
+  "sources": [
+    {
+      "name": "H17-transport-public-extract.jsonl",
+      "sha256": "712b20e180f92acf2b8bd4ec979d59bd81a794d7b511cff75276c8c6e4ede452",
+      "records": 26
+    }
+  ]
+}
