@@ -1,0 +1,1 @@
+odd second differences, uniform radius separation and 6 bin classes verified

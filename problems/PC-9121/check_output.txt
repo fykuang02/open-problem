@@ -1,0 +1,4 @@
+square side 2.00000002, conditional amplitude D 1.46980741
+cross ratio 0.001, normalized Cardy integral 1.000166746
+cross ratio 1e-05, normalized Cardy integral 1.000001667
+cross ratio 1e-07, normalized Cardy integral 1.000000017

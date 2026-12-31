@@ -1,0 +1,4 @@
+tilt, typical entry center, change in log integral -2 -0.0161088 0.0001599947
+tilt, typical entry center, change in log integral -0.5 -0.00794505 2.02067e-05
+tilt, typical entry center, change in log integral 0.3 0.00979233 -4.34254e-05
+tilt, typical entry center, change in log integral 0.6 0.03175838 -0.0018493165

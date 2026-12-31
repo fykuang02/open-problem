@@ -1,0 +1,3 @@
+(2, 3) inner fibres 39 Bezout K 16
+(6, 10, 15) inner fibres 219 Bezout K 64
+half-line Fourier checks passed, N=5..34

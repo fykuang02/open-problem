@@ -1,0 +1,4 @@
+total ports 0 possible pairings 1
+total ports 2 possible pairings 1
+total ports 4 possible pairings 2
+spacing exponent supremum 5/21

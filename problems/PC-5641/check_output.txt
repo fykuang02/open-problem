@@ -1,0 +1,4 @@
+eta=1.8 bracket near j=800, scaled midpoint values -0.30368 1.2387
+eta=1.4, numerical half phase 1.31535816
+midpoint signs bracket a return near 107.4777
+numerical return and residual 108.127095 0.0

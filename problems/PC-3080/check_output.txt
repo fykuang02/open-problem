@@ -1,0 +1,2 @@
+all weighted tests passed, unweighted violations 1048
+striped witness per site (D, raw, weighted) 3.5 6.0029296875 1.500732421875

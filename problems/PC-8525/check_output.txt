@@ -1,0 +1,3 @@
+grid 0, energy 1, ordered charge 1
+grid 1, energy 1, ordered charge 1
+retained [2, 3] tree sum 40

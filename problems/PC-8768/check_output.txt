@@ -1,0 +1,5 @@
+length 1, anchored paths and weight choices checked 27
+length 2, anchored paths and weight choices checked 171
+length 3, anchored paths and weight choices checked 1053
+length 4, anchored paths and weight choices checked 6399
+two-square bypass verified for K = 4 through 12

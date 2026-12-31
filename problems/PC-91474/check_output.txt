@@ -1,0 +1,4 @@
+12 signed transform checks within tail bounds
+h 8 normalized arcsine integral 3/25
+h 24 normalized arcsine integral 7/169
+h 64 normalized arcsine integral 17/1089

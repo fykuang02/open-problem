@@ -1,0 +1,5 @@
+shell exponents -0.88 -0.0472 -1.2332
+charge moments [0, 0, 0, 0, 1536]
+distance and rescaled fields 100 1079.815383 176126723.741891
+distance and rescaled fields 1000 1479.82855 165256046.865871
+distance and rescaled fields 10000 1530.254561 165151772.840167

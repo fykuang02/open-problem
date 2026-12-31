@@ -1,0 +1,2 @@
+equal-mark overlap checked
+165 ordered triples including ties checked

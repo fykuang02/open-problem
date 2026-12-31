@@ -1,0 +1,5 @@
+two branches checked by rational arithmetic
+50 saddle excess 0.354808 log factorial bound -44.77421
+200 saddle excess 0.110775 log factorial bound -193.66166
+1000 saddle excess 0.027807 log factorial bound -992.14342
+8000 saddle excess 0.00451 log factorial bound -7990.08909

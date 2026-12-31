@@ -1,0 +1,6 @@
+fold and escape polynomial checks passed
+3 sites, cases checked 18
+4 sites, cases checked 96
+5 sites, cases checked 600
+6 sites, cases checked 4320
+7 sites, cases checked 35280
