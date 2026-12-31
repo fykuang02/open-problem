@@ -1,0 +1,1 @@
+BFS connectivity identity agrees with component recursion for k=1..9 at 3 rational probabilities.

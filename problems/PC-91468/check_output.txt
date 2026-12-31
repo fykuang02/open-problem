@@ -1,0 +1,5 @@
+3 W/H, relative excess times n, tilted ratio at t=1 0.2552861009 0.2786082925 2.191900601
+6 W/H, relative excess times n, tilted ratio at t=1 0.2495987704 0.2405549202 2.081256887
+12 W/H, relative excess times n, tilted ratio at t=1 0.2469772893 0.2295787772 2.038501779
+24 W/H, relative excess times n, tilted ratio at t=1 0.24568867 0.2250394025 2.018810057
+36 W/H, relative excess times n, tilted ratio at t=1 0.2452609617 0.2236351053 2.012449015

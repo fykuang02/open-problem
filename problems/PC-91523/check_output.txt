@@ -1,0 +1,1 @@
+Field cutoff magnitude < 5.807, coupling K > 2.5, 3 exp(-K/2) < 1.

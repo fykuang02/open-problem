@@ -1,0 +1,2 @@
+scale 100000000 bins 2048 clear lower numerator 49250839
+survival upper numerator 39660970 denominator 100000000

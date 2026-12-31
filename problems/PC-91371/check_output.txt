@@ -1,0 +1,2 @@
+nonnegative sign strings at length 14 3432
+winding-one corner perturbations 4096

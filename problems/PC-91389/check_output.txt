@@ -1,0 +1,3 @@
+deficit 79/128 boundary constants 433/128 19/6 24/7
+lower correction / log(2) 2/7
+bond excess coefficient / log(2) 5/56

@@ -1,0 +1,2 @@
+Mean lower bound, rounded down to 9 places: 1.00055266
+Gap coefficient: 2.70. No onset dimension asserted.

@@ -1,0 +1,3 @@
+3 circuits 3 winding 3 max deviation energy/length 0.301687
+5 circuits 7 winding 4 max deviation energy/length 0.315068
+7 circuits 6 winding 3 max deviation energy/length 0.31084

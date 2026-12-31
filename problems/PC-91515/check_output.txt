@@ -1,0 +1,3 @@
+3 distinct encoded walks 36 wall coefficients [2, 10, 6, 1]
+7 distinct encoded walks 2172 wall coefficients [2, 98, 250, 270, 190, 74, 14, 1]
+9 distinct encoded walks 16268 wall coefficients [2, 266, 1126, 1578, 1514, 1074, 490, 130, 18, 1]

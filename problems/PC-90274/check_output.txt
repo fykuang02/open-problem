@@ -1,0 +1,3 @@
+kernel residual bound positive, density 3027/10000
+states, arcs 58184 1330964
+power, zero coordinates, upper bound 24 10154 11717/500

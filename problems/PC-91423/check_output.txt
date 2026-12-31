@@ -1,0 +1,3 @@
+halfway lower 0.09915915783504993
+halfway lower 0.09985311498125492
+lower with outward rounding 0.19825410442840533

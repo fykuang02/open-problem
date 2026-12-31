@@ -1,0 +1,2 @@
+forest count exceeds encoding bound for side 200
+rotor counts checked 404 domino forests 625

@@ -1,0 +1,5 @@
+4 finite part 0.1752429622  error 2.081e-02
+8 finite part 0.1557333284  error 1.302e-03
+12 finite part 0.1545127097  error 8.138e-05
+16 finite part 0.1544364161  error 5.086e-06
+20 finite part 0.1544316477  error 3.179e-07
