@@ -1,0 +1,5 @@
+2 basic cells, 0 ordered distant pairs covered exactly once
+3 basic cells, 2 ordered distant pairs covered exactly once
+11 basic cells, 90 ordered distant pairs covered exactly once
+33 basic cells, 992 ordered distant pairs covered exactly once
+85 basic cells, 6972 ordered distant pairs covered exactly once

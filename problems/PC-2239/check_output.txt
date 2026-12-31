@@ -1,0 +1,3 @@
+g2=0.9, approximate loss counter -0.02690424
+g2=1.0, approximate loss counter 0.00000000
+g2=1.1, approximate loss counter 0.02195683

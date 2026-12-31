@@ -1,0 +1,1 @@
+Slope inequality, partial sum bound and exponent checks passed.

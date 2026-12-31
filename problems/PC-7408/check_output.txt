@@ -1,0 +1,6 @@
+spacing 2 corner inputs tested 64
+spacing 3 corner inputs tested 128
+spacing 4 corner inputs tested 256
+spacing 5 corner inputs tested 512
+spacing 6 corner inputs tested 1024
+Unforced equation and endpoint translations passed.

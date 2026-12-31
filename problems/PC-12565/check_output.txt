@@ -1,0 +1,1 @@
+Killed walk at five radii, logarithmic powers and adapted tail sign passed.

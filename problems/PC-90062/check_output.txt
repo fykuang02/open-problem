@@ -1,0 +1,5 @@
+M 2 orthogonality and domination checked through order 9
+M 4 orthogonality and domination checked through order 9
+M 9 orthogonality and domination checked through order 9
+M 16 orthogonality and domination checked through order 9
+M 257 orthogonality and domination checked through order 9

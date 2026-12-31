@@ -1,0 +1,1 @@
+Scale, detuning, shifted-box and iteration inequalities passed.

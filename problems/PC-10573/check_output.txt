@@ -1,0 +1,5 @@
+N 32 max observed displacement error 0.0158784
+N 64 max observed displacement error 0.0079279
+N 128 max observed displacement error 0.0039625
+N 256 max observed displacement error 0.0019811
+N 512 max observed displacement error 0.0009905

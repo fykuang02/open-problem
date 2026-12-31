@@ -1,0 +1,2 @@
+Exact assignment algebra passed at n = 3
+Exact assignment algebra passed at n = 4

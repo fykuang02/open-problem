@@ -1,0 +1,3 @@
+Critical root bracket: 640847/1000000 40053/62500
+Fixed point bracket: 312119/500000 312121/500000
+Derivative lower and upper, decimal display: 0.227957475606048 0.22796838665874827
