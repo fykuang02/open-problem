@@ -1,0 +1,6 @@
+alpha   fixed tilt    varying tilt    (scaled norms)
+100 0.39359435 0.49750139
+10000 0.04920688 0.49997500
+1000000 0.00493303 0.49999975
+100000000 0.00049332 0.50000000
+PASS constrained moment systems

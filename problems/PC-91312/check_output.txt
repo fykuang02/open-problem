@@ -1,0 +1,3 @@
+minimum phase multiplier enclosure 1.1766074708599745
+cost lower enclosure 0.6581007044258114
+PASS rational phase and cost estimates

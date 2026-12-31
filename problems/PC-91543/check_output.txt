@@ -1,0 +1,6 @@
+Entropy, drift and small variance tests passed
+passed .00072 .001 .086 53
+passed .001 .0025 .0161 23
+passed .0025 .00325 .01129 11
+passed .00325 .004 .014 9
+passed .004 .0055 .020 7

@@ -1,0 +1,2 @@
+PASS rational scale margins and buffered axial pairs: 1224
+collisions when omitting final axial step: 429

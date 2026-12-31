@@ -1,0 +1,8 @@
+k=3 scaled angular remainder 0.560521
+k=4 scaled angular remainder 0.566006
+k=5 scaled angular remainder 0.567563
+k=6 scaled angular remainder 0.568006
+k=7 scaled angular remainder 0.568139
+k=8 scaled angular remainder 0.568182
+k=9 scaled angular remainder 0.568198
+k=10 scaled angular remainder 0.568204

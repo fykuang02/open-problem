@@ -1,0 +1,7 @@
+N=1 depth sum=0
+N=2 depth sum=0
+N=7 depth sum=4
+N=19 depth sum=32
+N=80 depth sum=213
+N=1001 depth sum=4355
+unit segment, cumulative floor loss < 2 for N up to 4096

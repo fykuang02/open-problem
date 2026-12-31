@@ -1,0 +1,2 @@
+Exact mixed-term cancellation, Hessian test = -400.0
+Six support partitions verified

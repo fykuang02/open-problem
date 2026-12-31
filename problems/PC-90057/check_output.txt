@@ -1,0 +1,3 @@
+Ceiling of T^5 P f / w in millionths 32306
+Certified average above 1470276 millionths
+Dimension bound 140/1327

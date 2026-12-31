@@ -1,0 +1,9 @@
+A degrees 4 4
+B degrees 4 4
+delta tail degrees 4 4
+L degrees 13 13
+U degrees 13 13
+H2 degrees 8 8
+H3 degrees 8 8
+H4 degrees 8 8
+gap 814691/1225000 0.6650538775510204

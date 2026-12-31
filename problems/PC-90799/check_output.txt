@@ -1,0 +1,2 @@
+tangent intercept times 1e10, floor 190259962
+relative exchange loss times 1e10, ceiling 9999439727
