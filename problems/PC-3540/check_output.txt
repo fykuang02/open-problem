@@ -1,0 +1,2 @@
+exact route checks 96
+contour sum below 1/4

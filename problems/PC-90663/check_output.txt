@@ -1,0 +1,8 @@
+spin series multiplicities checked through order 24
+x -5 integral -2.5
+x -0.5 integral -0.25
+x 1 integral 0.5
+x 7 integral 3.5
+u 0 residual / j^2 0.39254
+u 0.3 residual / j^2 0.80143
+u 0.6 residual / j^2 2.45444

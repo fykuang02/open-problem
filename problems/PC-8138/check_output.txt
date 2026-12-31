@@ -1,0 +1,2 @@
+ratios at r=2: 69819/80000 800/1369 48000/50653 13661/13690 586483833/592000000
+uniform color moments verified for q=2,...,9

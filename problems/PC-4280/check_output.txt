@@ -1,0 +1,6 @@
+pairs 1 matched histories 1
+pairs 2 matched histories 3
+pairs 3 matched histories 15
+pairs 4 matched histories 105
+pairs 5 matched histories 945
+pairs 6 matched histories 10395

@@ -1,0 +1,6 @@
+3 1 log-odds slope 191238/855625 binary Fisher 0.405778
+3 2 log-odds slope 13718656/31163187 binary Fisher 0.827024
+3 3 log-odds slope 40/83 binary Fisher 0.945626
+4 1 log-odds slope 3739064/24314761 binary Fisher 0.284578
+4 2 log-odds slope 14620/38809 binary Fisher 0.721646
+4 3 log-odds slope 2022887016/4053486889 binary Fisher 1.006512

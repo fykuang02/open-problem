@@ -1,0 +1,2 @@
+5 particles. lower on actual full 0.418227 upper on reservation bound 0.24537
+6 particles. lower on actual full 0.387648 upper on reservation bound 0.248457

@@ -1,0 +1,2 @@
+120 displacements excluded, four local fields zero
+both local energy histograms 4 8 4, single-spin sums zero

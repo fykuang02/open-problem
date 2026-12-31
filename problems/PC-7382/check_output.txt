@@ -1,0 +1,5 @@
+2 best cut probability 1/2
+4 best cut probability 10641/22898
+6 best cut probability 12025/34322
+8 best cut probability 21929/103058
+interval determinant ratios checked

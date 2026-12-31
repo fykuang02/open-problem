@@ -1,0 +1,2 @@
+99 periods modulo reversal checked
+65536 weak-cut sign checks on two test bonds

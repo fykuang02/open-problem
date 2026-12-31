@@ -1,0 +1,3 @@
+R 317/100 ceilings in millionths for Bu,U2,U3,U4: 969412 62305 223892 543689
+R 3 ceilings in millionths for Bu,U2,U3,U4: 742028 26797 91172 208248
+R 27/8 ceilings in millionths for Bu,U2,U3,U4: 805175 41617 144668 338406

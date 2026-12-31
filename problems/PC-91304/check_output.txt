@@ -1,0 +1,4 @@
+Wronskian identity for degree 0
+Wronskian identity for degree 2
+Wronskian identity for degree 4
+rank difference checked

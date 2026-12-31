@@ -1,0 +1,8 @@
+7 -1 torus a,b -46008/40625 -36086736/66015625 cylinder a,b -45156/40625 -44807352/66015625 shift 852/40625 -8720616/66015625
+near-origin sign certified
+7 1 torus a,b -46008/40625 -101126736/66015625 cylinder a,b -45156/40625 -93587352/66015625 shift 852/40625 7539384/66015625
+near-origin sign certified
+boundary-sensitive quartic -5172224/8775 minus -256/225 times 1408/75
+boundary-sensitive quartic -5156864/8775 minus -256/225 times 3712/225
+8 0 torus a,b -256/225 -776704/658125 cylinder a,b -256/225 -776704/658125 shift 0 0 -551936/658125
+near-origin sign certified

@@ -2,14 +2,14 @@
 
 [English](README.md) · [按题号查找](INDEX.md) · [按学科浏览](FIELDS.md) · [历史版本](VERSIONS.md)
 
-本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1359 道题**，索引中已有 **945 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
+本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1379 道题**，索引中已有 **945 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
 
 | 学科 | 题目数 |
 |---|---:|
-| [统计物理](FIELDS.md#statistical-physics) | 543 |
-| [凝聚态物理](FIELDS.md#condensed-matter) | 210 |
-| [量子物理](FIELDS.md#quantum-physics) | 162 |
-| [数学物理](FIELDS.md#mathematical-physics) | 221 |
+| [统计物理](FIELDS.md#statistical-physics) | 558 |
+| [凝聚态物理](FIELDS.md#condensed-matter) | 212 |
+| [量子物理](FIELDS.md#quantum-physics) | 163 |
+| [数学物理](FIELDS.md#mathematical-physics) | 223 |
 | [量子信息](FIELDS.md#quantum-information) | 102 |
 | [非线性动力学](FIELDS.md#nonlinear-dynamics) | 30 |
 | [光学与光子学](FIELDS.md#optics-and-photonics) | 24 |

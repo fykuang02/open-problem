@@ -1,0 +1,3 @@
+n 128 minimum hits per five columns on offset grid 1
+n 512 minimum hits per five columns on offset grid 1
+n 2048 minimum hits per five columns on offset grid 1

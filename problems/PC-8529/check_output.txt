@@ -1,0 +1,2 @@
+(Fraction(5, 128), Fraction(21, 64)) (Fraction(-5, 128), Fraction(21, 64))
+strip exponent -9/500

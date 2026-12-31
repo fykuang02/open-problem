@@ -1,0 +1,10 @@
+3 norm * T / m^2 1.2440169
+9 norm * T / m^2 1.2700058
+21 norm * T / m^2 1.2726458
+48 norm * T / m^2 1.2731259
+3 delayed norm 45.0
+8 delayed norm 86912.0
+14 delayed norm 410963336.0
+3 exponential cardinal comparisons passed
+7 exponential cardinal comparisons passed
+15 exponential cardinal comparisons passed

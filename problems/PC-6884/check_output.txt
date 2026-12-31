@@ -1,0 +1,2 @@
+tested intervals 6561
+checked worst-case binomial majorants through 120 blocks
