@@ -1,0 +1,2 @@
+4 by 4 coverings, lozenges, maximum conflict degree 1920 48 28
+Exposure loss and actual loss 27567.778671 43364.662988

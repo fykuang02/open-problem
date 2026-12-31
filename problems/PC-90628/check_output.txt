@@ -1,0 +1,1 @@
+9 characters, 9 choices, equivariance and averaged two-bit bound passed

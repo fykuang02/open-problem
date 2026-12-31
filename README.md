@@ -4,7 +4,7 @@
 
 Research notes, proofs and reproducible calculations by [Feng-Yuan Kuang](https://github.com/fykuang02) and the contributors credited in the individual [Physics Commons](https://openrsi.foundation/openrsi-physics/) submissions.
 
-This collection covers **1199 problems** across eleven fields, with **799 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
+This collection covers **1219 problems** across eleven fields, with **799 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
 
 ## Find a result
 
@@ -12,12 +12,12 @@ Search the [index](INDEX.md) for a PC number or keyword. On GitHub you can also 
 
 | Field | Problems |
 |---|---:|
-| [Statistical physics](FIELDS.md#statistical-physics) | 469 |
-| [Condensed matter](FIELDS.md#condensed-matter) | 194 |
+| [Statistical physics](FIELDS.md#statistical-physics) | 475 |
+| [Condensed matter](FIELDS.md#condensed-matter) | 198 |
 | [Quantum physics](FIELDS.md#quantum-physics) | 148 |
-| [Mathematical physics](FIELDS.md#mathematical-physics) | 192 |
-| [Quantum information](FIELDS.md#quantum-information) | 82 |
-| [Nonlinear dynamics](FIELDS.md#nonlinear-dynamics) | 28 |
+| [Mathematical physics](FIELDS.md#mathematical-physics) | 198 |
+| [Quantum information](FIELDS.md#quantum-information) | 84 |
+| [Nonlinear dynamics](FIELDS.md#nonlinear-dynamics) | 30 |
 | [Optics & photonics](FIELDS.md#optics-and-photonics) | 20 |
 | [Atomic & molecular](FIELDS.md#atomic-and-molecular) | 26 |
 | [Fluid dynamics](FIELDS.md#fluid-dynamics) | 7 |

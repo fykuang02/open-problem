@@ -1,0 +1,5 @@
+6 8 inner and 11 outer incidences per translated bond
+8 8 inner and 11 outer incidences per translated bond
+10 8 inner and 11 outer incidences per translated bond
+12 8 inner and 11 outer incidences per translated bond
+weighted switch and prefactor passed

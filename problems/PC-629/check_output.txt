@@ -1,0 +1,7 @@
+64 maximum residual 0.0603253
+128 maximum residual 0.0308652
+256 maximum residual 0.0154513
+512 maximum residual 0.007783
+1 initial normalized lag 0.0574517425
+2 initial normalized lag 0.0012383195
+3 initial normalized lag 1.04692e-05

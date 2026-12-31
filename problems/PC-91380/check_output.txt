@@ -1,0 +1,6 @@
+odd orders 49 79 high degree count at least 11
+odd orders 39 91 high degree count at least 10
+cost surplus at order 143 retaining n-3: 154
+cost surplus at order 145 retaining n-3: 46
+minimum list 2 surplus through 459: 90
+regular case passed through 153, sparse regular case through 471

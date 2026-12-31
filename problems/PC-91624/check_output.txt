@@ -1,0 +1,3 @@
+K4 q=3, weight 1/4 log-weight response 126291072/116759929 pivotal lower bound 16512/16265
+K4 q=3, weight 1 log-weight response 1689/1628 pivotal lower bound 51/74
+K4 q=3, weight 7 log-weight response 2906889/78332330 pivotal lower bound 1059/37592

@@ -1,0 +1,2 @@
+Largest Schmidt weight upper bound: 50000000/63461561
+Entropy exceeds 0.51 nats

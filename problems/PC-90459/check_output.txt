@@ -1,0 +1,5 @@
+Half-steps 2 formal reflection words 9
+Half-steps 4 formal reflection words 81
+Half-steps 6 formal reflection words 729
+Half-steps 8 formal reflection words 6561
+Half-steps 10 formal reflection words 59049

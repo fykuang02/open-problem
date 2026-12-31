@@ -1,0 +1,2 @@
+Both parity grids passed for 19 sizes
+625 four-mode laws passed

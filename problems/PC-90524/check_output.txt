@@ -1,0 +1,2 @@
+block power -4/3 continuous mean power 8/3
+high-band group velocity and symbol checks passed

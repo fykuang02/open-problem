@@ -1,0 +1,2 @@
+power 2 free and energy coefficients without pi or v: 1/45 1/15
+power 4 free and energy coefficients without pi or v: 8/945 8/189

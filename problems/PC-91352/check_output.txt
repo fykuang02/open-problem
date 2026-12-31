@@ -1,0 +1,3 @@
+Length 3 ordered circular-interval pairs 144
+Length 5 ordered circular-interval pairs 900
+Length 7 ordered circular-interval pairs 3136

@@ -1,0 +1,5 @@
+Nonhook shapes through size 25 8970
+Order 2 permitted excess 2/7
+Order 3 permitted excess 3/13
+Order 5 permitted excess 5/31
+Order 7 permitted excess 7/57

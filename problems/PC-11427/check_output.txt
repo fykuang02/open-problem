@@ -1,0 +1,5 @@
+m 1 words 16
+m 2 words 256
+m 3 words 4096
+m 4 words 65536
+Disk example, d = 0.8 and d_g = 0.89498744

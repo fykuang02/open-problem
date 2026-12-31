@@ -1,0 +1,2 @@
+Exact finite interval tests: 1002
+Reinsertion tests passed
