@@ -1,0 +1,25 @@
+m = 1 orbits = 2
+m = 2 orbits = 4
+m = 3 orbits = 7
+m = 4 orbits = 12
+m = 5 orbits = 18
+m = 6 orbits = 27
+m = 7 orbits = 38
+m = 8 orbits = 53
+m = 9 orbits = 71
+m = 10 orbits = 94
+m = 11 orbits = 121
+m = 12 orbits = 155
+m = 13 orbits = 194
+m = 14 orbits = 241
+m = 15 orbits = 295
+m = 16 orbits = 359
+m = 17 orbits = 431
+m = 18 orbits = 515
+m = 19 orbits = 609
+m = 20 orbits = 717
+m = 21 orbits = 837
+m = 22 orbits = 973
+m = 23 orbits = 1123
+strict row inequalities: 26551
+m1 = 109395/65536 m2 = 9/2 I upper = 3601738123/65536000000

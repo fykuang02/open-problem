@@ -1,0 +1,2 @@
+matching tests 3032 minimum mismatches [(1, 2), (2, 4), (3, 8)]
+qubit exclusion cutoff in (0.415,0.416)

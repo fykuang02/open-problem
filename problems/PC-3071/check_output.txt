@@ -1,0 +1,5 @@
+normalized budget 0.02791581 transport 0.06526534
+half lengths 0.21168486 0.15745438 0.13086076
+short gap 0.010 dual loss 0.00018225 floor 0.00009110
+short gap 0.030 dual loss 0.00164382 floor 0.00081989
+short gap 0.070 dual loss 0.00904850 floor 0.00446385

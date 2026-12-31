@@ -1,0 +1,3 @@
+wired/free likelihood extremes 1093/3829 1093/189
+scaling dimension 1/2 pressure power 4/3 tail power 4
+scaling dimension 4/5 pressure power 5/3 tail power 5/2

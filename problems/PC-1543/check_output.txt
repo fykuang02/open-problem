@@ -1,0 +1,2 @@
+det(I-M) -103320243/14025517307
+local list instances 100548 minimum expected missing count 1/3

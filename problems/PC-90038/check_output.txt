@@ -1,0 +1,4 @@
+endpoint slack at least 1639/2540000
+endpoint slack at least 274063803271224967/7937500000000000000
+endpoint slack at least 4116090534634447/437500000000000000
+universal factor < 1.13879

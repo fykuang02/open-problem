@@ -1,0 +1,3 @@
+terminal overlap 0 path 0 with extra terminal factor 0
+terminal overlap -3/5 path -3/80 with extra terminal factor 9/400
+terminal overlap 1 path 1/16 with extra terminal factor 1/16

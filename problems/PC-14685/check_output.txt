@@ -1,0 +1,7 @@
+period 3 min commutator weight 8 max cross coefficient 2
+period 4 min commutator weight 8 max cross coefficient 2
+period 5 min commutator weight 8 max cross coefficient 2
+period 6 min commutator weight 8 max cross coefficient 2
+period 7 min commutator weight 8 max cross coefficient 2
+period 8 min commutator weight 8 max cross coefficient 2
+upper edge-decision error at stated tolerance 7/32

@@ -1,0 +1,2 @@
+integer inclusions and extension lengths passed m=8..100000
+model sequence passed through n=600

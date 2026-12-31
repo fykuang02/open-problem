@@ -1,0 +1,3 @@
+period 10 all shifts satisfy singleton identity and two-layer bound
+period 38 all shifts satisfy singleton identity and two-layer bound
+period 106 all shifts satisfy singleton identity and two-layer bound

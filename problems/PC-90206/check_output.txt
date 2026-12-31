@@ -1,0 +1,4 @@
+27 slice tests passed
+velocity exponent 1/4 tail exponent 0
+velocity exponent 3/10 tail exponent 1/10
+velocity exponent 1/3 tail exponent 1/6

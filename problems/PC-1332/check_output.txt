@@ -1,0 +1,4 @@
+open lower constant 0.0002497589
+R 20 magnitude 0.013155998 limit 0.014574144
+R 60 magnitude 0.014092730 limit 0.014574144
+R 180 magnitude 0.014412698 limit 0.014574144

@@ -1,0 +1,6 @@
+d=1, alpha=1/2 cell subdivision passed
+labeled trees 16 negative star terms 4
+0.1 scaled fourth coefficient -3.4726446
+0.05 scaled fourth coefficient -3.7190418
+0.01 scaled fourth coefficient -3.9407921
+binary coincident fourth cumulant -2.0

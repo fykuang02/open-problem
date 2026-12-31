@@ -1,0 +1,4 @@
+walk ratio 1/7 threshold at zero 1/25 Bernoulli cosine -17/49
+walk ratio 1/3 threshold at zero 1/5 Bernoulli cosine -1/9
+walk ratio 2/3 threshold at zero 8/13 Bernoulli cosine 7/18
+walk ratio 9/10 threshold at zero 162/181 Bernoulli cosine 161/200
