@@ -1,0 +1,5 @@
+M 1 verified through t = 4
+M 2 verified through t = 6
+M 4 verified through t = 10
+M 7 verified through t = 16
+Spin projection inequality verified for 0 <= ell <= 400

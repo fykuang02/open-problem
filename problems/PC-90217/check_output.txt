@@ -1,0 +1,8 @@
+depth 0 block probability 1
+heterogeneous error bound passed
+depth 1 block probability 240766/243791
+heterogeneous error bound passed
+depth 2 block probability 236268/243791
+heterogeneous error bound passed
+depth 3 block probability 207368/243791
+heterogeneous error bound passed

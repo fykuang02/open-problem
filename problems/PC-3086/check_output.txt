@@ -1,0 +1,4 @@
+2 6 Bessel / steepest descent 0.957076665
+5 15 Bessel / steepest descent 0.980320413
+10 30 Bessel / steepest descent 0.989569960
+20 60 Bessel / steepest descent 0.994610077

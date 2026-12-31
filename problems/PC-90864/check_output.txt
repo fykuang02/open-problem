@@ -1,0 +1,3 @@
+upper comparison margin 20600048089/9820569600000
+lower comparison denominator 349409/784
+Momentum averages passed for 5 through 29.

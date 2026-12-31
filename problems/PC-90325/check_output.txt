@@ -1,0 +1,1 @@
+trees 39 rank 6 all root differences exact, min weight 0.025628420

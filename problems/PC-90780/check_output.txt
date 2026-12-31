@@ -1,0 +1,8 @@
+uniform improvement of term inside square exceeds 8
+Gamma=1, a=1/2, u, cap, current bound 0 1.0 0.9272952180016122
+Gamma=1, a=1/2, u, cap, current bound 10 0.9999999008082925 0.9272952053749807
+Gamma=1, a=1/2, u, cap, current bound 10000 0.9520642136839427 0.9208058758993214
+Gamma=1, a=1/2, u, cap, current bound 1000000 0.0917146836759664 0.2548537626089107
+a, lower bound on D-eta^2-a^2 0.25 0.7558777914348584
+a, lower bound on D-eta^2-a^2 3.0 0.409185394397975
+a, lower bound on D-eta^2-a^2 1000.0 0.408277823480365

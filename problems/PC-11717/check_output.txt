@@ -1,0 +1,5 @@
+R 4096 old and new dimensions 32771 9473 eta 6.03622e-11
+R 6561 old and new dimensions 52491 14743 eta 1.34444e-13
+R 20736 old and new dimensions 165891 44353 eta 4.81522e-22
+R 160000 old and new dimensions 1280003 328001 eta 1.34326e-46
+R 2560000 old and new dimensions 20480003 5152001 eta 7.26733e-113

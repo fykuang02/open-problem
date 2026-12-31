@@ -1,0 +1,6 @@
+mixture and arcsine means -0.0000000 -0.0000000
+mixture and arcsine means 0.1562500 0.5000000
+mixture and arcsine means 0.0018158 0.0542394
+tail and upper bound 0.000000 0.361338
+tail and upper bound 0.003450 0.630170
+tail and upper bound 0.008050 0.819331

@@ -1,0 +1,3 @@
+p 1 strip checks 144
+p 3/2 strip checks 83
+p 2 strip checks 52

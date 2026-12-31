@@ -1,0 +1,5 @@
+Boolean inversion and majorant checked for list lengths 1 through 10
+delta 1/2 shell radius cap 31
+delta 1/5 shell radius cap 85
+delta 1/10 shell radius cap 187
+delta 1/25 shell radius cap 534

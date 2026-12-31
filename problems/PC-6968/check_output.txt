@@ -1,0 +1,2 @@
+path flag enumeration and deletion agree through length 10
+deletion slack checked for D=1,...,8

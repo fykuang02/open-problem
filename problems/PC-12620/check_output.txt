@@ -1,0 +1,12 @@
+n 1 L 2 alias fraction 0 E M4 4/5
+n 1 L 3 alias fraction 1/7 E M4 44/35
+n 1 L 4 alias fraction 1/5 E M4 36/25
+n 1 L 5 alias fraction 7/31 E M4 236/155
+n 2 L 4 alias fraction 0 E M4 48/35
+n 2 L 5 alias fraction 1/31 E M4 400/217
+n 2 L 6 alias fraction 1/21 E M4 304/147
+n 2 L 7 alias fraction 7/127 E M4 1936/889
+n 3 L 6 alias fraction 0 E M4 64/33
+n 3 L 7 alias fraction 1/127 E M4 3392/1397
+n 3 L 8 alias fraction 1/85 E M4 2496/935
+n 3 L 9 alias fraction 1/73 E M4 2240/803
