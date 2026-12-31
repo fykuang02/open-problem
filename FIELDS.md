@@ -224,7 +224,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-10873](problems/PC-10873/README.md) | Shared even powers at all temperatures and a size-independent criterion on Heisenberg strips | [#12246](https://github.com/OpenRSI-Foundation/physics-commons/issues/12246) |
 | [PC-10880](problems/PC-10880/README.md) | Weak-disorder comparison through a two-copy partition function | Prepared |
 | [PC-10886](problems/PC-10886/README.md) | Exact-arithmetic interval 0.2167670640 &lt; K_c &lt; 0.2293891806 for 3D Ising Track 2 | [#5089](https://github.com/OpenRSI-Foundation/physics-commons/issues/5089) |
-| [PC-10886 B2](problems/PC-10886/conditional-spin/README.md) | Critical plane and volume magnetization under exact moderate-deviation conditioning | Prepared |
+| [PC-10886 B2](problems/PC-10886/conditional-spin/README.md) | Critical plane and volume magnetization under exact moderate-deviation conditioning | [#15948](https://github.com/OpenRSI-Foundation/physics-commons/issues/15948) |
 | [PC-10886 B4](problems/PC-10886/joint-fields/README.md) | Conditional joint spin and energy scaling, thermal pressure and spatial large deviations | [#14658](https://github.com/OpenRSI-Foundation/physics-commons/issues/14658) |
 | [PC-10888](problems/PC-10888/README.md) | Uniform two-point fusion through the Sine-beta transition | [#15059](https://github.com/OpenRSI-Foundation/physics-commons/issues/15059) |
 | [PC-10889](problems/PC-10889/README.md) | A second-order impurity expansion from translated Jacobi densities | [#15041](https://github.com/OpenRSI-Foundation/physics-commons/issues/15041) |
@@ -253,7 +253,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-12293](problems/PC-12293/README.md) | A smooth-domain counterexample and the universal free-end cylinder term | [#5063](https://github.com/OpenRSI-Foundation/physics-commons/issues/5063) |
 | [PC-12295](problems/PC-12295/README.md) | The full torus shape term from the critical plane interaction | [#5065](https://github.com/OpenRSI-Foundation/physics-commons/issues/5065) |
 | [PC-12299](problems/PC-12299/README.md) | The magnetic scaling field and equation of state for weakly nonplanar Ising spins | [#5066](https://github.com/OpenRSI-Foundation/physics-commons/issues/5066) |
-| [PC-12300](problems/PC-12300/README.md) | Anti-concentration of a tilted Ising interface and the leading bubble correction in pinned boxes | Prepared |
+| [PC-12300](problems/PC-12300/README.md) | Anti-concentration of a tilted Ising interface and the leading bubble correction in pinned boxes | [#15947](https://github.com/OpenRSI-Foundation/physics-commons/issues/15947) |
 | [PC-12303](problems/PC-12303/README.md) | The universal pi/6 pressure correction for weakly aligning square dimers | [#5064](https://github.com/OpenRSI-Foundation/physics-commons/issues/5064) |
 | [PC-12342](problems/PC-12342/README.md) | Polylogarithmic thermal mutual information with extensive classical controls | [#5502](https://github.com/OpenRSI-Foundation/physics-commons/issues/5502) |
 | [PC-12374](problems/PC-12374/README.md) | An 18-observable thermalization test and the exact cutoff for local stationarity constraints | [#7527](https://github.com/OpenRSI-Foundation/physics-commons/issues/7527) |
@@ -271,7 +271,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-13161](problems/PC-13161/README.md) | One-period invariance and low-temperature classification under a surface-order deficit | [#14655](https://github.com/OpenRSI-Foundation/physics-commons/issues/14655) |
 | [PC-13163](problems/PC-13163/README.md) | A sharp planar window bound from the critical inverse temperature up to log 2 | [Original #8769](https://github.com/OpenRSI-Foundation/physics-commons/issues/8769) |
 | [PC-13164](problems/PC-13164/README.md) | A necessary length scale for residual anisotropy in a three-layer Ising free energy | [Original #8940](https://github.com/OpenRSI-Foundation/physics-commons/issues/8940) |
-| [PC-13165](problems/PC-13165/README.md) | An anisotropic rate for large excursions of a curved Ising separator | Prepared |
+| [PC-13165](problems/PC-13165/README.md) | An anisotropic rate for large excursions of a curved Ising separator | [#15946](https://github.com/OpenRSI-Foundation/physics-commons/issues/15946) |
 | [PC-13166](problems/PC-13166/README.md) | Every ordered Potts mixture using only genuine spins and single-site holes on one ray | [#15046](https://github.com/OpenRSI-Foundation/physics-commons/issues/15046) |
 | [PC-13168](problems/PC-13168/README.md) | A low-temperature bound on the sharp simplex constant and a restricted lower bound | Prepared |
 | [PC-13169](problems/PC-13169/README.md) | Exponential localization of low-temperature minima and a monotone angular interval | Prepared |
@@ -389,7 +389,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-90688](problems/PC-90688/README.md) | Energy lower bounds and quantitative rotation with explicit spin-limit inputs | [#14657](https://github.com/OpenRSI-Foundation/physics-commons/issues/14657) |
 | [PC-90691](problems/PC-90691/README.md) | Double-reflection threshold projection and fixed-probe spectral mass under a conformal spin limit | [#14659](https://github.com/OpenRSI-Foundation/physics-commons/issues/14659) |
 | [PC-90692](problems/PC-90692/README.md) | Simple-cubic critical coupling from a four-site lower certificate and a conditional upper continuation | [#14660](https://github.com/OpenRSI-Foundation/physics-commons/issues/14660) |
-| [PC-90693](problems/PC-90693/README.md) | Higher Ising responses and a sharp quadratic Lee–Yang edge constraint on finite graphs | Prepared |
+| [PC-90693](problems/PC-90693/README.md) | Higher Ising responses and a sharp quadratic Lee–Yang edge constraint on finite graphs | [#15945](https://github.com/OpenRSI-Foundation/physics-commons/issues/15945) |
 | [PC-90702](problems/PC-90702/README.md) | A growing-window thermodynamic limit for the microcanonical hard-point current | [#7538](https://github.com/OpenRSI-Foundation/physics-commons/issues/7538) |
 | [PC-90703](problems/PC-90703/README.md) | Ground-state control on growing boxes and the fourth-order magnetization | Prepared |
 | [PC-90704](problems/PC-90704/README.md) | A tree formula at zero temperature and bounds uniform in the cold regime | Prepared |

@@ -618,7 +618,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-10873](problems/PC-10873/README.md) | Statistical physics | Shared even powers at all temperatures and a size-independent criterion on Heisenberg strips | [#12246](https://github.com/OpenRSI-Foundation/physics-commons/issues/12246) |
 | [PC-10880](problems/PC-10880/README.md) | Statistical physics | Weak-disorder comparison through a two-copy partition function | Prepared |
 | [PC-10886](problems/PC-10886/README.md) | Statistical physics | Exact-arithmetic interval 0.2167670640 &lt; K_c &lt; 0.2293891806 for 3D Ising Track 2 | [#5089](https://github.com/OpenRSI-Foundation/physics-commons/issues/5089) |
-| [PC-10886 B2](problems/PC-10886/conditional-spin/README.md) | Statistical physics | Critical plane and volume magnetization under exact moderate-deviation conditioning | Prepared |
+| [PC-10886 B2](problems/PC-10886/conditional-spin/README.md) | Statistical physics | Critical plane and volume magnetization under exact moderate-deviation conditioning | [#15948](https://github.com/OpenRSI-Foundation/physics-commons/issues/15948) |
 | [PC-10886 B4](problems/PC-10886/joint-fields/README.md) | Statistical physics | Conditional joint spin and energy scaling, thermal pressure and spatial large deviations | [#14658](https://github.com/OpenRSI-Foundation/physics-commons/issues/14658) |
 | [PC-10887](problems/PC-10887/README.md) | Mathematical physics | A one-sided velocity-shell criterion for hard-sphere energy conservation | Prepared |
 | [PC-10888](problems/PC-10888/README.md) | Statistical physics | Uniform two-point fusion through the Sine-beta transition | [#15059](https://github.com/OpenRSI-Foundation/physics-commons/issues/15059) |
@@ -679,7 +679,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-12293](problems/PC-12293/README.md) | Statistical physics | A smooth-domain counterexample and the universal free-end cylinder term | [#5063](https://github.com/OpenRSI-Foundation/physics-commons/issues/5063) |
 | [PC-12295](problems/PC-12295/README.md) | Statistical physics | The full torus shape term from the critical plane interaction | [#5065](https://github.com/OpenRSI-Foundation/physics-commons/issues/5065) |
 | [PC-12299](problems/PC-12299/README.md) | Statistical physics | The magnetic scaling field and equation of state for weakly nonplanar Ising spins | [#5066](https://github.com/OpenRSI-Foundation/physics-commons/issues/5066) |
-| [PC-12300](problems/PC-12300/README.md) | Statistical physics | Anti-concentration of a tilted Ising interface and the leading bubble correction in pinned boxes | Prepared |
+| [PC-12300](problems/PC-12300/README.md) | Statistical physics | Anti-concentration of a tilted Ising interface and the leading bubble correction in pinned boxes | [#15947](https://github.com/OpenRSI-Foundation/physics-commons/issues/15947) |
 | [PC-12303](problems/PC-12303/README.md) | Statistical physics | The universal pi/6 pressure correction for weakly aligning square dimers | [#5064](https://github.com/OpenRSI-Foundation/physics-commons/issues/5064) |
 | [PC-12328](problems/PC-12328/README.md) | Mathematical physics | A quantitative obstruction from weakly coupled block eigenmodes | Prepared |
 | [PC-12342](problems/PC-12342/README.md) | Statistical physics | Polylogarithmic thermal mutual information with extensive classical controls | [#5502](https://github.com/OpenRSI-Foundation/physics-commons/issues/5502) |
@@ -711,7 +711,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-13161](problems/PC-13161/README.md) | Statistical physics | One-period invariance and low-temperature classification under a surface-order deficit | [#14655](https://github.com/OpenRSI-Foundation/physics-commons/issues/14655) |
 | [PC-13163](problems/PC-13163/README.md) | Statistical physics | A sharp planar window bound from the critical inverse temperature up to log 2 | [Original #8769](https://github.com/OpenRSI-Foundation/physics-commons/issues/8769) |
 | [PC-13164](problems/PC-13164/README.md) | Statistical physics | A necessary length scale for residual anisotropy in a three-layer Ising free energy | [Original #8940](https://github.com/OpenRSI-Foundation/physics-commons/issues/8940) |
-| [PC-13165](problems/PC-13165/README.md) | Statistical physics | An anisotropic rate for large excursions of a curved Ising separator | Prepared |
+| [PC-13165](problems/PC-13165/README.md) | Statistical physics | An anisotropic rate for large excursions of a curved Ising separator | [#15946](https://github.com/OpenRSI-Foundation/physics-commons/issues/15946) |
 | [PC-13166](problems/PC-13166/README.md) | Statistical physics | Every ordered Potts mixture using only genuine spins and single-site holes on one ray | [#15046](https://github.com/OpenRSI-Foundation/physics-commons/issues/15046) |
 | [PC-13168](problems/PC-13168/README.md) | Statistical physics | A low-temperature bound on the sharp simplex constant and a restricted lower bound | Prepared |
 | [PC-13169](problems/PC-13169/README.md) | Statistical physics | Exponential localization of low-temperature minima and a monotone angular interval | Prepared |
@@ -1015,7 +1015,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90688](problems/PC-90688/README.md) | Statistical physics | Energy lower bounds and quantitative rotation with explicit spin-limit inputs | [#14657](https://github.com/OpenRSI-Foundation/physics-commons/issues/14657) |
 | [PC-90691](problems/PC-90691/README.md) | Statistical physics | Double-reflection threshold projection and fixed-probe spectral mass under a conformal spin limit | [#14659](https://github.com/OpenRSI-Foundation/physics-commons/issues/14659) |
 | [PC-90692](problems/PC-90692/README.md) | Statistical physics | Simple-cubic critical coupling from a four-site lower certificate and a conditional upper continuation | [#14660](https://github.com/OpenRSI-Foundation/physics-commons/issues/14660) |
-| [PC-90693](problems/PC-90693/README.md) | Statistical physics | Higher Ising responses and a sharp quadratic Lee–Yang edge constraint on finite graphs | Prepared |
+| [PC-90693](problems/PC-90693/README.md) | Statistical physics | Higher Ising responses and a sharp quadratic Lee–Yang edge constraint on finite graphs | [#15945](https://github.com/OpenRSI-Foundation/physics-commons/issues/15945) |
 | [PC-90697](problems/PC-90697/README.md) | Mathematical physics | Removing the single radial well and curvature restrictions in the Gaussian-tail return test | [#15936](https://github.com/OpenRSI-Foundation/physics-commons/issues/15936) |
 | [PC-90702](problems/PC-90702/README.md) | Statistical physics | A growing-window thermodynamic limit for the microcanonical hard-point current | [#7538](https://github.com/OpenRSI-Foundation/physics-commons/issues/7538) |
 | [PC-90703](problems/PC-90703/README.md) | Statistical physics | Ground-state control on growing boxes and the fourth-order magnetization | Prepared |
