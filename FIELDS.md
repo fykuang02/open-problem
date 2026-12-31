@@ -735,7 +735,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91274](problems/PC-91274/README.md) | Varying the phonon frequency raises the averaged threshold-excess bound to 3s/(2C) | [#13681](https://github.com/OpenRSI-Foundation/physics-commons/issues/13681) |
 | [PC-91282](problems/PC-91282/README.md) | Independent occupation rounding excludes all matrix quadratics for the Hubbard chain | [#15932](https://github.com/OpenRSI-Foundation/physics-commons/issues/15932) |
 | [PC-91322](problems/PC-91322/README.md) | Fermi pressure for ordered magnon pairs and an explicit contact error in the full chain | [#13677](https://github.com/OpenRSI-Foundation/physics-commons/issues/13677) |
-| [PC-91361 · chain note](problems/PC-91361/README.md) | A sharp susceptibility test for possible reentry | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
+| [PC-91361 · chain note](problems/PC-91361/README.md) | A microscopic susceptibility floor for the interacting Kitaev chain | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91370](problems/PC-91370/README.md) | Linear energy barrier between opposite quarter-flux ground states | Research note |
 | [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | 34 layers and an improved interface bound of 132.56 | [New estimate](problems/PC-91412/stronger-20261231/README.md) |
 | [PC-91574](problems/PC-91574/README.md) | Residue and Bessel bounds for Josephson critical-current ambiguity | Research note |
@@ -1126,7 +1126,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-7729](problems/PC-7729/README.md) | A polynomial algorithm using one interval at a time | Prepared |
 | [PC-7731](problems/PC-7731/README.md) | One-sided algebra growth controls the intermediate Euler sweeps of thermal MPS preparation | [#6558](https://github.com/OpenRSI-Foundation/physics-commons/issues/6558) |
 | [PC-7732](problems/PC-7732/README.md) | One entropy budget for an entire routed PEPS, with a separation for every low-load layout | Prepared |
-| [PC-8234 · chain note](problems/PC-8234/README.md) | Revivals uniform over a stretched exponential number of returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
+| [PC-8234 · chain note](problems/PC-8234/README.md) | Uniform triunitary revivals through exponentially many returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
 | [PC-8324](problems/PC-8324/README.md) | Static qubit paths with equivalent bonds and times from linear to exponential | [#6097](https://github.com/OpenRSI-Foundation/physics-commons/issues/6097) |
 | [PC-8342](problems/PC-8342/README.md) | An off-path measured circuit and an exponential spatial transfer obstruction | [#6440](https://github.com/OpenRSI-Foundation/physics-commons/issues/6440) |
 | [PC-8343](problems/PC-8343/README.md) | A third-moment threshold for a Born-weighted boundary ancilla | [#5631](https://github.com/OpenRSI-Foundation/physics-commons/issues/5631) |

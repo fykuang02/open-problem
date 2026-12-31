@@ -1,0 +1,2 @@
+trace 47/25 cosine of double half-turn -7/25
+trace -17/25 cosine of double half-turn -7/25

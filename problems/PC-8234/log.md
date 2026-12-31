@@ -9,3 +9,9 @@
 依赖已有精确旋转归约。
 
 配套算例只核对正文注明的步骤。推导的适用条件、使用的前人成果和未解部分以正文为准。
+
+## 31 December 2026, evening revision (UTC+8)
+
+I compared the exact walk identity (6) in #7464 to Theorem 1.4 of He and de Saxcé after the reviewer suggested it. The one-step difference law is insufficient. I used the fixed-length density argument and checked the adjoint action, power, evaluation loss and uniform exponent. Fraction arithmetic reconstructs the two rotations and the witnesses at length two.
+
+Run python -IB -X utf8 check.py from this folder. [Output](check_output.txt). The redacted work summary does not include a full session trajectory.
