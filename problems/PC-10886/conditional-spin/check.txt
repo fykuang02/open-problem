@@ -1,0 +1,10 @@
+cube d=2: 5 totals, tilt invariance and lattice projection OK
+cube d=3: 9 totals, tilt invariance and lattice projection OK
+hypergeometric bridge: covariance and n/(n-1) correction exact
+integrated saddle coefficients {(0, 0, 0): Fraction(1, 1), (0, 1, 0): Fraction(1, 8), (2, 0, 0): Fraction(-5, 24)}
+n=  32   n*(ratio-1)=-0.35890666   n^2*residual= 0.07054258
+n=  64   n*(ratio-1)=-0.36005023   n^2*residual= 0.06789637
+n= 128   n*(ratio-1)=-0.36059116   n^2*residual= 0.06655359
+n= 256   n*(ratio-1)=-0.36085377   n^2*residual= 0.06587824
+n= 512   n*(ratio-1)=-0.36098310   n^2*residual= 0.06553969
+n=1024   n*(ratio-1)=-0.36104727   n^2*residual= 0.06537022

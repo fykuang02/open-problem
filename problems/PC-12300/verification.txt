@@ -1,0 +1,8 @@
+Run in this directory with Python 3 and assertions enabled
+python -B verify.py
+
+{'split_grid_sites': 81, 'spin_configurations': 4096, 'connected_sheets': 4080, 'ground_states': 55, 'ground_diagonal_lines': 2640, 'injections_axis_1': 82, 'max_simultaneous_insertions': 3, 'injections_axis_2': 151, 'injections_axis_3': 602, 'ordered_sheet_pairs': 16646400, 'coincident_good_columns': 125882904, 'coincident_regular_vertices': 313307764}
+bubble coefficient 5.129914576719571
+insertion lower coefficient 0.17395506940401465
+
+The 12 toggled spins occupy two by two columns and three successive diagonal levels of a side-four sheared period cell. The sum of squared hit counts covers all ordered pairs of connected samples, including self pairs. All masks receive equal checking weight. No model expectation is estimated by these finite checks. Floating-point constants are secondary arithmetic checks, with exact formulas and sign arguments in README.md.

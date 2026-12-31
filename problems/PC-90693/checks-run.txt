@@ -1,0 +1,17 @@
+$ python -I -B verify.py
+Fourier derivative constants through n=11 and quadratic tail pass
+Tail, comparison, and elementary bonus coefficient checks pass
+V=4, E=0, A=4 passes n=3,...,16
+V=2, E=1, A=13/3 passes n=3,...,16
+V=3, E=3, A=7756/1849 passes n=3,...,16
+V=5, E=2, A=4161772/891075 passes n=3,...,16
+V=6, E=6, A=42172819/9591409 passes n=3,...,16
+V=8, E=12, A=252299471635/53746664403 passes n=3,...,16
+
+$ python -I -B check_edge.py
+labelled, distinct, order-laws, nontrivial, nlast 729 66 924 910 16
+min certified nontrivial relative H excess, edge ratio and f excess 0.0013096823482553848 4.674778878545909 0.005341099736752721
+2 - crude bound = 38167/6713280 0.005685298393631727
+
+$ python -I -B opt.py
+Binomial identity and 40 optimized comparisons pass

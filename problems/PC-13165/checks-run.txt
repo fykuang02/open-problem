@@ -1,0 +1,9 @@
+$ python -I -B verify.py
+constants and 4 by 4 face masks passed
+corner (2, 2, 2) nontrivial fillings 16
+left (3, 2, 2) histories 175 strict comparisons 159
+left (4, 2, 2) histories 1976 strict comparisons 1801
+
+$ python -I -B recheck.py
+175 histories, 4096 completions, 2800 changed likelihoods
+44 histories, 4096 completions, 3520 changed likelihoods

@@ -1,0 +1,10 @@
+$ python -I -B verify.py
+{'split_grid_sites': 81, 'spin_configurations': 4096, 'connected_sheets': 4080, 'ground_states': 55, 'ground_diagonal_lines': 2640, 'injections_axis_1': 82, 'max_simultaneous_insertions': 3, 'injections_axis_2': 151, 'injections_axis_3': 602, 'ordered_sheet_pairs': 16646400, 'coincident_good_columns': 125882904, 'coincident_regular_vertices': 313307764}
+bubble coefficient 5.129914576719571
+insertion lower coefficient 0.17395506940401465
+
+$ python -I -B pinned.py
+Counter({'sheet faces': 1027864, 'overhangs': 8152, 'pinned configurations': 4096, 'seam overcount': 4096, 'exact pinned leading coefficients': 4060, 'regular physical columns': 555, 'filled any detached contour': 36}) N 230 Aground with collar 236
+
+$ python -I -B pinned.py 17
+Counter({'sheet faces': 1089304, 'overhangs': 8152, 'pinned configurations': 4096, 'exact pinned leading coefficients': 4060, 'regular physical columns': 555, 'filled any detached contour': 36, 'seam overcount': 0}) N 250 Aground with collar 250
