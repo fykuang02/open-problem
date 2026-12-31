@@ -4,7 +4,7 @@
 
 [Forty one-dimensional chain research notes](research-notes/chains-20261231/README.md) · 2026-12-31
 
-Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The twenty submissions for PC-4354 appear separately.
+Fields follow the primary classification in the [Physics Commons catalogue](https://openrsi.foundation/openrsi-physics/). The twenty submissions for PC-4354 appear separately, along with one prepared H17 study.
 
 ## Statistical physics
 
@@ -534,6 +534,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H16](problems/PC-4354/H16/README.md) | Adjacent charge-sector gaps at U/t ≥ 11.996 on large even square tori, including [flat U(2) links](problems/PC-4354/H16/flat/README.md) · [spin twists and comparison with #5875](problems/PC-4354/H16/flat/README.md#boundary-twists-and-comparison) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
 | [PC-4354 H17](problems/PC-4354/H17/submission/README.md) | Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | [PC-4354 H17 · waves](problems/PC-4354/H17/long-wavelength/README.md) | Sharp long-wavelength charge bound and a dilute-hole criterion for coexistence | [#10623](https://github.com/OpenRSI-Foundation/physics-commons/issues/10623) |
+| [PC-4354 H17 · transport](problems/PC-4354/H17/transport/README.md) | A log-free upper bound for the coexistence endpoint and a periodic magnetic-field extension | Prepared |
 | [PC-4354 H7](problems/PC-4354/H7/README.md) | Two-particle charge gap at most 9.14 at U/t = 8 and a quadratic weak-coupling upper bound | [#9465](https://github.com/OpenRSI-Foundation/physics-commons/issues/9465) |
 | [PC-4354 H8](problems/PC-4354/H8/README.md) | H8 spin-charge phase locking and stripe peaks under bounded reweighting of 32x32 samples | [#13967](https://github.com/OpenRSI-Foundation/physics-commons/issues/13967) |
 | [PC-4354 H1](problems/PC-4354/H1/README.md) | Pair spectra and the energy cost of changing density at filling 7/8 | [#14114](https://github.com/OpenRSI-Foundation/physics-commons/issues/14114) |
