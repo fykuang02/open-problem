@@ -1199,7 +1199,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91344](problems/PC-91344/README.md) | Statistical physics | An upper bound below two fifths for the first uniform bullet | [#16086](https://github.com/OpenRSI-Foundation/physics-commons/issues/16086) |
 | [PC-91345](problems/PC-91345/README.md) | Statistical physics | Simple negative parking roots in a central band and a pole obstruction | [#15939](https://github.com/OpenRSI-Foundation/physics-commons/issues/15939) |
 | [PC-91348 · chain note](problems/PC-91348/README.md) | Statistical physics | Transferring ring mixing near total asymmetry | [#15672](https://github.com/OpenRSI-Foundation/physics-commons/issues/15672) |
-| [PC-91350](problems/PC-91350/README.md) | Statistical physics | Retaining short infections improves the high-dimensional lattice gap bound | Research note |
+| [PC-91350](problems/PC-91350/README.md) | Statistical physics | Retaining short infections improves the high-dimensional lattice gap bound | [#16110](https://github.com/OpenRSI-Foundation/physics-commons/issues/16110) |
 | [PC-91353](problems/PC-91353/README.md) | Mathematical physics | Uniform strict decrease of first-return probabilities at strong west bias | [#16095](https://github.com/OpenRSI-Foundation/physics-commons/issues/16095) |
 | [PC-91361 · chain note](problems/PC-91361/README.md) | Condensed matter | A sharp susceptibility test for possible reentry | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91371](problems/PC-91371/README.md) | Statistical physics | Polynomial disconnection and nested circuits for the balanced excited walk | [#16094](https://github.com/OpenRSI-Foundation/physics-commons/issues/16094) |
