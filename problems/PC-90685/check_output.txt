@@ -1,0 +1,2 @@
+256 clique tests and 10 marking tests passed
+critical lower bound 36400/9999

@@ -1,0 +1,2 @@
+states 5067255 activity 4749/1000
+comparison 69 minimum slack 625826

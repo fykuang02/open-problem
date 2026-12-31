@@ -1,0 +1,1 @@
+Grid inequality and cyclic means checked for all requested L >= 16

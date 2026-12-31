@@ -1,0 +1,4 @@
+1000 extra void exponent 0.02682696 survival 0.3581416
+1000000 extra void exponent 71968.57 survival 0
+1000000000 extra void exponent 1.930698e+11 survival 0
+1000000000000 extra void exponent 5.179475e+17 survival 0

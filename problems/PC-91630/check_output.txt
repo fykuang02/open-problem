@@ -1,0 +1,4 @@
+dyadic smoothing index, largest scaled finite sum 4 1.644875e-05
+dyadic smoothing index, largest scaled finite sum 8 2.425613e-05
+dyadic smoothing index, largest scaled finite sum 12 2.689774e-05
+dyadic smoothing index, largest scaled finite sum 16 2.824268e-05

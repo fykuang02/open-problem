@@ -1,0 +1,2 @@
+positive midpoint product difference exceeds 1/2500
+rational lower bound 20706243733292193/50000000000000000000

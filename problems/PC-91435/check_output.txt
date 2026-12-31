@@ -1,0 +1,1 @@
+palindrome True projections -106 -116 116 106 W 8 40/3 -82/3 V 0 0 0

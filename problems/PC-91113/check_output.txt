@@ -1,0 +1,4 @@
+leading derivative coefficient 0.21386396634699 log coefficient 0.0036396981678547
+delta 0.2 error derivative / delta^2 2.17408122618
+delta 0.05 error derivative / delta^2 2.010041875
+delta 0.01 error derivative / delta^2 2.0004000614

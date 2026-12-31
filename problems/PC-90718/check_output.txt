@@ -1,0 +1,3 @@
+n, integrated radius proxy 1000 2.4772483
+n, integrated radius proxy 10000 2.2040508
+n, integrated radius proxy 100000 2.0496842

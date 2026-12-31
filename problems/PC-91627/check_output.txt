@@ -1,0 +1,2 @@
+open mass, exit mean, spectral variance 0.61803398875 0.38196601125 0.045084971875
+new and previous depth bases 0.654508497187 0.856762745781

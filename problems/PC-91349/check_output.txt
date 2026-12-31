@@ -1,0 +1,1 @@
+48 dyadic kernel tests, planar tail sums and geometric spike sums passed
