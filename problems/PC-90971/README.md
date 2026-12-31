@@ -61,3 +61,7 @@ $$
  2\sum_{m\ge0} y_{m+j}(y_m-y_{m+j})+\sum_{m=0}^{j-1} y_m y_{j-1-m}>0 .
 $$
 The derivatives of $a_j$ are summable locally and the coefficients uniformly bounded. Thus the simple-eigenvalue derivative in $X$ is strictly positive. The eigenvalue tends to zero as $x\downarrow0$ by the summable $O_R(x^2/j^2)$ coefficients, and diverges by the rank-one estimate. With $F_R(X)=\log h_R(e^X)$, the unique crossing satisfies $\log\lambda=-F_R(X)$. Its relative response is $1/F'_R(X)$ with derivative in $\log\lambda$ equal to $F''_R(X)/(F'_R(X))^3$. The strict midpoint violation forces this derivative to be positive somewhere and hence on an open interval.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

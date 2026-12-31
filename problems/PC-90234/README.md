@@ -41,3 +41,7 @@ $$
 For $d>0$ choose $h$ by rounding down the minimum of $1.31/a$, $2/(a+b)$ and $.99(1+\sqrt{1+a/d})/(2a)$. This solves the sphere inequality for enlarged coefficients by its positive quadratic root. With $d=0$ just take $g=1/r$. The azimuthal mean of the first term is $S/\sqrt{(a+d)(b+d)}$. The 32-point mean of the subtracted term bounds its integral from above by Wang's positive cosine-series argument.
 
 The verifier uses exact fractions and integer arithmetic at scale $10^{12}$. It raises $a,b,d$, lowers $S$ and rounds each square root against the desired bound. For the angular samples it encloses $\cos(j\pi/16)$ recursively by half angles and reflection. This upper bounds the sampled $r$ and lowers the discriminant. The cap on $h$ ensures strict positivity on the full circle. Machin's identity and alternating sums certify the lower bound for $\pi$. The square root in the two velocities is bracketed by integer squaring. There are 24 ratio intervals. The smallest certified value rounded down to eight decimals is 5.60351891 for $0.805\le\rho\le0.815$.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

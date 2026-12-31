@@ -43,3 +43,7 @@ Choose $\eta\in(c\theta,1)$. A small uniform $b>0$ and then a uniform $r>0$ ensu
 Mark terms containing at least one variable at distance $\ge m$ from $o$. In a local composition any marked monomial must come from a marked input. Bounding it once for each possible marked factor costs at most the derivative of the absolute local series evaluated at the input norm bounds, times each marked input norm. Thus away from marked activity sites, in the norm divided by the baseline $h_i$, the marked output costs at most $\eta$ times the maximum marked child norm in its own units. Indeed the higher terms add only $O(b+r)$ to $c\theta$, so take $b,r$ sufficiently small. At the root replace $\eta$ by a uniform constant. Since each step is to a nearest neighbour there are at least $m-1$ contracting levels for $m\ge1$. Hence the marked probability series has norm $O(\eta^m)$. At order $k$ multiply by $k!r^{-k}$ to sum derivatives over ordered tuples. Summing the resulting bounds with $0<\gamma<-\log\eta$ proves the response estimate.
 
 The finite test checks scaling and the marked-factor estimate on sample series. Baxter's threshold remains open.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

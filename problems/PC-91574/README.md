@@ -60,3 +60,7 @@ $$ A=(1+t)\left(\frac v{v+t}-g^2\right)-R_2^2,\qquad E=A^2-4g^2 R_2^2(1+t). $$
 Both are nonnegative. For the explicit coefficient certificate substitute $p=1/h-1$, $q=1/g-1$, so $u=4/(p(p+2))$, $t=u q(q+2)$. Reduce the rational functions and multiply the numerator of $E$ by $(1+p)^{10}$. All numerator and denominator coefficients are nonnegative, as checked by exact expansion in the script. At $t=0$ use continuity. Thus $A\ge2g R_2\sqrt{1+t}$ and the upper sandwich $F\le g_v$ follows by squaring. This proves the claimed ceiling for every $u$.
 
 The interval does not identify an extremizer. The code requires Python 3 and SymPy. Its two arithmetic checks are parts of the proof.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3 and SymPy. Compare standard output with [check_output.txt](check_output.txt).

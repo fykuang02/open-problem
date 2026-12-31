@@ -495,7 +495,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-8206 · chain note](problems/PC-8206/chain-20261231/README.md) | Statistical physics | Lifting exceptional Jordan fibers of the open TASEP chain | [#15674](https://github.com/OpenRSI-Foundation/physics-commons/issues/15674) |
 | [PC-8211](problems/PC-8211/README.md) | Statistical physics | Positive finite-dimensional projections for all real height moments on the periodic KPZ ring | [#5536](https://github.com/OpenRSI-Foundation/physics-commons/issues/5536) |
 | [PC-8233](problems/PC-8233/README.md) | Quantum physics | A cubic Schmidt-rank bound for the circulating qutrit | [#6576](https://github.com/OpenRSI-Foundation/physics-commons/issues/6576) |
-| [PC-8234 · chain note](problems/PC-8234/README.md) | Quantum information | Revivals uniform over a stretched exponential number of returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
+| [PC-8234 · chain note](problems/PC-8234/README.md) | Quantum information | Uniform triunitary revivals through exponentially many returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
 | [PC-8245](problems/PC-8245/README.md) | Mathematical physics | Hearing two unknown curvature-radius frequencies of a convex drum | [#5519](https://github.com/OpenRSI-Foundation/physics-commons/issues/5519) |
 | [PC-8264](problems/PC-8264/README.md) | Quantum physics | A square-root entropy bound for the Heisenberg wall and the coefficient from symmetry projection | [#5075](https://github.com/OpenRSI-Foundation/physics-commons/issues/5075) |
 | [PC-8266](problems/PC-8266/README.md) | Statistical physics | Uniform moment bounds and sharp extreme transfer tails for a fully polarized Heisenberg wall | [#5074](https://github.com/OpenRSI-Foundation/physics-commons/issues/5074) |
@@ -1221,7 +1221,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91350](problems/PC-91350/README.md) | Statistical physics | Retaining short infections improves the high-dimensional lattice gap bound | [#16110](https://github.com/OpenRSI-Foundation/physics-commons/issues/16110) |
 | [PC-91352](problems/PC-91352/README.md) | Statistical physics | A sublinear pivot and edit criterion for fixed-knot lattice entropy | Research note |
 | [PC-91353](problems/PC-91353/README.md) | Mathematical physics | Uniform strict decrease of first-return probabilities at strong west bias | [#16095](https://github.com/OpenRSI-Foundation/physics-commons/issues/16095) |
-| [PC-91361 · chain note](problems/PC-91361/README.md) | Condensed matter | A sharp susceptibility test for possible reentry | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
+| [PC-91361 · chain note](problems/PC-91361/README.md) | Condensed matter | A microscopic susceptibility floor for the interacting Kitaev chain | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91370](problems/PC-91370/README.md) | Condensed matter | Linear energy barrier between opposite quarter-flux ground states | Research note |
 | [PC-91371](problems/PC-91371/README.md) | Statistical physics | Polynomial disconnection and nested circuits for the balanced excited walk | [#16094](https://github.com/OpenRSI-Foundation/physics-commons/issues/16094) |
 | [PC-91373](problems/PC-91373/README.md) | Statistical physics | A power saving for each fixed number of terminal avalanche waves | [#16174](https://github.com/OpenRSI-Foundation/physics-commons/issues/16174) |
@@ -1280,11 +1280,11 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91592](problems/PC-91592/README.md) | Statistical physics | Removing a logarithmic loss from the polymer free-energy bound | [#16164](https://github.com/OpenRSI-Foundation/physics-commons/issues/16164) |
 | [PC-91596](problems/PC-91596/README.md) | Statistical physics | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
 | [PC-91600](problems/PC-91600/README.md) | Statistical physics | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
-| [PC-91602](problems/PC-91602/README.md) | Statistical physics | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91602](problems/PC-91602/README.md) | Statistical physics | Finite stopping errors and survival for Toom droplets at every field | Research note |
 | [PC-91603](problems/PC-91603/README.md) | Mathematical physics | From the open XXZ ground state to wired square-lattice loops by a two-row transfer | Research note |
 | [PC-91606](problems/PC-91606/README.md) | Statistical physics | A diffusive spectral gap for the alternating ball–piston path | Research note |
 | [PC-91610](problems/PC-91610/README.md) | Condensed matter | Optimizing both edge positions of a contact-limited transmission window | Research note |
-| [PC-91612](problems/PC-91612/README.md) | Statistical physics | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Statistical physics | Uniform all-order locations of individual strip zeros at bounded detuning | Research note |
 | [PC-91616](problems/PC-91616/README.md) | Statistical physics | Block shuffle gap equality by a pair deficit test, including all weighted pair-balanced designs | Research note |
 | [PC-91622](problems/PC-91622/README.md) | Mathematical physics | A stronger threshold-ratio bound from overlapping half-windows | Research note |
 | [PC-91624](problems/PC-91624/README.md) | Statistical physics | A positive density of axial pivotal bonds and a nonvanishing derivative of the post-saturation mass | Research note |

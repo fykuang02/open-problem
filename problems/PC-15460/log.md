@@ -11,3 +11,7 @@ Read Yu's all-length bound and inspected which estimates simultaneously use the 
 Rechecked both scale windows separately and the powers in the transition to the standard blocks. The scale windows do not cover all lengths.
 
 2026-12-31T16:54:15+08:00 — Repeated the local check and matched the recorded output.
+
+### 31 December 2026, UTC+8, evening update
+
+Compared the public issue and decision history with the archived draft. The original targeted computation is unchanged. Reproduction command in this directory is `python -B -X utf8 check.py`. This is a summary only.

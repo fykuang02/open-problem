@@ -513,9 +513,9 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91592](problems/PC-91592/README.md) | Removing a logarithmic loss from the polymer free-energy bound | [#16164](https://github.com/OpenRSI-Foundation/physics-commons/issues/16164) |
 | [PC-91596](problems/PC-91596/README.md) | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
 | [PC-91600](problems/PC-91600/README.md) | A line limit and new speed bounds for cyclic ballistic deposition | Research note |
-| [PC-91602](problems/PC-91602/README.md) | A protected two-row path and finite stopping bounds for the Toom droplet | Research note |
+| [PC-91602](problems/PC-91602/README.md) | Finite stopping errors and survival for Toom droplets at every field | Research note |
 | [PC-91606](problems/PC-91606/README.md) | A diffusive spectral gap for the alternating ball–piston path | Research note |
-| [PC-91612](problems/PC-91612/README.md) | Microscopic chromatic zeros at prescribed exponential strip lengths | Research note |
+| [PC-91612](problems/PC-91612/README.md) | Uniform all-order locations of individual strip zeros at bounded detuning | Research note |
 | [PC-91616](problems/PC-91616/README.md) | Block shuffle gap equality by a pair deficit test, including all weighted pair-balanced designs | Research note |
 | [PC-91624](problems/PC-91624/README.md) | A positive density of axial pivotal bonds and a nonvanishing derivative of the post-saturation mass | Research note |
 | [PC-91627](problems/PC-91627/README.md) | Sharp finite-depth error for critical diamond persistence | Research note |
@@ -743,7 +743,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91274](problems/PC-91274/README.md) | Varying the phonon frequency raises the averaged threshold-excess bound to 3s/(2C) | [#13681](https://github.com/OpenRSI-Foundation/physics-commons/issues/13681) |
 | [PC-91282](problems/PC-91282/README.md) | Independent occupation rounding excludes all matrix quadratics for the Hubbard chain | [#15932](https://github.com/OpenRSI-Foundation/physics-commons/issues/15932) |
 | [PC-91322](problems/PC-91322/README.md) | Fermi pressure for ordered magnon pairs and an explicit contact error in the full chain | [#13677](https://github.com/OpenRSI-Foundation/physics-commons/issues/13677) |
-| [PC-91361 · chain note](problems/PC-91361/README.md) | A sharp susceptibility test for possible reentry | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
+| [PC-91361 · chain note](problems/PC-91361/README.md) | A microscopic susceptibility floor for the interacting Kitaev chain | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91370](problems/PC-91370/README.md) | Linear energy barrier between opposite quarter-flux ground states | Research note |
 | [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | 34 layers and an improved interface bound of 132.56 | [New estimate](problems/PC-91412/stronger-20261231/README.md) |
 | [PC-91448](problems/PC-91448/README.md) | Unfolded unit spacing of the low cores of asymptotically optimal voltage pulses | Research note |
@@ -1142,7 +1142,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-7729](problems/PC-7729/README.md) | A polynomial algorithm using one interval at a time | Prepared |
 | [PC-7731](problems/PC-7731/README.md) | One-sided algebra growth controls the intermediate Euler sweeps of thermal MPS preparation | [#6558](https://github.com/OpenRSI-Foundation/physics-commons/issues/6558) |
 | [PC-7732](problems/PC-7732/README.md) | One entropy budget for an entire routed PEPS, with a separation for every low-load layout | Prepared |
-| [PC-8234 · chain note](problems/PC-8234/README.md) | Revivals uniform over a stretched exponential number of returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
+| [PC-8234 · chain note](problems/PC-8234/README.md) | Uniform triunitary revivals through exponentially many returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
 | [PC-8324](problems/PC-8324/README.md) | Static qubit paths with equivalent bonds and times from linear to exponential | [#6097](https://github.com/OpenRSI-Foundation/physics-commons/issues/6097) |
 | [PC-8342](problems/PC-8342/README.md) | An off-path measured circuit and an exponential spatial transfer obstruction | [#6440](https://github.com/OpenRSI-Foundation/physics-commons/issues/6440) |
 | [PC-8343](problems/PC-8343/README.md) | A third-moment threshold for a Born-weighted boundary ancilla | [#5631](https://github.com/OpenRSI-Foundation/physics-commons/issues/5631) |

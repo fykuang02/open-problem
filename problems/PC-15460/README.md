@@ -76,3 +76,7 @@ Markov's inequality retains at least half the auxiliary probability at excess at
 For completeness the reduction of Y §7 peels the prefix through the last maximum of a strict half-space walk and reflects the remaining suffix. Continue while the prefix length exceeds $B$. At most $2n/B=2R$ peeled bridges cost a factor at most $(2n)^{2R}$ up to a polynomial, by the unit weight bound at fixed length. The first short prefix and reflected remainder constitute the pair just bounded, with the remainder playing the role of $\xi$. An empty remainder or termination costs at most the same bound. Splitting an unrestricted walk at its first vertical minimum gives two strict half-space walks after reversing the prefix and prepending one upward step to the suffix. This proves $F_n\le CK$ since the extra step costs only $\mu$. The lower bound follows from submultiplicativity.
 
 Finally $2.496/8.496=52/177$. In either allowed $T$ range $[q^a,q^b]$, $b/a>1.003$. Taking $N$ to be the least integer with $N\log N\ge q^{8.496a}$ gives $N^{1.003}\log(N^{1.003})<q^{8.496b}$ for large $q$. The interval assertion follows. The check verifies the rational budgets and the outgoing-run precaution on finite examples. Expert review of the extraction and its dependence on Y remains desirable.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

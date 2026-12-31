@@ -61,3 +61,7 @@ Choose $L=\lceil C/(\eta q)\rceil$ using the run bound. Then $G(\eta)\le G_L(0)$
 ## Reproducibility
 
 Run `python -I -B check.py` with Python 3.11 or later and assertions enabled. The finite checks test selected steps. The general conclusions rely on the proof above.
+
+## Scope relative to other work
+
+The finite cap in [#15893](https://github.com/OpenRSI-Foundation/physics-commons/issues/15893) has since been accepted. The additional result quantifies the cap and the loss via rational denominators.

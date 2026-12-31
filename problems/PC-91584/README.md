@@ -63,3 +63,11 @@ $$
 by exposing each step. Discard patterns with more than $m$ repeated uses because $l$ is fixed. This gives a finite polynomial algorithm to the asserted accuracy.
 
 For $m=2$, [check.py](check.py) evaluates the suffix increment on 18 steps, and the capacity exclusions on 4, 4 and 3 steps of $X,Z,Y$. It sums the three integer coefficients of the pattern weights multiplied by the observables. The resulting triples $(1,-2,-4)$ and $(1,-4,-5)$ give $\gamma_d^2-\kappa_d=h^2+O(h^3)$, proving the expansion.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+The fixed-dimension formula of [#15921](https://github.com/OpenRSI-Foundation/physics-commons/issues/15921) has since been accepted. The contribution here is a large-dimension expansion of its two walk constants.

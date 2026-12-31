@@ -69,3 +69,11 @@ $$
  \le \sum_{|j|<m}(1-|j|/m)|p_j|^2 .
 $$
 Expand both sides over particle pairs. The Fejér kernel is nonnegative, and each additional phase has real part at most one. The expected right side is $O_b(n^2)$ by the low-mode estimate for $p_j$, including $p_0=n$. Cover the tail by consecutive blocks of length at most $m/2$, using a centered triangle on each. The tail of the Hessian is therefore bounded by $C_b\sum_{r\ge1}n^2/(rn)^2=O_b(1)$. This controls all wavelengths without rounding the actual lens.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
+
+## Scope relative to other work
+
+For fixed domains [#16014](https://github.com/OpenRSI-Foundation/physics-commons/issues/16014) proves the bounded remainder for β≤2 and a lower bound for β>2. A bounded remainder for each fixed lens does not control its second derivative. I take two shape derivatives at the circle before passing to large n, for every positive β.

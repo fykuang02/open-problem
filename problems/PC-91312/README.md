@@ -59,3 +59,7 @@ If $s=0$, apply the identity preceding ZC (9). After rotating $V$ to have positi
 For $X\ge1.65$ we obtain $e\ge 1.17\exp(-X)$. For $v\ge1.01$ this follows directly. Otherwise assume the contrary. In the displayed denominator substitute $h\ge1.65-v$, $e<1.17\exp(-1.65)$ and $A_v\ge\exp(-v)(1+v^2/6)$. The attached rational check verifies on steps of $0.01$ that the ratio is at least 1.17 throughout this range. For $X<1.65$ simply use $e\ge\exp(-X)$.
 
 Finally $w\ge(1+X/7.9)/0.526$ since $2\pi^2 b/\sqrt3<7.9$. The check bounds $b^2(1+X/7.9)(1+c\exp(-X))/1.052$ below by **0.6580** for $0\le X\le4$ using the two values $c=1,1.17$ and rational intervals. Above 4 the first factor suffices. The elementary bounds on $b$ follow from the positive series for $2\operatorname{atanh}(1/3)$. One may use $\pi<355/113$ and $\sqrt3>1.73205$. This leaves substantial room between the lower and upper estimates.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).

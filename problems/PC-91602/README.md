@@ -1,4 +1,4 @@
-# A protected two-row path and finite stopping bounds for the Toom droplet
+# Finite stopping errors and survival for Toom droplets at every field
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -60,3 +60,7 @@ At the end more than $n$ columns still have positives, forcing $B>n$. The probab
 ## Reproducibility
 
 Run `python -I -B check.py` with Python 3.11 or later and assertions enabled. The finite checks test selected steps. The general conclusions rely on the proof above.
+
+## Scope relative to other work
+
+An exponential lower tail bound is also proved by [#16026](https://github.com/OpenRSI-Foundation/physics-commons/issues/16026), which gives a stronger upper estimate at high p. My additional result is an explicit finite-step stopping bound for every field 0<p<1 and its survival consequence.

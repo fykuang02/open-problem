@@ -1,0 +1,3 @@
+100g 100 row bound / 10000 6311 positive leading minors 32 determinant digits 112
+100g 118 row bound / 10000 6394 positive leading minors 32 determinant digits 103
+double commutator upper bound 2074112/15625 susceptibility floor 1/2187500

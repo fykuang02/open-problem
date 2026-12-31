@@ -1,4 +1,4 @@
-# Microscopic chromatic zeros at prescribed exponential strip lengths
+# Uniform all-order locations of individual strip zeros at bounded detuning
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -91,3 +91,40 @@ No optimized common radius or description near the bounded accumulation set is c
 ## Reproducibility
 
 Run `python -I -B check.py` with Python 3.11 or later and assertions enabled. The finite checks test selected steps. The general conclusions rely on the proof above.
+
+## Scope relative to other work
+
+Section 6 of [#16009](https://github.com/OpenRSI-Foundation/physics-commons/issues/16009) already has both local laws in logarithmic coordinates, including the divergent-intensity limit. My new result resolves individual labeled zeros beyond the leading scale by a uniformly convergent inverse series with exponentially small position error.
+
+## Revision. Resolving individual roots beyond the local limit
+
+[Submission #16009, Section 6](https://github.com/gitchw/physics-commons-contributions/blob/e967d393b42c19f345ca124f919e2c0b8a8ce9c0/pc91612/proof.md) also obtains the local zero law in a logarithmic coordinate, including its supercritical line measure. The leading laws above are included for context. Here is a refinement for individual roots, uniform even in growing branch labels. The result uses our analytic amplitudes, so it requires no identification of coordinate conventions between the two proofs.
+
+Fix an exterior $z$ in the sufficiently large region used above and any fixed $R<\infty$. Write $h(q)=\log(\theta(q)/\theta(z))$, with $h(z)=0$ and $a=h'(z)$. Choose one local branch $\ell(q)=\log(1-q)$, and set $B_j(q)=\ell(q)+2\pi i j$ for $j\in\mathbb Z$. On a sufficiently small fixed disk $|\Re B_j|>1$ for every $j$. For each pair of labels $(j,l)$ let
+
+$$
+ d=\log\!\left(\frac{B_j(z)}{n A(z)\theta(z)^m}\right)+2\pi i l,\qquad
+ H_j(q)=\log\!\left(\frac{B_j(q)A(z)}{B_j(z)A(q)}\right),\qquad H_j(z)=0 .
+$$
+
+The first log uses any single deterministic choice at the center. For all $m$ sufficiently large, uniformly in $n\ge1$ and labels with $|d|\le R$, there is a simple zero with
+
+$$
+ q=z+\frac{d}{ma}+
+ \frac1{m^2}\left(\frac{d\,H_j'(z)}{a^2}
+ -\frac{d^2 h''(z)}{2a^3}\right)+O_R(m^{-3}).
+$$
+
+In fact its displacement differs by $O_R(\rho^m/m)$, for a fixed $\rho<1$, from the convergent power series evaluated at $s=1/m$ solving
+$$
+ h(z+y)=s[d+H_j(z+y)],\qquad y(0)=0 .
+$$
+The coefficients use the **actual** detuning $d$ at each width. No rate of convergence or phase convergence for that parameter is assumed. Every root with $m|q-z|$ bounded is obtained with a bounded detuning. At very large $n$ neighboring labels may be closer than the truncation error. Uniqueness here is per logarithmic equation.
+
+To prove this, write the exact finite splitting from the preceding proof as
+$F_{m,n}=nA\theta^m(1+E_m)+J_{m,n}$. On a fixed disk about $z$ the relative pole remainder $E_m$ and the additive end correction $J_{m,n}$ are both $O(\rho^m)$ by the cost bound and the simple pole expansion, increasing $\rho$ slightly to absorb $m$. The bounds also hold for their derivatives on a smaller disk. The equation $F_{m,n}=B_j$ therefore becomes exactly
+$$
+ h(q)=m^{-1}\left[d+H_j(q)+
+ \log(1-J_{m,n}(q)/B_j(q))-\log(1+E_m(q))\right]
+$$
+for one $l$, with the two error logs taken near zero. Conversely exponentiating reverses the calculation. All $H_j$ vanish at the center and have uniformly bounded derivatives there and on a common smaller disk, by $B'_j/B_j=\ell'/B_j$. Composing the right side with the local inverse of $h$ gives a contraction on a small closed disk about $z$ with Lipschitz bound $O_R(1/m)$ and image within $O_R(1/m)$ of $z$. Its unique solution is simple since $h'$ stays separated from zero. Distinct labels cannot give the same solution by the exact equations. Conversely the displayed equation at any microscopic root gives bounded $d$ by $h(z)=0$. Deleting the two error logs moves the fixed point by at most $O_R(\rho^m/m)$. The same contraction for this reduced equation works for complex $|s|<s_R$ with a common radius independent of $j,d$. Holomorphic iteration gives the asserted convergent series with a uniform Taylor remainder. Matching its first two coefficients proves the formula.

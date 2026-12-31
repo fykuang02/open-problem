@@ -41,3 +41,7 @@ Treat the $L$ sets of horizontal edges between consecutive columns in cyclic ord
 By the minimum trace over rank-$V/4$ projections, deleting a single edge increases that sum by at most one, since the deleted Hermitian bond has eigenvalues $1,-1$ off its kernel. The cut energy is therefore at most $E_*+2L$. An energy-minimizing cut projection can be chosen block diagonal, even at ties. Restoring arbitrary cross-strip bonds contributes zero in that projection. Hence the uncut energy on the path is bounded above by the same number.
 
 This estimates a static minimax energy, without specifying a dynamical switching rate or a limiting interface tension.
+
+## Running the archived check
+
+From this directory run `python -B -X utf8 check.py` with Python 3. Compare standard output with [check_output.txt](check_output.txt).
