@@ -1,0 +1,6 @@
+'GklFront.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GklFront.predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GklFront.retreat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GklFront.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GklFront.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GklFront.extinct' depends on axioms: [propext, Classical.choice, Quot.sound]

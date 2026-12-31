@@ -1,5 +1,7 @@
 # PC-91522 · A finite-cone certificate for GKL at minority density 1/8
 
+**Later result.** [GKL classification through minority density 21/80 with a faster tail](stronger-20261231/README.md). The earlier calculation is preserved below.
+
 Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted research note · 2026-12-31
 
 **Partial result.** For the synchronous Gács–Kurdyumov–Levin rule on the integer line with iid Bernoulli initial data, I obtain

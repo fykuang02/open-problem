@@ -1,5 +1,7 @@
 # PC-1199 · An all-time lower bound using translation sectors
 
+**Lean supplement.** See the [proved components and remaining hypotheses](../../research-notes/chains-20261231/lean/README.md) and [comparison with the full question](../../research-notes/chains-20261231/lean/SCOPE.md). The full task remains open here.
+
 Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted research note · 2026-12-31
 
 Analytical research note. No Lean verification is claimed.

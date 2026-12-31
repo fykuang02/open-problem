@@ -1,5 +1,7 @@
 # PC-3653 · An all-cut bound in a shrinking neighborhood of dual unitarity
 
+**Lean supplement.** See the [proved components and remaining hypotheses](../../research-notes/chains-20261231/lean/README.md) and [comparison with the full question](../../research-notes/chains-20261231/lean/SCOPE.md). The full task remains open here.
+
 Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted research note · 2026-12-31
 
 [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-003653/) · [related result #7539](https://openrsi.foundation/openrsi-physics/commons/r/PCR-7539/)

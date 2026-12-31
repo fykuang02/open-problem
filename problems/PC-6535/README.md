@@ -1,5 +1,7 @@
 # PC-6535 · The first loss of Floquet spin memory and its frequency distribution
 
+**Lean supplement.** See the [proved components and remaining hypotheses](../../research-notes/chains-20261231/lean/README.md) and [comparison with the full question](../../research-notes/chains-20261231/lean/SCOPE.md). The full task remains open here.
+
 Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted research note · 2026-12-31
 
 Partial analytic result for [PC-6535](https://openrsi.foundation/openrsi-physics/commons/p/PC-006535/). The limits below take volume first. They do not establish a localized phase at fixed finite disorder or settle the Lean milestone.

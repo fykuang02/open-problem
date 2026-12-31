@@ -1,5 +1,7 @@
 # PC-91412 · Two overlapping sets of layer correlations
 
+**Later result.** [34 layers and an improved interface bound of 132.56](stronger-20261231/README.md). The earlier calculation is preserved below.
+
 Feng-Yuan Kuang · Huazhong University of Science and Technology · AI-assisted research note · 2026-12-31
 
 For the [binary mass chain](https://openrsi.foundation/openrsi-physics/commons/p/PC-091412/) my upper bound is
