@@ -144,6 +144,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-2561](problems/PC-2561/README.md) | Statistical physics | A length-uniform resolvent estimate and positive equilibrium work for the unpinned quartic chain | [#7522](https://github.com/OpenRSI-Foundation/physics-commons/issues/7522) |
 | [PC-2561 · chain note](problems/PC-2561/chain-20261231/README.md) | Statistical physics | A nonlinear diffusive-time work estimate | [#15670](https://github.com/OpenRSI-Foundation/physics-commons/issues/15670) |
 | [PC-2563](problems/PC-2563/README.md) | Statistical physics | Entropy from grazing returns to one line in a rotating trap | [#16764](https://github.com/OpenRSI-Foundation/physics-commons/issues/16764) |
+| [PC-2565](problems/PC-2565/README.md) | Statistical physics | Uniform quasi-polynomial mixing on full cubes above one quarter log L plus a log-log correction | Research note |
 | [PC-2570](problems/PC-2570/README.md) | Statistical physics | Recovering the thermal parameter from a germ of spin loops | [#15043](https://github.com/OpenRSI-Foundation/physics-commons/issues/15043) |
 | [PC-2600](problems/PC-2600/README.md) | Condensed matter | A capacitive bound on phase-slip damping and a test using two increases of capacitance | [#10803](https://github.com/OpenRSI-Foundation/physics-commons/issues/10803) |
 | [PC-2680](problems/PC-2680/README.md) | Atomic and molecular | A phase sequence to protect site and level labels during Rydberg shelving | [#12018](https://github.com/OpenRSI-Foundation/physics-commons/issues/12018) |
@@ -161,6 +162,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-2946](problems/PC-2946/README.md) | Statistical physics | Nested SK ground states on growing windows | [#15019](https://github.com/OpenRSI-Foundation/physics-commons/issues/15019) |
 | [PC-2947](problems/PC-2947/README.md) | Statistical physics | A replica tree estimate for a family of high-dimensional window cumulants | Prepared |
 | [PC-2949](problems/PC-2949/README.md) | Statistical physics | An exponential deficit of low Gaussian degrees across a spin-glass annulus | [#13843](https://github.com/OpenRSI-Foundation/physics-commons/issues/13843) |
+| [PC-2957](problems/PC-2957/README.md) | Statistical physics | Macroscopic loops with many boundary contacts at n=2 and in a uniform window near n=1 | Research note |
 | [PC-2960](problems/PC-2960/README.md) | Statistical physics | Vertex selection for periodic measures of maximal entropy | Prepared |
 | [PC-2962](problems/PC-2962/README.md) | Statistical physics | Second-order pressure crossing for two restricted beach-model phases · [Extension — A cubic expansion of the large-dimensional Gibbs threshold in the beach model](problems/PC-2962/extension/README.md) | [#15214](https://github.com/OpenRSI-Foundation/physics-commons/issues/15214) |
 | [PC-2963](problems/PC-2963/README.md) | Statistical physics | Periodic Gibbs states from a parity lift of finite spin systems | Prepared |
@@ -205,6 +207,8 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-3555](problems/PC-3555/README.md) | Statistical physics | Random initial contact counts before relaxation (archived comparison) | [#13997](https://github.com/OpenRSI-Foundation/physics-commons/issues/13997) |
 | [PC-3557](problems/PC-3557/README.md) | Statistical physics | A fold forces a t⁻² lower bound on mean excess energy for jammed harmonic tracers at fixed dimension | [#13998](https://github.com/OpenRSI-Foundation/physics-commons/issues/13998) |
 | [PC-3558](problems/PC-3558/README.md) | Statistical physics | Explicit anisotropic subcritical and supercritical regions by FK cycle and star comparisons | [#13693](https://github.com/OpenRSI-Foundation/physics-commons/issues/13693) |
+| [PC-3559](problems/PC-3559/README.md) | Statistical physics | A one-arm bound for boundary influence below q = 1 and the full anisotropic self-dual limit | Research note |
+| [PC-3562](problems/PC-3562/README.md) | Statistical physics | An explicit 0.57901 subcritical bound for honeycomb loops of weight two | Research note |
 | [PC-3569](problems/PC-3569/revision-12058-v2/README.md) | Soft matter | Independent diameters localize first compression to a bounded force network on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
 | [PC-3590](problems/PC-3590/README.md) | Condensed matter | A certified missing weight for nearest-neighbor dimers on 36 kagome sites | Prepared |
 | [PC-3627](problems/PC-3627/README.md) | Condensed matter | Sharp local persistence with uncorrelated perturbing terms in an embedded spin chain | [#6026](https://github.com/OpenRSI-Foundation/physics-commons/issues/6026) |
@@ -301,6 +305,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4490](problems/PC-4490/README.md) | Condensed matter | Exact nodal minimizers and a fourth-order dispersion formula for sufficiently weak holon hopping | [#13924](https://github.com/OpenRSI-Foundation/physics-commons/issues/13924) |
 | [PC-4500](problems/PC-4500/README.md) | Quantum information | A fourth-moment obstruction to the single-edge acceleration criterion in every dimension | [#16723](https://github.com/OpenRSI-Foundation/physics-commons/issues/16723) |
 | [PC-4501](problems/PC-4501/README.md) | Quantum information | A layer-order-independent obstruction to gap enhancement on aligned periodic brick walls | [#16753](https://github.com/OpenRSI-Foundation/physics-commons/issues/16753) |
+| [PC-4515](problems/PC-4515/README.md) | Quantum information | An exact neighbourhood of the binary triangle boundary at every symmetric Finner point | Research note |
 | [PC-4542](problems/PC-4542/README.md) | Condensed matter | Rare intervals obstruct readable conserved labels on every inverse-polynomial fraction | [#5874](https://github.com/OpenRSI-Foundation/physics-commons/issues/5874) |
 | [PC-4543](problems/PC-4543/README.md) | Condensed matter | A two-sided bond-current test for the longest inelastic density modes | [#6034](https://github.com/OpenRSI-Foundation/physics-commons/issues/6034) |
 | [PC-4544](problems/PC-4544/README.md) | Condensed matter | A spatial Poisson law of paired spin-memory losses in the strong-disorder XXZ chain | [#5439](https://github.com/OpenRSI-Foundation/physics-commons/issues/5439) |
@@ -329,6 +334,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-4752](problems/PC-4752/README.md) | Optics & photonics | A certified sign test and opposite participation-width shifts in a disordered Kerr chain | [#6561](https://github.com/OpenRSI-Foundation/physics-commons/issues/6561) |
 | [PC-4756](problems/PC-4756/README.md) | Statistical physics | A two-preparation test isolating the intermolecular fluctuation–response signal in a saturable cavity model | [#13859](https://github.com/OpenRSI-Foundation/physics-commons/issues/13859) |
 | [PC-4889](problems/PC-4889/README.md) | Atomic & molecular | A transverse binding obstruction to single molecular rows | [#6590](https://github.com/OpenRSI-Foundation/physics-commons/issues/6590) |
+| [PC-5035](problems/PC-5035/README.md) | Quantum physics | Long sign strings as local readouts at a volume-law revival in a static two-orbital chain | Research note |
 | [PC-5044](problems/PC-5044/README.md) | Quantum physics | All higher alternating moments can persist for non-dual gates arbitrarily close to a mixing perfect tensor | Prepared |
 | [PC-5045](problems/PC-5045/README.md) | Quantum physics | A Class III gate with equally spaced levels in irreducible family sectors | [#6769](https://github.com/OpenRSI-Foundation/physics-commons/issues/6769) |
 | [PC-5046](problems/PC-5046/README.md) | Quantum physics | A single-spin resonance rule for the dihedral circuit | Prepared |
@@ -510,6 +516,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-7829](problems/PC-7829/README.md) | Optics & photonics | A disordered stealthy dimer stack with a transparent band and a coherent cavity resonance | [#6753](https://github.com/OpenRSI-Foundation/physics-commons/issues/6753) |
 | [PC-8107](problems/PC-8107/README.md) | Mathematical physics | Boundary multiplicity tests for a translation-twisted Haagerup current | Prepared |
 | [PC-8134](problems/PC-8134/README.md) | Mathematical physics | Fourth- and sixth-mode constraints for length-billiard data of nearly round ellipses | [#5517](https://github.com/OpenRSI-Foundation/physics-commons/issues/5517) |
+| [PC-8147](problems/PC-8147/README.md) | Statistical physics | Twist moments of domino boxes with two even sides and one odd side via two path polynomials | Research note |
 | [PC-8152](problems/PC-8152/README.md) | Statistical physics | A block reduction for edge WSK and a polynomial bound on all cactus graphs | Prepared |
 | [PC-8157](problems/PC-8157/README.md) | Statistical physics | A reversal bound for periodically truncated walk trees and a sharper hard-square obstruction | [#15033](https://github.com/OpenRSI-Foundation/physics-commons/issues/15033) |
 | [PC-8159](problems/PC-8159/README.md) | Statistical physics | A radial certificate for exact unit-step correlations | Prepared |
@@ -518,6 +525,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-8206](problems/PC-8206/README.md) | Statistical physics | The stationary sheet generates the open TASEP module | [#6821](https://github.com/OpenRSI-Foundation/physics-commons/issues/6821) |
 | [PC-8206 · chain note](problems/PC-8206/chain-20261231/README.md) | Statistical physics | Lifting exceptional Jordan fibers of the open TASEP chain | [#15674](https://github.com/OpenRSI-Foundation/physics-commons/issues/15674) |
 | [PC-8211](problems/PC-8211/README.md) | Statistical physics | Positive finite-dimensional projections for all real height moments on the periodic KPZ ring | [#5536](https://github.com/OpenRSI-Foundation/physics-commons/issues/5536) |
+| [PC-8218](problems/PC-8218/README.md) | Quantum information | Block fluctuation readouts that stay far apart even after a small fraction of bit changes | Research note |
 | [PC-8233](problems/PC-8233/README.md) | Quantum physics | A cubic Schmidt-rank bound for the circulating qutrit | [#6576](https://github.com/OpenRSI-Foundation/physics-commons/issues/6576) |
 | [PC-8234 · chain note](problems/PC-8234/README.md) | Quantum information | Uniform triunitary revivals through exponentially many returns | [#15659](https://github.com/OpenRSI-Foundation/physics-commons/issues/15659) |
 | [PC-8245](problems/PC-8245/README.md) | Mathematical physics | Hearing two unknown curvature-radius frequencies of a convex drum | [#5519](https://github.com/OpenRSI-Foundation/physics-commons/issues/5519) |
@@ -778,6 +786,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-13623](problems/PC-13623/README.md) | Statistical physics | A uniform bound away from the staggered mode of the hard-core lattice gas at high activity | Prepared |
 | [PC-13624](problems/PC-13624/README.md) | Statistical physics | An integrated infrared estimate for proper colorings on even tori | Prepared |
 | [PC-13625](problems/PC-13625/README.md) | Statistical physics | An alternating local phase at the proposed hard-core scale | Prepared |
+| [PC-13627](problems/PC-13627/README.md) | Statistical physics | First-order transition for the simple cubic Potts model for every integer q at least 142 | Research note |
 | [PC-13628](problems/PC-13628/README.md) | Statistical physics | Quantitative costs of a second magnetization jump | Prepared |
 | [PC-13630](problems/PC-13630/README.md) | Statistical physics | A bulk lower bound on the density of misaligned dimers | Prepared |
 | [PC-13632](problems/PC-13632/README.md) | Statistical physics | An attractive Kirkwood endpoint with a Gibbs kernel of infinite Palm entropy | [#15063](https://github.com/OpenRSI-Foundation/physics-commons/issues/15063) |
@@ -827,6 +836,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-14084](problems/PC-14084/README.md) | Quantum physics | A joint Loschmidt crossover and the leading finite-time correction | [#6768](https://github.com/OpenRSI-Foundation/physics-commons/issues/6768) |
 | [PC-14085](problems/PC-14085/README.md) | Mathematical physics | XXZ domain-wall return rates and the exact criterion for linear decay at irrational angles | [#5061](https://github.com/OpenRSI-Foundation/physics-commons/issues/5061) |
 | [PC-14154](problems/PC-14154/README.md) | Quantum information | Sharp logical-coherence bounds for a matched fusion test with leakage | [#5748](https://github.com/OpenRSI-Foundation/physics-commons/issues/5748) |
+| [PC-14166](problems/PC-14166/README.md) | Quantum information | Depth-uniform conditional information decay without a minimum reset probability | Research note |
 | [PC-14184](problems/PC-14184/README.md) | Condensed matter | An explicit angular-width threshold for saddle versus pole selection in a forward-scattering ladder | [#13775](https://github.com/OpenRSI-Foundation/physics-commons/issues/13775) |
 | [PC-14214](problems/PC-14214/README.md) | Quantum physics | A static spectral test of both signs of the OTO diffusion bound | Prepared |
 | [PC-14221](problems/PC-14221/README.md) | Condensed matter | A linewidth test and a power budget for the low-power turnover | Prepared |
@@ -861,6 +871,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-14694](problems/PC-14694/README.md) | Quantum physics | A size-dependent saddle exponent and a quantum turnover for an integrable oscillator chain | [#6143](https://github.com/OpenRSI-Foundation/physics-commons/issues/6143) |
 | [PC-14705](problems/PC-14705/README.md) | Statistical physics | Cutoff removal with a power rate for every retained signed Yukawa coefficient | [#13695](https://github.com/OpenRSI-Foundation/physics-commons/issues/13695) |
 | [PC-14846](problems/PC-14846/README.md) | Statistical physics | How much smoothing does the near-critical Ising magnetization field need? | [#15047](https://github.com/OpenRSI-Foundation/physics-commons/issues/15047) |
+| [PC-14848](problems/PC-14848/README.md) | Statistical physics | Bare three-state thermal tuning and the one-sided bulk pressure amplitude | Research note |
 | [PC-14850](problems/PC-14850/README.md) | Statistical physics | Exact logarithmic energy tails and a local pressure formula for signed Potts tests | [#16762](https://github.com/OpenRSI-Foundation/physics-commons/issues/16762) |
 | [PC-14854](problems/PC-14854/README.md) | Mathematical physics | Closure of the four-component spin kernels through total degree eight | Prepared |
 | [PC-14860](problems/PC-14860/README.md) | Statistical physics | A high-noise slab response with explicit torques and a signed nematic moment sum rule | [#12001](https://github.com/OpenRSI-Foundation/physics-commons/issues/12001) |
@@ -908,6 +919,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-15449](problems/PC-15449/README.md) | Statistical physics | Low-temperature order at the inverse-square Nishimori endpoint | [#6636](https://github.com/OpenRSI-Foundation/physics-commons/issues/6636) |
 | [PC-15450](problems/PC-15450/README.md) | Statistical physics | Deterministic varying exteriors can force every finite spin pattern along one exhaustion | [#7536](https://github.com/OpenRSI-Foundation/physics-commons/issues/7536) |
 | [PC-15451](problems/PC-15451/README.md) | Statistical physics | A plaquette correction to the square-lattice Nishimori threshold bound | Prepared |
+| [PC-15452](problems/PC-15452/README.md) | Statistical physics | Absence of Nishimori order through p = 0.8618 by a degree-four plaquette certificate | Research note |
 | [PC-15453](problems/PC-15453/README.md) | Statistical physics | Resistance domination on arbitrary square boxes with a bounded background and an unrestricted terminal bond | Prepared |
 | [PC-15460](problems/PC-15460/README.md) | Statistical physics | A smaller power on long intervals of strict four-dimensional walk lengths | [#16198](https://github.com/OpenRSI-Foundation/physics-commons/issues/16198) |
 | [PC-15481](problems/PC-15481/README.md) | Quantum information | An arbitrary-depth obstruction from influences of conditional Born probabilities | Prepared |
@@ -975,6 +987,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-90127](problems/PC-90127/README.md) | Statistical physics | A strict comparison test below the simple-path tree's sheet threshold on complete graphs | [#13751](https://github.com/OpenRSI-Foundation/physics-commons/issues/13751) |
 | [PC-90128](problems/PC-90128/README.md) | Statistical physics | A square-root factorial obstruction on each side of the XY wall | [#5579](https://github.com/OpenRSI-Foundation/physics-commons/issues/5579) |
 | [PC-90130](problems/PC-90130/README.md) | Statistical physics | Scale-dependent arm joining from expected cluster counts, without an annular noncrossing input | [#16761](https://github.com/OpenRSI-Foundation/physics-commons/issues/16761) |
+| [PC-90132](problems/PC-90132/README.md) | Statistical physics | Sharp order of occupation correlations for reconstructing a central hit | Research note |
 | [PC-90133](problems/PC-90133/README.md) | Statistical physics | A symmetry gap and the first correction to three-pursuer survival · [Extension — An integer certificate excluding pursuit-exponent denominators up to 2.28094574337459 × 10^4499](problems/PC-90133/extension/README.md) | [#15219](https://github.com/OpenRSI-Foundation/physics-commons/issues/15219) |
 | [PC-90146](problems/PC-90146/README.md) | Statistical physics | A signed face cancellation for the joint plate fluctuation | [#13752](https://github.com/OpenRSI-Foundation/physics-commons/issues/13752) |
 | [PC-90151](problems/PC-90151/README.md) | Statistical physics | A strict mechanical deficit in the two-bath entropy ceiling for the ball–piston current | [#5586](https://github.com/OpenRSI-Foundation/physics-commons/issues/5586) |
@@ -1325,11 +1338,13 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91504](problems/PC-91504/README.md) | Statistical physics | A local flux constraint and a strict inradius bound for the rotor shape | [#16090](https://github.com/OpenRSI-Foundation/physics-commons/issues/16090) |
 | [PC-91515](problems/PC-91515/README.md) | Statistical physics | Compression reduced to the infinite-strip connective constant | [#16091](https://github.com/OpenRSI-Foundation/physics-commons/issues/16091) |
 | [PC-91516](problems/PC-91516/README.md) | Statistical physics | A diverging gain over the odd-torus escape bound | [#16092](https://github.com/OpenRSI-Foundation/physics-commons/issues/16092) |
+| [PC-91521](problems/PC-91521/README.md) | Mathematical physics | Exponential collision bounds from angular defects, including perturbed square grids | Research note |
 | [PC-91522 · chain note](problems/PC-91522/stronger-20261231/README.md) | Statistical physics | GKL classification through minority density 21/80 with a faster tail | [New estimate](problems/PC-91522/stronger-20261231/README.md) |
 | [PC-91523](problems/PC-91523/README.md) | Statistical physics | A sharper crystal-field interval from the conditional occupation odds | [#16097](https://github.com/OpenRSI-Foundation/physics-commons/issues/16097) |
 | [PC-91532](problems/PC-91532/README.md) | Statistical physics | A depth-dependent remixing exponent for boundary-driven activated random walk | Research note |
 | [PC-91534](problems/PC-91534/README.md) | Quantum information | Simultaneous conditional moment bounds via a determinant witness | [#16707](https://github.com/OpenRSI-Foundation/physics-commons/issues/16707) |
 | [PC-91535](problems/PC-91535/README.md) | Statistical physics | A uniform small-activity region for pair connections at arbitrary rank | [#15930](https://github.com/OpenRSI-Foundation/physics-commons/issues/15930) |
+| [PC-91541](problems/PC-91541/README.md) | Mathematical physics | One growing patch of charge insertions suffices for a vanishing Hall pump | Research note |
 | [PC-91543](problems/PC-91543/README.md) | Mathematical physics | A directional entropy bound for Coulomb Landau dissipation | [#16193](https://github.com/OpenRSI-Foundation/physics-commons/issues/16193) |
 | [PC-91544](problems/PC-91544/README.md) | Mathematical physics | Divergent spread at every fixed slow time | [#16192](https://github.com/OpenRSI-Foundation/physics-commons/issues/16192) |
 | [PC-91547](problems/PC-91547/README.md) | Statistical physics | Period-independent exterior comparisons for the periodic trap walk | [#15937](https://github.com/OpenRSI-Foundation/physics-commons/issues/15937) |
@@ -1352,6 +1367,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91584](problems/PC-91584/README.md) | Statistical physics | Cancellation of the first dimensional correction in the proposed time constant | [#16213](https://github.com/OpenRSI-Foundation/physics-commons/issues/16213) |
 | [PC-91585](problems/PC-91585/README.md) | Statistical physics | A lattice local limit for hierarchical mirror conductance | [#15929](https://github.com/OpenRSI-Foundation/physics-commons/issues/15929) |
 | [PC-91588](problems/PC-91588/README.md) | Statistical physics | A smaller logarithmic loss in the return tail and a cut moment criterion | [#16214](https://github.com/OpenRSI-Foundation/physics-commons/issues/16214) |
+| [PC-91590](problems/PC-91590/README.md) | Statistical physics | A Green determinant for ancestral paths lowers the DLA diameter bound to order n^(2/3) sqrt(log n) | Research note |
 | [PC-91591](problems/PC-91591/README.md) | Statistical physics | A two-box criterion for sharpness in the bond-diluted XY model | Research note |
 | [PC-91592](problems/PC-91592/README.md) | Statistical physics | Removing a logarithmic loss from the polymer free-energy bound | [#16164](https://github.com/OpenRSI-Foundation/physics-commons/issues/16164) |
 | [PC-91596](problems/PC-91596/README.md) | Statistical physics | Near-optimal currents force the reverse excursion onto a small set of states | Research note |
@@ -1373,3 +1389,7 @@ Use the problem number to open the local manuscript and the issue number for the
 | [PC-91634](problems/PC-91634/README.md) | Quantum information | A rank-sensitive purity gap and a fidelity obstruction for eleven qutrits | [#16566](https://github.com/OpenRSI-Foundation/physics-commons/issues/16566) |
 | [PC-91641](problems/PC-91641/README.md) | Statistical physics | A functional limit and the topology of slowdowns at critical cooling | [#16548](https://github.com/OpenRSI-Foundation/physics-commons/issues/16548) |
 | [PC-91647](problems/PC-91647/README.md) | Statistical physics | A cubic-over-logarithm dimension deficit for three-dimensional Brownian loop-catchers | [#16549](https://github.com/OpenRSI-Foundation/physics-commons/issues/16549) |
+| [PC-91648](problems/PC-91648/README.md) | Statistical physics | A polynomial prefactor and a strictly stronger turn penalty for prescribed geodesics | Research note |
+| [PC-91654](problems/PC-91654/README.md) | Statistical physics | Fixed-rate cutoff with a bounded window for the joint Ising and dynamical bond process | Research note |
+| [PC-91657](problems/PC-91657/README.md) | Statistical physics | A quasipolynomial lower bound on the excess entropy of finite-memory walks | Research note |
+| [PC-91660](problems/PC-91660/README.md) | Statistical physics | A quarter of comb sleepers on teeth at low rate and a larger logarithmic frequency of reversal | Research note |

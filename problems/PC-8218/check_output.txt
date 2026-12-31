@@ -1,0 +1,1 @@
+clock transitions 2..12, block counts 10..100, weighted paths 3..65 verified

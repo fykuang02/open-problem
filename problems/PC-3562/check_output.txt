@@ -1,0 +1,4 @@
+radius 6 sites 294 width 14
+M_6 times 10^8 rounded down 215079501
+rational comparison passed
+old sufficient test fails at 0.5775

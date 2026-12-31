@@ -1,0 +1,4 @@
+jump probability 1/2 smallest tooth/spine swap ratio 1327843037/1498439442
+jump probability 5/6 smallest tooth/spine swap ratio 1112073603989501/1276179315082410
+jump probability 31/32 smallest tooth/spine swap ratio 1434885273386967761343056/1703672130417042930024771
+reversal frequency bound 0.14524435

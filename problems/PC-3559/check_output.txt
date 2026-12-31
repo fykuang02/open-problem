@@ -1,0 +1,1 @@
+checked 42 conditioned comparisons and 150 three-edge TV bounds

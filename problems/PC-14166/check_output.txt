@@ -1,0 +1,2 @@
+D=6 threshold 256/3125 AD diamond upper bound 501/500000
+two-copy connected expansion exact, nonzero coefficients 8

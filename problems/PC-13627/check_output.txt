@@ -1,0 +1,3 @@
+corner margin > 0.0009
+checked all 15 coupling windows
+hole budget < 0.96

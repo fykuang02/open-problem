@@ -1,0 +1,2 @@
+collar cost and discarded area checked for 191 sizes
+pressure, mixing and thermal exponents agree

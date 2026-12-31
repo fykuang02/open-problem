@@ -1,0 +1,3 @@
+3 12 4 two-row blocks, squared bound 0.82074657
+4 24 9 two-row blocks, squared bound 0.64116591
+5 40 16 two-row blocks, squared bound 0.45377055

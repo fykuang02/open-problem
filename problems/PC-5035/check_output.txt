@@ -1,0 +1,4 @@
+sites 4 distinct readout patterns 4 multiplicity 2
+sites 6 distinct readout patterns 8 multiplicity 4
+sites 8 distinct readout patterns 16 multiplicity 8
+sites 10 distinct readout patterns 32 multiplicity 16

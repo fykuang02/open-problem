@@ -1,0 +1,3 @@
+16 corner identities, 6 pair identities
+split weights 1 0 triple mass 4449/62500
+split weights 4/5 3/5 triple mass 3429/62500

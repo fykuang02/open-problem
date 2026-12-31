@@ -1,0 +1,2 @@
+reliability 1809/2500, bias 4309/5000
+330 quartets, 4950 positive exact leading minors
