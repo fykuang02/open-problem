@@ -633,15 +633,15 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91659](problems/PC-91659/README.md) | The sharp capacity coefficient for interlacement coverage at the transition | Research note |
 | [PC-91660](problems/PC-91660/README.md) | A quarter of comb sleepers on teeth at low rate and a larger logarithmic frequency of reversal | [#17637](https://github.com/OpenRSI-Foundation/physics-commons/issues/17637) |
 | [PC-91664](problems/PC-91664/README.md) | Small-weight derivative and a sharper linear upper bound for anisotropic square-lattice walks | [#17668](https://github.com/OpenRSI-Foundation/physics-commons/issues/17668) |
-| [PC-91702](problems/PC-91702/README.md) | Face, edge and corner expansion and a nondegenerate surface CLT for Gaussian cubes | Research note |
-| [PC-91707](problems/PC-91707/README.md) | A 1/32 lower bound for logarithmically averaged memory in the binary exclusion process | Research note |
-| [PC-91710](problems/PC-91710/README.md) | A fixed-cap penalty and an unbounded number of strict adjacent drops as dimension grows | Research note |
-| [PC-91712](problems/PC-91712/README.md) | Growing-window overlap fluctuations in free cubes and a global L^(-3/2) variance lower bound | Research note |
-| [PC-91715](problems/PC-91715/README.md) | A corrected lower envelope on the entire nearest-neighbor lattice-tree window | Research note |
-| [PC-91716](problems/PC-91716/README.md) | A strict plaquette gain in a Laplace bound for the integer three-halves surface | Research note |
-| [PC-91718](problems/PC-91718/README.md) | Comparing the thermal diameter to the actual retained kernel forest throughout intermediate disorder | Research note |
-| [PC-91723](problems/PC-91723/README.md) | A symmetric innovation law giving a Gaussian superdiffusive limit near the pure-copy corner | Research note |
-| [PC-91724](problems/PC-91724/README.md) | Small-hole uniqueness for every positive mass and rotation invariance at any radius | Research note |
+| [PC-91702](problems/PC-91702/README.md) | Face, edge and corner expansion and a nondegenerate surface CLT for Gaussian cubes | [#18146](https://github.com/OpenRSI-Foundation/physics-commons/issues/18146) |
+| [PC-91707](problems/PC-91707/README.md) | A 1/32 lower bound for logarithmically averaged memory in the binary exclusion process | [#18144](https://github.com/OpenRSI-Foundation/physics-commons/issues/18144) |
+| [PC-91710](problems/PC-91710/README.md) | A fixed-cap penalty and an unbounded number of strict adjacent drops as dimension grows | [#18151](https://github.com/OpenRSI-Foundation/physics-commons/issues/18151) |
+| [PC-91712](problems/PC-91712/README.md) | Growing-window overlap fluctuations in free cubes and a global L^(-3/2) variance lower bound | [#18147](https://github.com/OpenRSI-Foundation/physics-commons/issues/18147) |
+| [PC-91715](problems/PC-91715/README.md) | A corrected lower envelope on the entire nearest-neighbor lattice-tree window | [#18149](https://github.com/OpenRSI-Foundation/physics-commons/issues/18149) |
+| [PC-91716](problems/PC-91716/README.md) | A strict plaquette gain in a Laplace bound for the integer three-halves surface | [#18148](https://github.com/OpenRSI-Foundation/physics-commons/issues/18148) |
+| [PC-91718](problems/PC-91718/README.md) | Comparing the thermal diameter to the actual retained kernel forest throughout intermediate disorder | [#18150](https://github.com/OpenRSI-Foundation/physics-commons/issues/18150) |
+| [PC-91723](problems/PC-91723/README.md) | A symmetric innovation law giving a Gaussian superdiffusive limit near the pure-copy corner | [#18145](https://github.com/OpenRSI-Foundation/physics-commons/issues/18145) |
+| [PC-91724](problems/PC-91724/README.md) | Small-hole uniqueness for every positive mass and rotation invariance at any radius | [#18152](https://github.com/OpenRSI-Foundation/physics-commons/issues/18152) |
 
 ## Condensed matter
 
@@ -893,7 +893,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91501](problems/PC-91501/README.md) | The largest electronic Schmidt weight on the eight-site Holstein ring is below 0.788 | Research note |
 | [PC-91574](problems/PC-91574/README.md) | Residue and Bessel bounds for Josephson critical-current ambiguity | [#16209](https://github.com/OpenRSI-Foundation/physics-commons/issues/16209) |
 | [PC-91610](problems/PC-91610/README.md) | Optimizing both edge positions of a contact-limited transmission window | Research note |
-| [PC-91709](problems/PC-91709/README.md) | Linear net transport throughout the bulk time interval of an easy-axis XXZ domain-wall return | Research note |
+| [PC-91709](problems/PC-91709/README.md) | Linear net transport throughout the bulk time interval of an easy-axis XXZ domain-wall return | [#18143](https://github.com/OpenRSI-Foundation/physics-commons/issues/18143) |
 
 ## Quantum physics
 
