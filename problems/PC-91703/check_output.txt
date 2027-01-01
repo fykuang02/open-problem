@@ -1,0 +1,4 @@
+thermal phase-space cases 135
+three sensor comparisons per case 405
+event gap lower bound (rounded) 0.682537
+rank, shear, energy, affine phase, determinant, depth exponents checked

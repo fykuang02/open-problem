@@ -1,0 +1,13 @@
+3x3 test with three particles, Hilbert dimension and ground multiplicity 252 2
+(0, 1) p, rotation sum, difference-momentum sum 3.84e-07 1.85e-07 6.4e-08
+(0, 2) p, rotation sum, difference-momentum sum 3.84e-07 1.85e-07 6.4e-08
+(1, 0) p, rotation sum, difference-momentum sum 0.000757096 0.000364528 0.000126183
+(1, 1) p, rotation sum, difference-momentum sum 0.000757096 0.000364528 0.000126183
+(2, 0) p, rotation sum, difference-momentum sum 0.000757096 0.000364528 0.000126183
+(2, 2) p, rotation sum, difference-momentum sum 0.000757096 0.000364528 0.000126183
+60 fixed momenta [(0, 0), (20, 40), (40, 20)]
+120 fixed momenta [(0, 0), (40, 80), (80, 40)]
+180 fixed momenta [(0, 0), (60, 120), (120, 60)]
+cyclic shift 256 power 16 norm 0.8218448
+cyclic shift 1024 power 32 norm 0.8342061
+cyclic shift 4096 power 64 norm 0.8396092

@@ -1,0 +1,5 @@
+U 8 at 2383/1000 strict directions 4094 gap at least 1/10000
+U 12 at 807/250 strict directions 4094 gap at least 1/10000
+U=12, Neel lower witness at 15649/5000 positive difference > 1/100000
+U=8, two holes at 45003/20000 energy numerator -6159726037/2500 norm 43210616321
+Neel lower margin 6.0558309717691054e-05

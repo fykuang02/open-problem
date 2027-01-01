@@ -1,0 +1,3 @@
+small defect sum 2.88e-68 large defect sum < 1e-9000
+nearby unit-edge intersections checked 1196
+square cuts tested 39

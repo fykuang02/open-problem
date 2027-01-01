@@ -1,0 +1,10 @@
+r 2 oscillation sum 4.0
+r 3 oscillation sum 3.226844
+r 4 oscillation sum 2.887824
+r 5 oscillation sum 2.680804
+r 8 oscillation sum 2.338876
+r 16 oscillation sum 1.972479
+r 64 oscillation sum 1.496248
+torus side 7 curvature and root tilt checks passed
+torus side 9 curvature and root tilt checks passed
+torus side 11 curvature and root tilt checks passed

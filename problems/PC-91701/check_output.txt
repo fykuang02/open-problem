@@ -1,0 +1,5 @@
+Spin(4) polar integration, checked weights 152
+Three two-copy observables, uncentered moment identities OK
+Joint observable, dimension 256 variance identity OK
+Fourth moments and projected bounds 14
+Test error constants OK
