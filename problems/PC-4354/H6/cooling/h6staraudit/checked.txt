@@ -1,0 +1,6 @@
+Selected AST SHA256 7b7054d09b4bfb5bd3b1acdbb90926f88022e783620d217bc73054a0c60a4f74
+Casimir slot tests 72 canonical spin configurations, 11905 nonzero images and all 4096 masks. DE = 420
+Full Fock comparison for all spin-neutral increasing words on 1, 2 and 3 sites: [4, 36, 400]
+Mapped rounding and sector bounds ((0, 0), (1, 0), (2, 0)) rational error <= 6751/576460752303423488
+Mapped rounding and sector bounds ((0, 0), (0, 1), (1, 0)) rational error <= 7607/576460752303423488
+Independent Schur checks for both row and eigenvalue caps: 32 blocks

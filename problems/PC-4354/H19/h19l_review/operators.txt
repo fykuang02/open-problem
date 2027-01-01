@@ -1,0 +1,10 @@
+loc_lo.h19l.xz header bytes 25108 SHA256 38d4cbcc27c0ff2a5dd11e887fe57a928b771659a6aa3a3e259e8baba02217df
+grid -1 -87/100 -17/25 -12/25 -11/50 0 9/20 1
+sizes [(117, 19), (50, 2), (102, 14), (63, 5), (165, 19)] radius 5 largest arrow count 2 commutators including both spins 118
+loc_pk.h19l.xz header bytes 58798 SHA256 f5e3d655e2c369749a52b5c11f1236c965c8abab1168cf32598f1d89d94da3b9
+grid -1 -87/100 -17/25 -12/25 -11/50 0 9/20 1
+sizes [(213, 31), (116, 8), (197, 26), (130, 11), (327, 37)] radius 5 largest arrow count 2 commutators including both spins 226
+loc_hi.h19l.xz header bytes 25108 SHA256 38d4cbcc27c0ff2a5dd11e887fe57a928b771659a6aa3a3e259e8baba02217df
+grid -1 -87/100 -17/25 -12/25 -11/50 0 9/20 1
+sizes [(117, 19), (50, 2), (102, 14), (63, 5), (165, 19)] radius 5 largest arrow count 2 commutators including both spins 118
+total 462

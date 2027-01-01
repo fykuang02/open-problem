@@ -1,0 +1,12 @@
+Crossover at H=10^7: t, rho, relative discrepancy of R
+0.2 0.7 2.089479397e-7
+2.0 1.4 5.723796763e-7
+Small aH, H=10^7: aH, af*/H from a local derivative root
+0.0001 0.6269913253371
+1.0e-8 0.6250203858323
+1.0e-12 0.62500032764339
+Nearly symmetric d=10^-30: H, w, d(log J)/d(log w)
+100000 80 -36.9849929676
+100 100 -17.89343284178
+100 100000000 -1.99999995055
+All finite checks passed.

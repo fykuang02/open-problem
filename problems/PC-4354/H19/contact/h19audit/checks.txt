@@ -1,0 +1,26 @@
+Collective W certified via the two widths.
+a = 127/500 q = 0 minimum scaled gap floor 1982
+a = 127/500 q = 1/100 minimum scaled gap floor 55641
+a = 6/25 q = 1/100 minimum scaled gap floor 153884
+a = 6/25 q = 3/125 minimum scaled gap floor 113155
+a = 11/50 q = 3/125 minimum scaled gap floor 161630
+a = 11/50 q = 17/500 minimum scaled gap floor 179615
+a = 21/100 q = 17/500 minimum scaled gap floor 120061
+a = 21/100 q = 19/500 minimum scaled gap floor 92025
+40 endpoint comparisons. Strict slope 53/200 through 19/500 endpoint 4687/20000
+Coefficient of p_near - p in trace -403137373093/1843200000000 absolute value below 1/4
+a = 127/500 q = 0 minimum scaled gap floor 1982
+a = 127/500 q = 1/100 minimum scaled gap floor 193658
+a = 6/25 q = 1/100 minimum scaled gap floor 233142
+a = 6/25 q = 3/125 minimum scaled gap floor 360099
+a = 23/100 q = 3/125 minimum scaled gap floor 393186
+a = 23/100 q = 17/500 minimum scaled gap floor 296321
+a = 221/1000 q = 17/500 minimum scaled gap floor 320540
+a = 221/1000 q = 1/25 minimum scaled gap floor 211144
+a = 213/1000 q = 1/25 minimum scaled gap floor 185767
+a = 213/1000 q = 23/500 minimum scaled gap floor 51123
+50 endpoint comparisons. Strict slope 11/50 through 23/500 endpoint 293/1250
+Pseudospin double commutator on the full two-site Fock space 125 PASS
+Conditional hopping projections and spin-averaged triple-occupancy terms 256 PASS
+Displacement-resolved six-field identity for binary masks 16416 PASS
+Strip cases, bond-level tests, tile quotient tests, multiple crossings, seam losses 240 864000 23450 49630 14852 PASS

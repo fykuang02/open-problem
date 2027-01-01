@@ -1,0 +1,3 @@
+Clifford identity 3 words 165
+Clifford identity 5 words 154
+Direct-column comparisons 64 on a 3x3 torus

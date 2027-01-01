@@ -1,0 +1,7 @@
+OK threshold 0.2448 exponent 100007/400000 field shift 0 tightest f_s4 0 0.2448 lambda admitted >= 1000076685663 / 10^12
+OK threshold 0.24472 exponent 25001/100000 field shift 0 tightest f_s5 0 0.24472 lambda admitted >= 1000043822600 / 10^12
+OK threshold 0.24471 exponent 1250001/5000000 field shift 0 tightest f_s5 0 0.24471 lambda admitted >= 1000001043718 / 10^12
+Field cost without extra test 724626662089711731093/295147905179352825856
+OK threshold 0.244709 exponent 1250001/5000000 field shift 3/10000 tightest f_s5 0 0.244709 lambda admitted >= 1000002613332 / 10^12
+Field cost with onsite test below 12919/10000
+OK threshold 0.244707 exponent 1250001/5000000 field shift 647/1000000 tightest f_s5 0 0.244707 lambda admitted >= 1000000821152 / 10^12

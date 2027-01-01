@@ -1,0 +1,11 @@
+Selected AST SHA256 7b7054d09b4bfb5bd3b1acdbb90926f88022e783620d217bc73054a0c60a4f74
+Pair AST SHA256 e48cf2c67f9ebba135b0ba2a0ff9953eb663174b14ce5c8278bec79ebedb8e8e
+Direct two-site CAR, all 36 neutral words and all 16 directed conditional-hop patterns passed.
+1 CAR 0.61799135335 rest 0.6758765455083804 round 1.5935012347651747e-14 sum 1.2938679147933927
+corner 4 kind 1 hop coefficients 82 direct displacement reconstruction passed
+2 CAR 0.9501514368999999 rest 0.00021806945138536094 round 1.5935012347651747e-14 sum 0.9503695222863977
+corner 4 kind 2 hop coefficients 274 direct displacement reconstruction passed
+1 CAR 0.7087563967 rest 1.4736402749182531 round 1.4941352284849207e-14 sum 2.1823966865596054
+corner 5 kind 1 hop coefficients 82 direct displacement reconstruction passed
+2 CAR 1.1558239182999999 rest 0.007004692381684663 round 1.4941352284849207e-14 sum 1.162828625623037
+corner 5 kind 2 hop coefficients 274 direct displacement reconstruction passed

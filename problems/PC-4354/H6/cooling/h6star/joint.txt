@@ -1,0 +1,12 @@
+strip 4 shift rate 0 ceil in units 1e-9 149428793 cap 14943/100000 rounding charge <= 2420 units
+strip 5 shift rate 0 ceil in units 1e-9 206988886 cap 207/1000 rounding charge <= 2476 units
+strip 4 shift rate 5 ceil in units 1e-9 2459819987 cap 123/50 rounding charge <= 2593 units
+strip 3 shift rate 2 ceil in units 1e-9 596494647 cap 597/1000 rounding charge <= 2209 units
+OK threshold 0.24471 exponent 1250001/5000000 field shift 0 tightest f_s5 0 0.24471 lambda admitted >= 1000001043718 / 10^12
+f_s4.npz 0 T 122347/500000 ceiling in 1e-12 1246214660312 lambda floor in 1e-12 1000001320625
+f_s5.npz 0 T 122347/500000 ceiling in 1e-12 1246212882914 lambda floor in 1e-12 1000002746866
+f_s3.npz 2 T 122347/500000 ceiling in 1e-12 1246187465420 lambda floor in 1e-12 1000023143127
+f_s4.npz 2 T 122347/500000 ceiling in 1e-12 1246147597129 lambda floor in 1e-12 1000055137101
+f_s3.npz 1 T 122347/500000 ceiling in 1e-12 1246052050998 lambda floor in 1e-12 1000131820414
+f_s4.npz 1 T 122347/500000 ceiling in 1e-12 1245440562709 lambda floor in 1e-12 1000622866646
+accepted 122347/500000 exponent 1250001/5000000

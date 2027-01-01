@@ -1,0 +1,4 @@
+2 sites 900 ordered pairs times two contractions on 16 basis states
+3 sites 4950 ordered pairs times two contractions on 64 basis states
+100 six-term identities, with repetitions
+879 diagonal mass inequalities, all multiplicities through five arrows

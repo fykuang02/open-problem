@@ -1,0 +1,18 @@
+Limiting corner f_s4.npz[0] at T=0.2448, kappa <= 1.24666055867, lambda >= 1.0000766856
+Elementary angular estimate 7.0327148438 with heat exponent <= 0.2244721284 below 0.245025
+angular part: N <= 6.944 for |a| = 176/4096, allowed 9.972
+ACCEPTED: 0 < kappa(T,mu) <= 16 T/(pi lambda) for all mu_up, mu_down and 0.2448 <= T <= 0.319, lambda >= 1.000076; decay exponent at least lambda/4 >= 0.250019 there
+for T >= 0.319, with a = 0, kappa = 16/pi^2 and q = 0.319 pi/8 (operator inequality, see the text): at least 0.319 pi/4 >= 0.250542
+All sectors, T >= 0.2448, eta >= 100007/400000 = 0.2500175000, N <= 6.9435675577
+Limiting corner f_s5.npz[0] at T=0.24472, kappa <= 1.24629410716, lambda >= 1.0000438226
+Elementary angular estimate 7.0327148438 with heat exponent <= 0.2245320377 below 0.245025
+angular part: N <= 6.944 for |a| = 176/4096, allowed 9.969
+ACCEPTED: 0 < kappa(T,mu) <= 16 T/(pi lambda) for all mu_up, mu_down and 0.24472 <= T <= 0.319, lambda >= 1.000043; decay exponent at least lambda/4 >= 0.250010 there
+for T >= 0.319, with a = 0, kappa = 16/pi^2 and q = 0.319 pi/8 (operator inequality, see the text): at least 0.319 pi/4 >= 0.250542
+All sectors, T >= 0.24472, eta >= 25001/100000 = 0.2500100000, N <= 6.9435675577
+Limiting corner f_s5.npz[0] at T=0.24471, kappa <= 1.24629649265, lambda >= 1.0000010437
+Elementary angular estimate 7.0327148438 with heat exponent <= 0.2245236101 below 0.245025
+angular part: N <= 6.944 for |a| = 176/4096, allowed 9.970
+ACCEPTED: 0 < kappa(T,mu) <= 16 T/(pi lambda) for all mu_up, mu_down and 0.24471 <= T <= 0.319, lambda >= 1.000001; decay exponent at least lambda/4 >= 0.250000 there
+for T >= 0.319, with a = 0, kappa = 16/pi^2 and q = 0.319 pi/8 (operator inequality, see the text): at least 0.319 pi/4 >= 0.250542
+All sectors, T >= 0.24471, eta >= 1250001/5000000 = 0.2500002000, N <= 6.9435675577

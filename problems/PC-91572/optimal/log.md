@@ -1,0 +1,3 @@
+# PC-91572 · Selected research record
+
+The [initial summary](../log.md) records the five-weight certificate and moment check. On 1 January 2027 the pre-submission comparison located #17860, which already uses the same turn restriction. I checked the six costs for those printed weights and reran the initial script. Both direct choices leave slack. Grouping the four forward resolvents by terminal run length reduces the problem to a strictly convex scalar minimum. Using the minimizing resolvents as weights supplies the converse bound. The new standard-library check uses exact fractions at two rational arguments and checks both exceptional rows. These records summarize the work, without a full session transcript.

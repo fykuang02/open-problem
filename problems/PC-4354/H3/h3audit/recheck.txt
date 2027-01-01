@@ -1,0 +1,12 @@
+density 7/8 7/8 bound 218818897/1000000000 boxes 19 depth 11 squared slack >= 5821515603 x 1e-20
+density 43/50 23/25 bound 23/100 boxes 11 depth 2 squared slack >= 8287940050954229 x 1e-20
+density 8733/10000 23/25 bound 11/50 boxes 11 depth 2 squared slack >= 136126514724124 x 1e-20
+density 7/8 23/25 bound 218818897/1000000000 boxes 20 depth 11 squared slack >= 5821515603 x 1e-20
+density 22/25 23/25 bound 21553/100000 boxes 19 depth 5 squared slack >= 18861381244361 x 1e-20
+density 89/100 23/25 bound 21237/100000 boxes 16 depth 5 squared slack >= 92774144141140 x 1e-20
+density 9/10 23/25 bound 10519/50000 boxes 18 depth 7 squared slack >= 11910183307417 x 1e-20
+density 91/100 23/25 bound 10469/50000 boxes 20 depth 10 squared slack >= 304864865339410 x 1e-20
+witness.json fields 124 rectangles 2499 depth 16 squared slack >= 592740921890 x 1e-20
+trades.json fields 183 rectangles 2841 depth 17 squared slack >= 347390752 x 1e-20
+required variance above 518290315703391/515000000000000000 for amplitude at least 0.22
+passed

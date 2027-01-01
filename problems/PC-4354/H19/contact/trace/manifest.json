@@ -1,0 +1,18 @@
+{
+  "kind": "session",
+  "events": 47,
+  "events_with_time": 47,
+  "complete": false,
+  "omitted": [
+    "Selected public calculation records only. No conversations, private information, machine paths or unrelated work. No general session transcript.",
+    "Four saved check outputs are timed by their file modification timestamps, marked inline. Selected December 30 program lines use their own timestamps in Beijing time. The January 1 replay commands and outputs use subprocess start and end times to seconds.",
+    "The replay replaces the absolute path and executable with CERTS and python. H19_SOURCE points at the upstream data directory. The original and replayed output records are distinct."
+  ],
+  "sources": [
+    {
+      "name": "session.jsonl",
+      "sha256": "db260da139d61ebd51b69c070b35b11a4390edcbfcd4f989b1d4459cfd22dc7a",
+      "records": 47
+    }
+  ]
+}

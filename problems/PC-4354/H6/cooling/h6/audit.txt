@@ -1,0 +1,10 @@
+86515 occupation transitions on 8 modes agree with explicit creation and annihilation
+f_s4.npz exact original per-row energy forms match
+f_s4.npz direct unbounded-integer Gram products and contractions done
+f_s4.npz projected residual matches, grouped cost <= 1.246208835702
+f_s4.npz alternative star slope <= 0.1727343503 individual admissible lambda >= 1.0000311851
+f_s5.npz exact original per-row energy forms match
+f_s5.npz direct unbounded-integer Gram products and contractions done
+f_s5.npz projected residual matches, grouped cost <= 1.246227313582
+f_s5.npz alternative star slope <= 0.2385480220 individual admissible lambda >= 1.0000010438
+Two-corner arithmetic audit passed.
