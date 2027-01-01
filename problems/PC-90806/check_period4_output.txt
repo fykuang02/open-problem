@@ -1,0 +1,6 @@
+L=4  dimers=32  faces(xy,xz,yx,yz)=(10, 8, 14, 16)  cubes(x,y)=(4, 8)
+  n_parallel=48  n4=12  D=16  B=20  D/B=4/5
+L=8  dimers=256  faces(xy,xz,yx,yz)=(80, 64, 112, 128)  cubes(x,y)=(32, 64)
+  n_parallel=384  n4=96  D=128  B=160  D/B=4/5
+L=12  dimers=864  faces(xy,xz,yx,yz)=(270, 216, 378, 432)  cubes(x,y)=(108, 216)
+  n_parallel=1296  n4=324  D=432  B=540  D/B=4/5
