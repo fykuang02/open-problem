@@ -565,7 +565,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91242](problems/PC-91242/README.md) | A gap tilt expands distribution-free uniqueness for asymmetric ballistic annihilation | [#13769](https://github.com/OpenRSI-Foundation/physics-commons/issues/13769) |
 | [PC-91244](problems/PC-91244/README.md) | Strict concavity of diffusion persistence at all sufficiently large real dimensions | [#12250](https://github.com/OpenRSI-Foundation/physics-commons/issues/12250) |
 | [PC-91246](problems/PC-91246/README.md) | Strict single-peak transport for every fixed sawtooth shape at sufficiently small height | Research note |
-| [PC-91246 · extension](problems/PC-91246/extension/README.md) | All heights for narrow sawteeth and all shapes at high barriers | Research note |
+| [PC-91246 · extension](problems/PC-91246/extension/README.md) | All heights for narrow sawteeth and all shapes at high barriers | [#18077](https://github.com/OpenRSI-Foundation/physics-commons/issues/18077) |
 | [PC-91251](problems/PC-91251/README.md) | Exact optimal loss and central-well depths for symmetric k-body Gaussian force matching | [#12251](https://github.com/OpenRSI-Foundation/physics-commons/issues/12251) |
 | [PC-91253](problems/PC-91253/README.md) | A directional obstruction to the random-probe limit for a missing quasiperiodic site | [#12294](https://github.com/OpenRSI-Foundation/physics-commons/issues/12294) |
 | [PC-91276](problems/PC-91276/README.md) | Tensor shell dipoles and logarithmic absolute mass from the second-moment tail alone | [#13737](https://github.com/OpenRSI-Foundation/physics-commons/issues/13737) |
@@ -607,7 +607,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91559](problems/PC-91559/README.md) | A square-root bound up to a logarithm for the dense-line threshold | [#16207](https://github.com/OpenRSI-Foundation/physics-commons/issues/16207) |
 | [PC-91567](problems/PC-91567/README.md) | A limiting constant and positive-order moments for asymmetric elephant separation | [#15928](https://github.com/OpenRSI-Foundation/physics-commons/issues/15928) |
 | [PC-91572](problems/PC-91572/README.md) | A six-cycle spectral bound and a faster honeycomb entropy expansion | Research note |
-| [PC-91572 · turn bound](problems/PC-91572/optimal/README.md) | Optimal radius of the four-turn relaxation for honeycomb matching entropy | Research note |
+| [PC-91572 · turn bound](problems/PC-91572/optimal/README.md) | Optimal radius of the four-turn relaxation for honeycomb matching entropy | [#18079](https://github.com/OpenRSI-Foundation/physics-commons/issues/18079) |
 | [PC-91578](problems/PC-91578/README.md) | A barycenter estimate for the upper void threshold | Research note |
 | [PC-91582](problems/PC-91582/README.md) | A second-moment test using the inverse finite-connectivity kernel | Research note |
 | [PC-91584](problems/PC-91584/README.md) | Cancellation of the first dimensional correction in the proposed time constant | [#16213](https://github.com/OpenRSI-Foundation/physics-commons/issues/16213) |
@@ -683,9 +683,9 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H6 v1](versions/PC-4354/H6/v1/README.md) | H6 — uniform d-wave pair decay with exponent 1/4 for T ≥ 151π/1600 | [#5393](https://github.com/OpenRSI-Foundation/physics-commons/issues/5393) |
 | [PC-4354 H6 v2](versions/PC-4354/H6/v2/README.md) | H6 eight-site bound for d-wave decay at T &gt;= 0.284703 | [#5449](https://github.com/OpenRSI-Foundation/physics-commons/issues/5449) |
 | [PC-4354 H6 v3](problems/PC-4354/H6/spin-window/README.md) | H6 pair decay for a positive spin-polarization window at T &gt;= 0.24983 | [#6492](https://github.com/OpenRSI-Foundation/physics-commons/issues/6492) |
-| [PC-4354 · H6 cooling](problems/PC-4354/H6/cooling/README.md) | H6 pair decay in every fixed spin sector at T/t ≥ 0.244694 | Research note |
+| [PC-4354 · H6 cooling](problems/PC-4354/H6/cooling/README.md) | H6 pair decay in every fixed spin sector at T/t ≥ 0.244694 | [#18081](https://github.com/OpenRSI-Foundation/physics-commons/issues/18081) |
 | [PC-4354 H3](problems/PC-4354/H3/README.md) | H3 uniform d-wave pair amplitude A &lt; 0.230496 in every ground state | [#6760](https://github.com/OpenRSI-Foundation/physics-commons/issues/6760) |
-| [PC-4354 · H3 extension](problems/PC-4354/H3/h3next/README.md) | H3 pair amplitudes over a density interval and near-zero pair weight | Research note |
+| [PC-4354 · H3 extension](problems/PC-4354/H3/h3next/README.md) | H3 pair amplitudes over a density interval and near-zero pair weight | [#18080](https://github.com/OpenRSI-Foundation/physics-commons/issues/18080) |
 | [PC-4354 H16](problems/PC-4354/H16/README.md) | Adjacent charge-sector gaps at U/t ≥ 11.996 on large even square tori, including [flat U(2) links](problems/PC-4354/H16/flat/README.md) · [spin twists and comparison with #5875](problems/PC-4354/H16/flat/README.md#boundary-twists-and-comparison) | [#9152](https://github.com/OpenRSI-Foundation/physics-commons/issues/9152) |
 | [PC-4354 H17](problems/PC-4354/H17/submission/README.md) | Coexistence endpoint below 1/8 for U/t ≥ 12220 and a low-energy charge bound | [#10312](https://github.com/OpenRSI-Foundation/physics-commons/issues/10312) |
 | [PC-4354 H17 · waves](problems/PC-4354/H17/long-wavelength/README.md) | Sharp long-wavelength charge bound and a dilute-hole criterion for coexistence | [#10623](https://github.com/OpenRSI-Foundation/physics-commons/issues/10623) |
@@ -701,7 +701,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4354 H15](problems/PC-4354/H15/README.md) | H15 d-wave pair amplitudes A(0,0) &lt; 0.37820 and A(0,π) &lt; 0.16173 at t' = -0.2 | [#13479](https://github.com/OpenRSI-Foundation/physics-commons/issues/13479) |
 | [PC-4354 H18](problems/PC-4354/H18/README.md) | Leading d-wave mode of the irreducible pair vertex at filling 7/8 | [#13628](https://github.com/OpenRSI-Foundation/physics-commons/issues/13628) |
 | [PC-4354 H19](problems/PC-4354/H19/README.md) | Charge amplitude below 0.2278 for nonzero momenta tending to zero at U/t = 8 | [#10620](https://github.com/OpenRSI-Foundation/physics-commons/issues/10620) |
-| [PC-4354 · H19 extension](problems/PC-4354/H19/contact/README.md) | H19 long waves and momenta of order at least 64 | Research note |
+| [PC-4354 · H19 extension](problems/PC-4354/H19/contact/README.md) | H19 long waves and momenta of order at least 64 | [#18082](https://github.com/OpenRSI-Foundation/physics-commons/issues/18082) |
 | [PC-4354 H20](problems/PC-4354/H20/spectral/README.md) | Minimum pseudospin up to U/t = 0.501 for L ≥ 40 and 0.510 for L ≥ 52 | [#9294](https://github.com/OpenRSI-Foundation/physics-commons/issues/9294) |
 | [PC-4355](problems/PC-4355/README.md) | Infrared constraints relating axial d-wave and charge correlations at both eight-leg fillings | [#13990](https://github.com/OpenRSI-Foundation/physics-commons/issues/13990) |
 | [PC-4356](problems/PC-4356/README.md) | Pair addition and removal spectra that distinguish slow transverse singlet powers on eight-leg cylinders | [#10804](https://github.com/OpenRSI-Foundation/physics-commons/issues/10804) |
@@ -879,7 +879,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91322](problems/PC-91322/README.md) | Fermi pressure for ordered magnon pairs and an explicit contact error in the full chain | [#13677](https://github.com/OpenRSI-Foundation/physics-commons/issues/13677) |
 | [PC-91361 · chain note](problems/PC-91361/README.md) | A microscopic susceptibility floor for the interacting Kitaev chain | [#15667](https://github.com/OpenRSI-Foundation/physics-commons/issues/15667) |
 | [PC-91370](problems/PC-91370/README.md) | Linear energy barrier between opposite quarter-flux ground states | [#16226](https://github.com/OpenRSI-Foundation/physics-commons/issues/16226) |
-| [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | 34 layers and an improved interface bound of 132.56 | Research note |
+| [PC-91412 · chain note](problems/PC-91412/stronger-20261231/README.md) | 34 layers and an improved interface bound of 132.56 | [#18078](https://github.com/OpenRSI-Foundation/physics-commons/issues/18078) |
 | [PC-91448](problems/PC-91448/README.md) | Unfolded unit spacing of the low cores of asymptotically optimal voltage pulses | [#16234](https://github.com/OpenRSI-Foundation/physics-commons/issues/16234) |
 | [PC-91501](problems/PC-91501/README.md) | The largest electronic Schmidt weight on the eight-site Holstein ring is below 0.788 | Research note |
 | [PC-91574](problems/PC-91574/README.md) | Residue and Bessel bounds for Josephson critical-current ambiguity | [#16209](https://github.com/OpenRSI-Foundation/physics-commons/issues/16209) |
