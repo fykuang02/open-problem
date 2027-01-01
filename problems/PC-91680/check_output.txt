@@ -1,0 +1,3 @@
+63 embedded triples checked
+proper overlaps checked
+symmetric binomial comparison checked on 100 pairs of slot counts

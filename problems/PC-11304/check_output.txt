@@ -1,0 +1,6 @@
+log10 d, shell bound log_d, trial cost/(d log d), cap/d^-125 8 1.773802 0.68432 2.745601
+log10 d, shell bound log_d, trial cost/(d log d), cap/d^-125 16 1.703261 0.582753 2.745601
+log10 d, shell bound log_d, trial cost/(d log d), cap/d^-125 32 1.663287 0.536673 2.745601
+log10 d, shell bound log_d, trial cost/(d log d), cap/d^-125 64 1.640949 0.515985 2.745601
+log10 d, shell bound log_d, trial cost/(d log d), cap/d^-125 128 1.628603 0.506816 2.745601
+76 exact marginal cap checks passed

@@ -1,0 +1,7 @@
+overlap expansion through dimension 7, composition majorants through 60
+target distances for all root separations 2001
+target distances for all root separations 4096
+target distances for all root separations 10000
+two slice families and target exclusions checked
+pair failure exponent, union cost 1.400903079839577 1.3862943611198906
+lower bound constant 0.08494630713934516

@@ -1,0 +1,2 @@
+16 complex factorizations, 48 restricted norm bounds and 48 averaged resolvents passed
+16 exponent choices checked

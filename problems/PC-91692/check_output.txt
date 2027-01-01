@@ -1,0 +1,6 @@
+three-class decisions, projected decisions 4760 14280
+reflection paths 16384
+projected flow inequalities across slots 131072
+n, scaled tag mass, reversed mass 100 0.01424 0.04
+n, scaled tag mass, reversed mass 10000 0.012224 0.04
+n, scaled tag mass, reversed mass 1000000 0.0120224 0.04

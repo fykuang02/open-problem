@@ -1,0 +1,3 @@
+source-shift and adjugate checks 108
+cavity derivative and matrix inequalities 48
+single-source normalized test invariant at three heights

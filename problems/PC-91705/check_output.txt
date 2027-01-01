@@ -1,0 +1,4 @@
+height, configurations checked 2 4096
+height, configurations checked 4 126
+height, configurations checked 6 126
+400 inverse-degree identities checked

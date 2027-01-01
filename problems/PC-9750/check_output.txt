@@ -1,0 +1,14 @@
+Two-clone and four-clone identities passed for a discrete law
+36 inverse-power phase curvature tests passed
+d, L, t=2, stationary, stationary edge 3 8 2.12604 2.283687 23.953125
+d, L, t=2, stationary, stationary edge 3 16 2.633945 4.342125 23.994141
+d, L, t=2, stationary, stationary edge 3 32 2.715902 8.426894 23.999268
+d, L, t=2, stationary, stationary edge 3 48 2.724148 12.504052 23.999783
+d, L, t=2, stationary, stationary edge 4 8 1.129483 1.165453 31.992188
+d, L, t=2, stationary, stationary edge 4 16 1.210822 1.44522 31.999512
+d, L, t=2, stationary, stationary edge 4 32 1.218131 1.72597 31.999969
+d, L, t=2, stationary, stationary edge 4 48 1.218523 1.890271 31.999994
+d, L, t=2, stationary, stationary edge 5 8 0.699303 0.706522 39.998779
+d, L, t=2, stationary, stationary edge 5 16 0.710489 0.739756 39.999962
+d, L, t=2, stationary, stationary edge 5 32 0.711078 0.756813 39.999999
+d, L, t=2, stationary, stationary edge 5 48 0.711095 0.762528 40.0

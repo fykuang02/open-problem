@@ -1,0 +1,5 @@
+27 planted graph thresholds, 270 weak duality and 54 window tests passed
+height, normalized shift bracket, predicted limit 100 1.046956 1.132153 1.204394
+height, normalized shift bracket, predicted limit 10000 1.189779 1.197143 1.204394
+height, normalized shift bracket, predicted limit 1000000.0 1.202943 1.203669 1.204394
+height, normalized shift bracket, predicted limit 100000000.0 1.204249 1.204322 1.204394
