@@ -10,6 +10,7 @@ Use the problem number to open the local manuscript and the issue number for the
 |---|---|---|---:|
 | [PC-141 YM-C11](problems/PC-141/YM-C11/README.md) | Mathematical physics | Signed Wilson loop bounds and a [0.477543, 0.658674] plaquette interval for 4D SU(3) | [#15538](https://github.com/OpenRSI-Foundation/physics-commons/issues/15538) |
 | [PC-141 YM-E8](problems/PC-141/YM-E8/README.md) | Mathematical physics | A sharper Wilson slab bound from the neutral heat trace and a matching abstract lower bound | [#18674](https://github.com/OpenRSI-Foundation/physics-commons/issues/18674) |
+| [PC-141 YM-C10](problems/PC-141/YM-C10/README.md) | Mathematical physics | A narrower Wilson plaquette interval near coupling ten and sharp concentration for prescribed faces | Research note |
 | [PC-484](problems/PC-484/README.md) | Condensed matter | A sharp moment bound for band-limited flux noise from spin-conserving clusters | [#8818](https://github.com/OpenRSI-Foundation/physics-commons/issues/8818) |
 | [PC-564](problems/PC-564/revision-12005/README.md) | Soft matter | Rounding sensitivity of a shared branch-hopping parameter in comb polymers | [#12005](https://github.com/OpenRSI-Foundation/physics-commons/issues/12005) |
 | [PC-626](problems/PC-626/README.md) | Statistical physics | An exact contracting chart for normalized block laws with a prescribed covariance tail | [#16759](https://github.com/OpenRSI-Foundation/physics-commons/issues/16759) |
