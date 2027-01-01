@@ -1,0 +1,5 @@
+admissible boundary quadruples 30138
+overlapping Bernoulli block 1 all twos probability 9/25
+overlapping Bernoulli block 2 all twos probability 27/125
+overlapping Bernoulli block 5 all twos probability 729/15625
+overlapping Bernoulli block 9 all twos probability 59049/9765625

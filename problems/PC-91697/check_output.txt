@@ -1,0 +1,5 @@
+nodes per coordinate 4 beta and u errors 0.0125 1.79e-11
+nodes per coordinate 6 beta and u errors 0.000238 1.66e-12
+nodes per coordinate 8 beta and u errors 2.2e-06 2.07e-11
+nodes per coordinate 10 beta and u errors 1.13e-08 1.46e-11
+nodes per coordinate 12 beta and u errors 6.71e-12 1.18e-11

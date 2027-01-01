@@ -1,0 +1,5 @@
+single occupancy True marks 1 states 24 pair probability 0 sum U 0.0
+single occupancy True marks 2 states 192 pair probability 0 sum U 0.03724833
+single occupancy False marks 1 states 64 pair probability 55/246 sum U 0.0
+single occupancy False marks 2 states 512 pair probability 713/2998 sum U 0.02606211
+Exact one-pin and replica identities plus Bernoulli variance expansions passed

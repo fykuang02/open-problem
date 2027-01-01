@@ -1,0 +1,6 @@
+20 networks, mixed modes (10-90 percent core weight): 232
+max inverse squared frequency error, clean < 1e-9
+max noisy error and largest bound: 2.3e-09 0.000111
+shared dipole, split stiffness: rank 2 residual 2.7561e-05
+shared dipole, equal stiffness: rank 2, indistinguishable from two cores
+split stiffness recovered with five matrix samples, including all three cores

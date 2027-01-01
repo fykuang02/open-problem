@@ -1,0 +1,7 @@
+central columns checked 387072
+1 normalized sign reward 0.5
+2 normalized sign reward 0.3535534
+15 normalized sign reward 0.4056421
+64 normalized sign reward 0.397387
+255 normalized sign reward 0.3993336
+1024 normalized sign reward 0.3988449

@@ -188,6 +188,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-7155 · chain note](problems/PC-7155/chain-20261231/README.md) | A sharp temperature-ratio threshold for bounded profiles in a cold slab | [#15660](https://github.com/OpenRSI-Foundation/physics-commons/issues/15660) |
 | [PC-7159](problems/PC-7159/README.md) | Endpoint-force bounds and quantitative propagation of the bath corrector in an anharmonic chain | [#8736](https://github.com/OpenRSI-Foundation/physics-commons/issues/8736) |
 | [PC-7159 · chain note](problems/PC-7159/chain-20261231/README.md) | Conductance lower bounds using a test transported by the harmonic flow | [#15668](https://github.com/OpenRSI-Foundation/physics-commons/issues/15668) |
+| [PC-7353](problems/PC-7353/README.md) | A cavity spectral constraint on Brownian self relaxation from size-resolved point-to-set overlap | Research note |
 | [PC-7357](problems/PC-7357/README.md) | Exponential multiplicity of isolated slab tilings and upper-tail entropy of flip-component weights | [#12026](https://github.com/OpenRSI-Foundation/physics-commons/issues/12026) |
 | [PC-7360](problems/PC-7360/README.md) | A volume-order twist variance lower bound for all growing boxes and a standardized local CLT for tall ones | [#12052](https://github.com/OpenRSI-Foundation/physics-commons/issues/12052) |
 | [PC-7362](problems/PC-7362/README.md) | Simultaneous exact matching of every large FK loop under free boundary perturbations | [#17560](https://github.com/OpenRSI-Foundation/physics-commons/issues/17560) |
@@ -648,11 +649,15 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91659](problems/PC-91659/README.md) | The sharp capacity coefficient for interlacement coverage at the transition | Research note |
 | [PC-91660](problems/PC-91660/README.md) | A quarter of comb sleepers on teeth at low rate and a larger logarithmic frequency of reversal | [#17637](https://github.com/OpenRSI-Foundation/physics-commons/issues/17637) |
 | [PC-91664](problems/PC-91664/README.md) | Small-weight derivative and a sharper linear upper bound for anisotropic square-lattice walks | [#17668](https://github.com/OpenRSI-Foundation/physics-commons/issues/17668) |
+| [PC-91679](problems/PC-91679/README.md) | A positive variational coefficient for the second apex correction in reentrant Robin wedges | Research note |
 | [PC-91680](problems/PC-91680/README.md) | Improving the planar theta-polymer arm ratio error to O(k^(−1/2)) by symmetric transfers | Research note |
+| [PC-91686](problems/PC-91686/README.md) | A two-boundary argument extends the supercritical sandpile comparison to bounded i.i.d. piles | Research note |
+| [PC-91688](problems/PC-91688/README.md) | Sharp hierarchical passage order for subgaussian labels and an integrable-label lower bound | Research note |
 | [PC-91690](problems/PC-91690/README.md) | The full negative velocity field and the first signed speed in half-space ASEP | Research note |
 | [PC-91691](problems/PC-91691/README.md) | A quantitative upper bound for the nearest-hole comparison in four-dimensional parking | [#18615](https://github.com/OpenRSI-Foundation/physics-commons/issues/18615) |
 | [PC-91692](problems/PC-91692/README.md) | One folded marginal and one zero atom for two ASEP convoys at diffusive separation | Research note |
 | [PC-91693](problems/PC-91693/README.md) | A cut representation and a logarithmic lower bound for meandric endpoint memory | [#18614](https://github.com/OpenRSI-Foundation/physics-commons/issues/18614) |
+| [PC-91697](problems/PC-91697/README.md) | Two-sided meeting-time scale for the Gaussian polymer under the critical moment tilt | Research note |
 | [PC-91702](problems/PC-91702/README.md) | Face, edge and corner expansion and a nondegenerate surface CLT for Gaussian cubes | [#18146](https://github.com/OpenRSI-Foundation/physics-commons/issues/18146) |
 | [PC-91704](problems/PC-91704/README.md) | Five-site concentration at any logarithmic power forces a fixed three-site core | [#18611](https://github.com/OpenRSI-Foundation/physics-commons/issues/18611) |
 | [PC-91705](problems/PC-91705/README.md) | A sharp slow-refresh window for radial speed on the regular tree | Research note |
@@ -862,6 +867,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-15799](problems/PC-15799/README.md) | Rare weak-field loops in the full bimodal pyrochlore Hamiltonian | [#8927](https://github.com/OpenRSI-Foundation/physics-commons/issues/8927) |
 | [PC-15801](problems/PC-15801/README.md) | A two-sided bound on the loss of saturated order in the leading spin-ice Hamiltonian | [#9060](https://github.com/OpenRSI-Foundation/physics-commons/issues/9060) |
 | [PC-15927](problems/PC-15927/README.md) | Almost-sure OTOC onset at a deterministic time of order r^(α/2) in a static random chain | [#12077](https://github.com/OpenRSI-Foundation/physics-commons/issues/12077) |
+| [PC-15965](problems/PC-15965/README.md) | How much acoustic loss must accompany symmetric sound-velocity slopes? A finite-window bound and frequency test | Research note |
 | [PC-16123](problems/PC-16123/README.md) | A three-moment obstruction to fitting the half-normal wall mixture in the published easy-axis data window | [#12002](https://github.com/OpenRSI-Foundation/physics-commons/issues/12002) |
 | [PC-90009](problems/PC-90009/README.md) | The stability threshold of a three-mode near-optimal amplifier | [#6071](https://github.com/OpenRSI-Foundation/physics-commons/issues/6071) |
 | [PC-90010](problems/PC-90010/README.md) | A quadratic mode bound for the coherent TUR of an interacting dot | [#16702](https://github.com/OpenRSI-Foundation/physics-commons/issues/16702) |
@@ -1096,6 +1102,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91554](problems/PC-91554/README.md) | A two-sided arc estimate raises the three-cell shift time penalty to 10⁻⁷ | [#15926](https://github.com/OpenRSI-Foundation/physics-commons/issues/15926) |
 | [PC-91556](problems/PC-91556/README.md) | The conjectured upper coefficient for wave-packet participation at time R squared | Research note |
 | [PC-91633](problems/PC-91633/README.md) | A stability inequality for the full log-amplitude profile at the revival exponent | [#16562](https://github.com/OpenRSI-Foundation/physics-commons/issues/16562) |
+| [PC-91698](problems/PC-91698/README.md) | Uniform residual gap at bounded Pauli weight with arbitrary spatial gaps | Research note |
 
 ## Mathematical physics
 
@@ -1449,6 +1456,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91630](problems/PC-91630/README.md) | A sharper uniform observation-window bound near the 27-cycle mixing corners | [#16222](https://github.com/OpenRSI-Foundation/physics-commons/issues/16222) |
 | [PC-91634](problems/PC-91634/README.md) | A rank-sensitive purity gap and a fidelity obstruction for eleven qutrits | [#16566](https://github.com/OpenRSI-Foundation/physics-commons/issues/16566) |
 | [PC-91638](problems/PC-91638/README.md) | A sector test for three-site supercharges with overlapping nonnormal hopping | Research note |
+| [PC-91694](problems/PC-91694/README.md) | Four circuits are necessary and sufficient at all sufficiently large sizes congruent to two modulo four | Research note |
 
 ## Nonlinear dynamics
 
@@ -1565,6 +1573,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-564](problems/PC-564/revision-12005/README.md) | Rounding sensitivity of a shared branch-hopping parameter in comb polymers | [#12005](https://github.com/OpenRSI-Foundation/physics-commons/issues/12005) |
 | [PC-1345](problems/PC-1345/README.md) | Two replica tests and the endpoint of the matched overlap law | [#9072](https://github.com/OpenRSI-Foundation/physics-commons/issues/9072) |
 | [PC-1862](problems/PC-1862/README.md) | A pair of static shear statistics that identifies every rate in a reversible-base flow model | [#10286](https://github.com/OpenRSI-Foundation/physics-commons/issues/10286) |
+| [PC-1868](problems/PC-1868/README.md) | Three host response matrices separate relaxed core count and inertia-corrected stiffness under a visibility condition | Research note |
 | [PC-1907](problems/PC-1907/README.md) | Shear advection splits the response of a single plastic event into two Kelvin-mode tails | [#13929](https://github.com/OpenRSI-Foundation/physics-commons/issues/13929) |
 | [PC-3569](problems/PC-3569/revision-12058-v2/README.md) | Independent diameters localize first compression to a bounded force network on a four-arm graph | [#12058](https://github.com/OpenRSI-Foundation/physics-commons/issues/12058) |
 | [PC-3910](problems/PC-3910/README.md) | Fixed-strength shear-band selection under finite-range random displacements | [#13995](https://github.com/OpenRSI-Foundation/physics-commons/issues/13995) |
@@ -1581,6 +1590,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-7408](problems/PC-7408/README.md) | One noisy current suffices for persistent spacing spread in a discrete nonreciprocal Cahn–Hilliard ring | [#16724](https://github.com/OpenRSI-Foundation/physics-commons/issues/16724) |
 | [PC-8994](problems/PC-8994/README.md) | Wall alignment in an attracting run-and-tumble suspension: strict load increase and a one-particle error bound | [#13927](https://github.com/OpenRSI-Foundation/physics-commons/issues/13927) |
 | [PC-8996](problems/PC-8996/README.md) | Recovering mechanical wall pressure from vorticity maps with unknown slip and holes | [#13994](https://github.com/OpenRSI-Foundation/physics-commons/issues/13994) |
+| [PC-9762](problems/PC-9762/README.md) | One-pin increments constrain fixed-count overlap fluctuations at a proposed glass endpoint | Research note |
 | [PC-10107](problems/PC-10107/README.md) | Basal holding of stiff compressed rows with fixed or adjustable horizontal pitches | [#14013](https://github.com/OpenRSI-Foundation/physics-commons/issues/14013) |
 | [PC-10401](problems/PC-10401/README.md) | A finite hidden-phase test for extensive, square-root and bounded entropy loss | [#6082](https://github.com/OpenRSI-Foundation/physics-commons/issues/6082) |
 | [PC-10449](problems/PC-10449/README.md) | Velocity weakening at a fixed yield threshold from a rate-independent residual stress | [#13926](https://github.com/OpenRSI-Foundation/physics-commons/issues/13926) |

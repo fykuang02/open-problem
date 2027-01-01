@@ -1,0 +1,12 @@
+nu 0.58 J_infinity radial upper bound 6.945788126
+R 16 identity residual 2.1e-14
+R 64 identity residual 2.9e-14
+R 256 identity residual 7.3e-14
+nu 0.75 J_infinity radial upper bound 1.005388567
+R 16 identity residual 1.3e-14
+R 64 identity residual 2.6e-15
+R 256 identity residual 1.7e-13
+nu 0.92 J_infinity radial upper bound 0.159283682
+R 16 identity residual 2.1e-14
+R 64 identity residual 5.5e-14
+R 256 identity residual 2.5e-14

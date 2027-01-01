@@ -1,0 +1,4 @@
+diameters [2, 2, 2] states 462 resolvent checks 72 invalid swaps counted over probes 0
+diameters [1.75, 2, 2.25] states 330 resolvent checks 72 invalid swaps counted over probes 636
+diameters [1.75, 2, 2.25] states 330 resolvent checks 72 invalid swaps counted over probes 0
+3D ball Fourier transform verified at five arguments

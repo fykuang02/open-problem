@@ -1,0 +1,5 @@
+lower rational 12407244398461155641639/31871507594450996875000
+upper rational 973223920792369/2500000000000000
+constant interval displayed approximately 0.38928953585557163 0.3892895683169476
+single conjugate pair lower constant 4/9
+all four zero-weight witnesses checked
