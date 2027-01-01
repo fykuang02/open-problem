@@ -1,7 +1,10 @@
-# PC-141　杨–米尔斯理论的存在性与质量隙
+# PC-141 · Yang–Mills existence and mass gap
 
-[Physics Commons 原题](https://openrsi.foundation/openrsi-physics/commons/p/PC-000141/) · [杨–米尔斯专题](https://openrsi.foundation/openrsi-physics/yang-mills/) · [Jaffe 与 Witten 的原始陈述](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
+[Physics Commons problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-000141/) · [Yang–Mills collection](https://openrsi.foundation/openrsi-physics/yang-mills/)
 
-## 本地研究记录
+## Contributions
 
-[YM-C11　四维 SU(3) 的元方格上下界](YM-C11/README.md) 给出固定格距、Wilson 耦合为 6 时的区间及复算方法。该项为部分进展，待独立评审。连续理论构造及物理质量隙仍未解决。
+- [YM-C11 · Four-dimensional SU(3) plaquette bounds](YM-C11/README.md) gives a fixed-spacing enclosure at Wilson coupling 6. [Physics Commons #15538](https://github.com/OpenRSI-Foundation/physics-commons/issues/15538) records the accepted scope. The original materials are in Chinese.
+- [YM-E8 · Periodic and ground-state slabs](YM-E8/README.md) improves a conditional comparison rate and determines its sharpness for an abstract class of reversible transfers.
+
+Both contributions are partial. The continuum construction and physical mass gap remain open.
