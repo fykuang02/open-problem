@@ -1,0 +1,5 @@
+v, gamma, g 5.656854249492381 0.20331605815607467 0.20331605815607467
+log z, trial score, log probability bound per volume 100 11.5384615 -16.914578
+log z, trial score, log probability bound per volume 1000 11.9538462 -28.50109
+log z, trial score, log probability bound per volume 10000 11.9953846 -40.450594
+log z, trial score, log probability bound per volume 100000 11.9995385 -52.461375

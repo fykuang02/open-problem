@@ -1,0 +1,6 @@
+m 1 walk pairs 4 sqrt(m)*a_n 1/2
+m 3 walk pairs 64 sqrt(m)*a_n 3/4
+m 5 walk pairs 1024 sqrt(m)*a_n 15/16
+m 7 walk pairs 16384 sqrt(m)*a_n 1121/1024
+m 9 walk pairs 262144 sqrt(m)*a_n 20203/16384
+certified lower constant 5567391195589692651/1653125000000000000000 0.0033677980767272244

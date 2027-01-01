@@ -1,0 +1,6 @@
+0 min ratios, determinant and minimum 1.0 1.0
+1 min ratios, determinant and minimum 1.329158 1.829339
+2 min ratios, determinant and minimum 2.060016 3.89774
+3 min ratios, determinant and minimum 3.50592 9.079434
+4 min ratios, determinant and minimum 6.165834 22.431491
+5 min ratios, determinant and minimum 10.436397 55.692614

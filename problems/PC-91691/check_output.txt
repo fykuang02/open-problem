@@ -1,0 +1,3 @@
+Enumerated admissible 4D bridges: 18435
+Cell excess Lipschitz comparisons: 1296
+Parameter balance and hole power: OK

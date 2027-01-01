@@ -1,0 +1,3 @@
+Clock comparisons at path-centre pairs: 51200
+Rational limiting profiles: 625
+Full and partial doubling margins: OK

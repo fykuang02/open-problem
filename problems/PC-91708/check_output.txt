@@ -1,0 +1,3 @@
+states per initial separator 1536 common denominator 57600
+minimum contraction slack 23136 entrance bounds 423493311/31250000000 43725019701/1000000000000
+excursion bound 148137283531/3796875000000 0.03901558084767078
