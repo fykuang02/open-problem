@@ -1,0 +1,7 @@
+stretches 1 bridge 2 all 2
+stretches 2 bridge 4 all 8
+stretches 3 bridge 8 all 25
+stretches 4 bridge 41/2 all 77
+stretches 5 bridge 50 all 226
+stretches 6 bridge 245/2 all 3973/6
+last cell 10640971/10000000 10973/10000 max width 332029/10000000

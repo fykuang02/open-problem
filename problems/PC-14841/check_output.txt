@@ -1,0 +1,5 @@
+h=10^(-1) flux bound/core 1/4
+h=10^(-2) flux bound/core 1/4
+h=10^(-5) flux bound/core 1/4
+h=10^(-20) flux bound/core 1/4
+h=10^(-50) flux bound/core 1/4

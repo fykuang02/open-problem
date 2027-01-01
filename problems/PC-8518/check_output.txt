@@ -1,0 +1,1 @@
+42 fixed-color transfers and 42 averaged endpoint ratios agree exactly.

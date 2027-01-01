@@ -1,0 +1,15 @@
+p 1/4 edges 1 strict coarsenings 1 passed
+p 1/4 edges 2 strict coarsenings 7 passed
+p 1/4 edges 3 strict coarsenings 45 passed
+p 1/4 edges 4 strict coarsenings 306 passed
+p 1/4 edges 5 strict coarsenings 2268 passed
+p 2/5 edges 1 strict coarsenings 1 passed
+p 2/5 edges 2 strict coarsenings 7 passed
+p 2/5 edges 3 strict coarsenings 45 passed
+p 2/5 edges 4 strict coarsenings 306 passed
+p 2/5 edges 5 strict coarsenings 2268 passed
+p 2/3 edges 1 strict coarsenings 1 passed
+p 2/3 edges 2 strict coarsenings 7 passed
+p 2/3 edges 3 strict coarsenings 45 passed
+p 2/3 edges 4 strict coarsenings 306 passed
+p 2/3 edges 5 strict coarsenings 2268 passed

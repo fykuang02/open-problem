@@ -1,0 +1,5 @@
+limiting energy gain 4.5502714152, theta threshold from 4.5502 2.75671904
+L 4 projected gain 4.613125946, V times difference 4.022690
+L 6 projected gain 4.568701166, V times difference 3.980826
+L 8 projected gain 4.558026962, V times difference 3.970840
+L 10 projected gain 4.554238717, V times difference 3.967302

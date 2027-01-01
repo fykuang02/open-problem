@@ -1,0 +1,2 @@
+X to star [(3, 16), (4, 112)] k = 4 log exponent = 8
+star to X [(3, 16), (4, 112)] k = 4 log exponent = 8

@@ -1,0 +1,4 @@
+dyadic depth 4 certified area/q 2
+dyadic depth 16 certified area/q 8
+dyadic depth 64 certified area/q 32
+dyadic depth 128 certified area/q 64

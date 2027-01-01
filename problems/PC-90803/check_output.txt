@@ -1,0 +1,4 @@
+k 1 nonzero matrix entries 600 common parity sign -1
+k 2 nonzero matrix entries 540 common parity sign -1
+k 3 nonzero matrix entries 180 common parity sign 1
+Moment reordering budget checked for k=1,...,10

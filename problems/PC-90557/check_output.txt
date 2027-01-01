@@ -1,0 +1,6 @@
+triangle moments matched 169
+two crossing legs cancel for opposite signs, including zero weight
+t 1 endpoint square integral 1
+t 3 endpoint square integral 5
+t 100 endpoint square integral 199
+t 100000000 endpoint square integral 199999999

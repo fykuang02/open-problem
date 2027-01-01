@@ -1,0 +1,2 @@
+175 exact common-neighbor identities
+shared/disjoint pair charge verified for h=3 through 9

@@ -1,0 +1,4 @@
+kinetic lower certificate 473528051/100000000 degree 8
+positive forward differences through order 19 at 120
+positive forward differences through order 38 at 120
+kinetic upper certificate 4735289/1000000 degree 19
