@@ -4,7 +4,7 @@
 $$
  1/2+(\mathrm{ALG}_{\xi}+\eta)/\sqrt\alpha,\qquad \xi(x)=x^p/4 ,
 $$
-with nonvanishing probability for fixed $\eta>0$ and sufficiently large fixed $\alpha$. The external input is the branching overlap-gap theorem, [Definitions 6.1–6.2 and Corollary 6.10](https://arxiv.org/abs/2210.03006). The threshold normalization is also stated in [Theorem 5 of the 2026 APPROX/RANDOM paper](https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2026.78). Compare [log-depth restrictions](https://arxiv.org/abs/2108.06049) and [decoded quantum interferometry](https://arxiv.org/abs/2509.14509).
+with nonvanishing probability for fixed $\eta>0$ and sufficiently large fixed $\alpha$. The external input is the branching overlap-gap theorem, [Definitions 6.1–6.2 and Corollary 6.10](https://arxiv.org/abs/2210.03006). The threshold normalization is also stated in [Theorem 5 of the 2026 APPROX/RANDOM paper](https://doi.org/10.4230/LIPIcs.APPROX/RANDOM.2026.78). Compare [log-depth restrictions](https://arxiv.org/abs/2108.06049) and [decoded quantum interferometry](https://arxiv.org/abs/2509.14509).
 
 The contribution here is an explicit single-clause test using directed response of the **conditional** spin probabilities, with a tape-fixing and Poisson transfer argument for a fixed number of interactions. It is sufficient only. Passing to arbitrary depth does not guarantee small influences.
 
@@ -26,7 +26,13 @@ $$
 $$
 For example bounded column sums strictly below one and a direct absolute response summed over spins of $o(\sqrt n)$ in root mean square suffice. The inverse also permits column sums above one at some steps. A fully connected prefix dependence bounded by $T_{ij}=c/n$ for fixed $c$ has $W\le e^c$, even for $c>1$. Thus the criterion can tolerate dense weak feedback and long computation.
 
-### A non-product quantum readout satisfying (1)
+### Relation to quantum stability
+
+[Anschuetz, Gamarnik and Lu, arXiv:2509.14509v2](https://arxiv.org/pdf/2509.14509v2#page=3) introduce a stability condition on the prepared states and a corresponding overlap-gap obstruction (informal Definition I.3 and Theorem I.4 in the introduction). Their [Poisson formulation](https://arxiv.org/pdf/2509.14509v2#page=52) controls a quantum Wasserstein distance between states on pairs of instances, allowing specified slack and failure probability. Proposition I.5 gives an overlap concentration consequence under its stated parameters.
+
+Condition (1) instead tests the computational-basis probabilities for one random clause replacement. It requires a uniform prefix influence bound and an averaged, weighted response. The proof uses a particular sequential coupling of those probabilities. For instance, multiplying the final state by any input-dependent diagonal unitary leaves all readout probabilities unchanged. With the same extension on null prefixes, $T,w,A$ and the outcome of (1) are unchanged too. The test gives no control of the phases altered in this operation. I claim neither an implication between the criteria nor a larger class of algorithms.
+
+### A constructed non-product quantum readout satisfying (1)
 
 For $n\ge2$ let $s_i(I)$ be the sum of the signs of clauses containing site $i$, counting clauses with multiplicity. Put $d_i(I)=\operatorname{sgn}(s_i(I))/8$, with $\operatorname{sgn}(0)=0$. Use the conditional probabilities
 $$
@@ -36,7 +42,7 @@ $$
 $$
 Start from all zero qubits. Rotate the first to positive real amplitudes $\sqrt{1-b_1},\sqrt{b_1}$, with bit one denoting spin $+1$. For $i>1$ use the corresponding real rotation of qubit $i$ controlled by the preceding qubit in the computational basis, with the two angles $2\arcsin\sqrt{b_i}$ selected by its bit. There are no intermediate measurements. Induction gives final amplitudes equal to square roots of the chain probabilities. All histories have positive probability since $1/4\le b_i\le3/4$. Flipping the preceding spin changes the next probability by $1/4$, so the measured law is non-product and the prepared pure state is entangled.
 
-The array with $T_{i,i-1}=1/4$ and all other entries zero gives $W\le4/3$ by a geometric series. A clause replacement affects at most $2p$ of the $d_i$, by at most $1/4$ each. At the same prefix the neighbor term cancels. Thus $A\le2p/3$ pointwise and (1) holds for fixed $p$. This example tests the hypothesis only. No performance guarantee for the example is needed.
+The array with $T_{i,i-1}=1/4$ and all other entries zero gives $W\le4/3$ by a geometric series. A clause replacement affects at most $2p$ of the $d_i$, by at most $1/4$ each. At the same prefix the neighbor term cancels. Thus $A\le2p/3$ pointwise and (1) holds for fixed $p$. This synthetic controlled-rotation chain illustrates feasibility of the readout condition. I have not verified (1) for DQI or QAOA, and I make no claim about the score of the example.
 
 ## 2. Why the second moment controls common-tape disagreements
 

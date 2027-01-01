@@ -1,11 +1,13 @@
-# Local visibility and a response constraint on mixed metastate samples
+# Local visibility and a quantitative field-response bound for mixed metastate samples
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 [PC-004162](https://openrsi.foundation/openrsi-physics/commons/p/PC-004162/) · OpenAI Codex assisted with research, proofs, writing and checks.
 
 ## Scope
 
-The construction in [Titov, #355](https://github.com/OpenRSI-Foundation/physics-commons/issues/355) uses only two shapes. The [scope decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/2119) restores independent Gaussian components on every finite set as in [Read](https://arxiv.org/pdf/2406.13071). Here are two necessary conditions in this setting. They apply to any nonpure metastate sample, including a Type b state. They do not settle existence.
+The construction in [Titov, #355](https://github.com/OpenRSI-Foundation/physics-commons/issues/355) uses only two shapes. The [scope decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/2119) restores independent Gaussian components on every finite set as in [Read](https://arxiv.org/pdf/2406.13071). Assume the translation-invariant joint disorder and metastate law, covariance under finite resampling, and $\sum_{Y\ni0}\mathbf E|J_Y|<\infty$. The statements quantify visibility and response in a mixed sample, including a Type b state if one exists.
+
+As the [review of #16163](https://github.com/OpenRSI-Foundation/physics-commons/issues/16163#issuecomment-8257788012) points out, rare strongly ferromagnetic regions with weak remaining interactions can already yield arbitrarily large zero-field covariance norms in pure states. I withdraw the proposed use of divergence as a diagnostic for mixing.
 
 Write $\Gamma$ for the sample and $w$ for its law of extremal components $\alpha$. At inverse temperature $\beta>0$ use couplings with energy sign $-J_X s_X$, where $s_X$ is the product on $X$.
 
@@ -20,13 +22,14 @@ $$
  B_\Lambda=\beta\sum_{Y:\ Y\cap\Lambda\ne\emptyset,\ Y\not\subseteq\Lambda}|J_Y|,\qquad
  v_i=\operatorname{Var}_w(\alpha(s_i)).
 $$
-Let $\Gamma_h$ be the tilt of $\Gamma$ by $\exp(\sum_{i\in\Lambda}h_i s_i)$. Then
+Write $V_\Lambda=\sum_{i\in\Lambda}v_i$ and let $\Gamma_h$ be the tilt of $\Gamma$ by $\exp(\sum_{i\in\Lambda}h_i s_i)$. For every cube, some dimensionless field $h$ satisfies both
 $$
- K_\Lambda=\sup_{h\in\mathbb R^\Lambda}
- \|\operatorname{Cov}_{\Gamma_h}(s_\Lambda^{\rm vec})\|_{\rm op}
- \ \ge\ \frac{\sum_{i\in\Lambda} v_i}{8 B_\Lambda}.
+ \|h\|_\infty\le\frac{16B_\Lambda}{V_\Lambda},
+ \qquad
+ \|\operatorname{Cov}_{\Gamma_h}((s_i)_{i\in\Lambda})\|_{\rm op}
+ \ge\frac{V_\Lambda}{8B_\Lambda}.
 $$
-In fact the lower bound can be witnessed along straight segments starting at zero with endpoint sup norm tending to zero (up to an arbitrarily small relative loss). Here $B_\Lambda=o(N)$ and the numerator has positive limiting density. If additionally $\sum_{Y\ni0}\operatorname{diam}(Y)\mathbf E|J_Y|<\infty$, the lower bound grows at least linearly in side length in probability conditional on mixing, in the sense of a positive lower quantile for every fixed confidence. Thus a uniform susceptibility bound in even a vanishing neighborhood of fields of the scale specified below excludes such samples.
+The field may depend on the sample and the cube. Almost surely on mixing, $V_\Lambda/N$ has a positive limit and $B_\Lambda/N\to0$. Suppose additionally that $\sum_{Y\ni0}\operatorname{diam}(Y)\mathbf E|J_Y|<\infty$ and the probability of a mixed sample is positive. For every $0<\delta<1$ some $c_\delta>0$ works for all sufficiently large side lengths $L$. With conditional probability at least $1-\delta$ given mixing, there is a field of sup norm at most $2/(c_\delta L)$ attaining a covariance norm at least $c_\delta L$.
 
 ## Proof of visibility
 
@@ -48,11 +51,16 @@ $$
  t\|d\|^2-\tfrac12 t^2\|d\|^2
  \sup_{0\le u\le t}\|\operatorname{Cov}_{\Gamma_{ud}}(s_\Lambda^{\rm vec})\|_{\rm op}.
 $$
-Choose a draw with $\|d\|^2\ge\sum_i v_i$ (its mean), and $t=8B_\Lambda/\|d\|^2$. Rearranging gives the stated bound with endpoint sup norm at most $16 B_\Lambda/\sum_i v_i$. The positive Gaussian pieces ensure $B_\Lambda>0$ almost surely. Equivalently the same response is obtained for physical field increments divided by $\beta$.
+Choose a draw with $\|d\|^2\ge\sum_i v_i$ (its mean), and $t=8B_\Lambda/\|d\|^2$. Continuity on this compact segment gives a maximum. Substitution gives
+$$
+ \max_{0\le u\le t}\|\operatorname{Cov}_{\Gamma_{ud}}((s_i)_{i\in\Lambda})\|_{\rm op}
+ \ge\frac{\|d\|^2}{8 B_\Lambda}\ge\frac{V_\Lambda}{8 B_\Lambda}.
+$$
+Since $|d_i|\le 2$, the whole segment has sup norm at most $16B_\Lambda/V_\Lambda$. The positive Gaussian pieces ensure $B_\Lambda>0$ almost surely. The physical field increment corresponding to $h$ is $h/\beta$.
 
-The pointwise spatial ergodic theorem gives a limit of $N^{-1}\sum_i v_i$ equal to the conditional mean given invariant events. It is positive almost surely on the translation-invariant mixed event by visibility. For $B_\Lambda$, truncate shapes at diameter $r$. The truncated contribution is bounded by the sum of the stationary integrable incident absolute strengths in the inside boundary layer of thickness $r$, hence has zero limiting density by subtracting two cube averages. The remainder per site has limsup at most the spatial mean of the incident tail, which decreases to zero almost surely by integrability. Under the extra moment condition one can sum expected incident tails over distances to the boundary, giving $\mathbf E B_\Lambda=O(N^{1-1/d_{\rm lat}})$ in lattice dimension $d_{\rm lat}$. Markov's inequality and positivity of the limiting variance density give the quantile claim on a mixed event of positive probability.
+The pointwise spatial ergodic theorem gives a limit of $N^{-1}\sum_i v_i$ equal to the conditional mean given invariant events. It is positive almost surely on the translation-invariant mixed event by visibility. For $B_\Lambda$, truncate shapes at diameter $r$. The truncated contribution is bounded by the sum of the stationary integrable incident absolute strengths in the inside boundary layer of thickness $r$, hence has zero limiting density by subtracting two cube averages. The remainder per site has limsup at most the spatial mean of the incident tail, which decreases to zero almost surely by integrability. Under the extra moment condition one can sum expected incident tails over distances to the boundary, giving $\mathbf E B_\Lambda=O(N^{1-1/d_{\rm lat}})$ in lattice dimension $d_{\rm lat}$. Condition on mixing with probability $p>0$. For all large $L$ choose a common $a>0$ such that $V_\Lambda\ge a L^{d_{\rm lat}}$ with conditional probability at least $1-\delta/2$. If $\mathbf E B_\Lambda\le C L^{d_{\rm lat}-1}$ with $C>0$, Markov's inequality gives $B_\Lambda\le b L^{d_{\rm lat}-1}$ at the same confidence for $b=2C/(p\delta)$. On the intersection take $c_\delta=a/(8b)$.
 
-This detects sensitivity to specially chosen fields. It does not give divergence at the original disorder or on a fixed fraction of the resampling law. No uniform covariance bound follows from summable first moments alone.
+This estimate does not place the witness at zero field, give a rate for the zero-field norm, or show that a pure sample cannot have comparable response. The existence question remains open.
 
 The check tests the separating coefficients on all distinct positive two-spin marginals of denominator eight and a finite tilted mixture.
 

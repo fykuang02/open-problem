@@ -1,2 +1,7 @@
 3.3522 < I < 3.353
-conditioned energy above -0.501 on all 5000 bins
+Trial (2) in #12639 is below -0.501
+Projection factor = 4/13 and combined factor beta = 49/1625
+Original length cut: 0.489 fails this test, 0.4908 passes
+At m = 0.4897 both analytic bounds exceed -0.5005
+5000 rational bins passed. Minimum at 39 / 10000 (left endpoint)
+Minimum lower bound = -190605376578572459/380859375000000000

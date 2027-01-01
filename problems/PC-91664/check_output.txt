@@ -1,7 +1,16 @@
+row words unfolded and reconstructed 8191
 stretches 1 bridge 2 all 2
 stretches 2 bridge 4 all 8
 stretches 3 bridge 8 all 25
 stretches 4 bridge 41/2 all 77
 stretches 5 bridge 50 all 226
 stretches 6 bridge 245/2 all 3973/6
-last cell 10640971/10000000 10973/10000 max width 332029/10000000
+stretches 7 bridge 952/3 all 91163/48
+memory-10 states 727
+uncompressed states 25573 counts match by degree through length 19
+through 7/250 lower slope 1679/500 negative coefficients 0
+through 7/250 upper intercept 102951/100000 slope 461/200 positive coefficients 0
+through 17/500 lower slope 1637/500 negative coefficients 0
+old pair width at 7/250 between 1841/62500 and 2951/100000
+old pair width at 17/500 at least 8381/250000
+new last cell 107773513/100000000 555199/500000 max width 3266287/100000000

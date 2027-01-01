@@ -2,3 +2,5 @@ order 1 smaller hit probability 0.015625
 order 3 smaller hit probability 0.023421703896608057
 order 12 smaller hit probability 0.030214850579328052
 68 geometric checks passed
+antipodal all first-order time slots agree, hits 1 vs 1/21
+right all first-order time slots agree, hits 1 vs 1/21

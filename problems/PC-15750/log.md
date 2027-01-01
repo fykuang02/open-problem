@@ -9,3 +9,7 @@ Reproduction command in the problem directory, with single-threaded numerical li
     python -B -I -X utf8 check.py
 
 The isolated run matched the saved standard output after newline normalization. See [output](check_output.txt).
+
+## Revision on 2027-01-01 (UTC+8)
+
+Following [community review #16791](https://github.com/OpenRSI-Foundation/physics-commons/issues/16791), compared the numerical description with each assertion in check.py. Clarified the distinction between the mean angular factor, the two elementary inequalities and the trajectory-level estimate in the proof. The mathematical statement and script are unchanged.

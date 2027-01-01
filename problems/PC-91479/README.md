@@ -8,6 +8,8 @@ Partial result for [PC-91479](https://openrsi.foundation/openrsi-physics/commons
 
 This is a **conditional extension** of the [proposed unrestricted solution, #15492](https://github.com/JRMark-Lab/openphysics/blob/5634d028a4ec7e78fd057969493fef11819e427f/PC-91479/proof.md), here called P. I take as inputs its spectral estimates, packing inequalities, lattice motion argument and propagation tests, with the parameter substitutions specified below. I have not independently certified P. For context see the [order-law proof of Zhang and Cui](https://github.com/DelicateNorman/slowest-quantum-ring-mode/blob/ea26cbd25eb1378fb8d082e5305556edfc1796bb/proof.md), [Xie's restricted prefactors](https://github.com/zqxie77/physics-commons/blob/9e74f9cb451c251d2895cc50944304d6cf7751cb/solutions/zqxie77/PC-91479/README.md) and the formulation review #16615. Those strength-floor and leading gap constraints differ from the finer detuning considered here.
 
+[u9lyfish's 30 December 2026 comment on #15492](https://github.com/OpenRSI-Foundation/physics-commons/issues/15492#issuecomment-8233117893) already states the necessity of $\operatorname{dist}(1/(2|\alpha-1/2|),2\mathbb Z)\to0$ for the unrestricted prefactor as part of a broader criterion. I credit that observation to u9lyfish. My contribution here is the conditional sharp value $T_r$ at **positive** limiting detuning $r$ and matching sequences for those $r$. I include $r=0$ for normalization and comparison.
+
 ## Statement
 
 Consider the four-site absorption problem on an odd ring with unit hopping. Use P's ordering with the two strongest traps at $0,u$ in either order, then the third at $v$ and the weakest at $w$, with $0<u<v<w<N$. Restrict to sequences with $v=o(N)$ and $\alpha=(w-v)/(N-v)\to1/2$. Define
@@ -21,11 +23,11 @@ Use $r_N=1$ at exact equality of the long arcs. Under the P inputs, if $r_N\to r
 $$
  \limsup W_N\le T_r=\left(\frac{16384}{5[8-(1-r)^2]}\right)^{1/7}. \tag{1}
 $$
-For every $r$ there is a sequence at **all sufficiently large odd sizes** with $r_N\to r$ and $W_N\to T_r$. Consequently every asymptotically unrestricted optimizer must have $r_N\to0$, since P Section 8 already forces half-ring geometry and $T_0$ is its unrestricted answer. Equivalently the long-arc fraction must take the form
+For every $r$ there is a sequence at **all sufficiently large odd sizes** with $r_N\to r$ and $W_N\to T_r$. For comparison, the necessity already given by u9lyfish also follows by subsequence extraction from (1). Every asymptotically unrestricted optimizer must have $r_N\to0$, since P Section 8 already forces half-ring geometry and $T_0$ is its unrestricted answer. Equivalently the long-arc fraction must take the form
 $$
  \alpha=\tfrac12\pm\frac1{2K}+o(n^{-2})
 $$
-for even positive integers $K\asymp n$. This upgrades P's use of such integers in a sufficient construction to necessity. P's leading limit for $n|\alpha-1/2|$ alone cannot detect the penalty.
+for even positive integers $K\asymp n$. The new quantitative information is the loss $T_0-T_r$ at fixed $r>0$. P's leading limit for $n|\alpha-1/2|$ alone cannot detect it.
 
 ## Upper bound
 

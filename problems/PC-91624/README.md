@@ -1,4 +1,4 @@
-# A positive density of axial pivotal bonds and a nonvanishing derivative of the post-saturation mass
+# An exponential lower-tail bound for the density of axial pivotal bonds after saturation
 
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
@@ -11,7 +11,22 @@ $$
 \phi_\beta(N_n<an\mid 0\leftrightarrow ne_1)\le e^{-cn},
 \qquad \beta\in I,\ n\ \text{sufficiently large},
 $$
-where $N_n$ counts open horizontal nearest-neighbor bonds whose deletion breaks this connection. In particular **$m'(\beta)<0$ throughout this interval**, so the mass has a real analytic local inverse. Strictly decreasing analytic functions alone need not have nonvanishing derivative.
+where $N_n$ counts open horizontal nearest-neighbor bonds whose deletion breaks this connection. The contribution claimed here is this conditional lower-tail estimate for a specified type of bond.
+
+## Comparison with the known mass bound
+
+Aoun, Ott and Velenik, [*On the two-point function of the Potts model in the saturation regime*, §3.5, Lemma 3.10](https://arxiv.org/pdf/2207.02193#page=9), already prove a local linear lower bound on the decrease of the inverse correlation length. Their proof estimates connection events by cluster size. The event considered here concerns the number of **pivotal horizontal unit bonds** in the entire connection cluster. A large cluster need not have any such bonds. For example a cluster containing only the single edge from $0$ to $ne_1$ and a long vertical chain at $0$ has none when $n>1$.
+
+To check applicability, put $D=\sum_{x\ne0}J_{0x}$, where $J_{0x}=\exp(-4\|x\|_2-2\sqrt{\|x\|_2})$. Use their normalized couplings $J/D$ at inverse temperature $D\beta$ so the random-cluster weights with $q=3$ agree exactly. In [Definition 2.1 and Theorem 3.3](https://arxiv.org/pdf/2207.02193#page=4) take $\rho(x)=4\|x\|_2$. The remaining prefactor has sublinear logarithm. The dual vector $4e_1$ satisfies
+$$
+\sum_{x\ne0} e^{4x_1}J_{0x}/D
+\le D^{-1}\sum_{x\ne0}e^{-2\sqrt{\|x\|_2}}<\infty .
+$$
+Thus the saturation threshold is positive. Both thresholds rescale by $D$. Lemma 3.10 therefore gives, at any fixed $\beta\in(\beta_{\rm sat},\beta_c)$, some $C_\beta>0$ with
+$$
+m(\beta)-m(\beta')\ge C_\beta(\beta'-\beta)
+$$
+for all sufficiently close $\beta'>\beta$. The rescaling is absorbed in $C_\beta$. Taking the right difference quotient and using analyticity from [#16102](https://github.com/OpenRSI-Foundation/physics-commons/issues/16102) gives $m'(\beta)\le-C_\beta<0$. The analytic inverse function theorem gives the local analytic inverse. Both are known consequences. I claim no improvement to the derivative bound.
 
 ## A penalty in the irreducible-word sum
 
@@ -34,7 +49,9 @@ $$
 $$
 At $y=0$ the unpenalized probability $G_n(\beta)$ is at least $e^{-(m(\beta)+\eta/4)n}$ for all large $n$, uniformly on a smaller closed interval. Indeed $-n^{-1}\log G_n$ is monotone in $\beta$ and converges pointwise to the continuous $m$. Sandwich between finitely many parameter grid points. Dividing now gives the claimed exponential estimate with $a=\eta/4$ and any $0<c<\eta/2$. A finite cover suffices for $I$.
 
-## From actual pivotal bonds to a derivative
+## How the pivotal count contributes to the known response
+
+For comparison, the positive density just proved also gives an integrated inequality by retaining only the horizontal unit bonds in the response formula. The coefficient below relates that response to the density parameter $a$. I make no comparison of its numerical size with the constant in Lemma 3.10.
 
 In a finite free square let $G$ denote the connection probability and $A$ the connection event. Differentiation gives
 $$
@@ -50,8 +67,8 @@ For fixed $n$ integrate over $[u,v_0]\subset I$. In a monotone coupling of incre
 $$
 m(u)-m(v_0)\ge a\int_u^{v_0} k(\beta)\,d\beta .
 $$
-Analyticity from #16102 now proves the derivative claim on the interior of each compact interval. No estimates uniform up to either phase boundary are claimed.
+Consequently this argument recovers the known sign on the interior of each compact interval. No estimates uniform up to either phase boundary are claimed.
 
 ## Reproduction
 
-Run `python -B -X utf8 check.py` in this directory using Python 3.11 or later. Only the standard library is needed. The finite checks supplement the argument and do not verify the general theorem or external inputs.
+Run `python -B -X utf8 check.py` in this directory using Python 3.11 or later. Only the standard library is needed. The check enumerates all configurations of the four-vertex complete graph at three weights to test the pivotal coefficient in the response formula. The infinite-volume tail estimate and the external inputs require the arguments above.

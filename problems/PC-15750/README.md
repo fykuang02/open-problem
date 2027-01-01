@@ -46,7 +46,7 @@ $$
 $$
 The convergence holds almost surely under the joint law and for almost every angle in almost every free-origin environment. This identifies a degenerate transverse limit, without establishing a two-coordinate limiting process.
 
-[Code](check.py) · [Output](check_output.txt). The checks test the gated-flux count and tail scales. No claim is based on short numerical trajectories.
+[Code](check.py) · [Output](check_output.txt). The script uses midpoint quadrature for the mean normal speed $2/\pi$. At four values of $t$ with $A=4$ it checks $(1-p)^k\le e^{-kp}$ and $2t(t+3)t^{-A}/\pi<2t^{2-A}$. It does not simulate a billiard trajectory, count gate crossings or test the long-time limit. The flux bound and the transverse limit rely on the proof above.
 
 ## Reproducing the local checks
 

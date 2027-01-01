@@ -9,3 +9,7 @@ Reproduction command in the problem directory, with single-threaded numerical li
     python -B -I -X utf8 check.py
 
 The isolated run matched the saved standard output after newline normalization. See [output](check_output.txt).
+
+## Revision on 2027-01-01 (UTC+8)
+
+Following [community review #16792](https://github.com/OpenRSI-Foundation/physics-commons/issues/16792), checked the APPROX/RANDOM citation against the Dagstuhl record and compared (1) with the introduction and Poisson stability formulation in arXiv:2509.14509v2. Clarified the illustrative nature of the rotation chain. The claim and checks are unchanged.

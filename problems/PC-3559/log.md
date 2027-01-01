@@ -9,3 +9,7 @@ I assume the published existence of the nonpercolating Gibbs law in Remark 2.8. 
 ## Local reproduction
 
 The command `python -B -X utf8 check.py` was run in this directory. The repeat run at 2026-12-31 20:28:26 UTC matched the [recorded output](check_output.txt). This checks the selected examples or inequalities only.
+
+## Revision on 2027-01-01 (UTC+8)
+
+Located the original UTC tool records and contemporaneous progress message for the one-endpoint step. Matched the conditional-history paragraph to the original manuscript and its readback, the check to its original tool request, and the counts to the original output. The [selected excerpts](trace.md) omit unrelated material. The theorem and proof have not changed.
