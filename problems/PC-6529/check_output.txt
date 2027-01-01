@@ -1,0 +1,2 @@
+coherent charge-window test passed, summed cost/weight 1.0
+all triangular seams and nonzero crossing jumps passed for sides 3..20

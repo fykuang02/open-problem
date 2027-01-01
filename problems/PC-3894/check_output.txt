@@ -1,0 +1,9 @@
+n, signed range, contamination energy 32 0.3327943 8.2070159
+n, signed range, contamination energy 64 0.3331992 8.2070159
+n, signed range, contamination energy 128 0.3332999 8.2070159
+n, signed range, contamination energy 256 0.333325 8.2070159
+width, corrected range 2 1.9997
+width, corrected range 4 3.99759
+width, corrected range 8 7.98075
+width, corrected range 16 15.84596
+annulus and strict witnesses passed at 4 radii and 3 offsets

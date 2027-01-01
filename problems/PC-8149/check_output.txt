@@ -1,0 +1,8 @@
+a, b, absolute difference, response difference 0.0 0.31 3.1e-18 4e-19
+a, b, absolute difference, response difference 0.7 0.81 9.5e-18 2.2e-15
+a, b, absolute difference, response difference -2.3 0.42 2.1e-18 1.2e-18
+a, b, absolute difference, response difference 8.2 0.55 9e-17 5.8e-18
+tilted response error, error omitting denominator derivative 3.75e-10 0.0345
+periodic activity and sine diffusion both have zero sum
+nonadjacent active sites in binary fields 3 510
+nonadjacent active sites in binary fields 4 65534

@@ -1,0 +1,9 @@
+1 moments passed, fundamental axial leakage at L=32 0.00241345
+2 moments passed, fundamental axial leakage at L=32 1.73625e-05
+3 moments passed, fundamental axial leakage at L=32 1.3906e-07
+4 moments passed, fundamental axial leakage at L=32 1.16928e-09
+5 moments passed, fundamental axial leakage at L=32 1.0112e-11
+6 moments passed, fundamental axial leakage at L=32 8.9064e-14
+7 moments passed, fundamental axial leakage at L=32 7.94619e-16
+8 moments passed, fundamental axial leakage at L=32 7.15754e-18
+8 exact stencil orders, 8200 one-dimensional and 39304 cubic modes checked
