@@ -1,0 +1,30 @@
+== budget ==
+power, floor(10^6 times upper sum), ceiling 0 18343121 19
+power, floor(10^6 times upper sum), ceiling 2 813902260 820
+side, E, largest j with eta <= 2^(-j)
+4 192 6
+8 1536 52
+12 5184 178
+16 12288 422
+24 41472 1425
+== gaussian ==
+u > 0.9259
+lower bound on the exponent in units of 1e-12: 80426642992
+exponent > 0.0804
+== short ==
+N=16, b>=10, rho=131/200
+M <= 1.11967582 C >= 0.07440532 0.06153275 0.03558659
+test >= 0.99613590 hypothetical upper <= 0.99241106
+control test value <= 0.98808201
+Q <= 0.94651595
+N=24, b>=15, rho=377/500
+M <= 1.11675661 C >= 0.08859370 0.07518264 0.05020705
+test >= 0.99451620 hypothetical upper <= 0.99120662
+control test value <= 0.98890277
+Q <= 0.94686725
+N=24, b>=297/20, rho=737/1000
+M <= 1.14267931 C >= 0.08746770 0.07406334 0.04914303
+test >= 0.98976292 hypothetical upper <= 0.98886449
+control test value <= 0.98401274
+Q <= 0.96887988
+All finite checks passed.
