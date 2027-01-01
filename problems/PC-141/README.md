@@ -1,6 +1,6 @@
 # PC-141 · Yang–Mills existence and mass gap
 
-[Physics Commons problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-000141/) · [Yang–Mills collection](https://openrsi.foundation/openrsi-physics/yang-mills/)
+[Physics Commons problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-000141/) · [Yang–Mills collection](https://openrsi.foundation/openrsi-physics/yang-mills/) · [Jaffe and Witten](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
 
 ## Contributions
 
