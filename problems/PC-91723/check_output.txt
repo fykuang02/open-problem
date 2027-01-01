@@ -1,0 +1,4 @@
+a 0.95 alpha 0.98 required variance 1.73117849743 kurtosis 2.69861186665
+a 0.98 alpha 0.99 required variance 1.88878567748 kurtosis 2.88278136294
+a 0.998 alpha 0.999 required variance 1.98864437023 kurtosis 2.98802824196
+conditional recursion through 24, necessary Hankel tests and Gaussian boundary normalization passed

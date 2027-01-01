@@ -1,0 +1,5 @@
+m=0.25 R=0.07862946 max directional variance=0.249245142 bound=0.249264635
+m=1 R=0.26888382 max directional variance=0.236149255 bound=0.239622230
+m=2 R=0.37464958 max directional variance=0.195181152 bound=0.219151430
+m=5 R=0.33266025 max directional variance=0.089814179 bound=0.171583605
+Shell counts verified through radius 15.

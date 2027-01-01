@@ -1,0 +1,2 @@
+all 16 count bounds passed
+H_3(1.048) rational upper bound rounded up in millionths: 999930

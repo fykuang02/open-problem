@@ -1,0 +1,2 @@
+spin states 4706 directed transitions 31182 through L = 7
+vacuum return counts and reflected scalar walks through 12 steps passed

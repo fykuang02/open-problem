@@ -1,0 +1,3 @@
+mean 0.738488111622, gain 0.045269119333, C* 0.693218992289
+3 flows x 81 resistance samples: exact optimization and exchangeability passed
+checkerboard block disjointness and boundary count passed for N=2..42

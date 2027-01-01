@@ -1,0 +1,6 @@
+windows 3 1 seam l1 33.25
+windows 5 2 seam l1 176.871094
+Morton tile geometry through 4096 sites OK
+compression 3 W 0.1679057
+compression 6 W 0.0730723
+compression 8 W 0.0374039

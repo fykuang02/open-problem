@@ -1,0 +1,2 @@
+exchange checks 125 trees, positive exceptional mass bounded
+subdivided K4 forests 3464

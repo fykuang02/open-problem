@@ -1,0 +1,3 @@
+exact backward return and variance checks through 41 steps
+six-bit words 64 adjacent-block MI 0.067605117352 triangular sum 0.067605117352
+spectral integral 0.031250000000
