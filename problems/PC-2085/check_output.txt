@@ -1,0 +1,2 @@
+a, b, D(1): 13/35 1637/24500 367/6125
+Exact Wick recursion comparisons: 1286 and contraction checks: 7

@@ -1,0 +1,3 @@
+real dimensions, drift trace 20 -625.15065643
+current contraction -0.230667723
+Gaussian score trace 300.8

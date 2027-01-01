@@ -1,0 +1,6 @@
+21 kinetic error powers, minimum excess 1/120
+578 two-site support tests passed
+shell thickness 0.25 normalized 2g-J 0.6978715
+shell thickness 0.0625 normalized 2g-J 0.9499705
+shell thickness 0.015625 normalized 2g-J 0.9888306
+shell thickness 0.00390625 normalized 2g-J 0.997288

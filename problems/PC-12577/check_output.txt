@@ -1,0 +1,2 @@
+quartic drift decomposition passed at 49 sites
+Gaussian Wick checks at unscaled s=z=0 147

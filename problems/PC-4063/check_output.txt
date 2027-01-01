@@ -1,0 +1,7 @@
+curvature, envelope, test moment 0.001 0.00099971 0.0005
+curvature, envelope, test moment 0.1 0.09673025 0.0499376
+curvature, envelope, test moment 1.0 0.60912249 0.44638997
+curvature, envelope, test moment 3.0 0.84648182 0.80998529
+curvature, envelope, test moment 40.0 0.9875778 0.98741984
+curvature, envelope, test moment 100.0 0.99501248 0.99498737
+conditional exponential scalar inequality grid passed

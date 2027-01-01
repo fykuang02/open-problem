@@ -1,0 +1,2 @@
+cube subsets 247 least scaled trace ratio 288
+shifted cuts and two packing alternatives passed
