@@ -1,0 +1,3 @@
+Side, cubes, integer total, max subtree flux in charge units: 5 124 6 84/101
+Side, cubes, integer total, max subtree flux in charge units: 9 604 -2 92/101
+Side, cubes, integer total, max subtree flux in charge units: 13 1468 -5 83/101

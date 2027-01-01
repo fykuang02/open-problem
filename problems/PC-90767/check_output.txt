@@ -1,0 +1,2 @@
+beta 1.1 cycle variance 1.84966209 angle variance 1.84966209 covariance slack 0.26378871
+beta 1.8 cycle variance 0.43102217 angle variance 0.43102217 covariance slack 0.04021168

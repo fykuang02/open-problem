@@ -1,0 +1,2 @@
+intervals 797
+upper bound for 5c 43947135929/46000000000 rounded 0.9553725

@@ -1,0 +1,3 @@
+Surface constant 5.880794258052468
+Checkerboard lower estimate 0.8433078009441504
+Pinning slack for widened interval 1469/30000

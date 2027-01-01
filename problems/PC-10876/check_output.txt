@@ -1,0 +1,4 @@
+checked eight steps and both diagonal signs
+cost, length, hit powers 31/4 13 7
+cost, length, hit powers 8 15 7
+cutoff 4/13

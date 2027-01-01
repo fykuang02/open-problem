@@ -1,0 +1,3 @@
+Vectors used: 2330
+Gain lower bound rounded down to 6 decimals: 0.550704
+Prior dimer comparison, approximate: 0.05346249

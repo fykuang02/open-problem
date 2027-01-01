@@ -1,0 +1,5 @@
+simple four-step weighted paths 10240
+10 scaled log expressions -2.204514 -1.230259
+100 scaled log expressions -1.217542 -1.046052
+1000 scaled log expressions -1.031328 -1.006908
+10000 scaled log expressions -1.004081 -1.000921

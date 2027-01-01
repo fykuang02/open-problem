@@ -1,0 +1,3 @@
+needed log gap 1.12e-05
+certified lower credits 1.1523464206712181e-05 2.6856277892962997e-05
+square symmetry and nested decompositions 18

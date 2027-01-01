@@ -1,0 +1,3 @@
+side, transfer factor 2 75/64
+side, transfer factor 3 345/256
+side, transfer factor 4 303601/184320

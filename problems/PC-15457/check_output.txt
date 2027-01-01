@@ -1,0 +1,2 @@
+tile count 25
+rejected polygons [(4, 8), (6, 24), (8, 112), (10, 560), (12, 2976)]

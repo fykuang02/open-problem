@@ -1,0 +1,6 @@
+Sites: 233
+Integrated witnesses = total capped gaps: 433/5
+Unlinked sites: 50
+t, R, (R^2/t), (R^3/t): 100 10 1 10
+t, R, (R^2/t), (R^3/t): 10000 100 1 100
+t, R, (R^2/t), (R^3/t): 1000000 1000 1 1000

@@ -1,0 +1,3 @@
+100 rational choices of eta verified
+half-cycle residual rounded 0.05040161
+constant, step and 20 seeded six-valued words verified

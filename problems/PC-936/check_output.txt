@@ -1,0 +1,6 @@
+d, exponent: 3 2/9
+d, exponent: 4 2/5
+d, exponent: 5 6/11
+d, exponent: 6 4/7
+d, exponent: 7 10/17
+2187 periodic tests passed

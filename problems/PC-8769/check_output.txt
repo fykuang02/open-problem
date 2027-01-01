@@ -1,0 +1,2 @@
+dyadic tests 6561 maximum ratio 11/2
+strip separation cases 511

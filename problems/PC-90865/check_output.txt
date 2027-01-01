@@ -1,0 +1,3 @@
+N 64 Slater modes 32 contracted coefficient 0.0005527437
+N 128 Slater modes 60 contracted coefficient 0.0004489795
+N 256 Slater modes 124 contracted coefficient 0.0005527437
