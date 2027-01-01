@@ -1,0 +1,11 @@
+n=2, cubic ratio=7.99628, largest relative link=0.31758
+n=3, cubic ratio=7.99869, largest relative link=0.35451
+n=4, cubic ratio=7.99938, largest relative link=0.36024
+n=5, cubic ratio=7.99965, largest relative link=0.35851
+n=6, cubic ratio=7.99978, largest relative link=0.35492
+n=7, cubic ratio=7.99986, largest relative link=0.35148
+n=8, cubic ratio=7.99990, largest relative link=0.34847
+n=16, unrotated cost=55.4256, optimized cost=0.350924
+n=32, unrotated cost=110.8513, optimized cost=0.248436
+n=64, unrotated cost=221.7025, optimized cost=0.175856
+n=128, unrotated cost=443.4050, optimized cost=0.124523

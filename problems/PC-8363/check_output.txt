@@ -1,0 +1,5 @@
+n 2.8 cost bound 0.037269 excluded trial margin eV 0.0020998
+n 3.0 cost bound 0.0240996 excluded trial margin eV 0.0076672
+n 3.2 cost bound 0.0141703 excluded trial margin eV 0.009688
+source 0.0 last doubling error ratios [4.0413 8.0838]
+source 0.07 last doubling error ratios [4.0414 8.0839]

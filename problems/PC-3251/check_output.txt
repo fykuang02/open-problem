@@ -1,0 +1,7 @@
+frequency / density divided by fourth power 0.2 3.3679616672908423
+frequency / density divided by fourth power 0.04 3.2699116505667556
+frequency / density divided by fourth power 0.008 3.2661431008683284
+frequency / density divided by fourth power 0.0016 3.2659925944203456
+size, min stiffness, least slack 6 9.99773446237521e-07 0.559821723037996
+size, min stiffness, least slack 13 9.96740565291854e-07 0.5373240289521853
+size, min stiffness, least slack 31 9.918167955362005e-07 0.39522589413692466

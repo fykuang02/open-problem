@@ -1,0 +1,6 @@
+tau, lower, disk, upper, ratio, width/(L exp(tau)) interval 0.1 6.460688576 7.399955693 8.825488531 1.366029089 0.03419116 8.476130088
+tau, lower, disk, upper, ratio, width/(L exp(tau)) interval 1 2.626719956 2.723212802 2.878469691 1.095841863 0.178340876 8.474664202
+tau, lower, disk, upper, ratio, width/(L exp(tau)) interval 3 0.355487889 0.355904578 0.379644726 1.067954035 0.211592325 8.474378768
+tau, lower, disk, upper, ratio, width/(L exp(tau)) interval 6 0.0176987 0.017698784 0.018892795 1.067467984 0.212243532 8.474373454
+tau, lower, disk, upper, ratio, width/(L exp(tau)) interval 9 0.000881166 0.000881166 0.000940616 1.067466781 0.212245148 8.474373441
+limiting ratio 1.0674667778341957

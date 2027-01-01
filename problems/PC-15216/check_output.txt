@@ -1,0 +1,15 @@
+A N partitions E[M] E[L1/N] bulk prediction 8 4 5 0.4186083 0.4073146 0
+A N partitions E[M] E[L1/N] bulk prediction 8 8 22 0.6449405 0.4110875 0
+A N partitions E[M] E[L1/N] bulk prediction 8 12 77 0.7400404 0.4736099 0.3333333
+A N partitions E[M] E[L1/N] bulk prediction 8 16 231 0.7705431 0.5494018 0.5
+A N partitions E[M] E[L1/N] bulk prediction 8 18 385 0.7758709 0.5851606 0.5555556
+Exact generator tests and invariant counts passed through N=18.
+synthetic kappa N flux/sqrt(N) bound 0.8 100 0.198216 6.012374
+synthetic kappa N flux/sqrt(N) bound 0.8 1000 0.17498 1.956339
+synthetic kappa N flux/sqrt(N) bound 0.8 10000 0.172645 1.930234
+synthetic kappa N flux/sqrt(N) bound 0.95 100 0.073221 87.948754
+synthetic kappa N flux/sqrt(N) bound 0.95 1000 0.046123 2.899953
+synthetic kappa N flux/sqrt(N) bound 0.95 10000 0.043399 1.940871
+synthetic kappa N flux/sqrt(N) bound 0.99 100 0.03989 648.414279
+synthetic kappa N flux/sqrt(N) bound 0.99 1000 0.011761 261.453679
+synthetic kappa N flux/sqrt(N) bound 0.99 10000 0.008934 2.028129

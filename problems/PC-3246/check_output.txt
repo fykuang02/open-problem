@@ -1,0 +1,6 @@
+torus force identity at interaction cosine coefficient -3.0 passed
+torus force identity at interaction cosine coefficient 0.5 passed
+torus force identity at interaction cosine coefficient 2.0 passed
+response derivative and two inequalities passed at k, t 1 0.4
+response derivative and two inequalities passed at k, t 2 0.3
+response derivative and two inequalities passed at k, t 3 0.07

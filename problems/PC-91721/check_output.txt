@@ -1,0 +1,4 @@
+z=1.00000000, upper endpoint=1.007782219, Schmidt sine=0.175411604
+z=0.43399188, upper endpoint=1.003384833, Schmidt sine=0.220224009
+z=0.99896992, upper endpoint=1.007774233, Schmidt sine=0.175447850
+Endpoint worst-case optimal Bell overlap 0.5877058019307029
