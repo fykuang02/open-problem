@@ -10,6 +10,9 @@ Use the problem number to open the local manuscript and the issue number for the
 |---|---|---|---:|
 | [PC-141 YM-C11](problems/PC-141/YM-C11/README.md) | Mathematical physics | Signed Wilson loop bounds and a [0.477543, 0.658674] plaquette interval for 4D SU(3) | [#15538](https://github.com/OpenRSI-Foundation/physics-commons/issues/15538) |
 | [PC-141 YM-E8](problems/PC-141/YM-E8/README.md) | Mathematical physics | A sharper Wilson slab bound from the neutral heat trace and a matching abstract lower bound | [#18674](https://github.com/OpenRSI-Foundation/physics-commons/issues/18674) |
+| [PC-141 YM-C10](problems/PC-141/YM-C10/README.md) | Mathematical physics | A narrower Wilson plaquette interval near coupling ten and sharp concentration for prescribed faces | Research note |
+| [PC-141 YM-R11](problems/PC-141/YM-R11/README.md) | Mathematical physics | Exponential Peter–Weyl compression size and stronger two-cube obstructions for Wilson SU(2) | Research note |
+| [PC-141 YM-C1](problems/PC-141/YM-C1/README.md) | Mathematical physics | A full-link logarithmic Sobolev inequality for Wilson SU(2) through coupling 0.7264 | Research note |
 | [PC-484](problems/PC-484/README.md) | Condensed matter | A sharp moment bound for band-limited flux noise from spin-conserving clusters | [#8818](https://github.com/OpenRSI-Foundation/physics-commons/issues/8818) |
 | [PC-564](problems/PC-564/revision-12005/README.md) | Soft matter | Rounding sensitivity of a shared branch-hopping parameter in comb polymers | [#12005](https://github.com/OpenRSI-Foundation/physics-commons/issues/12005) |
 | [PC-603](problems/PC-603/README.md) | Mathematical physics | A dispersive orbital projection with full Coulomb repulsion, saturated magnetization and a quadratic gap scale | Research note |

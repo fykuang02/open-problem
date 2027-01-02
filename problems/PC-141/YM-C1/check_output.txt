@@ -1,0 +1,11 @@
+== check_pins ==
+Mass margins 9.034111698880132e-05 0.0010789186690073893
+Moment margin 5 0.010547566278577725
+Moment margin 4 0.0025908100923685068
+Marginal upper bounds A and H 0.058503258198722666 5.127827162457435
+Invariant curvature lower bound 0.08226012545320675
+Full HS logarithmic Sobolev bound 38190094103.89715
+== check_paths ==
+Directed derivative factors and reverse row sums verified.
+All 24 orders agree with first-visit weights, four starts, lengths 1 to 10.
+All finite checks passed.

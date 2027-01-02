@@ -1,0 +1,21 @@
+rows, pairs, keys, spans 967 6252 68 (11, 10, 9, 9)
+score ceiling times 10^9, floor 11403877191
+rows, pairs, keys, spans 876 5624 132 (10, 10, 10, 9)
+score ceiling times 10^9, floor 12491443339
+rows, pairs, keys, spans 860 5448 117 (10, 10, 10, 9)
+score ceiling times 10^9, floor 11499010029
+rows, pairs, keys, spans 6492 48390 239 (16, 16, 15, 15)
+score ceiling times 10^9, floor 19545503112
+first square margin > 0.19 at 0.9753
+minimum rank, upper bound, floor(10^9 times margin)
+3 0.974962 114582
+4 0.974947 437743
+6 0.974936 457055
+8 0.974932 349376
+10 0.974930 184428
+12 0.974929 162141
+16 0.974928 135640
+32 0.974927 82395
+same rank-32 witness fails at 0.974926
+rows, pairs, keys, spans 6492 48390 239 (16, 16, 15, 15)
+removing the 24 extra coefficients fails at 0.974955

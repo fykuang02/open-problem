@@ -1,0 +1,52 @@
+== upper ==
+rows, pairs, keys, spans 967 6252 68 (11, 10, 9, 9)
+score ceiling times 10^9, floor 11403877191
+rows, pairs, keys, spans 876 5624 132 (10, 10, 10, 9)
+score ceiling times 10^9, floor 12491443339
+rows, pairs, keys, spans 860 5448 117 (10, 10, 10, 9)
+score ceiling times 10^9, floor 11499010029
+rows, pairs, keys, spans 6492 48390 239 (16, 16, 15, 15)
+score ceiling times 10^9, floor 19545503112
+first square margin > 0.19 at 0.9753
+minimum rank, upper bound, floor(10^9 times margin)
+3 0.974962 114582
+4 0.974947 437743
+6 0.974936 457055
+8 0.974932 349376
+10 0.974930 184428
+12 0.974929 162141
+16 0.974928 135640
+32 0.974927 82395
+same rank-32 witness fails at 0.974926
+rows, pairs, keys, spans 6492 48390 239 (16, 16, 15, 15)
+removing the 24 extra coefficients fails at 0.974955
+== lower ==
+112 first-order products [('Ia', 8), ('Io', 4), ('It', 8), ('Tp', 20), ('ab', 8), ('bp', 48), ('bs', 16)]
+All contiguous two-slice run shapes verified.
+floor(10^9 twist payoff) 1205314135
+rows, pairs, keys, spans 967 6252 68 (11, 10, 9, 9)
+rows, pairs, keys, spans 876 5624 132 (10, 10, 10, 9)
+rows, pairs, keys, spans 860 5448 117 (10, 10, 10, 9)
+rows, pairs, keys, spans 6492 48390 239 (16, 16, 15, 15)
+rows, pairs, keys, spans 1048 6814 174 (11, 10, 10, 9)
+rows, pairs, keys, spans 1080 7152 159 (10, 10, 10, 9)
+rows, pairs, keys, spans 1060 6952 324 (10, 10, 10, 10)
+score floor at scale 10^9 (1, 1, 2, -1, -1, -2) 11284346121
+score floor at scale 10^9 (1, 2, -1, 3, -2, -3) 12411153220
+score floor at scale 10^9 (1, 2, 3, -1, -2, -3) 11406552543
+score floor at scale 10^9 (1, 2, -1, -2) 19383595554
+score floor at scale 10^9 (1, 2, -1, 3, -1, -2, 1, -3) 9137546096
+score floor at scale 10^9 (1, 2, -1, 3, 1, -2, -1, -3) 10402311661
+score floor at scale 10^9 (1, 2, -1, 3, 4, -2, -4, -3) 9324956641
+integration cells, floor(10^15 integral ceiling) 347132 250673089376
+multi-link patterns, three long runs 72 4
+floor(10^9 times baseline, saving, net cost) 28577089260 96559769 28480529491
+floor(10^9 times site, bond gaps) 7047 1122451
+Without the multi-link saving the bond gap is negative.
+== check_runs ==
+words subsets directions nonzero_adjoint nonzero_same
+XX 11 6528 11 4
+XY 11 6528 11 6
+XZ 11 6528 7 7
+Exact adjoint run and same-order cycle checks passed.
+All finite certificate checks passed.
