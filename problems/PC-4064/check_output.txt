@@ -1,0 +1,15 @@
+short/long split, paired stretch, diagonal passed 0.0
+short/long split, paired stretch, diagonal passed 0.1
+short/long split, paired stretch, diagonal passed 0.5
+short/long split, paired stretch, diagonal passed 0.95
+geometric shell factor 4 3.75
+geometric shell factor 8 1.6875
+geometric shell factor 16 0.796875
+geometric shell factor 32 0.38671875
+geometric shell factor 64 0.19042969
+exact depth balances passed for 99 positive powers
+cancellation quadrature 0.1 0.27222551 -0.27222551
+cancellation quadrature 0.25 0.6891028 -0.6891028
+cancellation quadrature 0.5 1.60371953 -1.60371953
+cancellation quadrature 0.75 3.80495354 -3.80495354
+cancellation quadrature 0.9 9.92018893 -9.92018893

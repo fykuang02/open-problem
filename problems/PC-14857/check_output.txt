@@ -1,0 +1,2 @@
+static-profile cut coefficient ratios [np.float64(0.9263162292159443), np.float64(0.9921778987739954), np.float64(0.9992130313041939), np.float64(0.9999212553153668), np.float64(0.9999921250531559)]
+scaled transfer series vs Dirichlet ODE passed
