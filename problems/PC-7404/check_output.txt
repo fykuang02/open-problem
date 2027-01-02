@@ -1,0 +1,5 @@
+lambda 32 linear error 0.1002304 halving ratios 32.97311 32.4344 32.20211
+lambda 128 linear error 0.0250379 halving ratios 32.49539 32.1748 32.06806
+lambda 512 linear error 0.0062527 halving ratios 32.36051 32.10407 32.03217
+median directional maximum / asymptotic scale 0.8602788 0.9056993 0.9276754 0.9408448
+first-contact c for example 0.073142857

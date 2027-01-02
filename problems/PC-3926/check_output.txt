@@ -1,0 +1,7 @@
+states, mark flux per block, large-cluster probability, variance 378 2951/11340 620/2951 825510/8708401
+gate, marked fraction coefficient, probability, remote derivative under common continuation -1 2951/3780 1416865/8708401 -2401163/78375609
+gate, marked fraction coefficient, probability, remote derivative under common continuation 0 2951/3780 620/2951 -256/8853
+gate, marked fraction coefficient, probability, remote derivative under common continuation 1 2951/3780 2242375/8708401 -2131573/78375609
+infinite equilibrium, mark rate per particle, probability, variance 1025/1536 1874/5125 105283601/630375000
+infinite gated probability -1 355720399/1260750000
+infinite gated probability 1 566287601/1260750000

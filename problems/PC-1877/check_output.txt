@@ -1,0 +1,10 @@
+dimension, max scaled Laplace error 3 0.75
+dimension, max scaled Laplace error 5 0.625
+dimension, max scaled Laplace error 15 0.5357143
+dimension, max scaled Laplace error 101 0.505
+dimension, max scaled Laplace error 1001 0.5005
+dimension, max scaled Laplace error 10001 0.50005
+bridge mass and radial second moment 1 0.2 0.05585758 1.4464
+bridge mass and radial second moment 1 2 0.20755375 2.08
+bridge mass and radial second moment 7 1 0.0146973 10.24
+bridge mass and radial second moment 7 3 0.03313406 11.52

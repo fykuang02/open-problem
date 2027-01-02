@@ -1,0 +1,2 @@
+chart, weighted Jacobian and score pullback: 12 cases; error below 1e-6
+249 rational exponents passed the smoothing, cost and net-size tests

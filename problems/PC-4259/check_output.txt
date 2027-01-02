@@ -1,0 +1,7 @@
+100 networks per geometry, direct edge transforms passed.
+L, axis coefficient, F^2, G^2, ratio factor 1 1.352854 0.637605 0.229175 0.743435
+L, axis coefficient, F^2, G^2, ratio factor 2 1.948173 0.141963 0.418437 0.236215
+L, axis coefficient, F^2, G^2, ratio factor 3 0.851172 0.003801 0.263772 0.009479
+UD71 squared inputs, effective angle and amplitude ratio
+0.58 0.2 59.5777 0.83999 1.18793
+0.68 0.24 59.2859 0.83028 1.17419

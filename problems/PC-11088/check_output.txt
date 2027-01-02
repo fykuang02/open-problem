@@ -1,0 +1,7 @@
+two-stage gap, stress, response sum 0.08 0.25 0.318456916 0.318456916
+two-stage gap, stress, response sum 0.03 -0.13 -0.200981378 -0.200981378
+two-stage gap, stress, response sum 0.16 0.16 0.110804288 0.110804288
+duration, MSD/time, predicted slope 20.0 0.19821808 0.2125
+duration, MSD/time, predicted slope 60.00000000000001 0.20773556 0.2125
+duration, MSD/time, predicted slope 120.0 0.21011778 0.2125
+duration, MSD/time, predicted slope 240.00000000000003 0.21130889 0.2125

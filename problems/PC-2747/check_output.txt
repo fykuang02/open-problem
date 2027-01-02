@@ -1,0 +1,20 @@
+t,T,trace norm,cap bound 0.03 0.2 0.01084 0.17117
+t,T,trace norm,cap bound 0.03 1.0 0.00114 0.05726
+t,T,trace norm,cap bound 0.03 4.0 7e-05 0.015
+t,T,trace norm,cap bound 0.3 0.2 0.83878 1.42479
+t,T,trace norm,cap bound 0.3 1.0 0.10883 0.54509
+t,T,trace norm,cap bound 0.3 4.0 0.00667 0.14933
+t,T,trace norm,cap bound 1 0.2 1.38442 1.66076
+t,T,trace norm,cap bound 1 1.0 0.73582 1.20626
+t,T,trace norm,cap bound 1 4.0 0.07146 0.47458
+thermal area at 50 nK (um^2) 0.059157
+3 identical 1 um masks, threshold per mask 16.4651
+sigma,blur,width,R,threshold 0.3 0.0 0.24 8.311152 0.0849
+sigma,blur,width,R,threshold 0.3 0.1 0.3 0.719747 0.27833
+sigma,blur,width,R,threshold 0.3 0.25 0.53 0.016485 0.89315
+sigma,blur,width,R,threshold 0.36 0.0 0.36 0.320433 0.3987
+sigma,blur,width,R,threshold 0.36 0.1 0.43 0.069521 0.68478
+sigma,blur,width,R,threshold 0.36 0.25 0.69 0.007673 0.95021
+sigma,blur,width,R,threshold 0.45 0.0 0.59 0.028436 0.82998
+sigma,blur,width,R,threshold 0.45 0.1 0.69 0.011445 0.92447
+sigma,blur,width,R,threshold 0.45 0.25 1.07 0.003945 0.97787

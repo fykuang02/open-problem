@@ -1,0 +1,11 @@
+mode max error 1.41e-15
+pair and mixed-sign checks 180 max error 5.02e-15
+k, contrast before Stokes factor 1.0 -5.70560048
+k, contrast before Stokes factor 3.0 -0.61119231
+k, contrast before Stokes factor 5.0 0.11075105
+band K and scaled ratio 10 0.8032975
+band K and scaled ratio 100 0.9801492
+band K and scaled ratio 1000 0.9980159
+band K and scaled ratio 10000 0.9998016
+partial cusp integral / asymptotic 0.655084 0.825837 0.912913 0.956456 0.978228
+matched elasticity split passed

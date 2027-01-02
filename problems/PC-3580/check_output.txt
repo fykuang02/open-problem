@@ -1,0 +1,20 @@
+lowest transport lines (meV) 6.258864 53.960703
+count,v(m/s),xi(nm),M30/10,M35/8,M63/8,M63/80 1 45123.566 1.48504 [43.70455, 50.87174, 90.0, 98.9282]
+lowest transport lines (meV) 1.877345 43.886638
+count,v(m/s),xi(nm),M30/10,M35/8,M63/8,M63/80 4 22287.177 0.73348 [42.9177, 50.06309, 90.0, 100.34738]
+factor,required common offset (A/m/T),conservative second magnitude 1.4491377 10.23399 243.45513
+35 to 63 T factor 1.341640786499199
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 8 3.35912e-13 1.02068e-13 4.8987e+13
+minimum at gap*tau/hbar >=1 6.71823e-14
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 10 1.38001e-10 4.19319e-11 1.19241e+11
+minimum at gap*tau/hbar >=1 2.76001e-11
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 60 0.184886 0.0561783 89.0024
+minimum at gap*tau/hbar >=1 0.0369772
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 80 0.638335 0.19396 25.7785
+minimum at gap*tau/hbar >=1 0.127667
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 100 1.41974 0.431393 11.5904
+minimum at gap*tau/hbar >=1 0.283948
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 120 2.51652 0.764654 6.5389
+minimum at gap*tau/hbar >=1 0.503305
+T(K),I(meV),sigma(tau=50 fs)/(e^2/h), tau for 0.1(e^2/h) in fs 150 4.69002 1.42508 3.50858
+minimum at gap*tau/hbar >=1 0.938004
