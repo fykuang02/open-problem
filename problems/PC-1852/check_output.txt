@@ -1,0 +1,9 @@
+chain site-2 correlation 0.4257072
+h 0.02 grid 0.4401737 difference 0.0144665
+h 0.005 grid 0.4296245 difference 0.0039173
+h 0.001 grid 0.4265084 difference 0.0008012
+h 0.0002 grid 0.4258682 difference 0.000161
+z 0.1 soft process 0.4734679
+z 0.01 soft process 0.5922209
+z 0.001 soft process 0.6050911
+z 0.0001 soft process 0.6063866

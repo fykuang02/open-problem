@@ -1,0 +1,5 @@
+quadrature 10 2.5938572
+quadrature 100 2.6323966
+quadrature 1000 2.6328358
+scores 0.526832 0.693246
+disk integral at unit density, width 0.1 0.031415926535897934

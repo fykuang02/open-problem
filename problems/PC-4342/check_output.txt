@@ -1,0 +1,56 @@
+degree, relative multiplicity 4 1
+degree, relative multiplicity 5 0
+degree, relative multiplicity 6 2
+N, lambda squared, magnitude 8 115213/3180242 0.1903358773
+N, lambda squared, magnitude 10 7546825/228070404 0.1819062721
+N, lambda squared, magnitude 12 333958625/10608205824 0.1774293099
+N, lambda squared, magnitude 14 1768/57963 0.1746488389
+N, lambda squared, magnitude 16 4147621625/138978348804 0.1727531564
+N, lambda squared, magnitude 20 4028375/138844448 0.1703337418
+N, lambda squared, magnitude 60 16685225713925/613240571938176 0.1649493479
+limit magnitude 0.16271353491472196
+all doubled extension coefficients match
+M u d 4 2 3 H 10 coeffs 16 free 6
+after D 5
+scale 8 bits 5 nonzero 16
+certificate verified
+M u d 5 2 4 H 15 coeffs 29 free 14
+after D 12
+scale 12 bits 6 nonzero 28
+certificate verified
+M u d 5 4 6 H 768 coeffs 520 free 5
+after D 4
+scale 4 bits 11 nonzero 465
+certificate verified
+M u d 6 2 5 H 21 coeffs 47 free 26
+after D 24
+scale 16 bits 7 nonzero 44
+certificate verified
+M u d 6 4 7 H 1869 coeffs 1418 free 36
+after D 34
+scale 4 bits 13 nonzero 1193
+certificate verified
+M u d 7 2 6 H 28 coeffs 72 free 44
+after D 41
+scale 20 bits 9 nonzero 65
+certificate verified
+M u d 7 4 8 H 3999 coeffs 3384 free 158
+after D 153
+scale 4 bits 15 nonzero 2710
+certificate verified
+M u d 7 6 10 H 125064 coeffs 63434 free 18
+after D 16
+scale 4 bits 22 nonzero 48457
+certificate verified
+M u d 8 2 7 H 36 coeffs 104 free 68
+after D 65
+scale 24 bits 10 nonzero 91
+certificate verified
+M u d 8 4 9 H 7782 coeffs 7306 free 520
+after D 509
+scale 4 bits 17 nonzero 5564
+certificate verified
+M u d 8 6 11 H 354918 coeffs 196720 free 214
+after D 210
+scale 4 bits 24 nonzero 142827
+certificate verified

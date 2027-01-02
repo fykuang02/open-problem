@@ -1,0 +1,7 @@
+fixed-spin algebra: field, left, right 0 0.00085533 0.00591008
+fixed-spin algebra: field, left, right 0.3 0.00231478 0.01144573
+heat sums: L, normalized difference, normalized mass 64 0.119192 0.159155
+heat sums: L, normalized difference, normalized mass 128 0.129182 0.159155
+heat sums: L, normalized difference, normalized mass 256 0.135177 0.159155
+heat sums: L, normalized difference, normalized mass 512 0.139173 0.159155
+PASS

@@ -1,0 +1,5 @@
+p, lower coefficient, C relative error threshold 0.6 0.14239939885841224 0.015259280844824093
+p, lower coefficient, C relative error threshold 0.58 0.10737142712848202 0.011869927220097802
+first derivative, extrapolated 0.9750000000000001 0.9750000001938475
+second difference tests 4
+singlet exchange coefficient verified

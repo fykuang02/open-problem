@@ -1,0 +1,16 @@
+L,W,axial,dim,E/V,K 8 1 True 280 -1.234532586 0.367739892
+  Q/pi, m, I, lhs, twice cost 0.0 0.0815637461 0.5034174365 0.0002360123 0.0109098516
+  Q/pi, m, I, lhs, twice cost 1.0 0.0431994543 0.5034174365 0.0002360123 0.0146070488
+L,W,axial,dim,E/V,K 4 2 True 280 -1.498535774 0.305358433
+  Q/pi, m, I, lhs, twice cost 0.0 0.0634430811 0.3535533906 5.53657e-05 0.008125442
+  Q/pi, m, I, lhs, twice cost 1.0 0.0404789764 0.3535533906 5.53657e-05 0.0073786825
+L,W,axial,dim,E/V,K 4 2 False 280 -1.498535774 0.305358433
+  Q/pi, m, I, lhs, twice cost 0.0 0.0216991752 0.3535533906 0.0 0.0020359307
+  Q/pi, m, I, lhs, twice cost 1.0 0.0216991752 0.3535533906 0.0 0.0020359307
+PASS
+phase test length, last hL times peak 63 2.09934
+phase test length, last hL times peak 64 2.094115
+phase test length, last hL times peak 257 2.044559
+phase test length, last hL times peak 1024 2.135345
+phase test length, last hL times peak 4096 2.156868
+phase checks PASS

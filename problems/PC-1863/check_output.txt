@@ -1,0 +1,4 @@
+on 0.00135, stress variance 0.159143089, projected increment at mean 100 0.0859260374
+on 0.03000, stress variance 0.115506725, projected increment at mean 100 0.197880384
+on 0.50000, stress variance 0.00921933716, projected increment at mean 100 0.0179010877
+off-axis exponent threshold 0.625 angle exponent 0.1875

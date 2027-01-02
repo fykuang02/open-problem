@@ -2,12 +2,12 @@
 
 [English](README.md) · [按题号查找](INDEX.md) · [按学科浏览](FIELDS.md) · [历史版本](VERSIONS.md)
 
-本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1569 道题**，索引中已有 **1580 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
+本仓库汇集 [fykuang02](https://github.com/fykuang02) 在 Physics Commons 公开的研究材料。当前覆盖 **1579 道题**，索引中已有 **1580 条投稿**。部分稿件只解决了原题的特定情形，结论范围和贡献者以对应版本及原帖为准。
 
 | 学科 | 题目数 |
 |---|---:|
 | [统计物理](FIELDS.md#statistical-physics) | 642 |
-| [凝聚态物理](FIELDS.md#condensed-matter) | 245 |
+| [凝聚态物理](FIELDS.md#condensed-matter) | 250 |
 | [量子物理](FIELDS.md#quantum-physics) | 165 |
 | [数学物理](FIELDS.md#mathematical-physics) | 244 |
 | [量子信息](FIELDS.md#quantum-information) | 107 |
@@ -15,7 +15,7 @@
 | [光学与光子学](FIELDS.md#optics-and-photonics) | 27 |
 | [原子与分子物理](FIELDS.md#atomic-and-molecular) | 35 |
 | [流体力学](FIELDS.md#fluid-dynamics) | 7 |
-| [软物质](FIELDS.md#soft-matter) | 63 |
+| [软物质](FIELDS.md#soft-matter) | 68 |
 | [生物物理](FIELDS.md#biophysics) | 2 |
 
 ## 查找与复现

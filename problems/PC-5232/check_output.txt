@@ -1,0 +1,9 @@
+zone test T, lower bound on J1/J0 when alpha=0 0.266417231883475 0.3790390522001661
+L, c, ab, total 0 1.006973 0.174964 1.181938
+L, c, ab, total 0.25 0.145328 0.136066 0.281394
+L, c, ab, total 0.5 0.083187 0.524458 0.607645
+L, c, ab, total 1 0.065269 0.021012 0.086281
+L, c, ab, total 1.5 0.000477 0.007237 0.007714
+total maximum and outer half-height width on grid 0.0 0.2126
+total maximum and outer half-height width on grid 0.4886 0.24200000000000002
+b-only alternating channel, detwinned totals a,b and a/b 0.08844899572501214 1.1268404238366563 0.07849292042955096

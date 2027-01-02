@@ -4,7 +4,7 @@
 
 Research notes, proofs and reproducible calculations by [Feng-Yuan Kuang](https://github.com/fykuang02) and the contributors credited in the individual [Physics Commons](https://openrsi.foundation/openrsi-physics/) submissions.
 
-This collection covers **1569 problems** across eleven fields, with **1580 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
+This collection covers **1579 problems** across eleven fields, with **1580 submissions** linked in the index. Results include partial progress and counterexamples. Each issue records the scope, contributors, and review discussion for that submission.
 
 ## Find a result
 
@@ -13,7 +13,7 @@ Search the [index](INDEX.md) for a PC number or keyword. On GitHub you can also 
 | Field | Problems |
 |---|---:|
 | [Statistical physics](FIELDS.md#statistical-physics) | 642 |
-| [Condensed matter](FIELDS.md#condensed-matter) | 245 |
+| [Condensed matter](FIELDS.md#condensed-matter) | 250 |
 | [Quantum physics](FIELDS.md#quantum-physics) | 165 |
 | [Mathematical physics](FIELDS.md#mathematical-physics) | 244 |
 | [Quantum information](FIELDS.md#quantum-information) | 107 |
@@ -21,7 +21,7 @@ Search the [index](INDEX.md) for a PC number or keyword. On GitHub you can also 
 | [Optics & photonics](FIELDS.md#optics-and-photonics) | 27 |
 | [Atomic & molecular](FIELDS.md#atomic-and-molecular) | 35 |
 | [Fluid dynamics](FIELDS.md#fluid-dynamics) | 7 |
-| [Soft matter](FIELDS.md#soft-matter) | 63 |
+| [Soft matter](FIELDS.md#soft-matter) | 68 |
 | [Biophysics](FIELDS.md#biophysics) | 2 |
 
 ## Reproduce a calculation
