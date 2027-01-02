@@ -1,0 +1,14 @@
+angular 0.3333333333333333 2.666667
+angular 0.65 1.4
+angular 0.95 0.1999998
+angular 1.0 -1.960915e-07
+lattice shell ratio, zero mode, minimum 8 1.162907 -1.315696
+lattice shell ratio, zero mode, minimum 16 1.449904 -1.131485
+lattice shell ratio, zero mode, minimum 32 1.732177 -1.120899
+lattice shell ratio, zero mode, minimum 64 2.010765 -1.114372
+window width and max error 4 1.094118
+window width and max error 8 1.179487
+window width and max error 16 1.216754
+window width and max error 32 1.233880
+window width and max error 64 1.242065
+window width and max error 128 1.246063

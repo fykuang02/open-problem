@@ -1,0 +1,4 @@
+gamma 4000003/3000000 a,b 14000015/49000021 42000009/49000021 smallest strict power 9/98000042 K 5444447
+gamma 27/20 a,b 95/329 281/329 smallest strict power 1/658 K 330
+gamma 7/5 a,b 25/84 71/84 smallest strict power 1/168 K 85
+gamma 19/10 a,b 25/84 71/84 smallest strict power 1/168 K 85

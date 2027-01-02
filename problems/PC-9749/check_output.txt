@@ -1,0 +1,6 @@
+four-clone block error 2.842170943040401e-14
+L, raw/L, one population filtered, two populations filtered/L 4 0.013072916666666662 1 49.51984126984127
+L, raw/L, one population filtered, two populations filtered/L 8 0.011917480753196536 1 48.34417808219178
+L, raw/L, one population filtered, two populations filtered/L 16 0.011310378519940389 1 48.10547924297924
+L, raw/L, one population filtered, two populations filtered/L 32 0.010972853629991746 1 48.0405276268807
+L, raw/L, one population filtered, two populations filtered/L 64 0.01079384407580626 1 48.01776123861785

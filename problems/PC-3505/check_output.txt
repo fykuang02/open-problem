@@ -1,0 +1,13 @@
+Dp, eta, threshold, k^2, long-wave threshold 4 0.02 0.20075649922410932 0.12420424992484613 0.1765128663253196
+Dp, eta, threshold, k^2, long-wave threshold 4 5.0 0.1765128663253196 0.0 0.1765128663253196
+Dp, eta, threshold, k^2, long-wave threshold 0.55 0.02 0.21126946512419653 0.0 0.21126946512419653
+screening shift coefficient, prediction 0.9499523321999783 0.95
+screening shift coefficient, prediction -2.499261931867065 -2.5
+b, p, tension bounds divided by asymptote 0.2 0.1 1.0141334861685483 1.0145008856970499
+b, p, tension bounds divided by asymptote 0.2 0.05 1.0038049011146017 1.003901032411356
+b, p, tension bounds divided by asymptote 0.2 0.025 1.000970086014809 1.0009944035533909
+b, p, tension bounds divided by asymptote 0.2 0.0125 1.0002437335560925 1.0002498310197236
+b, p, tension bounds divided by asymptote 0.0625 0.1 0.9545801805376725 0.9549413386572164
+b, p, tension bounds divided by asymptote 0.0625 0.05 0.9879238986067137 0.9880231347249188
+b, p, tension bounds divided by asymptote 0.0625 0.025 0.9969314913396536 0.9969569262817753
+b, p, tension bounds divided by asymptote 0.0625 0.0125 0.9992297033236104 0.999236102355237
