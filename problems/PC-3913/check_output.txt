@@ -1,0 +1,6 @@
+exact: A, N00, kappa slope, threshold, displacement rates 27/64 2/9 8/63 9/512 45/16 289/20
+frozen K,N: q_grid and maximum increment-rate discrepancy 0.059725612784149736 8.79296635503124e-14
+path end, stiffness, integrated kernel, abs gap, response FD error 0.0 0.1641681247600315 0.16416812476003106 4.440892098500626e-16 3.4365670508948454e-10
+path end, stiffness, integrated kernel, abs gap, response FD error 10.076068849162727 1.9087027653145384e-07 1.9087027598228858e-07 5.491652616135143e-16 5.770928179771317e-10
+path end, stiffness, integrated kernel, abs gap, response FD error -2.5190298530731403 0.47586252095427595 0.47586252076218594 1.9209001056452735e-10 3.8792187300948355e-10
+Frozen-input checks passed. No inference of convergence from this grid.

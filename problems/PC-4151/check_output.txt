@@ -1,0 +1,4 @@
+maximum normal covariance derivative error 1.66e-08
+max scalar Gaussian divergence error 4.99e-11
+periodization positive, relative variation 7.22e-15
+100 exact two-annulus bounds passed, q = 1/11303044

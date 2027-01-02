@@ -1,0 +1,7 @@
+time exponent, tolerance, admissible strict c ceiling 0.0 0.1 0.1411764705882353
+time exponent, tolerance, admissible strict c ceiling 0.0 0.001 0.20504318854886475
+time exponent, tolerance, admissible strict c ceiling 0.25 0.1 0.05647058823529412
+time exponent, tolerance, admissible strict c ceiling 0.25 0.001 0.0820172754195459
+time exponent, tolerance, admissible strict c ceiling 0.4 0.1 0.005647058823529412
+time exponent, tolerance, admissible strict c ceiling 0.4 0.001 0.00820172754195459
+cutoff, time exponents and two-copy weight transfer passed

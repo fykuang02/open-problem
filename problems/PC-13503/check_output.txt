@@ -1,0 +1,7 @@
+ports lower measured upper 1 0.8528111 1.1924105 1.5521381
+ports lower measured upper 2 0.7797389 1.1032505 1.5521381
+ports lower measured upper 4 0.7086238 0.9985006 1.5521381
+L one_axis two_axes 64 1.1493924 1.0934078
+L one_axis two_axes 256 1.2092377 1.1218992
+L one_axis two_axes 1024 1.2609705 1.1441255
+L one_axis two_axes 4096 1.305874 1.1612966

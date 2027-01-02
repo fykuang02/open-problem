@@ -1,0 +1,8 @@
+mode, stiffness 1 4.619022432274035
+mode, stiffness 2 9.424017641544715
+mode, stiffness 3 14.137163654441839
+mode, stiffness 4 18.84955591047438
+mode, stiffness 9 42.411500823462205
+gap, per-length improvement factor 0.03125 1.024396401553112
+gap, per-length improvement factor 0.015625 1.0139236085563985
+gap, per-length improvement factor 0.0078125 1.0073891459585844

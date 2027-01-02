@@ -1,0 +1,7 @@
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.31 1.1075 1.239254 0.773356
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.32 1.115 1.235152 0.758545
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.29 1.0925 1.245362 0.802942
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.36 1.145 1.210968 0.699186
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.42 1.19 1.146786 0.609798
+alpha, minimum antinodal out-rate, example second harmonic (A,N) 0.45 1.2125 1.099057 0.56495
+illustrative rho(kappa=5)/rho(kappa=0), same perpendicular field [1.29267689 1.23595457 1.18125356]
