@@ -1,0 +1,6 @@
+rational upper for 25th power of size bound 0.850401237577871
+m, spin trace residual < 1e-11 2
+m, spin trace residual < 1e-11 3
+m, spin trace residual < 1e-11 4
+m, spin trace residual < 1e-11 5
+m, spin trace residual < 1e-11 6

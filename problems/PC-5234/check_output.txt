@@ -1,0 +1,12 @@
+B/B0 and Hall resistivity ratio 0.1 0.055046
+B/B0 and Hall resistivity ratio 0.2 0.176471
+B/B0 and Hall resistivity ratio 0.5 0.461538
+B/B0 and Hall resistivity ratio 1 0.6
+B/B0 and Hall resistivity ratio 2 0.648649
+x, T, X_a, Y_a, X_c, Y_c, R, predicted Y_a at R=0.6
+277.5 12.0 68.33333 -1.81395 35.83333 -0.93023 0.53622 -2.02971
+285.5 15.76471 72.91667 -1.82326 46.66667 -1.23721 0.60362 -1.81232
+skew-center transport fractions a,c 0.041424418604651174 0.02651162790697675
+301.5 23.29412 70.41667 -1.41395 52.91667 -1.43256 0.55739 -1.52205
+309.5 27.05882 66.25 -1.1814 45.0 -1.34884 0.4041 -1.75411
+Eu-LSCO T, Y_a/T, Y_c/T, nominal X_a/X_c ceiling 6.88 -0.24313186813186813 -1.1785714285714286 0.5863640881081001

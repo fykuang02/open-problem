@@ -116,6 +116,8 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-3562](problems/PC-3562/README.md) | An explicit 0.57901 subcritical bound for honeycomb loops of weight two | [#17535](https://github.com/OpenRSI-Foundation/physics-commons/issues/17535) |
 | [PC-3587](problems/PC-3587/README.md) | Gardner exponent bounds with a free microscopic time in two compression and waiting protocols | Research note |
 | [PC-3820](problems/PC-3820/README.md) | Heisenberg order with alternating exchange and aperiodic defects of total size proportional to L^(d-2) | [#5395](https://github.com/OpenRSI-Foundation/physics-commons/issues/5395) |
+| [PC-3821](problems/PC-3821/README.md) | A derivative-free spatial slice criterion for global classical hard-sphere dynamics | Research note |
+| [PC-3822](problems/PC-3822/README.md) | Finite-entropy hard-sphere data forcing infinite raw collision integrals near time zero | Research note |
 | [PC-3837](problems/PC-3837/README.md) | A deterministic Hamiltonian gas with a physical steady state and inverse-length heat current | [#5525](https://github.com/OpenRSI-Foundation/physics-commons/issues/5525) |
 | [PC-3894](problems/PC-3894/README.md) | Finite witnesses for a lower bound on the spatial range of two-dimensional overlap fluctuations | Research note |
 | [PC-4063](problems/PC-4063/README.md) | A truncated-Gaussian envelope and shared thermal bound for coherent modes in three-dimensional jellium | [#18656](https://github.com/OpenRSI-Foundation/physics-commons/issues/18656) |
@@ -676,6 +678,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91723](problems/PC-91723/README.md) | A symmetric innovation law giving a Gaussian superdiffusive limit near the pure-copy corner | [#18145](https://github.com/OpenRSI-Foundation/physics-commons/issues/18145) |
 | [PC-91724](problems/PC-91724/README.md) | Small-hole uniqueness for every positive mass and rotation invariance at any radius | [#18152](https://github.com/OpenRSI-Foundation/physics-commons/issues/18152) |
 | [PC-91726](problems/PC-91726/README.md) | Deterministic-start cutoff for heterogeneous nonlinear Langevin factors via a two-point determinant | [#18612](https://github.com/OpenRSI-Foundation/physics-commons/issues/18612) |
+| [PC-91729](problems/PC-91729/README.md) | Separating spin and cluster corrections in the six-dimensional FK–Ising arm normalization | Research note |
 
 ## Condensed matter
 
@@ -715,6 +718,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-3309 · chain note](problems/PC-3309/chain-20261231/README.md) | A sharper helix lifetime and stability to an initial defect density | [#15682](https://github.com/OpenRSI-Foundation/physics-commons/issues/15682) |
 | [PC-3311](problems/PC-3311/README.md) | Uniform spectral isolation and all-time survival of a giant string under second-neighbor exchange | [#5371](https://github.com/OpenRSI-Foundation/physics-commons/issues/5371) |
 | [PC-3312](problems/PC-3312/README.md) | Thermal scattering-zero counts and an obstruction to unscreened soliton kinetics | [#5464](https://github.com/OpenRSI-Foundation/physics-commons/issues/5464) |
+| [PC-3324](problems/PC-3324/README.md) | A finite-Cr-dose bound on surface localization in parallel-field-enhanced Pb films | Research note |
 | [PC-3571](problems/PC-3571/README.md) | A two-site concentration bound separates rearrangement cores from their low-mode carriers during decompression | Research note |
 | [PC-3590](problems/PC-3590/README.md) | A certified missing weight for nearest-neighbor dimers on 36 kagome sites | [#9032](https://github.com/OpenRSI-Foundation/physics-commons/issues/9032) |
 | [PC-3627](problems/PC-3627/README.md) | Sharp local persistence with uncorrelated perturbing terms in an embedded spin chain | [#6026](https://github.com/OpenRSI-Foundation/physics-commons/issues/6026) |
@@ -769,6 +773,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-4552](problems/PC-4552/README.md) | Neutral rotation doublet or momentum tower forced by a displaced triangular pair peak | Research note |
 | [PC-5171](problems/PC-5171/README.md) | Nonperturbative correlation bounds in thermal dipole-conserving Bose lattices | [#13987](https://github.com/OpenRSI-Foundation/physics-commons/issues/13987) |
 | [PC-5231](problems/PC-5231/README.md) | Short Hermitian returns isolate the attractive Hatano–Nelson droplet band | [#6442](https://github.com/OpenRSI-Foundation/physics-commons/issues/6442) |
+| [PC-5234](problems/PC-5234/README.md) | A cubic planar phonon Hall term with zero mean off-diagonal coupling and a two-field transport test | Research note |
 | [PC-5239](problems/PC-5239/README.md) | A sign change in the axial trap correction to a centrally pinned ferromagnetic bubble | [#10806](https://github.com/OpenRSI-Foundation/physics-commons/issues/10806) |
 | [PC-5455](problems/PC-5455/README.md) | The ordered polarization drift limit for the even bosonic SSH chain | [#6447](https://github.com/OpenRSI-Foundation/physics-commons/issues/6447) |
 | [PC-5458](problems/PC-5458/README.md) | A weak-exchange confinement window for the end-injected hole | [#7523](https://github.com/OpenRSI-Foundation/physics-commons/issues/7523) |
@@ -845,6 +850,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-12363](problems/PC-12363/README.md) | Asymptotic optimality and local rigidity of stripes near the symmetric dual-gate wall threshold | [#13988](https://github.com/OpenRSI-Foundation/physics-commons/issues/13988) |
 | [PC-12895](problems/PC-12895/README.md) | A time-reversal-even crossover pairing with a resonant leg-spin obstruction | [#6025](https://github.com/OpenRSI-Foundation/physics-commons/issues/6025) |
 | [PC-13159](problems/PC-13159/README.md) | Local equilibrium and a winding crossover near the RK point | [#9053](https://github.com/OpenRSI-Foundation/physics-commons/issues/9053) |
+| [PC-13488](problems/PC-13488/README.md) | A missing resonance coefficient at fixed affine and relaxed elastic covariance | Research note |
 | [PC-13498](problems/PC-13498/README.md) | Identical clean singlet liquids, different dilution laws | [#8920](https://github.com/OpenRSI-Foundation/physics-commons/issues/8920) |
 | [PC-13500](problems/PC-13500/README.md) | Shape-independent bounds within a factor approaching πe/8 for the gated microemulsion onset | Research note |
 | [PC-13501](problems/PC-13501/README.md) | When the Coulomb interface instability recurs at the melting of a bubble lattice | [#14004](https://github.com/OpenRSI-Foundation/physics-commons/issues/14004) |
@@ -881,6 +887,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-15801](problems/PC-15801/README.md) | A two-sided bound on the loss of saturated order in the leading spin-ice Hamiltonian | [#9060](https://github.com/OpenRSI-Foundation/physics-commons/issues/9060) |
 | [PC-15927](problems/PC-15927/README.md) | Almost-sure OTOC onset at a deterministic time of order r^(α/2) in a static random chain | [#12077](https://github.com/OpenRSI-Foundation/physics-commons/issues/12077) |
 | [PC-15965](problems/PC-15965/README.md) | How much acoustic loss must accompany symmetric sound-velocity slopes? A finite-window bound and frequency test | Research note |
+| [PC-15968](problems/PC-15968/README.md) | A three-window dispersion bound on the acoustic loss that must survive a proposed Rayleigh cutoff | Research note |
 | [PC-16123](problems/PC-16123/README.md) | A three-moment obstruction to fitting the half-normal wall mixture in the published easy-axis data window | [#12002](https://github.com/OpenRSI-Foundation/physics-commons/issues/12002) |
 | [PC-90009](problems/PC-90009/README.md) | The stability threshold of a three-mode near-optimal amplifier | [#6071](https://github.com/OpenRSI-Foundation/physics-commons/issues/6071) |
 | [PC-90010](problems/PC-90010/README.md) | A quadratic mode bound for the coherent TUR of an interacting dot | [#16702](https://github.com/OpenRSI-Foundation/physics-commons/issues/16702) |
@@ -1475,6 +1482,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-91694](problems/PC-91694/README.md) | Four circuits are necessary and sufficient at all sufficiently large sizes congruent to two modulo four | Research note |
 | [PC-91701](problems/PC-91701/README.md) | A directional Weyl-shift noise identity and bounded-block two-source tests of Majorana correlations | Research note |
 | [PC-91703](problems/PC-91703/README.md) | A conditional 2m block-size lower bound for energy-independent bosonic tomography | Research note |
+| [PC-91711](problems/PC-91711/README.md) | A total-spin test for the sharp EOF power, valid at every entropy on large symmetric registers | Research note |
 
 ## Nonlinear dynamics
 
@@ -1574,6 +1582,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-15729](problems/PC-15729/README.md) | Counting the additional soft phonons conditional on a trimer | [#9996](https://github.com/OpenRSI-Foundation/physics-commons/issues/9996) |
 | [PC-15731](problems/PC-15731/README.md) | A finite-time center-of-mass test and low-frequency resonance bounds for swept droplet chains | [#12003](https://github.com/OpenRSI-Foundation/physics-commons/issues/12003) |
 | [PC-90121 · chain note](problems/PC-90121/README.md) | A speed limit from all opposite-sublattice vacancies | [#15662](https://github.com/OpenRSI-Foundation/physics-commons/issues/15662) |
+| [PC-15732](problems/PC-15732/README.md) | A two-dimensional droplet sweep with exact phase correlations and a zero-winding criterion in a shunted Josephson model | Research note |
 | [PC-91275](problems/PC-91275/README.md) | An excitation compactness criterion and a square-root separation error for the resonant impurity | [#13682](https://github.com/OpenRSI-Foundation/physics-commons/issues/13682) |
 
 ## Fluid dynamics
@@ -1596,6 +1605,7 @@ Fields follow the primary classification in the [Physics Commons catalogue](http
 | [PC-1345](problems/PC-1345/README.md) | Two replica tests and the endpoint of the matched overlap law | [#9072](https://github.com/OpenRSI-Foundation/physics-commons/issues/9072) |
 | [PC-1862](problems/PC-1862/README.md) | A pair of static shear statistics that identifies every rate in a reversible-base flow model | [#10286](https://github.com/OpenRSI-Foundation/physics-commons/issues/10286) |
 | [PC-1868](problems/PC-1868/README.md) | Three host response matrices separate relaxed core count and inertia-corrected stiffness under a visibility condition | Research note |
+| [PC-1878](problems/PC-1878/README.md) | A force-weighted cycle test and a non-rigid four-disk opening beyond single bucklers | Research note |
 | [PC-1907](problems/PC-1907/README.md) | Shear advection splits the response of a single plastic event into two Kelvin-mode tails | [#13929](https://github.com/OpenRSI-Foundation/physics-commons/issues/13929) |
 | [PC-3246](problems/PC-3246/README.md) | An endpoint projection bounds the difference between static-field and four-point curvatures | Research note |
 | [PC-3248](problems/PC-3248/README.md) | Predicting unbiased relaxation from two finite-time structural branches and their mobility events | Research note |

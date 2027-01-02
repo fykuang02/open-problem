@@ -1,0 +1,23 @@
+n, finite static relaxation 4 18.113207547
+n, finite static relaxation 6 19.401197605
+A, B 0.08424366995288768 0.026525823848649224
+H, atomic margins and weights 0.16666666666666666 [0.008371 0.067763 0.142581] [0.005588 0.304514 0.689898]
+moment relative error, gapped and soft predictions 6.661338147750939e-16 4.7746482927568605 21.70920857322895
+w, ratios to predicted coefficients 0.1 1.1162789 0.997481
+w, ratios to predicted coefficients 0.025 1.0063391 0.9998429
+w, ratios to predicted coefficients 0.00625 1.000393 0.9999902
+H, atomic margins and weights 0.3333333333333333 [0.015166 0.128381 0.281937] [0.004396 0.277874 0.71773 ]
+moment relative error, gapped and soft predictions 8.881784197001252e-16 1.1936620731892151 4.187297675872759
+w, ratios to predicted coefficients 0.1 1.0575936 0.9982915
+w, ratios to predicted coefficients 0.025 1.0033467 0.9998933
+w, ratios to predicted coefficients 0.00625 1.0002083 0.9999933
+H, atomic margins and weights 0.6666666666666666 [0.026014 0.237165 0.555182] [0.003031 0.243344 0.753625]
+moment relative error, gapped and soft predictions 3.3306690738754696e-16 0.2984155182973038 0.8276205270620565
+w, ratios to predicted coefficients 0.1 1.0305003 0.9988504
+w, ratios to predicted coefficients 0.025 1.0018285 0.9999282
+w, ratios to predicted coefficients 0.00625 1.000114 0.9999955
+H, atomic margins and weights 1.3333333333333333 [0.041843 0.42763  1.090167] [0.001792 0.205132 0.793076]
+moment relative error, gapped and soft predictions 1.3322676295501878e-15 0.07460387957432595 0.1681549921581867
+w, ratios to predicted coefficients 0.1 1.0170504 0.9992324
+w, ratios to predicted coefficients 0.025 1.0010387 0.999952
+w, ratios to predicted coefficients 0.00625 1.0000648 0.999997

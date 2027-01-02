@@ -1,0 +1,8 @@
+d, tested patch corners 2 128
+alpha, gamma, delta, power, log scales 7/16 0 0 -1/8 [20.91, 8169.82, 536870867.64, 2.305843009213694e+18]
+alpha, gamma, delta, power, log scales 1/16 0 3/8 -19/128 [26.91, 9705.82, 637534163.64, 2.7381885734412616e+18]
+alpha, gamma, delta, power, log scales 1/4 0 0 -1/2 [116.91, 32745.82, 2147483603.64, 9.223372036854776e+18]
+d, tested patch corners 3 1024
+alpha, gamma, delta, power, log scales 15/16 0 0 -1/8 [20.91, 8169.82, 536870867.64, 2.305843009213694e+18]
+alpha, gamma, delta, power, log scales 1/16 0 13/24 -109/384 [61.58, 18580.49, 1219144318.31, 5.236185166756097e+18]
+alpha, gamma, delta, power, log scales 1/4 1 0 -1/2 [105.82, 32723.64, 2147483559.28, 9.223372036854776e+18]

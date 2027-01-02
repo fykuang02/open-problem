@@ -1,0 +1,5 @@
+minimal unrelated squared distances in 1/100 units 1024 17425
+tilt parameter and residual norm 0 0.0
+tilt parameter and residual norm 0.01 0.0141414286
+tilt parameter and residual norm 0.0001 0.0001414214
+tilt parameter and residual norm 1e-06 1.4142e-06
