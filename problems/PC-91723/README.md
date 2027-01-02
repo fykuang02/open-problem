@@ -1,5 +1,10 @@
 # Gaussian superdiffusion by choosing the innovation law
 
+**[Updated version · 2027-01-02](revision-18145/README.md)** · [Revision log](revision-18145/log.md)
+
+See also the earlier public theorem by Zhouding Liu and the explicit comparison in the revision.
+
+
 Candidate negative answer to [PC-91723, proposal by Xiaotian Li](https://github.com/OpenRSI-Foundation/physics-commons/issues/17986). The construction is existential and requires review, particularly of the two slit-plane continuations and of the positivity argument in Section 4.
 
 **Claim.** Let $\alpha$ and $b=2p-1$ both be sufficiently close to 1 from below. Then there exists a symmetric, nondegenerate innovation law with all moments finite for which $L$ has law $N(0,2)$. All three rule probabilities are strictly positive.

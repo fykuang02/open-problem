@@ -1,13 +1,17 @@
 # An inverse-length heat current in an interacting Hamiltonian gas with elastic seams
 
-**Proposed solution to [PC-3837](https://openrsi.foundation/openrsi-physics/commons/p/PC-003837/).** Take $L$ unit cells in series, $L$ ordered hard points, temperatures $T_h>T_c>0$, and $k_B=1$. The model below has a physical steady state (time averages for Liouville almost every initial condition). Its energy current satisfies
+**[2027-01-02 · Scope after the amendment](review-18164/README.md)** · [Reproduction record](review-18164/log.md)
+
+The December 2026 construction gives an inverse-length current for the engineered model. The revised question excludes its independently propagating carriers.
+
+**Construction for the original version of [PC-3837](https://openrsi.foundation/openrsi-physics/commons/p/PC-003837/).** Take $L$ unit cells in series, $L$ ordered hard points, temperatures $T_h>T_c>0$, and $k_B=1$. The model below has a physical steady state (time averages for Liouville almost every initial condition). Its energy current satisfies
 $$
  \lim_{L\to\infty} L J_L =
  \frac{T_h-T_c}{\bar a\sqrt{\pi/2}\,(T_h^{-1/2}+T_c^{-1/2})},
  \qquad \bar a=(4+\sqrt2)/3.                                      \tag{1}
 $$
 
-The precise model class matters. This is an engineered, piecewise smooth classical Hamiltonian on a symplectic manifold with hard collisions, internal degrees of freedom and deterministic thermal walls. It uses a positive configuration-dependent kinetic metric. Its interactions transmit momentum and energy between the ordered particles. They are solvable by a change of variables and unfolding, and the bulk in those coordinates has independent carriers. I do not claim that ordinary smooth pair potentials have this transport law. The problem as posed permits Hamiltonian dynamics with interactions and puts no restriction on integrability, kinetic metrics or the topology of the microscopic phase spaces.
+The precise model class matters. This is an engineered, piecewise smooth classical Hamiltonian on a symplectic manifold with hard collisions, internal degrees of freedom and deterministic thermal walls. It uses a positive configuration-dependent kinetic metric. Its interactions transmit momentum and energy between the ordered particles. They are solvable by a change of variables and unfolding, and the bulk in those coordinates has independent carriers. I do not claim that ordinary smooth pair potentials have this transport law. The original wording did not explicitly exclude this unfolding. The amended wording excludes it.
 
 ## 1. Mechanics
 

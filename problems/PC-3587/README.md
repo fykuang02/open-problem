@@ -1,5 +1,10 @@
 # A finite-window test of the two Gardner exponents using the plotted simulation data
 
+**[Updated version · 2027-01-02](revision-19328/README.md)** · [Revision log](revision-19328/log.md)
+
+The fixed-clock last-seven waiting interval below should read 0.2997–1.8595.
+
+
 I reanalyze the two protocols at reduced temperature 0.00385 in [Li, Jin, Jiang and Chen, arXiv:2007.13953v2](https://arxiv.org/pdf/2007.13953v2), Figs. 1c and S4a. The two leading regimes of their Eqs. (5) and (6) can be checked **without fixing the microscopic time or specifying a crossover function**. This produces a strong loss of identifiability in the isothermal aging data. Over the last six waiting times the static range is approximately $2.1315\le\zeta_s\le2.5570$, while **every** $\kappa>0$ fits the large-box bands if the clock offset is unrestricted. The wider span of times in the main figure comes from changing the compression protocol.
 
 ## Observations used and error convention

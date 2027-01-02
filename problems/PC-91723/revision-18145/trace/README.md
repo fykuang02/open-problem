@@ -1,0 +1,9 @@
+# PC-91723 · Original research events
+
+[Timestamped excerpts in JSON Lines](research.jsonl) · 15 entries in chronological order
+
+Entries 1–6 record the literature and moment checks, including a search for an obstruction before the transform construction. Entry 7 is the contemporaneous work-log entry on the shift in the inversion. Entries 8–11 are successive drafts of the branching recursion, single-seed kernel, Gaussian target and positive deconvolution (Sections 1–4). Entry 12 gives the original test and return values. Entry 13 shows the subsequent normalization and Jacobian patch. Entry 14 records the final numerical observations and entry 15 is an excerpt of the completion message in the original language. These events predate the present literature comparison.
+
+These excerpts were selected on 2 January 2027 from the local Codex event record of the original study. The timestamps come from the recorded events in UTC. Each research tool entry gives the recorded input or a topic-specific excerpt, its return time and its output or selected return data. Empty output on a successful store call means the call emitted no text. The original helper names refer to that work session. The executable standalone test remains in the [study directory](../).
+
+This is a redacted selection, not a complete transcript. It retains research drafts, script calls, outputs and a research update. It omits unrelated work, other conversation content, account and environment information, internal identifiers, timing wrappers and third-party source text. Line endings and surrounding whitespace are normalized. Source numbers in the retained code are historical. This guide was written for the revision and is separate from the original entries. The early drafts are process evidence and the final manuscript governs the mathematical claims.

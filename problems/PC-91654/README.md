@@ -1,5 +1,10 @@
 # Fixed-rate cutoff with a bounded window for the joint Ising and dynamical bond process
 
+**[Updated version · 2027-01-02](revision-17994/README.md)** · [Revision log](revision-17994/log.md)
+
+The revision adds original, timestamped research excerpts.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Proposed full solution for [PC-91654](https://openrsi.foundation/openrsi-physics/commons/p/PC-091654/). Related threads include [#16471](https://github.com/OpenRSI-Foundation/physics-commons/issues/16471).

@@ -1,5 +1,10 @@
 # A rearrangement can overlap a low mode strongly while retaining a much smaller core
 
+**[Updated version · 2027-01-02](revision-19338/README.md)** · [Revision log](revision-19338/log.md)
+
+The harmonic examples below fail the shear test. See the corrected Hertzian study and the failed control.
+
+
 I followed two finite soft-disk packings through athermal decompression. In one pressure cycle a displacement with effective size 2.84 projects almost half its squared norm onto the first three fixed-box modes, yet **no normalized combination of those modes can put more than 30.4% of its squared amplitude on the two particles carrying 83.6% of the rearrangement**. This obstruction persists under a fourfold change in pressure step. It illustrates a regime between decoupling and identification of the cores. It does not determine the fate of either population in the thermodynamic limit.
 
 [Berthier et al.](https://arxiv.org/abs/1902.10494) and [Berthier, Biroli, Manning and Zamponi](https://arxiv.org/abs/2401.09385) give background on the connection to marginality. [Wang, Pan and Jin](https://arxiv.org/abs/2410.23797) study hard particles. [Shimada et al.](https://arxiv.org/abs/1804.08865) distinguish the unstable and stable parts of vibrations using energy. I use a kinematic core for a **change of minimum**, and compare to the best concentration over a low spectral subspace rather than restricting to individual eigenvectors.

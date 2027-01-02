@@ -1,5 +1,10 @@
 # Separating the endpoint and path contributions to a static-field response
 
+**[Updated version · 2027-01-02](revision-19336/README.md)** · [Revision log](revision-19336/log.md)
+
+The single-mode test below applies at finite volume. See the revised thermodynamic hypotheses and worked example.
+
+
 For overdamped particles the response to a static field present **also in the preparation** has two pieces. Measuring one extra endpoint correlation makes the unresolved squared response at small wavevector at most order $|q|^4$ times the residual four-point variance. This gives an interval for the response curvature and an explicit sufficient condition for matching length exponents. An ideal gas illustrates why even the sign of the curvature cannot be identified from the spontaneous variance alone.
 
 [Laudicina et al.](https://arxiv.org/abs/2208.07578) study inhomogeneous GMCT, and [Laudicina, Janssen and Szamel](https://arxiv.org/abs/2512.13092) treat fluctuations in the beta regime. See also [Janssen](https://arxiv.org/abs/1806.01369) for context. I use the path information approach of [Dechant and Sasa](https://arxiv.org/abs/1804.08250). The additions are an endpoint projection, an interaction-dependent bound after subtraction and a curvature test. No closure for the four-point function or ideal glass criticality is assumed.
