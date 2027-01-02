@@ -1,0 +1,6 @@
+a, b, curvature tail 2.0 2.0 4.1887902047863905
+a, b, curvature tail 1.0 -1.0 0.8888888888888888
+a, b, curvature tail 5.0 -1.0 14.761255378117603
+a, b, curvature tail 0.3 -3.0 18.566115068183784
+a, b, curvature tail -3.0 -1.0 7.67944870877505
+joint tails and branch counts passed

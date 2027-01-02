@@ -1,0 +1,7 @@
+nonconstant masks 14 min positive frame eigenvalue 0.5
+L 4 max displacement over LA 0.175481
+L 5 max displacement over LA 0.181378
+L 7 max displacement over LA 0.132911
+delta 0.0001 interpolation tests passed
+delta 0.001 interpolation tests passed
+delta 0.005 interpolation tests passed

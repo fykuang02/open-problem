@@ -1,0 +1,6 @@
+delta, relative radius, relative barrier 0.01 1.4950336384172533 1.6552003604922765
+delta, relative radius, relative barrier 0.001 1.4995003374635216 1.6841473098735935
+delta, relative radius, relative barrier 0.0001 1.4999500033757118 1.6871628014404545
+lambda, radius-normalized ratio 0.7499999999999999 0.6666666661432468
+lambda, radius-normalized ratio 1.0 1.000000000000009
+lambda, radius-normalized ratio 1.4999999999999998 1.0000000000000089

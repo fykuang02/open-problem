@@ -1,0 +1,6 @@
+prefactors and singular values passed
+b_T in square micrometres 0.05844425797769874
+length-only factor 0.992482745507708
+depth/kB in nK 5.8444257977698735
+K1 bound and normalized orbital bound at modified mean 20 0.012837761144611558 0.06418880572305778
+original total count Binomial(N,0.0001), illustrative K1 bound 0.0033419931177923216

@@ -1,0 +1,6 @@
+moment 2 target 3/5 strip [-30,30] 0.5999794
+moment 4 target 27/55 strip [-30,30] 0.4908829
+moment 6 target 81/187 strip [-30,30] 0.4331259
+moment 8 target 1701/4301 strip [-30,30] 0.3954583
+moment 10 target 45927/124729 strip [-30,30] 0.3681818
+Rice factor per unit length 0.22507907903927651

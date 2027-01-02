@@ -1,0 +1,4 @@
+constrained cubic and quartic derivatives 7 28/5
+recovered minimum kappa, J and h 1.49534821 0.04535574 0.75
+rejected field spread 0.025
+inertia and interval tests 400 rank allowance below one 99

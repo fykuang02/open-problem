@@ -1,0 +1,5 @@
+two-square slack 223873/78848000
+b/P_*, states up to twice first frequency 1 40
+b/P_*, states up to twice first frequency 5/2 48
+b/P_*, states up to twice first frequency 5 48
+b/P_*, states up to twice first frequency 200 48

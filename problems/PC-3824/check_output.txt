@@ -1,0 +1,4 @@
+speed 1/9 weak gain fraction 1/81
+speed 3/7 weak gain fraction 9/49
+speed 1 weak gain fraction 1
+strict integrand example 0.00577446045784569
