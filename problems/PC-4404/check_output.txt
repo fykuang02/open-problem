@@ -1,0 +1,5 @@
+chemical margins 0.0035226 0.0068829 0.0038608 0.0477788
+stripe vacua 2
+one filled x band, grid 17 128 winding 1.0
+one filled x band, grid 17 256 winding 1.0
+mixed flux difference 1/2 drift 16

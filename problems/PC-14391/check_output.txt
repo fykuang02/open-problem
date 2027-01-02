@@ -1,0 +1,10 @@
+contact and affine identities passed, positive eigenvalues only
+continuum integral 9.303513525278909 relaxed coefficient 0.2467833609450739
+a, scaled torus spectral height 0.25 8.785785387082651
+a, scaled torus spectral height 0.125 8.768399516156634
+a, scaled torus spectral height 0.0625 8.834176217541758
+a, scaled torus spectral height 0.03125 8.923337342867772
+a, scaled torus spectral height 0.015625 9.0090730065185
+k, dispersion ratio, loaded/relaxed vertex squared 0.02 0.9999666671111084 440.99999999999983
+k, dispersion ratio, loaded/relaxed vertex squared 0.002 0.9999996666667108 440.99999999999926
+k, dispersion ratio, loaded/relaxed vertex squared 0.0002 0.9999999966666677 441.00000000000017

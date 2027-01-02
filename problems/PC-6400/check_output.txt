@@ -1,0 +1,8 @@
+cavity E m^2, structural covariance times nine 0.34494955327399646 0.0019622489263051435
+open-chain gate lower, exact Feynman-Kac covariance, upper 6.950095281134238e-05 0.00039920986842601966 0.0010218198283192652
+peak bE, eta, tail length 2.0794415416798357 0.6 1.9576151889712174
+v*, scaled alpha length 0.2274682115597863 0.27520539321037873
+delta, scaled structural half-lag, scaled length 0.125 0.22942860139534463 0.2748318166201709
+delta, scaled structural half-lag, scaled length 0.0625 0.22795693969993633 0.2751120647220197
+delta, scaled structural half-lag, scaled length 0.03125 0.2275903096951666 0.27518210408000354
+delta, scaled structural half-lag, scaled length 0.015625 0.22749873087528266 0.27519961093252426

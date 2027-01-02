@@ -1,0 +1,9 @@
+beta, pre-switch gain, mean(T), Cov(T-1,0) [0.38      1.        0.037521  0.1129494]
+beta, pre-switch gain, mean(T), Cov(T-1,0) [0.38      0.34      0.037521  0.0040543]
+simulation and predicted covariance at bin 8 0.230057 0.232166
+simulation and predicted covariance at bin 8 0.018381 0.019248
+beta, pre-switch gain, mean(T), Cov(T-1,0) [0.25      0.71      0.0078318 0.0169876]
+beta, pre-switch gain, mean(T), Cov(T-1,0) [0.25      0.34      0.0078318 0.0040015]
+simulation and predicted covariance at bin 8 0.052622 0.054178
+simulation and predicted covariance at bin 8 0.016828 0.015893
+falling gain tail ratios (finite total used) [1.09467 1.04241 1.01944 1.01326]

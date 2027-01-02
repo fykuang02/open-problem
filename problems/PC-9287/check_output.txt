@@ -1,0 +1,7 @@
+200 finite paths, all crossing sets exact, max void error 1.11e-16
+500 shifted interval integrals, max error 2.22e-16
+gridded local paths (20 steps each), target normal density [0.39894 0.24197 0.05399]
+lag  residual variance  mass  rescaled profile divided by mass at 0,1,2
+    4  0.682955  0.156643 [0.40799 0.24231 0.05076]
+  256  0.962852  0.156641 [0.39989 0.2422  0.05371]
+65536  0.997680  0.156641 [0.399   0.24203 0.05399]

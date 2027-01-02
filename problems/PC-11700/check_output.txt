@@ -1,0 +1,5 @@
+48 exact derivative-sign certificates passed
+kernel, start, fitted scales (K), rank-one exclusion radius (ppm) 0 2 [80.00000000000053, 449.9999999999971] 2.1578758226579633
+kernel, start, fitted scales (K), rank-one exclusion radius (ppm) 1 2 [80.00000000000081, 450.0000000000002] 1.7123218240916904
+kernel, start, fitted scales (K), rank-one exclusion radius (ppm) 2 2 [79.99999999998902, 449.9999999999985] 0.9804912421403349
+18 inversions and held-out tests passed

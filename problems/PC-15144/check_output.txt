@@ -1,0 +1,6 @@
+31 compact lower, Q, upper [0.143061 0.282855 0.286816] discrepancy 0.016108
+31 diffuse lower, Q, upper [0.027067 0.048911 0.054265] discrepancy 0.016108
+64 compact lower, Q, upper [0.136641 0.26882  0.275385] discrepancy 0.007813
+64 diffuse lower, Q, upper [0.016002 0.023925 0.03225 ] discrepancy 0.007813
+127 compact lower, Q, upper [0.072345 0.259126 0.268576] discrepancy 0.003937
+127 diffuse lower, Q, upper [0.006795 0.012595 0.025228] discrepancy 0.003937

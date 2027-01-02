@@ -1,0 +1,3 @@
+cells 1120 1760 608
+before angular saving 1.1080629514522875 row 0.9827503491737128 left endpoints 0.5105295181274414 0.3056640625
+Including rounding and tails, the uniform Schur bound is below 0.99.

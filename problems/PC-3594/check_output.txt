@@ -1,0 +1,3 @@
+70 exact column fusion identities, charges, degrees, self terms passed
+max spherical circle error 3.128308567462992e-14
+both winding signs and both pin types passed
