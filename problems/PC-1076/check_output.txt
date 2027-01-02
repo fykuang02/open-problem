@@ -1,0 +1,8 @@
+three-dimensional trial 0.0 -0.896266664
+three-dimensional trial 0.02 -0.893639432
+three-dimensional trial 0.1 -0.883737463
+collinear complete basis 0.01 weight / upper 0.94071152 0.94272596
+collinear complete basis 0.05 weight / upper 0.94212722 0.94621118
+collinear complete basis 0.15 weight / upper 0.94340125 0.96893102
+trace rate at length 48 / limit 0.72 0.0627792 0.06546343
+trace rate at length 48 / limit 0.95 0.14719492 0.15913507

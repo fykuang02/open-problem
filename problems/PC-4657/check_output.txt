@@ -1,0 +1,9 @@
+rho, z, single fourth coefficient, prediction 0.5 0.02 -0.0781625 -0.0795775
+rho, z, single fourth coefficient, prediction 0.5 0.005 -0.0792219 -0.0795775
+rho, z, single fourth coefficient, prediction 0.5 0.001 -0.0795063 -0.0795775
+rho, z, single fourth coefficient, prediction 2 0.02 -0.3126862 -0.3183099
+rho, z, single fourth coefficient, prediction 2 0.005 -0.3168898 -0.3183099
+rho, z, single fourth coefficient, prediction 2 0.001 -0.3180251 -0.3183099
+rho, z, single fourth coefficient, prediction 6 0.02 -0.91124 -0.9549297
+rho, z, single fourth coefficient, prediction 6 0.005 -0.9437426 -0.9549297
+rho, z, single fourth coefficient, prediction 6 0.001 -0.9526778 -0.9549297

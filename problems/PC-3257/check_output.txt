@@ -1,0 +1,13 @@
+projection, residual, upper -0.3842340221311718 0.323767585362157 -0.24838678082540488 0.10974917990835273 -0.08448928697575826
+3 cap mass 0.25 normalized deficit gain [0.011034465, 0.024753113]
+4 cap mass 0.19550111 normalized deficit gain [0.0085037115, 0.019231755]
+5 cap mass 0.15625 normalized deficit gain [0.0067454496, 0.015319604]
+6 cap mass 0.126585 normalized deficit gain [0.0054423912, 0.012388691]
+7 cap mass 0.10351562 normalized deficit gain [0.004440391, 0.010120768]
+8 cap mass 0.08523533 normalized deficit gain [0.0036516908, 0.0083289446]
+9 cap mass 0.070556641 normalized deficit gain [0.0030209341, 0.0068927009]
+11 cap mass 0.048927307 normalized deficit gain [0.0020943634, 0.0047792294]
+15 cap mass 0.024290144 normalized deficit gain [0.0010408943, 0.002373806]
+20 cap mass 0.010495752 normalized deficit gain [0.00045064639, 0.0010265965]
+30 cap mass 0.0020903193 normalized deficit gain [9.0048202e-05, 0.00020475361]
+50 cap mass 9.3531594e-05 normalized deficit gain [4.0454764e-06, 9.1779842e-06]

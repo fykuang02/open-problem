@@ -1,0 +1,5 @@
+epsilon gap/eps^4 mixed-bond/eps^4 0.03 76.046708 0.003742582
+epsilon gap/eps^4 mixed-bond/eps^4 0.05 76.046708 0.003742582
+epsilon gap/eps^4 mixed-bond/eps^4 0.08 76.046709 0.003742582
+epsilon gap/eps^4 mixed-bond/eps^4 0.1 76.04671 0.003742582
+Finite Galerkin checks passed.

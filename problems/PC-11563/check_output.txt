@@ -1,0 +1,8 @@
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 2 1 0.266821 51.1687 1.21832e-11 1.81899e-13
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 2 2 0.264937 49.8403 1.18683e-11 1.81899e-13
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 3 1 0.269329 24.0547 1.48960e-13 4.73161e-15
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 3 2 0.284196 30.9793 1.91660e-13 4.73161e-15
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 4 1 0.260431 16.1919 7.53291e-15 3.55271e-16
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 4 2 0.265914 16.8002 7.81318e-15 3.55271e-16
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 5 1 0.28172 15.2075 9.48301e-16 4.76837e-17
+R, seed, compliance, flux bound ratio, fixed-coordinate increment, proven minimum 5 2 0.274082 13.9798 8.72170e-16 4.76837e-17

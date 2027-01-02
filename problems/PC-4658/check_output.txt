@@ -1,0 +1,5 @@
+d, tested paths 2 40
+planar min and max volume ratio 1.000304 1.123287
+d, tested paths 3 40
+d, tested paths 5 40
+d, tested paths 8 40

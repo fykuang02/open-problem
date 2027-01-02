@@ -1,0 +1,5 @@
+b/R, Einf, B, gamma_inf, gamma_B, gamma_at_betaB4 0.1 0.113709 0.2274181 5.4140081 5.4140093 5.4139987
+b/R, Einf, B, gamma_inf, gamma_B, gamma_at_betaB4 0.2 2.6280298 5.2566297 5.6645299 5.6648084 5.6647242
+b/R, Einf, B, gamma_inf, gamma_B, gamma_at_betaB4 0.3 25.1140488 50.3441666 6.1136539 6.1192919 6.1195232
+b/R, Einf, B, gamma_inf, gamma_B, gamma_at_betaB4 0.4 203.7447092 414.7694282 6.8221128 6.8621422 6.8616833
+b/R, Einf, B, gamma_inf, gamma_B, gamma_at_betaB4 0.5 1864.5612966 4018.3797751 7.9111111 8.0623371 8.0444249

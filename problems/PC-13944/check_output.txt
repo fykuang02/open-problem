@@ -1,0 +1,12 @@
+log correction -1.76715318 target -1.76715318
+scaled spacing, Ritz value, log-subtracted, limit 0.1 2.866368 0.5637829 0.1963568
+scaled spacing, Ritz value, log-subtracted, limit 0.04 3.6902133 0.4713375 0.1963568
+scaled spacing, Ritz value, log-subtracted, limit 0.01 4.9979876 0.3928174 0.1963568
+scaled spacing, Ritz value, log-subtracted, limit 0.005 5.6661209 0.3678035 0.1963568
+ideal x, profile error 50 0.00012971
+ideal x, profile error 200 3.259e-05
+ideal x, profile error 800 8.16e-06
+surface a, maximizing harmonic/n, scaled peak, limit 0 0.999023 1.0 1
+surface a, maximizing harmonic/n, scaled peak, limit 1 0.999023 0.9206737 0.9206736
+surface a, maximizing harmonic/n, scaled peak, limit 2 0.499023 0.9841021 0.9841018
+surface a, maximizing harmonic/n, scaled peak, limit 4 0.249023 1.5269412 1.5269393
