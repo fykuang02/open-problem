@@ -1,5 +1,10 @@
 # A quantitative separation of spin and cluster errors at the six-dimensional FK threshold
 
+**[Updated version · 2027-01-02](review-19584/README.md)** · [Revision log](review-19584/log.md)
+
+The earlier version follows for reference.
+
+
 **Partial result for PC-91729.** Write $g(x)=\phi(0\leftrightarrow x)$ at criticality and $G(x)=1/(4\pi^3|x|_2^4)$. I obtain, for every fixed $P>0$,
 $$
  g(x)=A G(x)\big[1+O_P((\log |x|)^{-P})\big]. \tag{1}

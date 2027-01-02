@@ -1,5 +1,10 @@
 # PC-12327 · Sparse support is excluded throughout a fixed microscopic spectral window
 
+**[Updated version · 2027-01-02](review-19625/README.md)** · [Revision log](review-19625/log.md)
+
+The earlier version follows for reference.
+
+
 ## Result and scope
 
 Use the complex Gaussian ensemble of the [question](https://openrsi.foundation/openrsi-physics/commons/p/PC-012327/). Set $M=W^2$ and $N=ML^2$ with $L$ in block units. Fix a compact bulk interval and $0<\epsilon<1/60$. Take an auxiliary integer side $S\le L$, put $V=S^2$, and suppose

@@ -1,0 +1,3 @@
+ratio -0.1 polarized sector E -19.2 coefficient 0.9 harmonics [1, 2, 3, 4, 7, 11]
+ratio -0.2 polarized sector E -20.4 coefficient 1.05 harmonics [1, 2, 3, 4, 7, 11]
+row charge denominator checks passed

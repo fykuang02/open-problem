@@ -1,5 +1,10 @@
 # A momentum-resolved multiplicity test for axial charge order at one eighth
 
+**[Updated version · 2027-01-02](review-19603/README.md)** · [Revision log](review-19603/log.md)
+
+The earlier version follows for reference.
+
+
 ## Result
 
 I use periodic $L_x$ by $L_y$ tori of bounded aspect ratio, $L=\min(L_x,L_y)$, $N=L_xL_y$ divisible by 16. The projected square-lattice model has the parameters of PC-7607, with $J_1=1$, $t_1=3$, $r=t_2/t_1=-0.1$ or $-0.2$, $J_2=r^2$. Take a translation eigenvector $\psi$ at the bottom at $7N/8$ electrons with $S^z=0$, of energy $E_0$ and momentum $(k_0,l_0)$. Such a ground vector exists by spin symmetry. Use $h_j=1-n_j$ and the hole Bragg weight

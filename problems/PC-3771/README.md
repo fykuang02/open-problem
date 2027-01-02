@@ -1,5 +1,9 @@
 # Polarizing a subcritical dipole chain cannot restore a dominant component
 
+**[2027-01-02 · Subcritical rate calculation](review-18399/README.md)** · [Reproduction record](review-18399/log.md)
+
+The rate calculation spells out how the density margin enters the disjoint-interval bound. The enumeration checks the vacancy certificates. The proof assumes strictly subcritical filling and interior limiting polarization.
+
 For [PC-3771](https://openrsi.foundation/openrsi-physics/commons/p/PC-003771/) let $q=k-2$. For every fixed limiting filling $0<\nu<1/q$ in the question and every interior limiting polarization, there is a constant $c>0$ such that for all sufficiently large $L$
 $$
        \max_{\mathcal K} |\mathcal K|/D_{N,X}\le e^{-cL}.

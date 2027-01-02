@@ -1,5 +1,10 @@
 # A power band for activated loading and an obstacle estimate for inhomogeneous input
 
+**[Updated version · 2027-01-02](review-20016/README.md)** · [Revision log](review-20016/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-12562](https://openrsi.foundation/openrsi-physics/commons/p/PC-012562/). Related threads include [#5253](https://github.com/OpenRSI-Foundation/physics-commons/issues/5253) · [#10451](https://github.com/OpenRSI-Foundation/physics-commons/issues/10451).

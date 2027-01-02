@@ -1,5 +1,10 @@
 # A loop criterion and a four-disk shear opening with no three-contact core site
 
+**[Updated version · 2027-01-02](review-19582/README.md)** · [Revision log](review-19582/log.md)
+
+The earlier version follows for reference.
+
+
 I study the **first derivative** of a single-contact opening, in two dimensions. I give a necessary cycle test for a class of compact responses, an exact condition for a simple cycle to move, and a positive-force disk motif with a non-rigid opening. Each moving disk has at least four contacts. The motif is a local construction. Its embedding as a system-spanning isostatic packing is not assumed to exist by this calculation.
 
 [Charbonneau et al.](https://arxiv.org/abs/1411.3975) isolate degree-three bucklers in the plane. [Qingyun Qian, #18678](https://github.com/OpenRSI-Foundation/physics-commons/issues/18678) constructs a rotating triangle and gives a restricted-inverse leakage test. I use the same dilation convention. The motion below changes both diagonals to first order, even after rigid motions have been removed.

@@ -1,5 +1,10 @@
 # A quantitative even ratio from fixed-length closure of simple-cubic walks
 
+**[Updated version · 2027-01-02](review-19789/README.md)** · [Revision log](review-19789/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-15459](https://openrsi.foundation/openrsi-physics/commons/p/PC-015459/). Related threads include [#14449](https://github.com/OpenRSI-Foundation/physics-commons/issues/14449).

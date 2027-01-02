@@ -1,0 +1,14 @@
+palindrome True projections -106 -116 116 106 W 8 40/3 -82/3 V 0 0 0
+screened 1041316 exact word tests 1910 passes 3
+(12, 20, 49) length 81 projections -106 -116 116 106 W 8 40/3 -82/3
+(12, 20, 49) eps 0.001 complete words + trailing letters 28 76 max |E_i|/eps 1.89
+(12, 20, 49) eps 0.0005 complete words + trailing letters 57 73 max |E_i|/eps 1.89
+(12, 20, 49) eps 0.00025 complete words + trailing letters 115 63 max |E_i|/eps 1.89
+(12, 20, 169) length 201 projections -690 -716 716 690 W -112 -560/3 -82/3
+(12, 20, 169) eps 0.001 complete words + trailing letters 9 41 max |E_i|/eps 2.08
+(12, 20, 169) eps 0.0005 complete words + trailing letters 18 83 max |E_i|/eps 2.08
+(12, 20, 169) eps 0.00025 complete words + trailing letters 36 167 max |E_i|/eps 2.07
+(24, 40, 261) length 325 projections -276 612 -458 -1216 1216 458 -612 276 W 116 580/3 -130
+(24, 40, 261) eps 0.001 complete words + trailing letters 5 300 max |E_i|/eps 2.05
+(24, 40, 261) eps 0.0005 complete words + trailing letters 11 276 max |E_i|/eps 2.06
+(24, 40, 261) eps 0.00025 complete words + trailing letters 23 227 max |E_i|/eps 2.07

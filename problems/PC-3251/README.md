@@ -1,5 +1,10 @@
 # Quenching an elastic molecular glass with paired sliders
 
+**[Updated version · 2027-01-02](review-19597/README.md)** · [Revision log](review-19597/log.md)
+
+The earlier version follows for reference.
+
+
 ## What the construction gives
 
 I construct a class of three-dimensional molecular glasses with disordered prestress. Softening comes from near cancellation of a geometrical stiffness and a small force imbalance. The local relaxed stiffness law follows from two molecular parameters. A coupling to the surrounding particles gives a displacement tail of order $r^{-2}$. For this branch I get

@@ -1,5 +1,9 @@
 # A cubic bound on Schmidt rank in the circulating qutrit sector
 
+**[2027-01-02 · Figure 4 gate checks](review-18477/README.md)** · [Reproduction record](review-18477/log.md)
+
+The original illustration used generic rotations. The new calculation uses both gate settings in Tan and Prosen, Figure 4, including two full turns at L = 50. Only the analytic upper bound is claimed.
+
 [PC-8233](https://openrsi.foundation/openrsi-physics/commons/p/PC-008233/). Write $N=L/2$, $t=mN+r$ in single layers, $0\le r<N$. For the moving block in the question,
 $$
  S_A(t)\ \le\ \log\left(\max\{d_{m+1},3d_m\}\right)

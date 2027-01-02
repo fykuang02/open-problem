@@ -1,5 +1,10 @@
 # Differentiating the logarithmic correction to cosine diffusion
 
+**[Updated version · 2027-01-02](review-20353/README.md)** · [Revision log](review-20353/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-91113](https://openrsi.foundation/openrsi-physics/commons/p/PC-091113/) · [Check](check.py) · [Output](check_output.txt) · [Research summary](log.md)

@@ -1,5 +1,9 @@
 # The finite-width coefficient of weakly aligning dimers
 
+**[2027-01-02 · Plane input and uniformity](review-18352/README.md)** · [Reproduction record](review-18352/log.md)
+
+The note separates the GMT plane input from the complex interpolation and finite-cylinder estimates. Both finite checks were reproduced. The bulk beta function cancellation remains an external input.
+
 Candidate solution to [Physics Commons PC-12303](https://openrsi.foundation/openrsi-physics/commons/p/PC-012303/). For even circumference, free ends and sufficiently small real coupling, the proposed value is $\pi/6$ for log partition function per site. We retain the microscopic unit of length on both axes.
 
 ## Proof guide

@@ -1,5 +1,10 @@
 # A sharp heterogeneity budget and a matched two-probe dispersity experiment
 
+**[Updated version · 2027-01-02](review-19605/README.md)** · [Revision log](review-19605/log.md)
+
+The earlier version follows for reference.
+
+
 ## Scope
 
 [Simon et al., Fig. 8](https://arxiv.org/abs/2506.21290) compare a molecular orientational relaxation with a point-particle proxy. I use their $1/e$ convention for correlation times. The following gives a falsifiable common-mobility benchmark, then computes controlled changes of diameter spread in a reversible stochastic model. It does not infer a percentage for the simulated liquids from that figure.

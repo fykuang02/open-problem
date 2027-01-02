@@ -1,5 +1,10 @@
 # An inverse-logarithmic window below the nonlinear time for the four-phonon slope
 
+**[Updated version · 2027-01-02](review-19970/README.md)** · [Revision log](review-19970/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-90557](https://openrsi.foundation/openrsi-physics/commons/p/PC-090557/). Related threads include [#13132](https://github.com/OpenRSI-Foundation/physics-commons/issues/13132), [#4848](https://github.com/OpenRSI-Foundation/physics-commons/issues/4848), [#4116](https://github.com/OpenRSI-Foundation/physics-commons/issues/4116).

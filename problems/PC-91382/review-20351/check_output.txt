@@ -1,0 +1,3 @@
+10 max error 0.0709807 clock 0.7193029
+100 max error 0.0107119 clock 0.6712057
+1000 max error 0.0011317 clock 0.6671121

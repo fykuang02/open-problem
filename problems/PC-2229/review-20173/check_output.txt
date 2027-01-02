@@ -1,0 +1,9 @@
+L 10 shell count 5 max finite edge discrepancy 0.050680
+L 14 shell count 11 max finite edge discrepancy 0.006174
+L 18 shell count 36 max finite edge discrepancy 0.014209
+u 0 truncated 1.00000000 slow 1.00000000
+u 0.25 truncated 0.94169554 slow 0.99560477
+u 0.5 truncated 0.80034235 slow 0.98248857
+u 1 truncated 0.50035820 slow 0.93105601
+u 2 truncated 0.20009274 slow 0.74119860
+u 4 truncated 0.05887034 slow 0.19826976

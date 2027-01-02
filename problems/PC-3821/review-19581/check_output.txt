@@ -1,0 +1,9 @@
+dimension, slice, largest ratio 2 1 0.984417
+dimension, slice, largest ratio 3 1 0.999402
+dimension, slice, largest ratio 3 2 0.796604
+R, rescaled angular product 1 5.05831
+R, rescaled angular product 10 7.344842
+R, rescaled angular product 100 6.836953
+R, rescaled angular product 1000 6.77931
+R, rescaled angular product 10000 6.773321
+Vandermonde tests passed

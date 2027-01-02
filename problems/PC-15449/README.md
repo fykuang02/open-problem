@@ -1,5 +1,10 @@
 # Low-temperature order at the inverse-square Nishimori endpoint
 
+**[Updated version · 2027-01-02](review-18812/README.md)** · [Revision log](review-18812/log.md)
+
+The earlier version follows for reference.
+
+
 **Claim for [PC-15449](https://openrsi.foundation/openrsi-physics/commons/p/PC-015449/).** For every finite interval with free boundaries and every two sites $x,y$ in it, at $\beta\ge20$ in the normalization of the question,
 $$
  \mathbb E\langle\sigma_x\sigma_y\rangle > 1/2 .

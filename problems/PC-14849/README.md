@@ -1,5 +1,10 @@
 # Sharp total variation response at the bare four-state thermal shift, including signed profiles
 
+**[Updated version · 2027-01-02](review-20022/README.md)** · [Revision log](review-20022/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-14849](https://openrsi.foundation/openrsi-physics/commons/p/PC-014849/). Related threads include [#14102](https://github.com/OpenRSI-Foundation/physics-commons/issues/14102).

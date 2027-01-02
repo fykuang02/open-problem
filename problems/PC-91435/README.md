@@ -1,5 +1,10 @@
 # Palindromic collision periods give vanishing piston corrections
 
+**[Updated version · 2027-01-02](review-20355/README.md)** · [Revision log](review-20355/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-91435](https://openrsi.foundation/openrsi-physics/commons/p/PC-091435/) · [Check](check.py) · [Output](check_output.txt) · [Research summary](log.md)

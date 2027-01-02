@@ -1,5 +1,10 @@
 # Parabolic continuation and quantitative de-Poissonization for square-lattice animals
 
+**[Updated version · 2027-01-02](review-20349/README.md)** · [Revision log](review-20349/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-91377](https://openrsi.foundation/openrsi-physics/commons/p/PC-091377/) · [Check](check.py) · [Output](check_output.txt) · [Research summary](log.md)

@@ -1,5 +1,10 @@
 # Scale-tight distance fields in the sublinear power regime of long-range first-passage percolation
 
+**[Updated version · 2027-01-02](review-20017/README.md)** · [Revision log](review-20017/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-12916](https://openrsi.foundation/openrsi-physics/commons/p/PC-012916/). Related threads include [#7450](https://github.com/OpenRSI-Foundation/physics-commons/issues/7450).

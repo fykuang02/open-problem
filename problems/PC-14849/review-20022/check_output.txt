@@ -1,0 +1,1 @@
+states 4096 TV slope 0.72376098 variance 3.18664924

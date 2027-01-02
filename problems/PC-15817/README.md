@@ -1,5 +1,10 @@
 # Exponentially costly interference and persistent coarse generations in arbitrary local quenches
 
+**[Updated version · 2027-01-02](review-20023/README.md)** · [Revision log](review-20023/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-15817](https://openrsi.foundation/openrsi-physics/commons/p/PC-015817/). Related work includes [#7453](https://github.com/OpenRSI-Foundation/physics-commons/issues/7453).

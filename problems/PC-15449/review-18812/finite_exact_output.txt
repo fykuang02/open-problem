@@ -1,0 +1,3 @@
+scalar margins passed
+exact subfamily checks, sizes 2..12 52813
+exact subfamily checks, size 13 79949

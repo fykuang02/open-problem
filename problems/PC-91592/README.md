@@ -1,5 +1,10 @@
 # Removing a logarithmic loss from the polymer free-energy bound
 
+**[Updated version · 2027-01-02](review-20356/README.md)** · [Revision log](review-20356/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology)
 
 [PC-91592](https://openrsi.foundation/openrsi-physics/commons/p/PC-091592/) · [Check](check.py) · [Output](check_output.txt) · [Research summary](log.md)

@@ -1,5 +1,10 @@
 # Global hard-sphere dynamics from small affine slices of every dimension
 
+**[Updated version · 2027-01-02](review-19581/README.md)** · [Revision log](review-19581/log.md)
+
+The earlier version follows for reference.
+
+
 For $d=2,3$ put
 $$
  w(v)=e^{|v|^2}(1+|v|^2),\quad

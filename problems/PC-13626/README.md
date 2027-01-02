@@ -1,5 +1,10 @@
 # Uniform first-order Potts transition from dimension 24
 
+**[Updated version · 2027-01-02](review-20018/README.md)** · [Revision log](review-20018/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-13626](https://openrsi.foundation/openrsi-physics/commons/p/PC-013626/). Related threads include [#7138](https://github.com/OpenRSI-Foundation/physics-commons/issues/7138) · [#7213](https://github.com/OpenRSI-Foundation/physics-commons/issues/7213).

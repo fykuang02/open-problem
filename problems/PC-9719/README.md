@@ -1,5 +1,10 @@
 # PC-9719 · Sample-size concentration for the fraction of exceptional half-mass radii
 
+**[Updated version · 2027-01-02](review-19677/README.md)** · [Revision log](review-19677/log.md)
+
+The earlier version follows for reference.
+
+
 ## Credit and extra conclusion
 
 The median question in the [revised formulation](https://github.com/OpenRSI-Foundation/physics-commons/issues/3226) already follows from [Fan Yang and Jun Yin, Theorem 1, (2.3)–(2.4)](https://hexagonmath.org/pdf/2612.01988v1#page=4). I take their recent preprint as input, without an independent verification. Their estimate of the expected exceptional fraction, Markov's inequality and a lower bound on nonemptiness suffice for the requested disorder median. The two-sided logarithmic scale is theirs.

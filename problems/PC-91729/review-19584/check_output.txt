@@ -1,0 +1,7 @@
+forward and reverse stopping decompositions agree
+integer-shell subtraction exact
+Fourier amplification exponents checked
+J, weighted near strip 64 0.4375982
+J, weighted near strip 256 0.2215791
+J, weighted near strip 1024 0.0819045
+J, weighted near strip 4096 0.0353014

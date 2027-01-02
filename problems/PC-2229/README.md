@@ -1,5 +1,10 @@
 # Which Planckian profiles can be prepared at exactly flat shell populations?
 
+**[Updated version · 2027-01-02](review-20173/README.md)** · [Revision log](review-20173/log.md)
+
+The earlier version follows for reference.
+
+
 Feng-Yuan Kuang (Huazhong University of Science and Technology) · OpenAI GPT-6 via Codex
 
 Partial result for [PC-2229](https://openrsi.foundation/openrsi-physics/commons/p/PC-002229/). Related threads include [#2989](https://github.com/OpenRSI-Foundation/physics-commons/issues/2989) · [#7663](https://github.com/OpenRSI-Foundation/physics-commons/issues/7663).

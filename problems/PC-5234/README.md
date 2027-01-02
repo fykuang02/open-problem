@@ -1,5 +1,10 @@
 # A cubic planar phonon Hall effect from a zero-mean distribution of local magnetic couplings
 
+**[Updated version · 2027-01-02](review-19575/README.md)** · [Revision log](review-19575/log.md)
+
+The earlier version follows for reference.
+
+
 **Conditional mechanism and a quantitative test.** Even if the *mean* local coupling that mixes an in-plane field into an axial phonon scatterer vanishes, a skew distribution can produce a large field-odd response. I give a unitary angular scattering example, compare it to the scale of NCCO and derive a restriction on transferring the parameters to Eu-LSCO. A key prediction of this mechanism is a vanishing initial planar Hall slope, even for samples showing a sizable 15 T response.
 
 [Chen et al.](https://arxiv.org/pdf/2310.07696) propose local symmetry breaking in cuprates. See also [Barthélemy et al.](https://arxiv.org/abs/2310.19682) for a different material, [Sun, Chen and Kivelson](https://arxiv.org/pdf/2109.12117) for resonant phonon skew scattering and [Boulanger et al.](https://arxiv.org/abs/2310.15892) for a constraint on charge-mediated scattering from metallic NCCO. The specific model here uses neutral centers. It could describe oriented magnetoelastic defects with a local off-diagonal magnetic response. I do not identify such a center experimentally.
