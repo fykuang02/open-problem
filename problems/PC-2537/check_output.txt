@@ -1,0 +1,4 @@
+tau, locked exponent, isotropic exponent 0.35 0.08391948475930743 0.16783896951861485
+tau, locked exponent, isotropic exponent 1.0 0.8171266488716608 1.6342532977433215
+tau, locked exponent, isotropic exponent 1.8 4.002377084780901 8.004754169561801
+sawtooth coefficients passed

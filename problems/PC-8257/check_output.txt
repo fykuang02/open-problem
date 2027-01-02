@@ -1,0 +1,4 @@
+power 4 final clearance 0.00223606797749979 cell side 2.1836601332851118e-06
+power 6 final clearance 0.017099759466766975 cell side 1.6698983653097718e-05
+power 12 final clearance 0.03 cell side 2.9296874427795423e-05
+semigroup margin checks passed

@@ -1,0 +1,8 @@
+B 6/5 quadratic coefficient -1/8505
+P 0.0 Q/Q0, mean speed, min and max surface phi 1.0 5.55628807431 0.52573462612 0.52573462612
+P 0.01 Q/Q0, mean speed, min and max surface phi 0.99999998824 5.55628801191 0.52572703857 0.52574221338
+P 0.8 Q/Q0, mean speed, min and max surface phi 0.99992482165 5.5558891602 0.5251269953 0.52634029796
+B 2 quadratic coefficient 1/216
+P 0.0 Q/Q0, mean speed, min and max surface phi 1.0 4.01577760942 0.51398815086 0.51398815086
+P 0.01 Q/Q0, mean speed, min and max surface phi 1.00000046296 4.01577990024 0.51397521474 0.51400113698
+P 0.8 Q/Q0, mean speed, min and max surface phi 1.00292064294 4.03024300833 0.5131138894 0.5151774228

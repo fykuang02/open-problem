@@ -1,0 +1,4 @@
+common error, required ratio, trap ratio 1/6 400/119 3.24
+common error, required ratio, trap ratio 1/20 5776/1071 4.976331360946745
+dilation power, ratio 6 0.3348979766803865
+dilation power, ratio 4.5 0.4402348230976513

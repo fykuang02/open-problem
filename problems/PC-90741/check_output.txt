@@ -1,0 +1,4 @@
+spectral and block constants passed
+windows 200 mean ratio 0.7480901 weighted sum 1.7881766
+windows 2000 mean ratio 0.7480901 weighted sum 2.0571198
+windows 20000 mean ratio 0.7480901 weighted sum 2.2550081

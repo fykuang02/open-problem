@@ -1,0 +1,16 @@
+c, phase, invariant, spectral weight -1 0.0 -0.05111111 0.5
+c, phase, invariant, spectral weight -1 0.4 -0.05111111 0.5
+c, phase, invariant, spectral weight -1 1.57079633 -0.05111111 0.5
+c, phase, invariant, spectral weight -0.5 0.0 -0.01595486 0.37109375
+c, phase, invariant, spectral weight -0.5 0.4 -0.01595486 0.37820219
+c, phase, invariant, spectral weight -0.5 1.57079633 -0.01595486 0.41796875
+c, phase, invariant, spectral weight 0 0.0 0.00027778 0.1875
+c, phase, invariant, spectral weight 0 0.4 0.00027778 0.22541166
+c, phase, invariant, spectral weight 0 1.57079633 0.00027778 0.4375
+c, phase, invariant, spectral weight 0.3 0.0 0.00915003 0.15249375
+c, phase, invariant, spectral weight 0.3 0.4 0.00915003 0.21079809
+c, phase, invariant, spectral weight 0.3 1.57079633 0.00915003 0.53696875
+c, phase, invariant, spectral weight 1 0.0 0.05555556 0.5
+c, phase, invariant, spectral weight 1 0.4 0.05555556 0.5
+c, phase, invariant, spectral weight 1 1.57079633 0.05555556 0.5
+zero -0.010422323718397523
